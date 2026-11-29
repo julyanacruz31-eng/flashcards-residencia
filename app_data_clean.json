@@ -4407,6 +4407,16 @@
       "front": "Paciente com ICFEr NYHA III já em uso de IECA + betabloqueador otimizados. Qual a próxima droga que REDUZ MORTALIDADE, quais são os 4 pilares da ICFEr e quais drogas NÃO reduzem mortalidade?",
       "back": "✅ Próxima Droga: ESPIRONOLACTONA (antagonista da aldosterona — reduz mortalidade em ~30%, estudo RALES! Checar K+ < 5,0 e ClCr > 30).\n\n🏛️ Os 4 Pilares que REDUZEM MORTALIDADE na ICFEr:\n• 1. IECA / BRA / INRA (sacubitril-valsartana).\n• 2. Betabloqueador (carvedilol, bisoprolol, succinato de metoprolol).\n• 3. Antagonista mineralocorticoide (ESPIRONOLACTONA / eplerenona).\n• 4. Inibidor de SGLT2 (dapagliflozina / empagliflozina — mesmo SEM DM!).\n\n⚠️ Pegadinhas FGV (NÃO reduzem mortalidade geral):\n• Furosemida e Digoxina → apenas SINTOMAS / internações.\n• Dobutamina → só choque cardiogênico (aumenta mortalidade fora disso!).\n• Ivabradina → apenas APÓS terapia base otimizada (sinusal com FC ≥ 70).",
       "audioText": "Na insuficiência cardíaca com fração de ejeção reduzida já em uso de IECA e betabloqueador, a próxima droga que reduz mortalidade é a espironolactona, lembrando de checar potássio menor que cinco e clearance maior que trinta. Os quatro pilares que reduzem mortalidade são IECA ou sacubitril-valsartana, betabloqueador, espironolactona e inibidor de SGLT2. Furosemida e digoxina não reduzem mortalidade."
+    },
+    {
+      "id": 1113,
+      "area": "cardiologia",
+      "cat": "ic",
+      "year": "FGV",
+      "name": "Investigação de IC: RX Normal NÃO Afasta, Eco e Alto VPN do BNP",
+      "front": "Na investigação de Insuficiência Cardíaca (FGV): área cardíaca normal no RX de tórax afasta IC? Qual o principal papel do BNP/NT-proBNP (e seus cortes) e do Ecocardiograma?",
+      "back": "🚫 RX de Tórax: área cardíaca NORMAL NÃO afasta IC!\n• Na ICFEp (hipertrofia concêntrica) e na IC aguda (IAM, ruptura valvar), o coração pode NÃO estar dilatado.\n\n🩸 BNP / NT-proBNP → FORTE VALOR PREDITIVO NEGATIVO (exclui IC quando normal!):\n• Ambulatório (excluir IC): BNP < 35 pg/mL | NT-proBNP < 125 pg/mL.\n• Emergência (excluir IC aguda): BNP < 100 pg/mL | NT-proBNP < 300 pg/mL.\n\n🫀 Ecocardiograma Transtorácico (não invasivo):\n• Essencial para quantificar FEVE (ICFEr ≤ 40%, ICFEi 41–49%, ICFEp ≥ 50%), função diastólica, câmaras e valvopatias.\n\n⚠️ Pegadinha: Obesidade reduz BNP; DRC, idosos, FA e TEP elevam BNP.",
+      "audioText": "Na investigação da insuficiência cardíaca, área cardíaca normal no raio-X de tórax não afasta o diagnóstico, especialmente na IC com fração preservada e na IC aguda. O ecocardiograma quantifica fração de ejeção, função diastólica e válvulas. O BNP e o NT-proBNP têm altíssimo valor preditivo negativo: BNP abaixo de trinta e cinco no ambulatório ou abaixo de cem na emergência praticamente exclui insuficiência cardíaca."
     }
   ],
   "fgv_tables": [
