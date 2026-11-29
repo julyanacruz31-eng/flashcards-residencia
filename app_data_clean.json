@@ -5419,6 +5419,18 @@
       "col2Title": "Gestante — DMG (SBD / FEBRASGO)",
       "col2": "• 1º Trimestre (Jejum): < 92 normal (fazer TOTG 24–28s) | 92–125 = DMG | ≥ 126 = DM franco\n• TOTG 75g (24–28 sem — basta 1 ponto alterado!): Jejum ≥ 92 | 1h ≥ 180 | 2h ≥ 153 (2h ≥ 200 = DM franco)\n• METAS Gestante ('95 – 140 – 120'):\n• • Jejum: < 95 mg/dL\n• • 1h pós-prandial: < 140 mg/dL\n• • 2h pós-prandial: < 120 mg/dL (HbA1c < 6,0%)",
       "audioText": "Tabela definitiva de diabetes, adulto versus gestante. Adulto fecha diagnóstico com jejum maior ou igual a cento e vinte e seis, TOTG duas horas maior ou igual a duzentos ou glicada maior ou igual a seis vírgula cinco, com metas de oitenta a cento e trinta no jejum, menor que cento e oitenta em duas horas e glicada menor que sete. Gestante fecha DMG no TOTG com noventa e dois, cento e oitenta ou cento e cinquenta e três, e tem metas de noventa e cinco em jejum, cento e quarenta em uma hora e cento e vinte em duas horas."
+    },
+    {
+      "id": 2081,
+      "area": "infectologia",
+      "cat": "calazar",
+      "year": "FGV",
+      "name": "Leishmaniose vs Chagas: Amastigota, Tripomastigota & Exame Certo",
+      "col1Title": "Leishmaniose (PROCURA AMASTIGOTA!)",
+      "col1": "• Amastigota = forma SEM flagelo, intracelular (macrófagos)\n• Leishmaniose Visceral (Calazar): procura AMASTIGOTA no ASPIRADO DE MEDULA ÓSSEA (preferencial e seguro; punção esplênica só tem mais sensibilidade, mas risco de sangramento!)\n• Leishmaniose Tegumentar (pele): procura AMASTIGOTA no raspado/escarificação ou biópsia da borda da úlcera\n• (Promastigota = forma flagelada no mosquito-palha!)",
+      "col2Title": "Doença de Chagas (NÃO busca amastigota!)",
+      "col2": "• Em Chagas, amastigotas ficam escondidas no miocárdio/plexos intestinais (não se biopsia para diagnóstico!)\n• Chagas FASE AGUDA (alta parasitemia): procura TRIPOMASTIGOTA (flagelada) no SANGUE → exame a fresco, gota espessa, esfregaço ou Strout (± IgM)\n• Chagas FASE CRÔNICA (baixa parasitemia): 2 SOROLOGIAS IgG de princípios distintos (ex.: ELISA + RIFI/HAI/Quimioluminescência)",
+      "audioText": "Comparativo definitivo entre leishmaniose e doença de Chagas. Na leishmaniose você procura amastigotas intracelulares: no aspirado de medula óssea se visceral, ou na borda da úlcera se tegumentar. Na doença de Chagas não se busca amastigota: na fase aguda busca-se tripomastigota no sangue por gota espessa ou exame a fresco, e na fase crônica faz-se duas sorologias IgG de princípios distintos."
     }
   ]
 }
