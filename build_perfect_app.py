@@ -3153,6 +3153,7 @@ html_content = """<!DOCTYPE html>
         'arritmias': 'Arritmias',
         'pericardio': 'Pericárdio',
         'semiologia': 'Semiologia',
+        'has': 'Hipertensão Arterial',
         'tep': 'TEP',
         'obstrutivas': 'Asma / DPOC',
         'pleura': 'Derrame Pleural',
