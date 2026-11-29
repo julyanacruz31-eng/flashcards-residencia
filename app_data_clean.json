@@ -4397,6 +4397,16 @@
       "front": "Diabética há 10 anos mal controlada com hipotensão postural (tontura/escurecimento visual ao levantar) e TAQUICARDIA EM REPOUSO. Qual a complicação diabética e quais outras manifestações ela causa?",
       "back": "✅ Diagnóstico: NEUROPATIA AUTONÔMICA DIABÉTICA (complicação microvascular crônica)!\n\n❤️ Fisiopatologia Cardiovascular:\n• Taquicardia em repouso (sinal precoce): lesão PARASSIMPÁTICA (vago) → perde o 'freio vagal' sobre o nó sinusal.\n• Hipotensão ortostática: lesão SIMPÁTICA vasomotora → falha da vasoconstrição reflexa ao levantar.\n\n🎯 Outras manifestações clássicas (FGV):\n• IAM silencioso (sem dor torácica!) e morte súbita.\n• Gastroparesia (saciedade precoce, vômitos pós-prandiais, glicemia errática).\n• Bexiga neurogênica, disfunção erétil e hipoglicemia assintomática (sem tremores/sudorese).",
       "audioText": "Em diabético de longa data mal controlado com hipotensão ortostática e taquicardia em repouso, a explicação é neuropatia autonômica diabética. A lesão parassimpática precoce retira o freio vagal causando taquicardia em repouso, e a lesão simpática causa hipotensão postural. Também gera infarto silencioso, gastroparesia, bexiga neurogênica, disfunção erétil e hipoglicemia assintomática."
+    },
+    {
+      "id": 1112,
+      "area": "cardiologia",
+      "cat": "ic",
+      "year": "FGV",
+      "name": "ICFEr: Os 4 Pilares que Reduzem Mortalidade vs Sintomáticos",
+      "front": "Paciente com ICFEr NYHA III já em uso de IECA + betabloqueador otimizados. Qual a próxima droga que REDUZ MORTALIDADE, quais são os 4 pilares da ICFEr e quais drogas NÃO reduzem mortalidade?",
+      "back": "✅ Próxima Droga: ESPIRONOLACTONA (antagonista da aldosterona — reduz mortalidade em ~30%, estudo RALES! Checar K+ < 5,0 e ClCr > 30).\n\n🏛️ Os 4 Pilares que REDUZEM MORTALIDADE na ICFEr:\n• 1. IECA / BRA / INRA (sacubitril-valsartana).\n• 2. Betabloqueador (carvedilol, bisoprolol, succinato de metoprolol).\n• 3. Antagonista mineralocorticoide (ESPIRONOLACTONA / eplerenona).\n• 4. Inibidor de SGLT2 (dapagliflozina / empagliflozina — mesmo SEM DM!).\n\n⚠️ Pegadinhas FGV (NÃO reduzem mortalidade geral):\n• Furosemida e Digoxina → apenas SINTOMAS / internações.\n• Dobutamina → só choque cardiogênico (aumenta mortalidade fora disso!).\n• Ivabradina → apenas APÓS terapia base otimizada (sinusal com FC ≥ 70).",
+      "audioText": "Na insuficiência cardíaca com fração de ejeção reduzida já em uso de IECA e betabloqueador, a próxima droga que reduz mortalidade é a espironolactona, lembrando de checar potássio menor que cinco e clearance maior que trinta. Os quatro pilares que reduzem mortalidade são IECA ou sacubitril-valsartana, betabloqueador, espironolactona e inibidor de SGLT2. Furosemida e digoxina não reduzem mortalidade."
     }
   ],
   "fgv_tables": [
