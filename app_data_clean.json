@@ -4437,6 +4437,16 @@
       "front": "Lavrador com febre prolongada, emagrecimento, palidez e hepatoesplenomegalia (suspeita de Calazar). Qual o exame PREFERENCIAL para diagnóstico de CERTEZA e quando usar Anfotericina B Lipossomal?",
       "back": "✅ Diagnóstico de Certeza Preferencial (MS): ASPIRADO DE MEDULA ÓSSEA (mielograma — visualiza formas AMASTIGOTAS com segurança!).\n\n⚠️ Pegadinhas FGV no Diagnóstico:\n• Punção esplênica: tem a MAIOR sensibilidade (> 95%), MAS NÃO é preferencial pelo alto risco de HEMORRAGIA grave!\n• Sorologia (rK39 / RIFI): ótima triagem, mas é método indireto (NÃO dá certeza parasitológica).\n\n💊 Quadro Clássico & Tratamento:\n• Clínica: febre prolongada + hepatoesplenomegalia + PANCITOPENIA + hipergamaglobulinemia (inversão albumina/globulina).\n• 1ª linha geral: Antimonial pentavalente (Glucantime® — atenção: alarga QT!).\n• Anfotericina B Lipossomal (grupos de risco): GESTANTES, < 1 ano ou > 50 anos, HIV/imunossuprimidos, DRC/cardiopatia/hepatopatia ou gravidade!",
       "audioText": "Na leishmaniose visceral, o exame preferencial para diagnóstico de certeza é o aspirado de medula óssea, que encontra formas amastigotas com segurança. A punção esplênica tem maior sensibilidade, mas não é preferencial pelo alto risco de hemorragia, e a sorologia rK39 é método indireto. O tratamento geral usa antimonial pentavalente, que alarga o QT, enquanto anfotericina B lipossomal é escolha em gestantes, menores de um ano, maiores de cinquenta anos, HIV e casos graves."
+    },
+    {
+      "id": 1116,
+      "area": "endocrinologia",
+      "cat": "metabolismo",
+      "year": "FGV",
+      "name": "Diabetes: Diagnóstico & Metas — Adulto Geral vs Gestante (DMG)",
+      "front": "Quais os valores de DIAGNÓSTICO e as METAS glicêmicas no Adulto Geral com DM versus na Gestante com Diabetes Gestacional (DMG)?",
+      "back": "🧑 ADULTO GERAL (SBD / ADA):\n• Diagnóstico DM (2 exames alterados, OU 1 se acaso ≥ 200 + 4 Ps): Jejum ≥ 126 | TOTG 2h ≥ 200 | HbA1c ≥ 6,5% (Pré-DM: 100–125 | 140–199 | 5,7–6,4%).\n• METAS no Adulto: Jejum/pré-prandial 80–130 | Pós-prandial 2h < 180 | HbA1c < 7,0% (idoso frágil: < 7,5–8,0%).\n\n🤰 GESTANTE (DMG — bem mais apertado!):\n• Diagnóstico TOTG 75g (24–28 sem — basta 1 valor!): Jejum ≥ 92 | 1h ≥ 180 | 2h ≥ 153 (Jejum ≥ 126 ou 2h ≥ 200 = DM franco/prévio).\n• METAS na Gestante ('95 – 140 – 120'): Jejum < 95 | 1h pós < 140 | 2h pós < 120 (HbA1c < 6,0%).\n\n💡 Macete: Adulto = 80–130 / < 180 (2h) / < 7% | Gestante = < 95 / < 140 (1h) / < 120 (2h)!",
+      "audioText": "Resumo de diagnóstico e metas no diabetes. No adulto geral, fecha diagnóstico com dois exames alterados de jejum maior ou igual a cento e vinte e seis, TOTG duas horas maior ou igual a duzentos ou glicada maior ou igual a seis vírgula cinco, ou apenas um se acaso maior ou igual a duzentos com sintomas clássicos. As metas do adulto são jejum oitenta a cento e trinta, pós-prandial duas horas menor que cento e oitenta e glicada menor que sete por cento. Na gestante, diagnóstico no TOTG com um valor de noventa e dois, cento e oitenta ou cento e cinquenta e três; e metas de jejum menor que noventa e cinco, uma hora menor que cento e quarenta e duas horas menor que cento e vinte."
     }
   ],
   "fgv_tables": [
@@ -5387,6 +5397,18 @@
       "col2Title": "5ª Droga & Hipertensão Refratária",
       "col2": "• 5ª droga (2ª/3ª linha — escolher pelo perfil):\n• • Betabloqueador (se FC alta, DAC, IC, FA)\n• • Alfa-1 bloqueador (doxazosina — ótimo se HPB)\n• • Simpatolítico central (clonidina, alfametildopa)\n• • Vasodilatador direto (hidralazina, minoxidil — últimos degraus; dão taquicardia reflexa + retenção hídrica)\n• HA REFRATÁRIA: PA segue DESCONTROLADA com ≥ 5 classes (incluindo clortalidona + espironolactona)",
       "audioText": "Escada da hipertensão arterial. O trio base de primeira linha é IECA ou BRA, bloqueador de canal de cálcio e diurético tiazídico, preferindo clortalidona ou indapamida, ou furosemida se clearance abaixo de trinta. PA alta com essas três classes define hipertensão resistente. A quarta droga é a espironolactona, diurético poupador de potássio. A quinta droga pode ser betabloqueador, doxazosina, clonidina ou vasodilatador direto como hidralazina. PA ainda descontrolada com cinco ou mais drogas define hipertensão refratária."
+    },
+    {
+      "id": 2080,
+      "area": "endocrinologia",
+      "cat": "metabolismo",
+      "year": "FGV",
+      "name": "Tabela Definitiva de Diabetes: Diagnóstico & Metas (Adulto vs Gestante)",
+      "col1Title": "Adulto Geral (SBD / ADA)",
+      "col1": "• Normal: Jejum < 100 | TOTG 2h < 140 | HbA1c < 5,7%\n• Pré-DM: Jejum 100–125 | TOTG 2h 140–199 | HbA1c 5,7–6,4%\n• Diabetes: Jejum ≥ 126 | TOTG 2h ≥ 200 | HbA1c ≥ 6,5%\n• • Regra: exige 2 exames alterados (EXCETO acaso ≥ 200 + 4 Ps = basta 1!)\n• METAS Adulto: Pré-prandial/Jejum 80–130 | Pós 2h < 180 | HbA1c < 7,0% (idoso frágil < 7,5–8,0%)",
+      "col2Title": "Gestante — DMG (SBD / FEBRASGO)",
+      "col2": "• 1º Trimestre (Jejum): < 92 normal (fazer TOTG 24–28s) | 92–125 = DMG | ≥ 126 = DM franco\n• TOTG 75g (24–28 sem — basta 1 ponto alterado!): Jejum ≥ 92 | 1h ≥ 180 | 2h ≥ 153 (2h ≥ 200 = DM franco)\n• METAS Gestante ('95 – 140 – 120'):\n• • Jejum: < 95 mg/dL\n• • 1h pós-prandial: < 140 mg/dL\n• • 2h pós-prandial: < 120 mg/dL (HbA1c < 6,0%)",
+      "audioText": "Tabela definitiva de diabetes, adulto versus gestante. Adulto fecha diagnóstico com jejum maior ou igual a cento e vinte e seis, TOTG duas horas maior ou igual a duzentos ou glicada maior ou igual a seis vírgula cinco, com metas de oitenta a cento e trinta no jejum, menor que cento e oitenta em duas horas e glicada menor que sete. Gestante fecha DMG no TOTG com noventa e dois, cento e oitenta ou cento e cinquenta e três, e tem metas de noventa e cinco em jejum, cento e quarenta em uma hora e cento e vinte em duas horas."
     }
   ]
 }
