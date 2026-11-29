@@ -4447,6 +4447,16 @@
       "front": "Quais os valores de DIAGNÓSTICO e as METAS glicêmicas no Adulto Geral com DM versus na Gestante com Diabetes Gestacional (DMG)?",
       "back": "🧑 ADULTO GERAL (SBD / ADA):\n• Diagnóstico DM (2 exames alterados, OU 1 se acaso ≥ 200 + 4 Ps): Jejum ≥ 126 | TOTG 2h ≥ 200 | HbA1c ≥ 6,5% (Pré-DM: 100–125 | 140–199 | 5,7–6,4%).\n• METAS no Adulto: Jejum/pré-prandial 80–130 | Pós-prandial 2h < 180 | HbA1c < 7,0% (idoso frágil: < 7,5–8,0%).\n\n🤰 GESTANTE (DMG — bem mais apertado!):\n• Diagnóstico TOTG 75g (24–28 sem — basta 1 valor!): Jejum ≥ 92 | 1h ≥ 180 | 2h ≥ 153 (Jejum ≥ 126 ou 2h ≥ 200 = DM franco/prévio).\n• METAS na Gestante ('95 – 140 – 120'): Jejum < 95 | 1h pós < 140 | 2h pós < 120 (HbA1c < 6,0%).\n\n💡 Macete: Adulto = 80–130 / < 180 (2h) / < 7% | Gestante = < 95 / < 140 (1h) / < 120 (2h)!",
       "audioText": "Resumo de diagnóstico e metas no diabetes. No adulto geral, fecha diagnóstico com dois exames alterados de jejum maior ou igual a cento e vinte e seis, TOTG duas horas maior ou igual a duzentos ou glicada maior ou igual a seis vírgula cinco, ou apenas um se acaso maior ou igual a duzentos com sintomas clássicos. As metas do adulto são jejum oitenta a cento e trinta, pós-prandial duas horas menor que cento e oitenta e glicada menor que sete por cento. Na gestante, diagnóstico no TOTG com um valor de noventa e dois, cento e oitenta ou cento e cinquenta e três; e metas de jejum menor que noventa e cinco, uma hora menor que cento e quarenta e duas horas menor que cento e vinte."
+    },
+    {
+      "id": 1117,
+      "area": "infectologia",
+      "cat": "calazar",
+      "year": "FGV",
+      "name": "Doença de Chagas: Diagnóstico Aguda vs Crônica, ECG & Benznidazol",
+      "front": "Como confirmar o diagnóstico de Doença de Chagas na FASE CRÔNICA versus na FASE AGUDA? Qual o achado clássico no ECG e quando tratar com Benznidazol?",
+      "back": "✅ FASE CRÔNICA (baixa parasitemia): 2 TESTES SOROLÓGICOS DE PRINCÍPIOS DISTINTOS reagentes para IgG (ex.: ELISA + RIFI/HAI/quimioluminescência)!\n• Gota espessa/esfregaço dão negativos e xenodiagnóstico tem BAIXA sensibilidade (em desuso).\n\n🔬 FASE AGUDA (alta parasitemia): Parasitológico DIRETO no sangue (exame a fresco, gota espessa, Strout, micro-hematócrito) ± IgM.\n\n🫀 Clássicos da Cardiopatia Chagásica:\n• ECG: BRD + BDAS (bloqueio de ramo direito + hemibloqueio anterior esquerdo).\n• ECO: aneurisma apical ('em dedo de luva').\n\n💊 Benznidazol (60 dias): indicado na fase aguda (todos), crianças, forma crônica indeterminada (< 50 anos) e mulheres em idade fértil (evita transmissão vertical). Contraindicado em gestantes e sem benefício na cardiopatia avançada.",
+      "audioText": "Na doença de Chagas crônica a parasitemia é baixa, então o diagnóstico é confirmado por dois testes sorológicos de princípios distintos reagentes para IgG, como ELISA e imunofluorescência indireta. Já na fase aguda a parasitemia é alta e usa-se pesquisa parasitológica direta no sangue como gota espessa ou Strout. No ECG o clássico é bloqueio de ramo direito com bloqueio divisional anterossuperior esquerdo."
     }
   ],
   "fgv_tables": [
