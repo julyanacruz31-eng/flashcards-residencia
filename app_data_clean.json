@@ -4457,6 +4457,26 @@
       "front": "Como confirmar o diagnóstico de Doença de Chagas na FASE CRÔNICA versus na FASE AGUDA? Qual o achado clássico no ECG e quando tratar com Benznidazol?",
       "back": "✅ FASE CRÔNICA (baixa parasitemia): 2 TESTES SOROLÓGICOS DE PRINCÍPIOS DISTINTOS reagentes para IgG (ex.: ELISA + RIFI/HAI/quimioluminescência)!\n• Gota espessa/esfregaço dão negativos e xenodiagnóstico tem BAIXA sensibilidade (em desuso).\n\n🔬 FASE AGUDA (alta parasitemia): Parasitológico DIRETO no sangue (exame a fresco, gota espessa, Strout, micro-hematócrito) ± IgM.\n\n🫀 Clássicos da Cardiopatia Chagásica:\n• ECG: BRD + BDAS (bloqueio de ramo direito + hemibloqueio anterior esquerdo).\n• ECO: aneurisma apical ('em dedo de luva').\n\n💊 Benznidazol (60 dias): indicado na fase aguda (todos), crianças, forma crônica indeterminada (< 50 anos) e mulheres em idade fértil (evita transmissão vertical). Contraindicado em gestantes e sem benefício na cardiopatia avançada.",
       "audioText": "Na doença de Chagas crônica a parasitemia é baixa, então o diagnóstico é confirmado por dois testes sorológicos de princípios distintos reagentes para IgG, como ELISA e imunofluorescência indireta. Já na fase aguda a parasitemia é alta e usa-se pesquisa parasitológica direta no sangue como gota espessa ou Strout. No ECG o clássico é bloqueio de ramo direito com bloqueio divisional anterossuperior esquerdo."
+    },
+    {
+      "id": 1118,
+      "area": "infectologia",
+      "cat": "ists",
+      "year": "FGV",
+      "name": "HIV no Brasil (PCDT): Esquema Inicial (TDF + 3TC + DTG) & Pegadinhas",
+      "front": "Qual o esquema antirretroviral inicial preferencial para adultos com HIV no Brasil, o que fazer se houver coinfecção com Tuberculose (Rifampicina) e qual a principal toxicidade do Tenofovir?",
+      "back": "✅ Esquema Inicial Preferencial no SUS (PCDT):\n• TENOFOVIR (TDF) + LAMIVUDINA (3TC) + DOLUTEGRAVIR (DTG)!\n• (2 ITRN + 1 Inibidor da Integrase; inclusive preferencial em gestantes!)\n\n⚠️ Pegadinhas Clássicas FGV:\n• Coinfecção TB-HIV (em uso de Rifampicina): DOBRAR a dose de Dolutegravir (50 mg 12/12h durante a rifampicina e até 15 dias após!).\n• Toxicidade do Tenofovir (TDF): NEFROTOXICIDADE (tubulopatia proximal / Síndrome de Fanconi) + perda de massa óssea → se ClCr < 60, trocar TDF por Abacavir (se HLA-B*5701 negativo!).\n• Efavirenz: esquema antigo (efeitos neuropsiquiátricos); hoje apenas alternativo.",
+      "audioText": "No Brasil, o esquema inicial preferencial para adultos com HIV é tenofovir, lamivudina e dolutegravir. Na coinfecção com tuberculose usando rifampicina, deve-se dobrar a dose de dolutegravir para cinquenta miligramas de doze em doze horas. O tenofovir pode causar nefrotoxicidade tubular e perda óssea, sendo trocado por abacavir após HLA-B cinquenta e sete zero um negativo se clearance menor que sessenta."
+    },
+    {
+      "id": 1119,
+      "area": "reumatologia",
+      "cat": "les",
+      "year": "FGV",
+      "name": "LES no Aparelho Respiratório: Pleurite vs Diferenciais",
+      "front": "Qual é a manifestação do aparelho respiratório MAIS COMUM no Lúpus Eritematoso Sistêmico (LES) e quais manifestações pulmonares pertencem mais à Esclerodermia ou à Artrite Reumatoide?",
+      "back": "✅ Mais Comum no LES: PLEURITE (com ou sem derrame pleural exsudativo — serosite em 40–60% dos casos, entra nos critérios do LES!).\n\n🫁 Outras manifestações no LES (mais raras):\n• Pneumonite lúpica aguda e Hemorragia Alveolar Difusa → raras, mas GRAVES / alta mortalidade.\n• Síndrome do Pulmão Encolhido (fraqueza diafragmática sem fibrose).\n\n⚠️ Pegadinhas FGV (diferenciais):\n• Fibrose intersticial pulmonar → típica de ESCLERODERMIA e AR (rara no LES!).\n• Nódulos pulmonares → típicos de ARTRITE REUMATOIDE (Caplan).",
+      "audioText": "A manifestação respiratória mais comum no lúpus eritematoso sistêmico é a pleurite, com ou sem derrame pleural exsudativo. Pneumonite lúpica e hemorragia alveolar são raras e graves. Já fibrose intersticial é mais típica da esclerodermia e artrite reumatoide, e nódulos pulmonares pertencem à artrite reumatoide."
     }
   ],
   "fgv_tables": [
