@@ -4427,6 +4427,16 @@
       "front": "Qual a definição de Hipertensão Arterial Resistente (HAR), como diferenciá-la de Pseudorresistência e de HA Refratária, e qual a 4ª droga de escolha?",
       "back": "✅ Definição de HAR: PA acima da meta apesar de doses máximas toleradas de 3 CLASSES DIFERENTES DE ANTI-HIPERTENSIVOS, INCLUINDO UM DIURÉTICO (classicamento: IECA/BRA + BCC + tiazídico) — ou PA controlada usando ≥ 4 classes!\n\n🔍 Excluir PSEUDORRESISTÊNCIA antes de tudo:\n• Má adesão (causa #1!), técnica/manguito incorreto e efeito do avental branco (confirmar com MAPA / MRPA!).\n\n💊 4ª Droga de Escolha na HAR Verdadeira:\n• ESPIRONOLACTONA (estudo PATHWAY-2)!\n\n⚠️ Diferença para HA Refratária & Causas Secundárias:\n• HA Refratária: PA descontrolada mesmo com ≥ 5 classes (incluindo clortalidona + espironolactona).\n• Principais causas secundárias: Apneia do Sono (SAOS), Hiperaldosteronismo Primário, DRC e Estenose de Artéria Renal.",
       "audioText": "Hipertensão arterial resistente é definida por pressão acima da meta apesar de doses máximas toleradas de três classes diferentes de anti-hipertensivos, incluindo obrigatoriamente um diurético, ou controlada com quatro ou mais classes. Antes deve-se excluir pseudorresistência checando adesão, manguito e MAPA. A quarta droga de escolha é a espironolactona, e hipertensão refratária é quando permanece descontrolada com cinco ou mais drogas."
+    },
+    {
+      "id": 1115,
+      "area": "infectologia",
+      "cat": "calazar",
+      "year": "FGV",
+      "name": "Leishmaniose Visceral (Calazar): Diagnóstico Preferencial & Tratamento",
+      "front": "Lavrador com febre prolongada, emagrecimento, palidez e hepatoesplenomegalia (suspeita de Calazar). Qual o exame PREFERENCIAL para diagnóstico de CERTEZA e quando usar Anfotericina B Lipossomal?",
+      "back": "✅ Diagnóstico de Certeza Preferencial (MS): ASPIRADO DE MEDULA ÓSSEA (mielograma — visualiza formas AMASTIGOTAS com segurança!).\n\n⚠️ Pegadinhas FGV no Diagnóstico:\n• Punção esplênica: tem a MAIOR sensibilidade (> 95%), MAS NÃO é preferencial pelo alto risco de HEMORRAGIA grave!\n• Sorologia (rK39 / RIFI): ótima triagem, mas é método indireto (NÃO dá certeza parasitológica).\n\n💊 Quadro Clássico & Tratamento:\n• Clínica: febre prolongada + hepatoesplenomegalia + PANCITOPENIA + hipergamaglobulinemia (inversão albumina/globulina).\n• 1ª linha geral: Antimonial pentavalente (Glucantime® — atenção: alarga QT!).\n• Anfotericina B Lipossomal (grupos de risco): GESTANTES, < 1 ano ou > 50 anos, HIV/imunossuprimidos, DRC/cardiopatia/hepatopatia ou gravidade!",
+      "audioText": "Na leishmaniose visceral, o exame preferencial para diagnóstico de certeza é o aspirado de medula óssea, que encontra formas amastigotas com segurança. A punção esplênica tem maior sensibilidade, mas não é preferencial pelo alto risco de hemorragia, e a sorologia rK39 é método indireto. O tratamento geral usa antimonial pentavalente, que alarga o QT, enquanto anfotericina B lipossomal é escolha em gestantes, menores de um ano, maiores de cinquenta anos, HIV e casos graves."
     }
   ],
   "fgv_tables": [

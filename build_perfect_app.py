@@ -3201,7 +3201,8 @@ html_content = """<!DOCTYPE html>
         'sepse': 'Sepse & UTI',
         'vacinas': 'Vacinas & Preventiva',
         'itu': 'ITU & Pielonefrite',
-        'hanseniase': 'Hanseníase'
+        'hanseniase': 'Hanseníase',
+        'calazar': 'Leishmaniose & Endemias'
       };
       return map[cat] || cat || 'Geral';
     }
