@@ -5365,6 +5365,18 @@
       "col2Title": "Achados na TC, RM & EEG",
       "col2": "• TC crânio (emergência): sangramentos (HSA/hematomas), AVC agudo ou gliose de AVC antigo (maior causa > 60a!), tumores/massa, calcificações (neurocisticercose)\n• RM crânio (padrão-ouro eletivo): esclerose mesial temporal (hipocampo), displasia cortical focal, cavernomas, tumores pequenos\n• EEG (atividade epileptiforme interictal): espículas (spikes), ondas agudas (sharp waves), complexos ponta-onda (ex.: 3 Hz na ausência) e lentificação focal\n• Pegadinha: EEG normal NÃO exclui epilepsia (sensibilidade de 1 exame ~50%)!",
       "audioText": "Tabela de epilepsia. Para crises focais usa-se levetiracetam, lamotrigina ou carbamazepina; para generalizadas usa-se valproato em homens, evitando valproato em mulheres em idade fértil por teratogenicidade, preferindo lamotrigina ou levetiracetam; na ausência usa-se etossuximida. A TC exclui sangramento, AVC, tumor e neurocisticercose; a ressonância vê esclerose mesial do hipocampo e displasias; e o EEG busca espículas, ondas agudas e complexos ponta-onda, lembrando que EEG normal não exclui epilepsia."
+    },
+    {
+      "id": 2079,
+      "area": "cardiologia",
+      "cat": "has",
+      "year": "FGV",
+      "name": "Escada da Hipertensão Arterial: 1ª a 5ª Droga, HAR & Refratária",
+      "col1Title": "Degraus 1 a 4 (Trio Base + Espironolactona)",
+      "col1": "• Trio Base (1ª linha — 3 classes): IECA ou BRA (nunca juntos!) + BCC (anlodipino) + Diurético TIAZÍDICO (HCTZ; melhor ainda: clortalidona/indapamida; se ClCr < 30 → trocar por furosemida)\n• HAR NÃO controlada: PA acima da meta com essas 3 classes em dose máxima tolerada (incluindo diurético)\n• 4ª droga de escolha: ESPIRONOLACTONA (diurético poupador de K+, antagonista da aldosterona — vigiar K+ e ginecomastia!)\n• HAR CONTROLADA: PA controlada usando ≥ 4 classes",
+      "col2Title": "5ª Droga & Hipertensão Refratária",
+      "col2": "• 5ª droga (2ª/3ª linha — escolher pelo perfil):\n• • Betabloqueador (se FC alta, DAC, IC, FA)\n• • Alfa-1 bloqueador (doxazosina — ótimo se HPB)\n• • Simpatolítico central (clonidina, alfametildopa)\n• • Vasodilatador direto (hidralazina, minoxidil — últimos degraus; dão taquicardia reflexa + retenção hídrica)\n• HA REFRATÁRIA: PA segue DESCONTROLADA com ≥ 5 classes (incluindo clortalidona + espironolactona)",
+      "audioText": "Escada da hipertensão arterial. O trio base de primeira linha é IECA ou BRA, bloqueador de canal de cálcio e diurético tiazídico, preferindo clortalidona ou indapamida, ou furosemida se clearance abaixo de trinta. PA alta com essas três classes define hipertensão resistente. A quarta droga é a espironolactona, diurético poupador de potássio. A quinta droga pode ser betabloqueador, doxazosina, clonidina ou vasodilatador direto como hidralazina. PA ainda descontrolada com cinco ou mais drogas define hipertensão refratária."
     }
   ]
 }
