@@ -5451,6 +5451,18 @@
       "col2Title": "Doença de Chagas (NÃO busca amastigota!)",
       "col2": "• Em Chagas, amastigotas ficam escondidas no miocárdio/plexos intestinais (não se biopsia para diagnóstico!)\n• Chagas FASE AGUDA (alta parasitemia): procura TRIPOMASTIGOTA (flagelada) no SANGUE → exame a fresco, gota espessa, esfregaço ou Strout (± IgM)\n• Chagas FASE CRÔNICA (baixa parasitemia): 2 SOROLOGIAS IgG de princípios distintos (ex.: ELISA + RIFI/HAI/Quimioluminescência)",
       "audioText": "Comparativo definitivo entre leishmaniose e doença de Chagas. Na leishmaniose você procura amastigotas intracelulares: no aspirado de medula óssea se visceral, ou na borda da úlcera se tegumentar. Na doença de Chagas não se busca amastigota: na fase aguda busca-se tripomastigota no sangue por gota espessa ou exame a fresco, e na fase crônica faz-se duas sorologias IgG de princípios distintos."
+    },
+    {
+      "id": 2082,
+      "area": "reumatologia",
+      "cat": "colagenoses",
+      "year": "FGV",
+      "name": "Pulmão nas Colagenoses: Artrite Reumatoide vs Esclerodermia",
+      "col1Title": "Artrite Reumatoide (AR)",
+      "col1": "• Fibrose (DPI): ÚNICA colagenose com padrão mais comum PIU / UIP na TCAR (faveolamento subpleural basal + bronquiectasias de tração — pior prognóstico; risco em homens, tabagistas, FR/anti-CCP altos)\n• Nódulos pulmonares reumatoides: múltiplos, periféricos/subpleurais, podem cavitar (sempre excluir CA pulmão e TB!)\n• • Síndrome de Caplan = AR + Pneumoconiose (carvoeiro/sílica) com múltiplos nódulos\n• Derrame pleural da AR: exsudato com GLICOSE MUITO BAIXA (< 30–40 mg/dL)!",
+      "col2Title": "Esclerose Sistêmica (Esclerodermia) & Investigação",
+      "col2": "• Fibrose (DPI — principal causa de morte!): mais comum na forma cutânea DIFUSA + anti-Scl-70 → padrão mais comum na TCAR é PINE / NSIP (vidro fosco basal)\n• Hipertensão Pulmonar (HAP): mais comum na forma LIMITADA (CREST) + anti-centrômero (DLCO cai muito com CVF normal!)\n• Investigação (ambas): TCAR (padrão-ouro) + Espirometria/DLCO (padrão RESTRITIVO + queda precoce da DLCO) + Eco anual na Esclerodermia\n• Tto DPI Esclerodermia: Micofenolato (1ª linha) ± nintedanibe",
+      "audioText": "Pulmão nas colagenoses. Na artrite reumatoide, a fibrose pulmonar tem como padrão mais comum PIU com faveolamento basal, além de nódulos pulmonares periféricos que podem cavitar, síndrome de Caplan com pneumoconiose, e derrame pleural com glicose muito baixa. Na esclerodermia, a forma difusa com anti-Scl-70 causa fibrose padrão PINE com vidro fosco, enquanto a forma limitada com anti-centrômero causa hipertensão pulmonar. Investiga-se com TCAR, espirometria com DLCO mostrando padrão restritivo e ecocardiograma."
     }
   ]
 }
