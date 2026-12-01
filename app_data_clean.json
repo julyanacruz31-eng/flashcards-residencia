@@ -1520,6 +1520,17 @@
       "col1": "• Fisiopatologia: Estimativa anatômica percentual rápida da área corporal queimada e parâmetros clínicos de perfusão.\n• Achados: • Regra dos 9 (Adultos): Cabeça/pescoço (9%); Tronco anterior (18%); Dorso (18%); Cada membro superior (9%); Cada membro inferior (18%); Períneo/genitália (1%). Queimadura de 1º grau NÃO entra no cálculo!\n• • META DE DÉBITO URINÁRIO (O MELHOR GUIA CLÍNICO):\n• - Adultos térmicos: 0,5 a 1,0 mL/kg/hora (30 a 50 mL/h).\n• - Crianças (< 30 kg): 1,0 a 1,5 mL/kg/hora.\n• - Queimadura elétrica / mioglobinúria: 1,0 a 2,0 mL/kg/hora (75 a 100 mL/h).",
       "col2": "• Diagnóstico: • Sonda vesical de demora com bolsa coletora graduada horária.\n• Conduta/Pegadinha: • Ajustar velocidade de infusão do Ringer Lactato em 20-30% para cima ou para baixo conforme o débito urinário horário.",
       "audioText": "Regra dos Nove de Wallace & Metas de Débito Urinário. Estimativa anatômica percentual rápida da área corporal queimada e parâmetros clínicos de perfusão.. Fique atento aos achados: • Regra dos 9 (Adultos): Cabeça/pescoço (9%); Tronco anterior (18%); Dorso (18%); Cada membro superior (9%); Cada membro. A conduta padrão-ouro é • Ajustar velocidade de infusão do Ringer Lactato em 20-30% para cima ou para baixo conforme o débito urinário horário.."
+    },
+    {
+      "id": 270,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Obstetrícia Bloco 1: Diagnóstico, Fisiologia, Pré-Natal & Vacinas",
+      "col1Title": "Diagnóstico & Modificações Fisiológicas",
+      "col1": "• Probabilidade: Hegar (istmo mole), Goodell (colo mole), Piskacek (assimetria), Nobile-Budin (fórnice cheio), Chadwick (violáceo) + β-hCG\n• Certeza: BCF + Puzos/movimento pelo examinador + USG com embrião (padrão-ouro IG = CCN 1º tri)\n• Hemato: anemia dilucional (Hb < 11 no 1º/3º tri; < 10,5 no 2º tri), leucocitose s/ desvio, HIPERCOAGULABILIDADE\n• Cardio/Resp: DC ↑, PA ↓ no 1º/2º tri, hipotensão supina → DLE; ALCALOSE RESPIRATÓRIA compensada\n• Renal/Metab: TFG ↑ 50% → Cr ↓ (Cr > 0,9 = alerta!), hidronefrose à DIREITA; 2ª metade diabetogênica (hPL)",
+      "col2Title": "Pré-Natal, Suplementações & Vacinas",
+      "col2": "• Exames 1º tri: ABO/Rh (Coombs ind. mensal se Rh-), HMG, GJ, EAS+Urocultura, Sífilis, HIV, HBsAg, Anti-HCV, Toxo | 24–28s: TOTG 75g | 3º tri: repetir sorologias/HMG + Swab GBS (35–37s)\n• Suplementos: Ácido fólico 0,4 mg até 12s (4–5 mg se DTN prévio/anticonvulsivante); Ferro 40 mg/d até 3m pós-parto; Cálcio 1–1,5 g/d ≥ 12s; AAS 100–150 mg/noite (12–16s até 36s) se alto risco PE\n• Vacinas SIM: dTpa (TODA gestação ≥ 20s), Influenza (qualquer IG), Hep B, COVID, VSR (28–36s)\n• Vacinas NÃO (vivas!): SCR, Varicela, Dengue, BCG, Febre Amarela (+ HPV adiar p/ puerpério)",
+      "audioText": "Tabela resumo do bloco um de obstetrícia: sinais de probabilidade e certeza, adaptações hematológicas, cardiovasculares, respiratórias e renais da gravidez, rotina de exames por trimestre, suplementações de ácido fólico, ferro, cálcio e AAS, e vacinas recomendadas versus contraindicadas."
     }
   ],
   "flashcards": [
@@ -3223,6 +3234,42 @@
       "front": "Como diferenciar rapidamente o paciente típico de cada uma das 4 Leucemias: LLA, LMA, LLC e LMC?",
       "back": "1. LLA (Linfoide Aguda): CRIANÇA (2-5a) com dor óssea, febre, palidez, manchas roxas e linfonodos/baço.\n2. LMA (Mieloide Aguda): ADULTO/IDOSO grave, com BASTONETES DE AUER. Subtipo M3 dá CIVD e trata com ATRA.\n3. LLC (Linfoide Crônica): IDOSO assintomático com linfocitose no exame de rotina + Manchas de GUMPRECHT (só acompanha se assintomático).\n4. LMC (Mieloide Crônica): Adulto com BAÇO GIGANTE + leucocitose > 100 mil escalonada + Cromossomo FILADÉLFIA t(9;22) -> Trata com IMATINIBE.",
       "audioText": "As quatro leucemias: LLA é a leucemia aguda típica da criança com dor óssea e pancitopenia; LMA é do adulto com Bastonetes de Auer e subtipo M3 tratado com ATRA; LLC é o idoso assintomático com linfocitose e manchas de Gumprecht; e LMC é o adulto com baço gigante, Cromossomo Filadélfia e tratamento com Imatinibe."
+    },
+    {
+      "id": 191,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Diagnóstico de Gravidez: Epônimos & Certeza vs Probabilidade",
+      "front": "Quais são os 5 epônimos clássicos de PROBABILIDADE na gravidez, onde entra o β-hCG, quais são os 3 sinais de CERTEZA e qual o padrão-ouro para datar a IG?",
+      "back": "🔎 Sinais de PROBABILIDADE (útero/vagina + β-hCG!):\n• Hegar: amolecimento do ISTMO uterino.\n• Goodell: amolecimento do COLO uterino.\n• Piskacek: assimetria uterina no local da implantação.\n• Nobile-Budin: preenchimento dos fundos de saco vaginais laterais.\n• Jacquemier-Chadwick: coloração VIOLÁCEA da vulva/vagina/colo.\n• β-hCG = PROBABILIDADE (não é certeza — pode subir na mola!).\n\n✅ Sinais de CERTEZA (apenas 3!):\n• BCF (Sonar ≥ 10–12 sem | Pinard ≥ 18–20 sem).\n• Sinal de Puzos (rechaço fetal ≥ 14 sem) / movimentação sentida pelo EXAMINADOR.\n• USG visualizando embrião/feto.\n\n📏 Padrão-ouro para IG: USG de 1º trimestre (CCN entre 6 e 13+6 sem; erro ± 5–7 dias).",
+      "audioText": "Os cinco epônimos de probabilidade na gravidez são Hegar, amolecimento do istmo; Goodell, amolecimento do colo; Piskacek, assimetria uterina; Nobile-Budin, preenchimento dos fundos de saco vaginais; e Jacquemier-Chadwick, coloração violácea da vulva e vagina. O beta-hCG também é probabilidade. Certeza são apenas BCF, sinal de Puzos ou movimentação sentida pelo examinador, e ultrassom com embrião. O padrão-ouro para datar a idade gestacional é o CCN no ultrassom de primeiro trimestre."
+    },
+    {
+      "id": 192,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Modificações Fisiológicas da Gravidez (O que a FGV Cobra)",
+      "front": "Quais as principais adaptações fisiológicas da gestação nos sistemas hematológico, cardiovascular, respiratório, renal e metabólico?",
+      "back": "🩸 Hematológico:\n• Hemodiluição (plasma ↑ 50%, hemácias ↑ 25%) → anemia na gestação = Hb < 11 (1º/3º tri) ou < 10,5 (2º tri).\n• Leucocitose fisiológica (SEM desvio à esquerda) + HIPERCOAGULABILIDADE (risco de TVP/TEP!).\n\n❤️ Cardiovascular & Respiratório:\n• DC ↑ 30–50%, FC ↑, RVP ↓ → PA CAI no 1º e 2º trimestres!\n• Hipotensão supina (> 20 sem, compressão da VCI) → decúbito lateral ESQUERDO.\n• Progesterona → hiperventilação → ALCALOSE RESPIRATÓRIA CRÔNICA COMPENSADA (PaCO2 ~28–32).\n\n🫘 Renal & Metabólico:\n• TFG ↑ 50% → Creatinina e Ureia CAEM (Cr > 0,9 já é alerta!) + hidronefrose fisiológica à DIREITA.\n• 2ª metade = estado DIABETOGÊNICO (hormônio lactogênio placentário — hPL).",
+      "audioText": "Nas modificações fisiológicas da gravidez: há anemia dilucional, leucocitose sem desvio e hipercoagulabilidade. O débito cardíaco sobe, a resistência vascular cai e a pressão arterial cai no primeiro e segundo trimestres; hipotensão supina trata-se com decúbito lateral esquerdo. No pulmão há alcalose respiratória compensada. No rim a filtração sobe cinquenta por cento, a creatinina cai e há hidronefrose fisiológica à direita. A segunda metade é diabetogênica pelo lactogênio placentário."
+    },
+    {
+      "id": 193,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Pré-Natal: Rotina de Exames & Suplementações (MS / FEBRASGO)",
+      "front": "Quais os exames obrigatórios do pré-natal (1º, 2º e 3º trimestres) e as doses de suplementação de Ácido Fólico, Ferro, Cálcio e AAS?",
+      "back": "🧪 Exames do Pré-Natal (mínimo ≥ 6 consultas):\n• 1º tri: Tipagem/Rh (Coombs indireto mensal se Rh-), Hemograma, Glicemia jejum, EAS + Urocultura (tratar bacteriúria assintomática!), Sífilis, HIV, HBsAg, Anti-HCV, Toxoplasmose (IgG/IgM).\n• 2º tri (24–28 sem): TOTG 75g.\n• 3º tri: repetir Hemograma, Sífilis, HIV, HBsAg, Toxo (se suscetível), Urocultura + Swab GBS (35–37 sem).\n\n💊 Suplementações & Profilaxia:\n• Ácido Fólico: 0,4 mg/dia (30–90d pré-concepção até 12 sem). Dose alta 4–5 mg/dia se filho prévio com DTN ou anticonvulsivante!\n• Ferro elementar: 40 mg/dia (toda gestação até 3 meses pós-parto).\n• Cálcio: 1,0–1,5 g/dia a partir de 12 sem (prevenção de PE — longe do ferro!).\n• AAS: 100–150 mg/noite (iniciar 12–16 sem até 36 sem) se ALTO RISCO para pré-eclâmpsia.",
+      "audioText": "No pré-natal mínimo de seis consultas, o primeiro trimestre inclui tipagem e Rh, hemograma, glicemia de jejum, EAS com urocultura, e sorologias para sífilis, HIV, hepatites B e C e toxoplasmose. Entre vinte e quatro e vinte e oito semanas faz-se TOTG, e no terceiro trimestre repetem-se sorologias, hemograma e faz-se swab para estreptococo B entre trinta e cinco e trinta e sete semanas. Suplementa-se ácido fólico quatrocentos microgramas até doze semanas, ferro quarenta miligramas, cálcio um a um vírgula cinco grama a partir de doze semanas, e AAS em alto risco de pré-eclâmpsia."
+    },
+    {
+      "id": 194,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Vacinas na Gestação: Recomendadas vs Contraindicadas",
+      "front": "Quais vacinas são RECOMENDADAS em toda gestação (e quando fazer dTpa e VSR) e quais são CONTRAINDICADAS na gravidez?",
+      "back": "✅ RECOMENDADAS (inativadas / acelulares):\n• dTpa: em TODA gestação, a partir da 20ª semana (ideal 27–36 sem → transfere anticorpos anti-coqueluche para o RN!).\n• Influenza: dose anual em QUALQUER idade gestacional.\n• Hepatite B: 3 doses (0–1–6 meses) se esquema ausente/incompleto.\n• COVID-19: qualquer IG (calendário vigente).\n• VSR (Abrysvo®): 3º trimestre (28–36 sem → protege RN contra bronquiolite!).\n\n🚫 CONTRAINDICADAS (vivas atenuadas!):\n• Tríplice Viral (SCR), Varicela, Dengue, BCG, VOP.\n• Febre Amarela: contraindicada (só em surto grave com risco > benefício).\n• HPV: adiar para o puerpério (não é viva, mas não se aplica na gestação).",
+      "audioText": "As vacinas recomendadas na gestação são dTpa em toda gestação a partir da vigésima semana para proteger o bebê contra coqueluche, influenza em qualquer idade gestacional, hepatite B se não vacinada, COVID-19 e vacina do VSR no terceiro trimestre. São contraindicadas as vacinas vivas atenuadas como tríplice viral, varicela, dengue, BCG e febre amarela fora de surto, além do HPV que é adiado para o puerpério."
     }
   ],
   "mackenzie": [
