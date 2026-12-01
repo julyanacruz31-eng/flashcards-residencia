@@ -518,9 +518,11 @@
       <div class="seg flex items-center overflow-x-auto no-scrollbar">
         <button onclick="setAreaFilter('todas')" class="filter-pill active" data-area="todas">Todas</button>
         <button onclick="setAreaFilter('clinica')" class="filter-pill inactive" data-area="clinica">Clínica</button>
+        <button onclick="setAreaFilter('obstetricia')" class="filter-pill inactive" data-area="obstetricia">Obstetrícia</button>
+        <button onclick="setAreaFilter('ginecologia')" class="filter-pill inactive" data-area="ginecologia">Ginecologia</button>
         <button onclick="setAreaFilter('cirurgia')" class="filter-pill inactive" data-area="cirurgia">Cirurgia</button>
         <button onclick="setAreaFilter('pediatria')" class="filter-pill inactive" data-area="pediatria">Pediatria</button>
-        <button onclick="setAreaFilter('go')" class="filter-pill inactive" data-area="go">GO</button>
+        <button onclick="setAreaFilter('go')" class="filter-pill inactive" data-area="go">GO (Tudo)</button>
         <button onclick="setAreaFilter('preventiva')" class="filter-pill inactive" data-area="preventiva">Preventiva</button>
       </div>
     </div>
@@ -1364,7 +1366,9 @@
       if (!container) return;
 
       var filtered = appState.tables.filter(function(item) {
-        var matchArea = activeArea === 'todas' || item.area === activeArea;
+        var matchArea = activeArea === 'todas' || item.area === activeArea ||
+          (activeArea === 'clinica' && isClinicalSpecialty(item.area)) ||
+          (activeArea === 'go' && (item.area === 'go' || item.area === 'obstetricia' || item.area === 'ginecologia'));
         var matchCat = activeCategory === 'todas' || item.cat === activeCategory;
         return matchArea && matchCat;
       });
@@ -1552,6 +1556,8 @@
         if (activeArea !== 'todas') {
           if (activeArea === 'clinica') {
             matchTop = isClinicalSpecialty(fc.area);
+          } else if (activeArea === 'go') {
+            matchTop = (fc.area === 'go' || fc.area === 'obstetricia' || fc.area === 'ginecologia');
           } else {
             matchTop = fc.area === activeArea;
           }
@@ -1814,7 +1820,9 @@
         { id: 'gastroenterologia', label: 'Gastro' },
         { id: 'endocrinologia', label: 'Endócrino' },
         { id: 'reumatologia', label: 'Reumato' },
-        { id: 'hematologia', label: 'Hemato' }
+        { id: 'hematologia', label: 'Hemato' },
+        { id: 'obstetricia', label: 'Obstetrícia' },
+        { id: 'ginecologia', label: 'Gineco' }
       ];
       var specHtml = '';
       for (var s = 0; s < specs.length; s++) {
@@ -3131,6 +3139,8 @@
         'cirurgia': 'Cirurgia Geral',
         'pediatria': 'Pediatria',
         'go': 'G.O.',
+        'obstetricia': 'Obstetrícia',
+        'ginecologia': 'Ginecologia',
         'preventiva': 'Preventiva'
       };
       return map[area] || 'Geral';
@@ -3197,7 +3207,20 @@
         'vacinas': 'Vacinas & Preventiva',
         'itu': 'ITU & Pielonefrite',
         'hanseniase': 'Hanseníase',
-        'calazar': 'Leishmaniose & Endemias'
+        'calazar': 'Leishmaniose & Endemias',
+        'prenatal': 'Pré-Natal',
+        'sangramento_1m': 'Sangramentos 1ª Metade',
+        'sangramento_2m': 'Sangramentos 2ª Metade',
+        'dmg_infeccoes': 'DMG, Infecções & Rh',
+        'parto_vitalidade': 'Parto, Partograma & CTG',
+        'prematuridade': 'TPP, RPMO & Gemelar',
+        'puerperio_hpp': 'Puerpério, HPP & Aleitamento',
+        'ciclo_sop': 'Ciclo, Amenorreia & SOP',
+        'sua_endometriose': 'SUA, Mioma & Endometriose',
+        'aco_climaterio': 'ACO & Climatério',
+        'corrimentos_dip': 'Corrimentos, ISTs & DIP',
+        'onco_gineco': 'Oncologia Ginecológica',
+        'urogineco': 'Uroginecologia'
       };
       return map[cat] || cat || 'Geral';
     }
