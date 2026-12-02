@@ -3270,6 +3270,24 @@
       "front": "Quais vacinas são RECOMENDADAS em toda gestação (e quando fazer dTpa e VSR) e quais são CONTRAINDICADAS na gravidez?",
       "back": "✅ RECOMENDADAS (inativadas / acelulares):\n• dTpa: em TODA gestação, a partir da 20ª semana (ideal 27–36 sem → transfere anticorpos anti-coqueluche para o RN!).\n• Influenza: dose anual em QUALQUER idade gestacional.\n• Hepatite B: 3 doses (0–1–6 meses) se esquema ausente/incompleto.\n• COVID-19: qualquer IG (calendário vigente).\n• VSR (Abrysvo®): 3º trimestre (28–36 sem → protege RN contra bronquiolite!).\n\n🚫 CONTRAINDICADAS (vivas atenuadas!):\n• Tríplice Viral (SCR), Varicela, Dengue, BCG, VOP.\n• Febre Amarela: contraindicada (só em surto grave com risco > benefício).\n• HPV: adiar para o puerpério (não é viva, mas não se aplica na gestação).",
       "audioText": "As vacinas recomendadas na gestação são dTpa em toda gestação a partir da vigésima semana para proteger o bebê contra coqueluche, influenza em qualquer idade gestacional, hepatite B se não vacinada, COVID-19 e vacina do VSR no terceiro trimestre. São contraindicadas as vacinas vivas atenuadas como tríplice viral, varicela, dengue, BCG e febre amarela fora de surto, além do HPV que é adiado para o puerpério."
+    },
+    {
+      "id": 195,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Pré-Natal: Ganho de Peso Ideal, Manobras de Leopold e USGs",
+      "front": "Qual o ganho de peso ideal na gestação conforme o IMC pré-gestacional (IOM/MS), quais os 4 tempos de Leopold e qual o foco de cada USG?",
+      "back": "⚖️ Ganho de Peso Total (IOM / MS):\n• Baixo peso (IMC < 18,5): 12,5 a 18 kg.\n• Eutrófica (IMC 18,5–24,9): 11,5 a 16 kg.\n• Sobrepeso (IMC 25–29,9): 7 a 11,5 kg.\n• Obesidade (IMC ≥ 30): 5 a 9 kg.\n\n👐 Manobras de Leopold (4 tempos):\n• 1º: Situação (fundo) | 2º: Posição (dorso → BCF!) | 3º: Apresentação (Pawlik) | 4º: Insinuação.\n\n📺 Os 4 tipos de USG:\n• Precoce (6–10s): tópica, BCF, CCN (padrão-ouro IG).\n• Morfológica 1º tri (11–13+6s): TN (≥ 2,5 mm), osso nasal, ducto venoso.\n• Morfológica 2º tri (20–24s): anatomia fetal + colo uterino TV (< 25 mm → progesterona!).\n• 3º tri: peso fetal, líquido amniótico e posição.",
+      "audioText": "Ganho de peso ideal na gestação conforme o IMC: baixo peso doze e meio a dezoito quilos; eutrófica onze e meio a dezesseis quilos; sobrepeso sete a onze e meio quilos; obesidade cinco a nove quilos. Manobras de Leopold: primeiro situação, segundo posição, terceiro apresentação e quarto insinuação. Morfológica de primeiro trimestre avalia TN e osso nasal; morfológica de segundo trimestre avalia anatomia e medida do colo."
+    },
+    {
+      "id": 196,
+      "area": "obstetricia",
+      "cat": "prenatal",
+      "name": "Pré-Natal: ITU/Bacteriúria, Hiperêmese (B1!) e Tireoide (β-hCG)",
+      "front": "Como tratar bacteriúria assintomática/cistite na gestante (e quais ATBs evitar?), qual vitamina repor ANTES da glicose na Hiperêmese Gravídica, e por que o TSH cai no 1º trimestre?",
+      "back": "🦠 Bacteriúria Assintomática / Cistite na Gestante:\n• SEMPRE tratar bacteriúria assintomática (evita pielonefrite e prematuridade) + repetir urocultura de controle!\n• 1ª linha VO: Fosfomicina 3g DU, Cefalexina, Amoxicilina-clavulanato ou Nitrofurantoína (EVITAR nitrofurantoína no FINAL ≥ 37–38 sem por risco de hemólise/G6PD!).\n• PROIBIDOS: Quinolonas (cartilagem), SMX-TMP (1º tri DTN; 3º tri kernicterus) e tetraciclinas.\n• Pielonefrite: internar + Ceftriaxona IV!\n\n🤮 Hiperêmese Gravídica:\n• Repor TIAMINA (Vitamina B1) IV ANTES do soro glicosado → evita Encefalopatia de Wernicke (ataxia + oftalmoplegia + confusão)!\n\n🦋 Tireoide no 1º tri:\n• β-hCG tem subunidade alfa igual ao TSH → estimula tireoide → TSH CAI levemente (mola/hiperêmese podem dar hipertireoidismo transitório!).",
+      "audioText": "Na gestante, bacteriúria assintomática sempre é tratada com fosfomicina, cefalexina, amoxicilina-clavulanato ou nitrofurantoína, evitando nitrofurantoína no final da gestação por risco de hemólise neonatal, e proibindo quinolonas e sulfametoxazol-trimetoprim. Na hiperêmese gravídica deve-se repor tiamina vitamina B1 antes de soro glicosado para prevenir encefalopatia de Wernicke. No primeiro trimestre o TSH cai levemente pela ação do beta-hCG."
     }
   ],
   "mackenzie": [
