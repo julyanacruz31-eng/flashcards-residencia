@@ -1531,6 +1531,17 @@
       "col2Title": "Pré-Natal, Suplementações & Vacinas",
       "col2": "• Exames 1º tri: ABO/Rh (Coombs ind. mensal se Rh-), HMG, GJ, EAS+Urocultura, Sífilis, HIV, HBsAg, Anti-HCV, Toxo | 24–28s: TOTG 75g | 3º tri: repetir sorologias/HMG + Swab GBS (35–37s)\n• Suplementos: Ácido fólico 0,4 mg até 12s (4–5 mg se DTN prévio/anticonvulsivante); Ferro 40 mg/d até 3m pós-parto; Cálcio 1–1,5 g/d ≥ 12s; AAS 100–150 mg/noite (12–16s até 36s) se alto risco PE\n• Vacinas SIM: dTpa (TODA gestação ≥ 20s), Influenza (qualquer IG), Hep B, COVID, VSR (28–36s)\n• Vacinas NÃO (vivas!): SCR, Varicela, Dengue, BCG, Febre Amarela (+ HPV adiar p/ puerpério)",
       "audioText": "Tabela resumo do bloco um de obstetrícia: sinais de probabilidade e certeza, adaptações hematológicas, cardiovasculares, respiratórias e renais da gravidez, rotina de exames por trimestre, suplementações de ácido fólico, ferro, cálcio e AAS, e vacinas recomendadas versus contraindicadas."
+    },
+    {
+      "id": 271,
+      "area": "obstetricia",
+      "cat": "sangramento_1m",
+      "name": "Obstetrícia Bloco 2: Sangramentos da 1ª Metade (Aborto, Ectópica & Mola)",
+      "col1Title": "Abortamento & Gravidez Ectópica",
+      "col1": "• Abortamento: Colo FECHADO + BCF+ = Ameaça (expectante) | FECHADO + CCN ≥ 7 mm s/ BCF = Retido | ABERTO + restos > 15 mm = Incompleto (AMIU ≤ 12s)\n• Aborto infectado: 1º ATB IV (Clinda+Genta) → 2º esvaziar útero\n• Habitual: SAF (AAS + Heparina) | IIC (cerclagem McDonald 12–16s)\n• Rhogam: Rh NEGATIVA + Coombs ind. negativo (até 72h!)\n• Ectópica (Ampola #1; risco: DIP): β-hCG ≥ 1.500–2.000 + útero vazio | MTX se íntegra, ≤ 3,5–4 cm, β-hCG < 5.000, s/ BCF (queda ≥ 15% D4→D7) | Instável = LAPAROTOMIA!",
+      "col2Title": "Mola Hidatiforme (DTG) & NTG",
+      "col2": "• Clínica: sangramento 'suco de ameixa'/vesículas, útero >> IG, hiperêmese, hipertireoidismo, PE < 20 sem, USG 'tempestade de neve' + cistos tecaluteínicos\n• Completa (46,XX, SEM feto) → MAIOR risco de malignizar (15–20%) | Parcial (69,XXY, COM feto) → 1–5%\n• Conduta: AMIU + anatomopatológico + β-hCG semanal até 3 negativos → mensal por 6m\n• Anticoncepção: ACO SIM | DIU NÃO!\n• NTG (malignização): β-hCG em platô (4 dosagens/3s) OU subida ≥ 10% (3 dosagens/2s) → metástase #1 PULMÃO → QT (MTX baixo risco)",
+      "audioText": "Tabela resumo do bloco dois de obstetrícia, sangramentos da primeira metade: abortamento, gravidez ectópica e mola hidatiforme."
     }
   ],
   "flashcards": [
@@ -3306,6 +3317,15 @@
       "front": "Qual o local mais comum e o principal fator de risco da gravidez ectópica? Quais os critérios para Metotrexato (MTX), como acompanhar (D4–D7) e qual a conduta na paciente instável?",
       "back": "📍 Local #1: Tuba uterina — região AMPOLAR (~70–80%).\n• Fatores de risco #1: DIP (Chlamydia), ectópica prévia e cirurgia tubária.\n• Zona discriminatória (USG-TV): β-hCG ≥ 1.500–2.000 mUI/mL com útero VAZIO → suspeitar de ectópica!\n\n💉 Tratamento Clínico — METOTREXATO (MTX 50 mg/m² IM DU):\n• Ectópica ÍNTEGRA (paciente estável) + Massa ≤ 3,5–4 cm + β-hCG < 5.000 + SEM BCF + labs (HMG/renal/hepático) normais.\n• Seguimento: queda do β-hCG ≥ 15% entre o D4 e o D7! (Expectante: íntegra + β-hCG < 1.500–2.000 em queda).\n\n🚨 Cirurgia:\n• INSTÁVEL (ectópica rota / hemoperitônio — sinal de Laffont = dor no ombro): LAPAROTOMIA imediata + salpingectomia!\n• Estável com contraindicação ao MTX: Laparoscopia.",
       "audioText": "A gravidez ectópica ocorre mais na ampola tubária e tem como principais fatores de risco DIP e ectópica prévia. A zona discriminatória do beta-hCG na USG transvaginal é mil e quinhentos a dois mil. Critérios para metotrexato: ectópica íntegra estável, massa até três e meio a quatro centímetros, beta-hCG abaixo de cinco mil e sem BCF, acompanhando queda maior ou igual a quinze por cento entre o quarto e o sétimo dia. Paciente instável vai direto para laparotomia com salpingectomia."
+    },
+    {
+      "id": 199,
+      "area": "obstetricia",
+      "cat": "sangramento_1m",
+      "name": "Mola Hidatiforme (DTG): Completa vs Parcial, Seguimento & NTG",
+      "front": "Como diferenciar Mola Completa de Parcial (feto, cariótipo e risco de malignizar), qual o tratamento inicial, qual anticoncepcional EVITAR no seguimento e quais critérios fecham NTG?",
+      "back": "🍇 Mola Completa vs Parcial:\n• COMPLETA: SEM feto, diploide (46,XX), USG em 'flocos/tempestade de neve' (+ cistos tecaluteínicos — não operar!), β-hCG altíssimo, MAIOR risco de malignizar (15–20%)!\n• PARCIAL: COM feto, triploide (69,XXY/XXX), menor risco de malignizar (1–5%).\n• Clínica clássica: sangramento em 'suco de ameixa' com vesículas, útero >> IG, hiperêmese, hipertireoidismo, PE precoce (< 20 sem!).\n\n🏥 Tratamento & Seguimento Pós-Mola:\n• Esvaziamento por AMIU / vácuo-aspiração + anatomopatológico.\n• Seguimento: β-hCG SEMANAL até 3 negativos → MENSAL por 6 meses + RX de tórax.\n• Anticoncepção: ACO preferencial | EVITAR DIU (risco de perfuração/sangramento)!\n\n🚨 Malignização (NTG — FIGO):\n• β-hCG em PLATÔ por 4 dosagens (3 sem) OU AUMENTO ≥ 10% em 3 dosagens (2 sem) OU coriocarcinoma (metástase #1 = PULMÃO!) → Quimioterapia (MTX no baixo risco!).",
+      "audioText": "Na mola hidatiforme, a mola completa não tem feto, é diploide, dá imagem em tempestade de neve na USG e tem maior risco de malignizar, de quinze a vinte por cento. A parcial tem feto, é triploide e maligniza menos. O tratamento inicial é esvaziamento por AMIU, seguido de beta-hCG semanal até três negativos e depois mensal por seis meses, usando anticoncepcional hormonal e evitando DIU. Critérios de malignização para neoplasia trofoblástica: platô em quatro dosagens ou aumento em três dosagens, tratando com metotrexato."
     }
   ],
   "mackenzie": [
