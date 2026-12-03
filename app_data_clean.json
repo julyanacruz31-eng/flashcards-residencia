@@ -1553,6 +1553,17 @@
       "col2Title": "Rotura Uterina vs Vasa Prévia",
       "col2": "• Rotura Uterina (cicatriz prévia): Iminência = Bandl (ampulheta) + Frommel (ligamentos tensos) | Consumada = parada súbita das contrações + subida do feto (Reasens) + choque → LAPAROTOMIA imediata!\n• Rotura de Vasa Prévia (vasos fetais / inserção velamentosa): sangramento vivo + BRADICARDIA FETAL SÚBITA logo após AMNIORREXE (mãe estável, tônus normal — sangue é DO FETO!) → CESÁREA DE EMERGÊNCIA!",
       "audioText": "Tabela comparativa completa dos sangramentos da segunda metade: DPP, placenta prévia com acretismo, rotura uterina e rotura de vasa prévia."
+    },
+    {
+      "id": 273,
+      "area": "obstetricia",
+      "cat": "dheg",
+      "name": "Obstetrícia Bloco 4: Pré-eclâmpsia, HELLP, Crise Hipertensiva & MgSO4",
+      "col1Title": "Diagnóstico, PE Sobreposta & HELLP",
+      "col1": "• Fisiopatologia: falha na 2ª onda de invasão trofoblástica → isquemia placentária + lesão endotelial\n• PE: PA ≥ 140/90 (> 20s) + Proteinúria (≥ 300 mg/24h ou P/C ≥ 0,3) OU 1 lesão de órgão-alvo: Cérebro/Olho (cefaleia/escotomas), Pulmão (EAP), Fígado (TGO/TGP ≥ 2x / epigastralgia), Rim (Cr > 1,1), Sangue (Plaq < 100 mil)\n• PE Sobreposta (HAS crônica > 20s): proteinúria nova, piora súbita da PA ou órgão-alvo\n• HELLP: Hemólise (DHL ≥ 600 / BT ≥ 1,2 / esquizócitos) + TGO ≥ 70 + Plaquetas < 100 mil",
+      "col2Title": "Conduta, Sulfato de Magnésio & Parto",
+      "col2": "• Crise (PA ≥ 160/110): Hidralazina IV ou Nifedipino VO (manutenção ambulatorial: Metildopa, Nifedipino, Anlodipino; PROIBIDOS: IECA, BRA, Espironolactona, Atenolol)\n• MgSO4: Zuspan (4g IV + 1–2g/h IV) ou Pritchard (4g IV + 10g IM → 5g IM 4/4h) por 24h pós-parto\n• Intoxicação por MgSO4: 1º perde reflexo patelar → bradipneia (< 12–16) → oligúria (< 25 mL/h) → ANTÍDOTO: Gluconato de Cálcio 10% 10 mL IV lento!\n• Parto: PE leve = 37s | PE grave estável = 34s | Eclâmpsia/HELLP/EAP = estabilizar → parto independente da IG!",
+      "audioText": "Tabela completa do bloco quatro de obstetrícia: pré-eclâmpsia, síndrome HELLP, crise hipertensiva, sulfato de magnésio com vigilância e antídoto, e momento do parto."
     }
   ],
   "flashcards": [
@@ -3364,6 +3375,24 @@
       "front": "Quais os 2 sinais de IMINÊNCIA de rotura uterina, os sinais de rotura consumada, e como diferenciar e tratar a Rotura de Vasa Prévia?",
       "back": "⚠️ Rotura Uterina (fator #1: cicatriz de cesárea prévia + ocitocina/parto obstruído):\n• IMINÊNCIA (Síndrome de Bandl-Frommel): Bandl = anel de contração ('útero em ampulheta') | Frommel = ligamentos redondos tensos e palpáveis como cordas → parar ocitocina + cesárea imediata!\n• CONSUMADA: dor rasgante seguida de PARADA súbita das contrações + subida da apresentação fetal (Reasens) + partes fetais sob a pele + enfisema subcutâneo (Clark) + choque/bradicardia → LAPAROTOMIA imediata (histerorrafia ou histerectomia)!\n\n🩸 Rotura de Vasa Prévia (vasos fetais nas membranas — inserção velamentosa / placenta bilobada):\n• Clínica: sangramento vermelho vivo indolor + BRADICARDIA FETAL GRAVE SÚBITA (ou padrão sinusoidal) NO MOMENTO DA AMNIORREXE, com mãe estável e útero normal!\n• Sangue = DO FETO (risco de exsanguinação em minutos) → CESÁREA DE EMERGÊNCIA IMEDIATA!",
       "audioText": "Na rotura uterina, os sinais de iminência são a síndrome de Bandl-Frommel: Bandl é o anel de contração formando útero em ampulheta, e Frommel são os ligamentos redondos tensos. Na rotura consumada há parada súbita das contrações, subida da apresentação fetal, partes fetais palpáveis e choque, indicando laparotomia imediata. Na rotura de vasa prévia, o sangramento ocorre logo após romper a bolsa com bradicardia fetal grave e mãe estável porque o sangue é do feto, indicando cesárea de emergência imediata."
+    },
+    {
+      "id": 203,
+      "area": "obstetricia",
+      "cat": "dheg",
+      "name": "Pré-eclâmpsia: Diagnóstico (5 Órgãos-Alvo), PE Sobreposta & HELLP",
+      "front": "Quais os critérios diagnósticos de Pré-eclâmpsia (com e SEM proteinúria), o que define PE sobreposta à HAS crônica e quais os 3 critérios da Síndrome HELLP?",
+      "back": "🩺 Diagnóstico de Pré-eclâmpsia:\n• PA ≥ 140/90 mmHg após 20 sem (2 medidas com 4h) + Proteinúria (≥ 300 mg/24h ou P/C ≥ 0,3) OU qualquer lesão de órgão-alvo (MESMO SEM PROTEINÚRIA!):\n• 1. Cérebro/Olho: cefaleia refratária, escotomas, turvação visual.\n• 2. Pulmão: Edema Agudo de Pulmão (EAP).\n• 3. Fígado: TGO/TGP ≥ 2x normal e/ou dor epigástrica/HCD.\n• 4. Rim: Creatinina > 1,1 mg/dL (ou 2x basal).\n• 5. Sangue: Plaquetas < 100.000/mm³ (+ RCIU / disfunção placentária).\n\n🔁 PE Sobreposta à HAS Crônica (> 20 sem):\n• Proteinúria nova, piora súbita da PA antes controlada, OU lesão de órgão-alvo.\n\n🩸 Síndrome HELLP:\n• H (Hemólise): DHL ≥ 600, esquizócitos ou BT ≥ 1,2.\n• EL (Enzimas hepáticas): TGO ≥ 70 (ou ≥ 2x).\n• LP (Plaquetas): < 100.000/mm³.",
+      "audioText": "A pré-eclâmpsia é diagnosticada por hipertensão após vinte semanas com proteinúria maior ou igual a trezentos miligramas em vinte e quatro horas ou relação proteína creatinina maior ou igual a zero vírgula três, ou mesmo sem proteinúria se houver lesão de órgão-alvo: cefaleia refratária ou escotomas, edema pulmonar, TGO ou TGP dobradas ou dor epigástrica, creatinina acima de um vírgula um, ou plaquetas abaixo de cem mil. Na síndrome HELLP há hemólise com DHL acima de seiscentos, TGO acima de setenta e plaquetas abaixo de cem mil."
+    },
+    {
+      "id": 204,
+      "area": "obstetricia",
+      "cat": "dheg",
+      "name": "Crise Hipertensiva, Sulfato de Magnésio (Intoxicação!) & Momento do Parto",
+      "front": "Como tratar crise hipertensiva na gestação (PA ≥ 160/110), quais os 3 parâmetros de vigilância do Sulfato de Magnésio (e seu ANTÍDOTO), e quando resolver a gestação na Pré-eclâmpsia?",
+      "back": "💊 Crise Hipertensiva (PA ≥ 160/110 mmHg):\n• Hidralazina IV ou Nifedipino VO (alvo: reduzir para ~140–150 / 90–100; NÃO baixar demais para não reduzir fluxo placentário!).\n\n⚡ Sulfato de Magnésio (previne/trata CONVULSÃO — NÃO é anti-hipertensivo!):\n• Indicações: Eclâmpsia, iminência de eclâmpsia, HELLP e PE grave. Manter 24h pós-parto!\n• Esquemas: Zuspan (4g IV + 1–2 g/h IV) | Pritchard (4g IV + 10g IM → 5g IM 4/4h).\n• Vigilância obrigatória (3 sinais): 1) Reflexo patelar PRESENTE (1º a sumir na intoxicação!) · 2) FR ≥ 12–16 irpm · 3) Diurese ≥ 25–30 mL/h.\n• 🚨 ANTÍDOTO da intoxicação: GLUCONATO DE CÁLCIO 10% (10 mL IV lento)!\n\n👶 Resolução (Parto):\n• PE SEM gravidade: 37 semanas.\n• PE COM gravidade estável: 34 semanas.\n• Eclâmpsia / HELLP / EAP / iminência refratária: ESTABILIZAR mãe primeiro → resolver INDEPENDENTE da IG!",
+      "audioText": "Na crise hipertensiva da gestação com PA maior ou igual a cento e sessenta por cento e dez usa-se hidralazina IV ou nifedipino VO. O sulfato de magnésio previne e trata convulsões, mantido por vinte e quatro horas pós-parto, exigindo vigilância de reflexo patelar presente, frequência respiratória e diurese; o antídoto da intoxicação é gluconato de cálcio a dez por cento. Parto com trinta e sete semanas na PE sem gravidade, trinta e quatro na grave estável, e após estabilização independente da IG na eclâmpsia ou HELLP."
     }
   ],
   "mackenzie": [
