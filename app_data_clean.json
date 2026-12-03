@@ -1542,6 +1542,17 @@
       "col2Title": "Mola Hidatiforme (DTG) & NTG",
       "col2": "• Clínica: sangramento 'suco de ameixa'/vesículas, útero >> IG, hiperêmese, hipertireoidismo, PE < 20 sem, USG 'tempestade de neve' + cistos tecaluteínicos\n• Completa (46,XX, SEM feto) → MAIOR risco de malignizar (15–20%) | Parcial (69,XXY, COM feto) → 1–5%\n• Conduta: AMIU + anatomopatológico + β-hCG semanal até 3 negativos → mensal por 6m\n• Anticoncepção: ACO SIM | DIU NÃO!\n• NTG (malignização): β-hCG em platô (4 dosagens/3s) OU subida ≥ 10% (3 dosagens/2s) → metástase #1 PULMÃO → QT (MTX baixo risco)",
       "audioText": "Tabela resumo do bloco dois de obstetrícia, sangramentos da primeira metade: abortamento, gravidez ectópica e mola hidatiforme."
+    },
+    {
+      "id": 272,
+      "area": "obstetricia",
+      "cat": "sangramento_2m",
+      "name": "Obstetrícia Bloco 3: Sangramentos da 2ª Metade (Comparativo Completo)",
+      "col1Title": "DPP vs Placenta Prévia",
+      "col1": "• DPP (risco #1: HAS): dor súbita + útero LENHOSO (hipertonia) + sangue ESCURO (20% oculto) + bradicardia fetal → Amniotomia precoce + Cesárea (feto vivo) ou Vaginal (feto morto estável) | Risco: CIVD + Couvelaire!\n• Placenta Prévia (risco #1: cesárea prévia): sangue VIVO + INDOLOR + tônus normal + BCF normal → PROIBIDO toque! Confirma c/ USG-TV (> 28s) | Cesárea se cobre OIC!\n• Acretismo (PP + cesárea): Acreta (adere) · INcreta (invade miométrio) · PERcreta (perfura serosa/bexiga) → Cesárea + Histerectomia sem descolar!",
+      "col2Title": "Rotura Uterina vs Vasa Prévia",
+      "col2": "• Rotura Uterina (cicatriz prévia): Iminência = Bandl (ampulheta) + Frommel (ligamentos tensos) | Consumada = parada súbita das contrações + subida do feto (Reasens) + choque → LAPAROTOMIA imediata!\n• Rotura de Vasa Prévia (vasos fetais / inserção velamentosa): sangramento vivo + BRADICARDIA FETAL SÚBITA logo após AMNIORREXE (mãe estável, tônus normal — sangue é DO FETO!) → CESÁREA DE EMERGÊNCIA!",
+      "audioText": "Tabela comparativa completa dos sangramentos da segunda metade: DPP, placenta prévia com acretismo, rotura uterina e rotura de vasa prévia."
     }
   ],
   "flashcards": [
@@ -3344,6 +3355,15 @@
       "front": "Qual o quadro clínico clássico, o exame PROIBIDO, o exame confirmador e o principal fator de risco da Placenta Prévia? E qual a diferença entre Acreta, Increta e Percreta e sua conduta?",
       "back": "🩸 Placenta Prévia (definitiva após 28 semanas):\n• Clínica: sangramento VERMELHO VIVO, INDOLOR, recorrente, útero com TÔNUS NORMAL e BCF NORMAL!\n• Fator de risco #1: CESÁREA ANTERIOR (cicatriz uterina prévia, curetagens, multiparidade, tabagismo).\n• 🚫 PROIBIDO: TOQUE VAGINAL (fazer apenas especular cuidadoso!).\n• ✅ Confirmação: USG transvaginal | Via de parto: CESÁREA (se cobre OIC; se inserção baixa > 2 cm do OIC, pode tentar vaginal).\n\n⚠️ Acretismo Placentário (pesquisar com Doppler/RM se PP + cesárea prévia!):\n• Acreta: adere ao miométrio (sem invadir fundo).\n• INcreta: invade DENTRO ('IN') do miométrio.\n• PERcreta: PERfura serosa e invade órgãos vizinhos (ex.: BEXIGA!).\n• Conduta no parto: CESÁREA + HISTERECTOMIA sem tentar descolar a placenta!",
       "audioText": "A placenta prévia tem sangramento vermelho vivo, indolor, recorrente, tônus uterino normal e BCF normal. O principal fator de risco é cesárea anterior. O toque vaginal é proibido e o diagnóstico é confirmado por USG transvaginal. Se associada a cesárea anterior, investigar acretismo placentário: acreta adere ao miométrio, increta invade dentro do miométrio e percreta perfura a serosa invadindo órgãos vizinhos como a bexiga. A conduta no acretismo importante é cesárea seguida de histerectomia sem tentar descolar a placenta."
+    },
+    {
+      "id": 202,
+      "area": "obstetricia",
+      "cat": "sangramento_2m",
+      "name": "Rotura Uterina (Bandl-Frommel) & Rotura de Vasa Prévia",
+      "front": "Quais os 2 sinais de IMINÊNCIA de rotura uterina, os sinais de rotura consumada, e como diferenciar e tratar a Rotura de Vasa Prévia?",
+      "back": "⚠️ Rotura Uterina (fator #1: cicatriz de cesárea prévia + ocitocina/parto obstruído):\n• IMINÊNCIA (Síndrome de Bandl-Frommel): Bandl = anel de contração ('útero em ampulheta') | Frommel = ligamentos redondos tensos e palpáveis como cordas → parar ocitocina + cesárea imediata!\n• CONSUMADA: dor rasgante seguida de PARADA súbita das contrações + subida da apresentação fetal (Reasens) + partes fetais sob a pele + enfisema subcutâneo (Clark) + choque/bradicardia → LAPAROTOMIA imediata (histerorrafia ou histerectomia)!\n\n🩸 Rotura de Vasa Prévia (vasos fetais nas membranas — inserção velamentosa / placenta bilobada):\n• Clínica: sangramento vermelho vivo indolor + BRADICARDIA FETAL GRAVE SÚBITA (ou padrão sinusoidal) NO MOMENTO DA AMNIORREXE, com mãe estável e útero normal!\n• Sangue = DO FETO (risco de exsanguinação em minutos) → CESÁREA DE EMERGÊNCIA IMEDIATA!",
+      "audioText": "Na rotura uterina, os sinais de iminência são a síndrome de Bandl-Frommel: Bandl é o anel de contração formando útero em ampulheta, e Frommel são os ligamentos redondos tensos. Na rotura consumada há parada súbita das contrações, subida da apresentação fetal, partes fetais palpáveis e choque, indicando laparotomia imediata. Na rotura de vasa prévia, o sangramento ocorre logo após romper a bolsa com bradicardia fetal grave e mãe estável porque o sangue é do feto, indicando cesárea de emergência imediata."
     }
   ],
   "mackenzie": [
