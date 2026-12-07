@@ -4956,6 +4956,16 @@
       "back": "• <strong>Principais sistemas acometidos (FGV):</strong> <strong>Sanguíneo</strong>, <strong>Digestivo</strong> e <strong>Nervoso Central</strong> (+ rins, reprodutor e SNP nos casos graves).<br>• <strong>Achados clássicos de prova:</strong><br>  – <strong>Sanguíneo:</strong> inibe síntese do heme (ALA-desidratase / ferroquelatase) → anemia com <strong>pontilhado basofílico</strong>.<br>  – <strong>Digestivo (muito frequente!):</strong> <strong>cólica saturnina</strong> (dor abdominal intensa), náuseas/vômitos, constipação e <strong>linha gengival azulada de Burton</strong>.<br>  – <strong>Neurológico:</strong> SNC (cefaleia, irritabilidade, déficit cognitivo, <strong>encefalopatia</strong>); SNP (menos frequente hoje, casos graves → <strong>paralisia do nervo radial / \"mão caída\"</strong>).<br>  – <strong>Renal / Reprodutor:</strong> nefropatia crônica + hiperuricemia (<strong>gota saturnina</strong>), impotência/infertilidade.<br>• <strong>Biomarcadores:</strong> <strong>Plumbemia</strong> (chumbo no sangue) + <strong>ALA urinário</strong> (ácido delta-aminolevulínico) / ZPP.<br>• <strong>Tratamento:</strong> afastar exposição + <strong>quelantes</strong> nos casos graves (<strong>EDTA cálcico</strong>, <strong>DMSA/succímero</strong> ou BAL).",
       "mnemonic": "Saturnismo (Chumbo) = Pontilhado basofílico + Linha de Burton + Cólica saturnina + Encefalopatia/Mão caída + Gota saturnina! Marcadores: Plumbemia + ALA-U.",
       "source": "FGV (TRT-16 / Med. Trabalho)"
+    },
+    {
+      "id": 1150,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "Benzenismo (Postos de Combustível / Petroquímica) — Mielotoxicidade",
+      "front": "Qual o principal órgão-alvo e tipo de neoplasia associados à exposição ocupacional ao benzeno (ex.: frentistas de postos de combustível)? Qual o biomarcador urinário de exposição?",
+      "back": "• <strong>Principal órgão-alvo:</strong> <strong>Medula óssea</strong> (mielotoxicidade crônica — carcinógeno Grupo 1 IARC; <em>não há limite seguro de exposição!</em>).<br>• <strong>Neoplasias associadas:</strong> <strong>Hematológicas</strong> — principalmente <strong>Leucemia Mieloide Aguda (LMA)</strong> e <strong>Síndrome Mielodisplásica (SMD)</strong> (além de linfomas e mieloma múltiplo).<br>• <strong>Alterações no hemograma (rastreio):</strong> leucopenia/linfopenia, neutropenia, plaquetopenia, macrocitose e <strong>aplasia medular / pancitopenia</strong>.<br>• <strong>Biomarcadores urinários (NR-7):</strong> <strong>Ácido trans,trans-mucônico (ATTM)</strong> ou <strong>Ácido S-fenilmercaptúrico (S-PMA)</strong>.",
+      "mnemonic": "Benzeno (frentista) = MEDULA ÓSSEA → Aplasia + LMA/SMD (neoplasias HEMATOLÓGICAS)! Urina = Ácido trans,trans-mucônico.",
+      "source": "FGV (Med. Trabalho / Hematologia)"
     }
   ],
   "fgv_tables": [
