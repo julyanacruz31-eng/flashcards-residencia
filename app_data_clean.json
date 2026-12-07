@@ -4796,6 +4796,16 @@
       "back": "• <strong>Métodos NÃO invasivos de escolha (controle de cura):</strong><br>  1. <strong>Teste respiratório com ureia marcada (¹³C-ureia)</strong>.<br>  2. <strong>Pesquisa de antígeno fecal</strong> do <em>H. pylori</em>.<br>• <strong>Quando realizar (evitar falso-negativo):</strong> ≥ <strong>4 semanas</strong> após término dos antibióticos/bismuto e ≥ <strong>2 semanas</strong> sem IBP.<br>• <strong>Por que NÃO usar os outros?</strong><br>  – <strong>Sorologia (IgG/IgA):</strong> <strong>NUNCA</strong> serve para controle de cura (anticorpos permanecem positivos por meses/anos após erradicação).<br>  – <strong>Teste rápido da urease / Histologia / Cultura:</strong> são métodos <strong>INVASIVOS</strong> (dependem de EDA + biópsia). Úlcera <strong>duodenal</strong> não precisa de EDA de controle (diferente da úlcera <strong>gástrica</strong>, que repete EDA para excluir neoplasia).",
       "mnemonic": "Controle de cura NÃO invasivo = Soprar (¹³C-ureia) ou Cocô (Antígeno fecal)! Sorologia = NUNCA pra cura; Urease = INVASIVO (precisa de EDA).",
       "source": "FGV (Gastroenterologia)"
+    },
+    {
+      "id": 1134,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Cefaleia em Salvas (Cluster Headache) — Diagnóstico & Tratamento",
+      "front": "Homem de 35 anos com crises de dor 'excruciante' estritamente unilateral (temporal/periorbitária), duração de 30 min (2–3x/dia), com lacrimejamento, rubor e sudorese facial ipsilaterais. Qual o diagnóstico, o tratamento abortivo e o profilático de 1ª linha?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Cefaleia em salvas</strong> (cefaleia trigêmino-autonômica).<br>• <strong>Quadro clássico:</strong> predomínio em <strong>homens jovens</strong>; dor <strong>excruciante</strong>, estritamente <strong>unilateral</strong>, curta (<strong>15–180 min</strong>), várias vezes/dia + <strong>sinais autonômicos ipsilaterais</strong> (lacrimejamento, hiperemia conjuntival, congestão/rinorreia, rubor/sudorese, miose/ptose) + <strong>agitação psicomotora</strong> (diferente da migrânea, que prefere repouso no escuro).<br>• <strong>Abortivo (crise aguda):</strong> <strong>Oxigênio 100% em alto fluxo</strong> (12–15 L/min em máscara não reinalante por 15–20 min) e/ou <strong>Sumatriptano subcutâneo</strong> (6 mg SC).<br>• <strong>Profilaxia de 1ª linha:</strong> <strong>Verapamil</strong> (pedir ECG pelo risco de BAV) + ponte curta com <strong>prednisona</strong>.",
+      "mnemonic": "SALVAS = Sexo masculino + Autonômicos ipsilaterais + Ligeira (15–180 min) + Verapamil (profilaxia) + Ar puro O₂ 100% / Sumatriptano SC (crise).",
+      "source": "FGV (Neurologia)"
     }
   ],
   "fgv_tables": [
