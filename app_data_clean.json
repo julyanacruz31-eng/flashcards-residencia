@@ -4876,6 +4876,16 @@
       "back": "• <strong>Horário correto:</strong> tomar <strong>em jejum</strong> (somente com água), <strong>30–60 minutos antes do café da manhã</strong> (alternativa: à noite ao deitar, ≥ 3–4h após a última refeição).<br>• <strong>Trio clássico de prova que bloqueia a absorção (separar por ≥ 4 horas!):</strong><br>  1. <strong>Cálcio</strong> (carbonato de cálcio)<br>  2. <strong>Ferro</strong> (sulfato ferroso)<br>  3. <strong>Hidróxido de alumínio</strong> (antiácidos)<br>• <strong>Outros que também atrapalham:</strong> sucralfato, colestiramina, sevelamer, <strong>IBPs (omeprazol)</strong> (reduzem acidez gástrica necessária à dissolução), café, fibras e soja.<br>• <strong>Dica prática:</strong> se paciente usa levotiroxina corretamente mas TSH não normaliza → checar adesão, jejum, interações (cálcio/ferro/antiácido/IBP), gastrite por <em>H. pylori</em> ou doença celíaca!",
       "mnemonic": "Levotiroxina = SOZINHA em jejum (30–60 min antes do café)! Separar 4h do trio Ca-Fe-Al (Cálcio, Ferro, Alumínio) e cuidado com IBP!",
       "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 1142,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "Anemia Hemolítica Autoimune (AHAI) — Perfil Laboratorial & Conduta",
+      "front": "Quais são os 5 achados laboratoriais clássicos de uma Anemia Hemolítica Autoimune (AHAI)? O que acontece com a haptoglobina e com a bilirrubina? Qual o tratamento inicial da AHAI por anticorpos quentes?",
+      "back": "• <strong>Perfil laboratorial da AHAI (5 pilares):</strong><br>  1. <strong>Reticulócitos ↑</strong> (anemia hiperproliferativa — medula tentando compensar).<br>  2. <strong>LDH (DHL) ↑</strong> (liberado do interior das hemácias rompidas).<br>  3. <strong>Bilirrubina INDIRETA ↑</strong> (metabolismo do heme — <em>NÃO direta!</em>).<br>  4. <strong>Haptoglobina ↓ (REDUZIDA/indetectável)</strong> — é <em>consumida</em> ao ligar-se à hemoglobina livre!<br>  5. <strong>Coombs direto (TAD) POSITIVO</strong> — comprova anticorpos (IgG) e/ou complemento (C3) na superfície da hemácia.<br>• <strong>Esfregaço:</strong> <strong>esferócitos</strong> + policromasia.<br>• <strong>AHAI quente (IgG — mais comum):</strong> LES, LLC, linfomas, drogas (metildopa, levodopa, penicilinas, cefalosporinas, AINEs) → <strong>suspender droga + corticoide</strong> (prednisona 1 mg/kg/d).<br>• <strong>AHAI fria (IgM):</strong> <em>Mycoplasma</em>, EBV, Waldenström → evitar frio (corticoide tem pouca resposta; rituximabe).",
+      "mnemonic": "Hemólise = Sobe Retic + LDH + BI | CAI Haptoglobina (consumida!) | AHAI = Coombs Direto (+) + Esferócitos.",
+      "source": "FGV (Hematologia)"
     }
   ],
   "fgv_tables": [
