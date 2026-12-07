@@ -4926,6 +4926,16 @@
       "back": "• <strong>Kernig (irritação meníngea):</strong> quadril e joelho fletidos a <strong>90°</strong> → resistência/dor ao tentar <strong>estender passivamente o joelho</strong>.<br>• <strong>Brudzinski (irritação meníngea):</strong> flexão passiva da <strong>nuca/pescoço</strong> provoca <strong>flexão involuntária dos quadris e joelhos</strong>.<br>• <strong>Lasègue (compressão radicular / hérnia de disco):</strong> elevação passiva do <strong>membro inferior ESTENDIDO</strong> (30°–70°) desencadeia dor irradiada no trajeto ciático.<br>• <strong>Babinski (lesão piramidal / 1º neurônio motor):</strong> estímulo na borda lateral da planta do pé → <strong>extensão do hálux</strong> (+ abertura em leque dos dedos).<br>• <strong>Gordon (sucedâneo de Babinski — lesão piramidal):</strong> <strong>compressão da panturrilha</strong> provoca extensão do hálux.",
       "mnemonic": "Kernig = K de Knee (tenta estender o JOELHO de 90°)! Brudzinski = dobra a cabeça, dobram os joelhos! Lasègue = perna RETA (ciático)! Babinski & Gordon = via piramidal (dedão sobe!).",
       "source": "FGV (Neurologia / Semiologia)"
+    },
+    {
+      "id": 1147,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Fibrilação Atrial (FA) — ECG Clássico & Conduta na Emergência",
+      "front": "Quais são os achados clássicos de Fibrilação Atrial (FA) no ECG? Qual a conduta na emergência conforme estabilidade hemodinâmica e tempo de início (< 48h vs ≥ 48h/incerto)?",
+      "back": "• <strong>ECG da Fibrilação Atrial (FA):</strong><br>  1. <strong>Intervalos R-R irregularmente irregulares</strong>.<br>  2. <strong>Ausência de onda P</strong> (linha de base tremida com <strong>ondas f</strong> irregulares).<br>  3. <strong>QRS estreito</strong> (&lt; 120 ms, salvo se houver bloqueio de ramo ou aberrância).<br>• <strong>Conduta na Emergência:</strong><br>  – <strong>Instável</strong> (hipotensão, choque, dor anginosa grave, EAP, rebaixamento): <strong>Cardioversão Elétrica Sincronizada IMEDIATA</strong>!<br>  – <strong>Estável &lt; 48h:</strong> controle de FC ou cardioversão (química: amiodarona/propafenona; ou elétrica) + avaliar anticoagulação (CHA₂DS₂-VASc).<br>  – <strong>Estável ≥ 48h ou tempo indeterminado:</strong> <strong>NÃO cardioverter direto!</strong> Controlar FC (BB ou BCC não-DHP) + <strong>anticoagular ≥ 3 semanas antes</strong> (ou <strong>ECO transesofágico</strong> sem trombo) + <strong>≥ 4 semanas após</strong> cardioversão.",
+      "mnemonic": "FA no ECG = R-R irregular + SEM onda P (ondas 'f') + QRS estreito! Instável = choque sincronizado; Estável ≥ 48h = 3 sem antes + 4 sem depois (ou ECO TE).",
+      "source": "FGV (Cardiologia / ECG)"
     }
   ],
   "fgv_tables": [
