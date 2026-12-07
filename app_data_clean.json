@@ -4666,6 +4666,16 @@
       "front": "Paciente com Artrite Reumatoide mantém atividade após 3 meses de monoterapia otimizada com Metotrexato. Qual o próximo passo (PCDT/SBR) e qual a pegadinha sobre Tofacitinibe e Baricitinibe?",
       "back": "✅ Próximo Passo (Etapa 2 — PCDT/SBR): COMBINAR MMCDs sintéticos convencionais (csDMARDs) → Metotrexato (ou Leflunomida) + Sulfassalazina e/ou Hidroxicloroquina (terapia dupla ou tripla)!\n\n🪜 Escada da AR (PCDT SUS / SBR):\n• 1ª etapa: Metotrexato monoterapia (+ corticoide dose baixa como terapia ponte).\n• 2ª etapa (falha após 3–6m): combinar csDMARDs (MTX ou leflunomida + SSZ e/ou HCQ) ou trocar por leflunomida se intolerância.\n• 3ª etapa: Imunobiológicos (bDMARDs: anti-TNF como adalimumabe/etanercepte/infliximabe) OU Sintéticos alvo-específicos (tsDMARDs: inibidores de JAK).\n\n⚠️ Pegadinha FGV (Letra D!):\n• Baricitinibe e Tofacitinibe NÃO são biológicos — são MMCDs SINTÉTICOS ALVO-ESPECÍFICOS (inibidores de JAK, via oral)!",
       "audioText": "Na artrite reumatoide com atividade persistente após três meses de monoterapia otimizada com metotrexato, o passo seguinte pelo PCDT e SBR é combinar metotrexato ou leflunomida com sulfassalazina e ou hidroxicloroquina. Atenção à pegadinha da FGV: baricitinibe e tofacitinibe não são biológicos, mas sim sintéticos alvo-específicos inibidores de JAK."
+    },
+    {
+      "id": 1121,
+      "area": "cardiologia",
+      "cat": "aorta",
+      "year": "FGV",
+      "name": "Dissecção de Aorta: Stanford A vs B, 1ª Droga (BB IV) e Alvos",
+      "front": "Idoso hipertenso com dor interescapular, PA 180/110, FC 110 e TC mostrando dissecção de aorta DESCENDENTE (sem isquemia renal). Qual a 1ª droga, os alvos de FC/PA e quando operar ou fazer TEVAR?",
+      "back": "✅ 1ª Droga Absoluta (+ analgesia com opioide): BETABLOQUEADOR IV (esmolol, metoprolol ou labetalol)!\n• Alvos: 1º FC < 60 bpm → 2º PAS 100–120 mmHg.\n• ⚠️ NUNCA dar nitroprussiato ANTES do BB (taquicardia reflexa piora o cisalhamento e rasga mais a aorta!).\n\n🔪 Conduta por Tipo (Stanford):\n• Stanford A (envolve aorta ASCENDENTE): CIRURGIA ABERTA DE EMERGÊNCIA (+ BB IV).\n• Stanford B (APENAS aorta DESCENDENTE) NÃO complicada: TRATAMENTO CLÍNICO (BB IV + controle pressórico).\n• Stanford B COMPLICADA (isquemia renal/mesentérica/membros, rotura, dor/PA refratária): TRATAMENTO ENDOVASCULAR (TEVAR)!",
+      "audioText": "Na dissecção aguda de aorta, a primeira droga absoluta junto com analgesia é o betabloqueador venoso para reduzir a frequência cardíaca abaixo de sessenta antes de baixar a pressão sistólica para cem a cento e vinte, nunca dando vasodilatador antes do betabloqueador. Stanford A na aorta ascendente é cirurgia aberta de emergência. Stanford B na aorta descendente não complicada é tratamento clínico, e se complicada por isquemia ou rotura faz-se tratamento endovascular."
     }
   ],
   "fgv_tables": [
