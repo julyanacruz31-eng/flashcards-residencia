@@ -4886,6 +4886,16 @@
       "back": "• <strong>Perfil laboratorial da AHAI (5 pilares):</strong><br>  1. <strong>Reticulócitos ↑</strong> (anemia hiperproliferativa — medula tentando compensar).<br>  2. <strong>LDH (DHL) ↑</strong> (liberado do interior das hemácias rompidas).<br>  3. <strong>Bilirrubina INDIRETA ↑</strong> (metabolismo do heme — <em>NÃO direta!</em>).<br>  4. <strong>Haptoglobina ↓ (REDUZIDA/indetectável)</strong> — é <em>consumida</em> ao ligar-se à hemoglobina livre!<br>  5. <strong>Coombs direto (TAD) POSITIVO</strong> — comprova anticorpos (IgG) e/ou complemento (C3) na superfície da hemácia.<br>• <strong>Esfregaço:</strong> <strong>esferócitos</strong> + policromasia.<br>• <strong>AHAI quente (IgG — mais comum):</strong> LES, LLC, linfomas, drogas (metildopa, levodopa, penicilinas, cefalosporinas, AINEs) → <strong>suspender droga + corticoide</strong> (prednisona 1 mg/kg/d).<br>• <strong>AHAI fria (IgM):</strong> <em>Mycoplasma</em>, EBV, Waldenström → evitar frio (corticoide tem pouca resposta; rituximabe).",
       "mnemonic": "Hemólise = Sobe Retic + LDH + BI | CAI Haptoglobina (consumida!) | AHAI = Coombs Direto (+) + Esferócitos.",
       "source": "FGV (Hematologia)"
+    },
+    {
+      "id": 1143,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "AHAI Quente (IgG) vs AHAI Fria (IgM) — Causas, Coombs e Tratamento",
+      "front": "Quais são as diferenças-chave entre AHAI por anticorpos QUENTES e AHAI por anticorpos FRIOS (anticorpo, Coombs direto, local da hemólise, causas clássicas e tratamento)?",
+      "back": "• <strong>AHAI QUENTE (80–90% — mais comum, age a 37 °C):</strong><br>  – <strong>Anticorpo / Coombs:</strong> <strong>IgG</strong> (TAD IgG+ ± C3d).<br>  – <strong>Local / Esfregaço:</strong> extravascular no <strong>BAÇO</strong> → <strong>esferócitos</strong>.<br>  – <strong>Causas:</strong> idiopática, <strong>LES</strong>, <strong>LLC</strong>, linfomas, drogas (metildopa, penicilinas, cefalosporinas, AINEs).<br>  – <strong>Tratamento:</strong> <strong>1ª linha = Corticoide</strong> (prednisona 1 mg/kg/d) + ácido fólico; 2ª linha = <strong>Rituximabe</strong> ou <strong>Esplenectomia</strong> (funciona porque destrói no baço!).<br>• <strong>AHAI FRIA / Crioaglutininas (10–20%, age &lt; 37 °C):</strong><br>  – <strong>Anticorpo / Coombs:</strong> <strong>IgM</strong> → TAD positivo apenas para <strong>C3d</strong>.<br>  – <strong>Local / Clínica:</strong> extravascular no <strong>FÍGADO</strong> + intravascular → <strong>acrocianose / Raynaud no frio</strong> + aglutinação de hemácias no esfregaço.<br>  – <strong>Causas:</strong> <strong><em>Mycoplasma pneumoniae</em></strong>, <strong>EBV</strong> (agudas), <strong>Macroglobulinemia de Waldenström</strong> / linfomas B (crônica).<br>  – <strong>Tratamento:</strong> <strong>evitar o frio</strong>; se sintomática/crônica = <strong>Rituximabe</strong> (± bendamustina) ou <strong>Sutimlimabe</strong> (anti-C1s). <strong>⚠️ Corticoide e Esplenectomia NÃO funcionam bem!</strong>",
+      "mnemonic": "Quente = IgG + Baço + Esferócitos + Corticoide/Esplenectomia! Fria = IgM ('Muito frio') + C3d + Fígado + Mycoplasma/EBV + Evitar frio/Rituximabe (SEM corticoide/esplenectomia!).",
+      "source": "Revisão FGV (Hematologia)"
     }
   ],
   "fgv_tables": [
@@ -5959,6 +5969,51 @@
       ],
       "note": "Atenção: Salvas e Hemicrania Paroxística são Cefaleias Trigêmino-Autonômicas (CTAs = dor no território do trigêmeo + sinais autonômicos). Sinais de alarme para cefaleia secundária (SNOOP): início súbito em trovoada (HSA), febre/rigidez (meningite), > 50 anos (arterite temporal/tumor), imunossupressão, papiledema ou déficit focal.",
       "source": "Revisão FGV (Neurologia)"
+    },
+    {
+      "id": 2085,
+      "area": "clinica",
+      "category": "hematologia",
+      "title": "AHAI por Anticorpos Quentes (IgG) vs Anticorpos Frios (IgM)",
+      "headers": [
+        "Característica",
+        "AHAI Quente (80–90%)",
+        "AHAI Fria / Crioaglutininas (10–20%)"
+      ],
+      "rows": [
+        [
+          "Anticorpo / Temperatura",
+          "IgG (age a 37 °C)",
+          "IgM (age no frio, < 37 °C)"
+        ],
+        [
+          "Coombs Direto (TAD)",
+          "IgG (+) ± C3d",
+          "C3d (+) isolado"
+        ],
+        [
+          "Local da Hemólise",
+          "Extravascular no BAÇO",
+          "Extravascular no FÍGADO + Intravascular"
+        ],
+        [
+          "Esfregaço / Clínica",
+          "Esferócitos + esplenomegalia",
+          "Aglutinação de hemácias + acrocianose/Raynaud no frio"
+        ],
+        [
+          "Principais Causas",
+          "Idiopática, LES, LLC, linfomas, drogas (metildopa, β-lactâmicos)",
+          "Mycoplasma pneumoniae, EBV (agudas); Waldenström, linfomas B (crônica)"
+        ],
+        [
+          "Tratamento",
+          "1ª linha: Corticoide | 2ª linha: Rituximabe ou Esplenectomia",
+          "Evitar frio | Se crônica/grave: Rituximabe ou Sutimlimabe (Corticoide e Esplenectomia NÃO funcionam bem!)"
+        ]
+      ],
+      "note": "Pegadinha clássica: na AHAI fria, a hemólise mediada por complemento ocorre no fígado (células de Kupffer), por isso esplenectomia e corticoide têm baixa eficácia!",
+      "source": "Revisão FGV (Hematologia)"
     }
   ]
 }
