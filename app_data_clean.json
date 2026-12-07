@@ -4916,6 +4916,16 @@
       "back": "• <strong>Metformina (biguanida):</strong> ativa <strong>AMPK</strong> → <strong>reduz produção hepática de glicose</strong> (gliconeogênese) + aumenta captação muscular. <em>(Contraindicada se TFG &lt; 30; pode reduzir vit. B12).</em><br>• <strong>Inibidores do SGLT2 (-gliflozinas: dapa/empagliflozina):</strong> inibem reabsorção de glicose + Na⁺ no túbulo proximal → <strong>glicosúria e natriurese</strong>. <em>(Proteção renal + IC; risco de candidíase genital/ITU e CAD euglicêmica).</em><br>• <strong>Inibidores da DPP-4 (-gliptinas: sita/vilda/linagliptina):</strong> bloqueiam a enzima que degrada o GLP-1 endógeno → <strong>aumentam nível do GLP-1 fisiológico</strong> (↑ insulina, ↓ glucagon). <em>(Neutros no peso; NÃO retardam esvaziamento gástrico!).</em><br>• <strong>Agonistas do receptor GLP-1 (-glutidas: lira/semaglutida):</strong> ação direta farmacológica → ↑ insulina glicose-dependente, ↓ glucagon, <strong>RETARDA esvaziamento gástrico</strong> + saciedade central. <em>(Grande perda de peso + proteção CV!).</em>",
       "mnemonic": "iDPP-4 ('gliptina') só SOBE o GLP-1 natural (peso neutro). aGLP-1 ('glutida') RETARDA esvaziamento gástrico e emagrece! Metformina = AMPK no fígado. iSGLT2 = glicosúria/natriurese.",
       "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 1146,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Semiologia Neurológica — Kernig, Brudzinski, Lasègue, Babinski e Gordon",
+      "front": "Como diferenciar os sinais de Kernig, Brudzinski, Lasègue, Babinski e Gordon na prova?",
+      "back": "• <strong>Kernig (irritação meníngea):</strong> quadril e joelho fletidos a <strong>90°</strong> → resistência/dor ao tentar <strong>estender passivamente o joelho</strong>.<br>• <strong>Brudzinski (irritação meníngea):</strong> flexão passiva da <strong>nuca/pescoço</strong> provoca <strong>flexão involuntária dos quadris e joelhos</strong>.<br>• <strong>Lasègue (compressão radicular / hérnia de disco):</strong> elevação passiva do <strong>membro inferior ESTENDIDO</strong> (30°–70°) desencadeia dor irradiada no trajeto ciático.<br>• <strong>Babinski (lesão piramidal / 1º neurônio motor):</strong> estímulo na borda lateral da planta do pé → <strong>extensão do hálux</strong> (+ abertura em leque dos dedos).<br>• <strong>Gordon (sucedâneo de Babinski — lesão piramidal):</strong> <strong>compressão da panturrilha</strong> provoca extensão do hálux.",
+      "mnemonic": "Kernig = K de Knee (tenta estender o JOELHO de 90°)! Brudzinski = dobra a cabeça, dobram os joelhos! Lasègue = perna RETA (ciático)! Babinski & Gordon = via piramidal (dedão sobe!).",
+      "source": "FGV (Neurologia / Semiologia)"
     }
   ],
   "fgv_tables": [
