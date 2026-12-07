@@ -4966,6 +4966,16 @@
       "back": "• <strong>Principal órgão-alvo:</strong> <strong>Medula óssea</strong> (mielotoxicidade crônica — carcinógeno Grupo 1 IARC; <em>não há limite seguro de exposição!</em>).<br>• <strong>Neoplasias associadas:</strong> <strong>Hematológicas</strong> — principalmente <strong>Leucemia Mieloide Aguda (LMA)</strong> e <strong>Síndrome Mielodisplásica (SMD)</strong> (além de linfomas e mieloma múltiplo).<br>• <strong>Alterações no hemograma (rastreio):</strong> leucopenia/linfopenia, neutropenia, plaquetopenia, macrocitose e <strong>aplasia medular / pancitopenia</strong>.<br>• <strong>Biomarcadores urinários (NR-7):</strong> <strong>Ácido trans,trans-mucônico (ATTM)</strong> ou <strong>Ácido S-fenilmercaptúrico (S-PMA)</strong>.",
       "mnemonic": "Benzeno (frentista) = MEDULA ÓSSEA → Aplasia + LMA/SMD (neoplasias HEMATOLÓGICAS)! Urina = Ácido trans,trans-mucônico.",
       "source": "FGV (Med. Trabalho / Hematologia)"
+    },
+    {
+      "id": 1151,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "HIV — Janela Imunológica, PEP (Pós-Exposição) e PrEP (Pré-Exposição)",
+      "front": "Quais são os prazos, esquemas preferenciais do MS/SUS e regras-chave sobre Janela Imunológica, PEP e PrEP no HIV?",
+      "back": "• <strong>Janela Imunológica (últimos 30 dias):</strong> teste não reagente após exposição recente <strong>NÃO descarta</strong> infecção → orientar e repetir após 30 dias.<br>• <strong>PEP (Profilaxia Pós-Exposição):</strong><br>  – É uma <strong>URGÊNCIA médica</strong>: iniciar o mais precocemente possível (ideal ≤ 2h), <strong>limite máximo de 72 horas</strong> após a exposição!<br>  – <strong>Esquema (3 drogas por 28 dias):</strong> <strong>TDF + 3TC + DTG</strong> (Tenofovir + Lamivudina + Dolutegravir).<br>• <strong>PrEP (Profilaxia Pré-Exposição):</strong><br>  – <strong>Eficácia (&gt; 90–99% c/ adesão) e segurança amplamente comprovadas</strong> em estudos clínicos e incorporada ao SUS.<br>  – <strong>Esquema (2 drogas):</strong> <strong>TDF + FTC</strong> (Tenofovir + Entricitabina) — uso diário ou sob demanda (2+1+1 em situações selecionadas).",
+      "mnemonic": "PEP = Pós (Urgência ≤ 72h!) = 3 drogas (TDF+3TC+DTG) por 28 dias! PrEP = Pré (eficácia comprovada no SUS!) = 2 drogas (TDF+FTC)!",
+      "source": "FGV (Infectologia / PCDT-MS)"
     }
   ],
   "fgv_tables": [
