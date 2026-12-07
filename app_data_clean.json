@@ -4836,6 +4836,16 @@
       "back": "• <strong>Principal agente:</strong> <em>Streptococcus</em> beta-hemolítico do <strong>grupo A</strong> (<em>S. pyogenes</em>) — <em>NÃO grupo G</em>.<br>• <strong>Local mais comum:</strong> <strong>Membros inferiores</strong> (70–85%, porta de entrada: <em>tinea pedis</em>/fissuras, linfedema, insuficiência venosa), seguido da face.<br>• <strong>Hemoculturas:</strong> <strong>raramente positivas (&lt; 5%)</strong> → diagnóstico é <strong>clínico</strong> (não pedir hemocultura de rotina em casos não complicados).<br>• <strong>Clínica:</strong> acomete derme superficial e linfáticos → placa eritematosa brilhante com <strong>bordas BEM delimitadas e elevadas</strong> + início agudo com febre/calafrios.<br>• <strong>Tratamento:</strong> sempre <strong>antibiótico SISTÊMICO</strong> (VO leve: Penicilina V, Amoxicilina, Cefalexina ou Clindamicina; EV grave: Penicilina G cristalina, Cefazolina, Ceftriaxona).<br>• <strong>Diferenciais:</strong> <strong>Celulite</strong> = derme profunda/subcutâneo, bordas <strong>mal delimitadas</strong> (<em>S. pyogenes</em> + <em>S. aureus</em>). <strong>Impetigo</strong> = epiderme, crostas melicéricas → ATB <strong>tópico</strong> (mupirocina/neomicina).",
       "mnemonic": "Erisipela = S. pyogenes (Grupo A) + MMII + Bordas BEM definidas + Hemocultura < 5% + ATB SISTÊMICO (tópico é pro Impetigo!).",
       "source": "FGV (Infectologia / Dermatologia)"
+    },
+    {
+      "id": 1138,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "Hipertensão Renovascular (Estenose de Artéria Renal)",
+      "front": "Quais são as 2 principais etiologias da hipertensão renovascular (jovem vs idoso) e quais são as pistas clínicas clássicas que levantam a suspeita na prova?",
+      "back": "• <strong>Etiologias:</strong><br>  – <strong>Aterosclerose (~85–90% — principal no GERAL e em IDOSOS):</strong> óstio/terço proximal da artéria renal, tabagistas/dislipidêmicos/vasculopatas.<br>  – <strong>Displasia Fibromuscular (~10% — principal em MULHERES JOVENS):</strong> porção média/distal, aspecto em <strong>\"colar de contas\"</strong>.<br>• <strong>Pistas clássicas (Diretriz HAS):</strong><br>  1. <strong>Piora da função renal (Cr ↑ &gt; 30%) após IECA ou BRA</strong> (dilata arteríola eferente → cai TFG; contraindicação na estenose bilateral ou rim único!).<br>  2. <strong>Assimetria renal (&gt; 1,5 cm) ou atrofia renal inexplicada</strong>.<br>  3. <strong>Sopro abdominal</strong> (sistólico-diastólico em flanco/paraumbilical).<br>  4. <strong>Edema agudo de pulmão súbito recorrente (<em>flash pulmonary edema</em>)</strong>.<br>  5. HAS resistente ou grave de início &lt; 30 anos ou &gt; 50–55 anos + hipocalemia.<br>• <strong>Tratamento:</strong> DFM (jovem) = <strong>angioplastia com balão</strong> (alta taxa de cura). Aterosclerose = <strong>tratamento clínico otimizado</strong> (revascularizar só se EAP flash, HAS refratária ou piora progressiva da TFG).",
+      "mnemonic": "Renovascular: Idoso = Aterosclerose (90%) | Mulher jovem = Displasia Fibromuscular ('colar de contas'). Pistas: IECA/BRA piora Cr + Assimetria renal + Sopro + EAP flash!",
+      "source": "FGV (Nefrologia / Cardiologia)"
     }
   ],
   "fgv_tables": [
