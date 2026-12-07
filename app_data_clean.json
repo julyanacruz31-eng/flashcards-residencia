@@ -4976,6 +4976,16 @@
       "back": "• <strong>Janela Imunológica (últimos 30 dias):</strong> teste não reagente após exposição recente <strong>NÃO descarta</strong> infecção → orientar e repetir após 30 dias.<br>• <strong>PEP (Profilaxia Pós-Exposição):</strong><br>  – É uma <strong>URGÊNCIA médica</strong>: iniciar o mais precocemente possível (ideal ≤ 2h), <strong>limite máximo de 72 horas</strong> após a exposição!<br>  – <strong>Esquema (3 drogas por 28 dias):</strong> <strong>TDF + 3TC + DTG</strong> (Tenofovir + Lamivudina + Dolutegravir).<br>• <strong>PrEP (Profilaxia Pré-Exposição):</strong><br>  – <strong>Eficácia (&gt; 90–99% c/ adesão) e segurança amplamente comprovadas</strong> em estudos clínicos e incorporada ao SUS.<br>  – <strong>Esquema (2 drogas):</strong> <strong>TDF + FTC</strong> (Tenofovir + Entricitabina) — uso diário ou sob demanda (2+1+1 em situações selecionadas).",
       "mnemonic": "PEP = Pós (Urgência ≤ 72h!) = 3 drogas (TDF+3TC+DTG) por 28 dias! PrEP = Pré (eficácia comprovada no SUS!) = 2 drogas (TDF+FTC)!",
       "source": "FGV (Infectologia / PCDT-MS)"
+    },
+    {
+      "id": 1152,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "DRGE — Papel de Cada Exame (pHmetria 24h vs EDA vs Manometria)",
+      "front": "Qual é o exame padrão-ouro para CONFIRMAR e QUANTIFICAR a Doença do Refluxo Gastroesofágico (DRGE)? Qual o papel distinto da EDA e da Manometria na DRGE?",
+      "back": "• <strong>pHmetria esofágica de 24 horas (padrão-ouro!):</strong> <strong>CONFIRMA e QUANTIFICA</strong> o refluxo ácido (tempo de exposição ácida, nº de episódios, correlação com sintomas e <strong>escore de DeMeester &gt; 14,72</strong>). <em>(Impedâncio-pHmetria detecta também refluxo não ácido).</em><br>• <strong>EDA (Endoscopia Digestiva Alta):</strong> avalia <strong>lesão de mucosa e complicações</strong> (esofagite erosiva Los Angeles, estenose péptica, esôfago de Barrett, excluir neoplasia em &gt; 40–45a ou sinais de alarme). <strong>PEGADINHA:</strong> EDA é <strong>NORMAL em 50–70% dos casos de DRGE</strong> (DRGE não erosiva) e <strong>NÃO quantifica</strong> o refluxo!<br>• <strong>Manometria esofágica:</strong> avalia <strong>motilidade</strong> (padrão-ouro para <strong>acalasia</strong>; na DRGE serve para localizar o EEI antes da pHmetria e no pré-op de fundoplicatura para escolher Nissen vs parcial).<br>• <strong>Seriografia EED:</strong> avalia <strong>anatomia</strong> (hérnia de hiato, divertículos, estenoses).",
+      "mnemonic": "DRGE: Confirmar & Quantificar = pHmetria 24h (DeMeester)! Ver complicações/Barrett/CA = EDA (mas pode vir normal)! Motilidade/pré-op = Manometria!",
+      "source": "FGV (Gastroenterologia)"
     }
   ],
   "fgv_tables": [
