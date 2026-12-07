@@ -4756,6 +4756,16 @@
       "front": "Quais são os 2 critérios obrigatórios que definem Insuficiência Hepática Aguda (Hepatite Fulminante), por que a albumina não serve como marcador agudo e quais as principais causas?",
       "back": "✅ Critérios Definidores (em paciente SEM cirrose prévia, < 26 semanas):\n• 1. ENCEFALOPATIA HEPÁTICA (qualquer grau → risco de edema cerebral/HIC!).\n• 2. COAGULOPATIA com RNI ≥ 1,5 (ou > 1,5 — fatores de coagulação têm meia-vida curta, em horas!).\n\n⚠️ Pegadinhas FGV:\n• Albumina tem meia-vida longa (~20 dias) → NÃO define falência aguda!\n• Valor de TGO/TGP NÃO define IHA (na necrose maciça podem até cair por falta de hepatócitos!).\n• Ascite e HDA = hipertensão portal / cirrose crônica.\n\n🎯 Causas Campeãs & Transplante:\n• Mundo: Paracetamol (antídoto: N-acetilcisteína) | Brasil: Hepatites virais (VHB).\n• Transplante de urgência: Critérios de King's College (ex.: RNI > 6,5 em não-paracetamol).",
       "audioText": "A hepatite fulminante, ou insuficiência hepática aguda, é definida em paciente sem cirrose prévia por dois critérios obrigatórios: encefalopatia hepática de qualquer grau e coagulopatia com RNI maior que um vírgula cinco. Albumina tem meia-vida longa e não define falência aguda, e o nível de transaminases também não define. As principais causas são paracetamol no mundo e hepatites virais como hepatite B no Brasil."
+    },
+    {
+      "id": 1130,
+      "area": "preventiva",
+      "cat": "vacinas",
+      "year": "FGV",
+      "name": "Vacinas do Adulto/Idoso (PNI): Composição & Esquemas",
+      "front": "Qual a composição (inativada/recombinante vs viva atenuada) e o esquema básico no adulto (PNI) das vacinas: Hepatite B, dT, Febre Amarela e Tríplice Viral (SCR)?",
+      "back": "💉 Vacinas INATIVADAS / Subunidades (podem em gestantes e imunossuprimidos):\n• Hepatite B: antígeno recombinante de superfície purificado (HBsAg) → 3 doses (0–1–6m).\n• Difteria e Tétano (dT): toxoides diftérico e tetânico purificados (inativada) → 3 doses + reforço a cada 10 anos (ou 5 anos se ferimento grave).\n\n🦠 Vacinas de VÍRUS VIVO ATENUADO (evitar em gestantes e imunossuprimidos graves!):\n• Febre Amarela (cepa 17DD): dose única (avaliar risco-benefício em ≥ 60 anos!).\n• Tríplice Viral (Sarampo, Caxumba e Rubéola — SCR): 2 doses até 29 anos | 1 dose dos 30 aos 59 anos (não rotineira ≥ 60 anos).",
+      "audioText": "Composição e esquema das vacinas do adulto no PNI. Inativadas: hepatite B é antígeno recombinante de superfície purificado em três doses; dT são toxoides diftérico e tetânico inativados em três doses com reforço a cada dez anos. Vírus vivo atenuado: febre amarela em dose única e tríplice viral com duas doses até vinte e nove anos e uma dose dos trinta aos cinquenta e nove anos."
     }
   ],
   "fgv_tables": [
