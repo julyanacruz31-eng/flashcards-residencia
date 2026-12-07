@@ -4656,6 +4656,16 @@
       "front": "Qual é a manifestação do aparelho respiratório MAIS COMUM no Lúpus Eritematoso Sistêmico (LES) e quais manifestações pulmonares pertencem mais à Esclerodermia ou à Artrite Reumatoide?",
       "back": "✅ Mais Comum no LES: PLEURITE (com ou sem derrame pleural exsudativo — serosite em 40–60% dos casos, entra nos critérios do LES!).\n\n🫁 Outras manifestações no LES (mais raras):\n• Pneumonite lúpica aguda e Hemorragia Alveolar Difusa → raras, mas GRAVES / alta mortalidade.\n• Síndrome do Pulmão Encolhido (fraqueza diafragmática sem fibrose).\n\n⚠️ Pegadinhas FGV (diferenciais):\n• Fibrose intersticial pulmonar → típica de ESCLERODERMIA e AR (rara no LES!).\n• Nódulos pulmonares → típicos de ARTRITE REUMATOIDE (Caplan).",
       "audioText": "A manifestação respiratória mais comum no lúpus eritematoso sistêmico é a pleurite, com ou sem derrame pleural exsudativo. Pneumonite lúpica e hemorragia alveolar são raras e graves. Já fibrose intersticial é mais típica da esclerodermia e artrite reumatoide, e nódulos pulmonares pertencem à artrite reumatoide."
+    },
+    {
+      "id": 1120,
+      "area": "reumatologia",
+      "cat": "ar",
+      "year": "FGV",
+      "name": "Artrite Reumatoide: Escada após Falha do MTX (PCDT/SBR) & Pegadinha JAK",
+      "front": "Paciente com Artrite Reumatoide mantém atividade após 3 meses de monoterapia otimizada com Metotrexato. Qual o próximo passo (PCDT/SBR) e qual a pegadinha sobre Tofacitinibe e Baricitinibe?",
+      "back": "✅ Próximo Passo (Etapa 2 — PCDT/SBR): COMBINAR MMCDs sintéticos convencionais (csDMARDs) → Metotrexato (ou Leflunomida) + Sulfassalazina e/ou Hidroxicloroquina (terapia dupla ou tripla)!\n\n🪜 Escada da AR (PCDT SUS / SBR):\n• 1ª etapa: Metotrexato monoterapia (+ corticoide dose baixa como terapia ponte).\n• 2ª etapa (falha após 3–6m): combinar csDMARDs (MTX ou leflunomida + SSZ e/ou HCQ) ou trocar por leflunomida se intolerância.\n• 3ª etapa: Imunobiológicos (bDMARDs: anti-TNF como adalimumabe/etanercepte/infliximabe) OU Sintéticos alvo-específicos (tsDMARDs: inibidores de JAK).\n\n⚠️ Pegadinha FGV (Letra D!):\n• Baricitinibe e Tofacitinibe NÃO são biológicos — são MMCDs SINTÉTICOS ALVO-ESPECÍFICOS (inibidores de JAK, via oral)!",
+      "audioText": "Na artrite reumatoide com atividade persistente após três meses de monoterapia otimizada com metotrexato, o passo seguinte pelo PCDT e SBR é combinar metotrexato ou leflunomida com sulfassalazina e ou hidroxicloroquina. Atenção à pegadinha da FGV: baricitinibe e tofacitinibe não são biológicos, mas sim sintéticos alvo-específicos inibidores de JAK."
     }
   ],
   "fgv_tables": [
