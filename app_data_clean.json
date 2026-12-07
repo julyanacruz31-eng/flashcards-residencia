@@ -4781,11 +4781,11 @@
       "id": 1132,
       "area": "clinica",
       "category": "gastro",
-      "topic": "Helicobacter pylori — Erradicação (IV Consenso Brasileiro)",
-      "front": "Qual é o esquema de 1ª linha e a duração padrão para erradicação do Helicobacter pylori segundo o IV Consenso Brasileiro (2018)? E quais são as alternativas de 1ª linha (com suas durações)?",
-      "back": "• <strong>1ª linha principal (Terapia Tríplice Clássica):</strong> <strong>IBP</strong> (dose plena 12/12h) + <strong>Amoxicilina</strong> (1 g 12/12h) + <strong>Claritromicina</strong> (500 mg 12/12h) por <strong>14 dias</strong>.<br>• <strong>Duração:</strong> o IV Consenso abandonou os esquemas de 7 dias → padrão atual é <strong>14 dias</strong> (aumenta taxas de erradicação).<br>• <strong>Alternativas de 1ª linha:</strong><br>  – <strong>Terapia Quádrupla com Bismuto</strong> (IBP + Bismuto + Tetraciclina/Doxiciclina + Metronidazol): <strong>10–14 dias</strong> (NUNCA 7 dias).<br>  – <strong>Terapia Concomitante</strong> (IBP + Amoxicilina + Claritromicina + Metronidazol/Tinidazol): <strong>14 dias</strong> (NUNCA 7 dias).<br>• <strong>Controle de cura:</strong> ≥ 4 sem após ATB e ≥ 2 sem sem IBP (teste respiratório com ureia marcada ou antígeno fecal).",
-      "mnemonic": "H. pylori no Brasil = IBP + Amoxi + Claritro por 14 dias! Falou em '7 dias' na prova = FALSO.",
-      "source": "FGV (TRT-16 / IV Consenso Brasileiro HP 2018)"
+      "topic": "Helicobacter pylori — Atualização 1ª Linha (IV vs V Consenso Brasileiro)",
+      "front": "Qual é o esquema de 1ª linha ATUAL para erradicação do Helicobacter pylori (V Consenso Brasileiro 2024/2025 e ACG 2024) e o que mudou em relação ao IV Consenso (2018)?",
+      "back": "• <strong>ATUAL (V Consenso Brasileiro + ACG 2024):</strong><br>  – <strong>1ª linha principal:</strong> <strong>Terapia Quádrupla com Bismuto</strong> (IBP ou P-CAB/vonoprazana + Subcitrato de Bismuto + Tetraciclina + Metronidazol) por <strong>10–14 dias</strong> (ACG prefere 14 dias).<br>  – <strong>Por quê?</strong> Alta resistência primária à <strong>claritromicina</strong> no Brasil (> 15%) → a terapia tríplice clássica empírica (IBP + Amoxi + Claritro) <strong>deixou de ser a 1ª escolha padrão</strong> (só usar se otimizada com bismuto e/ou P-CAB/vonoprazana, ou com teste de sensibilidade).<br>  – <strong>Alternativas se sem bismuto:</strong> <strong>Terapia dupla</strong> com altas doses de amoxicilina (3–4 g/dia) + IBP dose alta ou vonoprazana (14 dias), ou <strong>terapia concomitante</strong> (14 dias).<br>• <strong>ANTIGO (IV Consenso 2018 — cobrado em provas até 2023):</strong> Terapia tríplice clássica (IBP + Amoxi + Claritro) por <strong>14 dias</strong> era a 1ª linha.<br>• <strong>Regra que NÃO mudou:</strong> <strong>NUNCA 7 dias</strong> (sempre 14 dias; quádrupla 10–14d) e <strong>controle de cura</strong> ≥ 4 sem sem ATB e ≥ 2 sem sem IBP.",
+      "mnemonic": "HOJE (V Consenso / ACG 2024) = Quádrupla com Bismuto (10–14d) manda na 1ª linha! Tríplice clássica (IBP+Amoxi+Claritro) só em questão antiga (IV Consenso 2018). NUNCA 7 dias!",
+      "source": "FGV (TRT-16 2022) + Atualização V Consenso Brasileiro & ACG 2024"
     }
   ],
   "fgv_tables": [
