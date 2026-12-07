@@ -4726,6 +4726,16 @@
       "front": "Até quando o paciente com tuberculose pulmonar bacilífera (BAAR+) deve permanecer afastado do trabalho / em isolamento respiratório?",
       "back": "✅ Critério Clássico (FGV / MS):\n• DUAS baciloscopias (BAAR) NEGATIVAS CONSECUTIVAS + RECUPERAÇÃO CLÍNICA FAVORÁVEL (continuando o tratamento até completar os 6 meses!).\n• (Na prática ambulatorial geral, a infectividade já cai drasticamente após 15 dias de RIPE eficaz.)\n\n⚠️ Pegadinhas FGV (o que NÃO é exigido):\n• NÃO precisa esperar os 6 meses de tratamento completo!\n• NÃO exige melhora radiológica no RX de tórax (RX demora meses para limpar e não mede transmissibilidade!).\n• 1 baciloscopia negativa isolada não basta — são DUAS consecutivas!",
       "audioText": "O paciente com tuberculose pulmonar bacilífera deve permanecer afastado até apresentar duas baciloscopias negativas consecutivas associadas à recuperação clínica favorável, continuando o tratamento até completar os seis meses. Não é necessário esperar os seis meses completos nem exigir melhora radiológica no raio-X de tórax."
+    },
+    {
+      "id": 1127,
+      "area": "endocrinologia",
+      "cat": "metabolismo",
+      "year": "FGV",
+      "name": "Doença Óssea de Paget: FA Isolada, RX Clássico & Bisfosfonatos",
+      "front": "Quais os achados clínicos, a assinatura laboratorial clássica, os achados na radiografia simples e o tratamento de 1ª escolha da Doença Óssea de Paget?",
+      "back": "🦴 Clínica (remodelamento ósseo acelerado e desorganizado):\n• Frequentemente assintomática; quando sintomática: dor óssea profunda, FRATURAS espontâneas/patológicas, deformidades (tíbia em sabre, 'chapéu ficou apertado') e surdez (VIII par).\n\n🧪 Assinatura Laboratorial Clássica (FGV):\n• AUMENTO ISOLADO DA FOSFATASE ALCALINA (fração óssea) com GGT, CÁLCIO, FÓSFORO e PTH NORMAIS!\n\n📸 Imagem (FACILMENTE caracterizada no RX simples!):\n• Osteosclerose + espessamento cortical + lesões líticas ('crânio em algodão', 'vértebra em moldura'); cintilografia mapeia extensão.\n\n💊 Tratamento de 1ª Escolha:\n• BISFOSFONATOS (Ácido Zoledrônico IV dose única — freia osteoclastos!).",
+      "audioText": "Na doença óssea de Paget, a clínica inclui dor óssea, fraturas espontâneas, deformidades como tíbia em sabre e aumento do crânio com surdez. A assinatura laboratorial é o aumento isolado da fosfatase alcalina com GGT, cálcio, fósforo e PTH normais. A osteosclerose e o espessamento cortical são facilmente vistos na radiografia simples, e o tratamento de primeira escolha são os bisfosfonatos, especialmente ácido zoledrônico venoso."
     }
   ],
   "fgv_tables": [
