@@ -4826,6 +4826,16 @@
       "back": "• <strong>Estratificação de risco (0–7 pontos):</strong><br>  – <strong>0–3 pontos:</strong> <strong>Baixo</strong> risco<br>  – <strong>4–5 pontos:</strong> Risco <strong>MODERADO</strong> ← <em>(Escore 5 = moderado!)</em><br>  – <strong>6–7 pontos:</strong> <strong>Alto</strong> risco<br>• <strong>Critérios e pontos:</strong><br>  – <strong>A</strong>ge (Idade ≥ 60 anos): <strong>1 pt</strong><br>  – <strong>B</strong>lood Pressure (PA ≥ 140 × 90 mmHg): <strong>1 pt</strong><br>  – <strong>C</strong>linical features: fraqueza unilateral = <strong>2 pts</strong> | alteração de fala sem fraqueza = <strong>1 pt</strong><br>  – <strong>D</strong>uration: ≥ 60 min = <strong>2 pts</strong> | 10–59 min = <strong>1 pt</strong> | &lt; 10 min = 0 pt<br>  – <strong>D</strong>iabetes mellitus: <strong>1 pt</strong><br>• <strong>Pérola prática:</strong> <strong>ABCD² ≥ 4</strong> já indica internação/investigação urgente e (se AIT não cardioembólico) <strong>dupla antiagregação (AAS + Clopidogrel) por 21 dias</strong> (CHANCE/POINT).",
       "mnemonic": "ABCD² vai até 7: 0-3 Baixo | 4-5 Moderado | 6-7 Alto! Só C (fraqueza) e D (duração ≥ 60 min) valem 2 pontos.",
       "source": "FGV (TRT-16 / Neurologia)"
+    },
+    {
+      "id": 1137,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Erisipela vs Celulite vs Impetigo (FGV)",
+      "front": "Sobre a erisipela: qual o principal agente etiológico, o local mais acometido, a positividade da hemocultura e o tratamento de escolha? Como diferenciar de celulite e impetigo?",
+      "back": "• <strong>Principal agente:</strong> <em>Streptococcus</em> beta-hemolítico do <strong>grupo A</strong> (<em>S. pyogenes</em>) — <em>NÃO grupo G</em>.<br>• <strong>Local mais comum:</strong> <strong>Membros inferiores</strong> (70–85%, porta de entrada: <em>tinea pedis</em>/fissuras, linfedema, insuficiência venosa), seguido da face.<br>• <strong>Hemoculturas:</strong> <strong>raramente positivas (&lt; 5%)</strong> → diagnóstico é <strong>clínico</strong> (não pedir hemocultura de rotina em casos não complicados).<br>• <strong>Clínica:</strong> acomete derme superficial e linfáticos → placa eritematosa brilhante com <strong>bordas BEM delimitadas e elevadas</strong> + início agudo com febre/calafrios.<br>• <strong>Tratamento:</strong> sempre <strong>antibiótico SISTÊMICO</strong> (VO leve: Penicilina V, Amoxicilina, Cefalexina ou Clindamicina; EV grave: Penicilina G cristalina, Cefazolina, Ceftriaxona).<br>• <strong>Diferenciais:</strong> <strong>Celulite</strong> = derme profunda/subcutâneo, bordas <strong>mal delimitadas</strong> (<em>S. pyogenes</em> + <em>S. aureus</em>). <strong>Impetigo</strong> = epiderme, crostas melicéricas → ATB <strong>tópico</strong> (mupirocina/neomicina).",
+      "mnemonic": "Erisipela = S. pyogenes (Grupo A) + MMII + Bordas BEM definidas + Hemocultura < 5% + ATB SISTÊMICO (tópico é pro Impetigo!).",
+      "source": "FGV (Infectologia / Dermatologia)"
     }
   ],
   "fgv_tables": [
