@@ -4786,6 +4786,16 @@
       "back": "• <strong>ATUAL (V Consenso Brasileiro + ACG 2024):</strong><br>  – <strong>1ª linha principal:</strong> <strong>Terapia Quádrupla com Bismuto</strong> (IBP ou P-CAB/vonoprazana + Subcitrato de Bismuto + Tetraciclina + Metronidazol) por <strong>10–14 dias</strong> (ACG prefere 14 dias).<br>  – <strong>Por quê?</strong> Alta resistência primária à <strong>claritromicina</strong> no Brasil (> 15%) → a terapia tríplice clássica empírica (IBP + Amoxi + Claritro) <strong>deixou de ser a 1ª escolha padrão</strong> (só usar se otimizada com bismuto e/ou P-CAB/vonoprazana, ou com teste de sensibilidade).<br>  – <strong>Alternativas se sem bismuto:</strong> <strong>Terapia dupla</strong> com altas doses de amoxicilina (3–4 g/dia) + IBP dose alta ou vonoprazana (14 dias), ou <strong>terapia concomitante</strong> (14 dias).<br>• <strong>ANTIGO (IV Consenso 2018 — cobrado em provas até 2023):</strong> Terapia tríplice clássica (IBP + Amoxi + Claritro) por <strong>14 dias</strong> era a 1ª linha.<br>• <strong>Regra que NÃO mudou:</strong> <strong>NUNCA 7 dias</strong> (sempre 14 dias; quádrupla 10–14d) e <strong>controle de cura</strong> ≥ 4 sem sem ATB e ≥ 2 sem sem IBP.",
       "mnemonic": "HOJE (V Consenso / ACG 2024) = Quádrupla com Bismuto (10–14d) manda na 1ª linha! Tríplice clássica (IBP+Amoxi+Claritro) só em questão antiga (IV Consenso 2018). NUNCA 7 dias!",
       "source": "FGV (TRT-16 2022) + Atualização V Consenso Brasileiro & ACG 2024"
+    },
+    {
+      "id": 1133,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Helicobacter pylori — Controle de Cura (Não Invasivos vs Invasivos)",
+      "front": "Quais são os métodos NÃO invasivos de escolha para controle de cura do H. pylori (ex.: pós-tratamento de úlcera duodenal)? Por que sorologia e teste da urease não servem?",
+      "back": "• <strong>Métodos NÃO invasivos de escolha (controle de cura):</strong><br>  1. <strong>Teste respiratório com ureia marcada (¹³C-ureia)</strong>.<br>  2. <strong>Pesquisa de antígeno fecal</strong> do <em>H. pylori</em>.<br>• <strong>Quando realizar (evitar falso-negativo):</strong> ≥ <strong>4 semanas</strong> após término dos antibióticos/bismuto e ≥ <strong>2 semanas</strong> sem IBP.<br>• <strong>Por que NÃO usar os outros?</strong><br>  – <strong>Sorologia (IgG/IgA):</strong> <strong>NUNCA</strong> serve para controle de cura (anticorpos permanecem positivos por meses/anos após erradicação).<br>  – <strong>Teste rápido da urease / Histologia / Cultura:</strong> são métodos <strong>INVASIVOS</strong> (dependem de EDA + biópsia). Úlcera <strong>duodenal</strong> não precisa de EDA de controle (diferente da úlcera <strong>gástrica</strong>, que repete EDA para excluir neoplasia).",
+      "mnemonic": "Controle de cura NÃO invasivo = Soprar (¹³C-ureia) ou Cocô (Antígeno fecal)! Sorologia = NUNCA pra cura; Urease = INVASIVO (precisa de EDA).",
+      "source": "FGV (Gastroenterologia)"
     }
   ],
   "fgv_tables": [
