@@ -4696,6 +4696,16 @@
       "front": "Qual a definição operacional de Status Epilepticus e qual a sequência exata de medicamentos (1ª, 2ª e 3ª linha) na emergência?",
       "back": "🧠 MACETE PARA NUNCA MAIS ERRAR:\n• 1º CALMA NA HORA (Benzo — age em SEGUNDOS!): 'Músculo = MIDAZOLAM IM' | 'Com veia = DIAZEPAM IV'!\n• 2º FALHOU? FENITOÍNA IV (demora ~20 min p/ correr — por isso NUNCA é 1ª linha!) — ou Valproato / Levetiracetam IV.\n• 3º REFRATÁRIO? APAGA O CÉREBRO (IOT + Anestésico em bomba: Midazolam, Propofol ou Tiopental)!\n\n⏱️ Detalhes FGV (Status = crise ≥ 5 min ou ≥ 2 sem acordar):\n• Antes de tudo: ABCDE + O2 + GLICEMIA (+ Tiamina B1 se etilista/desnutrido!).\n• Diazepam IV: 10 mg lento (pode repetir 1x) | Midazolam IM: 10 mg.\n• Fenitoína IV: 20 mg/kg, máx 50 mg/min, SÓ diluir em SF 0,9% (precipita em SG!).",
       "audioText": "Macete do status epilepticus para nunca mais errar. Primeiro degrau, acalma em segundos com benzodiazepínico: M de músculo é midazolam intramuscular sem veia, e com veia é diazepam venoso. Segundo degrau, falhou o benzo entra F de fenitoína venosa, que demora vinte minutos para correr e por isso nunca é primeira linha, ou valproato ou levetiracetam venosos. Terceiro degrau, se refratário, intuba e apaga com midazolam, propofol ou tiopental em bomba contínua."
+    },
+    {
+      "id": 1124,
+      "area": "pneumologia",
+      "cat": "infeccoes",
+      "year": "FGV",
+      "name": "Abscesso Pulmonar (Aspiração): Moxifloxacino & Pegadinha da Daptomicina",
+      "front": "Paciente torporoso com dentes em mau estado e cavitação no segmento superior do lobo inferior direito (Abscesso Pulmonar). Quais antibióticos cobrem anaeróbios orais, qual quinolona serve e por que NUNCA usar Daptomicina no pulmão?",
+      "back": "✅ Diagnóstico: ABSCESSO PULMONAR / Pneumonia aspirativa (anaeróbios orais — segmento superior do lobo inferior ou posterior do lobo superior!).\n\n💊 Antibióticos que cobrem Anaeróbios Orais (produtores de β-lactamase):\n• Clássicos: Ampicilina-sulbactam, Amoxicilina-CLAVULANATO ou Clindamicina.\n• Quinolona respiratória que cobre ANAERÓBIOS: MOXIFLOXACINO! (Gabarito FGV!)\n\n⚠️ Pegadinhas FGV (por que as outras erram):\n• Amoxicilina PURA (sem clavulanato) → inativada por β-lactamase dos anaeróbios!\n• DAPTOMICINA → INATIVADA PELO SURFACTANTE PULMONAR (PROIBIDA em pneumonias!).\n• Linezolida → apenas Gram+ (MRSA); SMX-TMP → não cobre anaeróbios.",
+      "audioText": "No abscesso pulmonar por aspiração, típico em paciente torporoso com dentes em mau estado e cavitação no segmento superior do lobo inferior, precisa-se cobrir anaeróbios orais com ampicilina-sulbactam, amoxicilina-clavulanato, clindamicina ou moxifloxacino, que é a quinolona respiratória com ação antianaeróbia. Amoxicilina pura não cobre beta-lactamase, e daptomicina é inativada pelo surfactante pulmonar, sendo proibida em pneumonias."
     }
   ],
   "fgv_tables": [
