@@ -4866,6 +4866,16 @@
       "back": "• <strong>Tríade clássica de prova (TODAS causam hipotireoidismo):</strong><br>  1. <strong>Lítio:</strong> inibe diretamente a <strong>liberação de T3/T4</strong> (e síntese) → hipotireoidismo e bócio <em>(além de diabetes insipidus nefrogênico)</em>.<br>  2. <strong>Amiodarona (~37% de iodo):</strong> excesso de iodo (<strong>efeito Wolff-Chaikoff</strong>) + inibe conversão periférica T4 → T3.<br>  3. <strong>Agentes de contraste iodado:</strong> alta carga de iodo → <strong>efeito Wolff-Chaikoff</strong> (especialmente em quem tem Hashimoto latente).<br>• <strong>Outras drogas:</strong> interferon-α, inibidores de tirosina quinase (sunitinibe), imunoterapia (anti-PD-1/CTLA-4), tionamidas.<br>• <strong>Excesso de Iodo (2 efeitos opostos):</strong><br>  – <strong>Wolff-ChaikOFF:</strong> DESLIGA a tireoide (bloqueia síntese/liberação) → <strong>HIPOtireoidismo</strong>.<br>  – <strong>Jod-Basedow:</strong> excesso de iodo em bócio multinodular/autônomo → <strong>HIPERtireoidismo</strong>.",
       "mnemonic": "Wolff-ChaikOFF = OFF (DESLIGA → HIPO)! Lítio + Amiodarona + Contraste iodado = TODOS causam hipotireoidismo.",
       "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 1141,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Levotiroxina — Administração Correta & Interações de Absorção",
+      "front": "Como deve ser administrada a levotiroxina sódica e quais são as principais medicações que reduzem sua absorção (devendo ser separadas por ≥ 4 horas)?",
+      "back": "• <strong>Horário correto:</strong> tomar <strong>em jejum</strong> (somente com água), <strong>30–60 minutos antes do café da manhã</strong> (alternativa: à noite ao deitar, ≥ 3–4h após a última refeição).<br>• <strong>Trio clássico de prova que bloqueia a absorção (separar por ≥ 4 horas!):</strong><br>  1. <strong>Cálcio</strong> (carbonato de cálcio)<br>  2. <strong>Ferro</strong> (sulfato ferroso)<br>  3. <strong>Hidróxido de alumínio</strong> (antiácidos)<br>• <strong>Outros que também atrapalham:</strong> sucralfato, colestiramina, sevelamer, <strong>IBPs (omeprazol)</strong> (reduzem acidez gástrica necessária à dissolução), café, fibras e soja.<br>• <strong>Dica prática:</strong> se paciente usa levotiroxina corretamente mas TSH não normaliza → checar adesão, jejum, interações (cálcio/ferro/antiácido/IBP), gastrite por <em>H. pylori</em> ou doença celíaca!",
+      "mnemonic": "Levotiroxina = SOZINHA em jejum (30–60 min antes do café)! Separar 4h do trio Ca-Fe-Al (Cálcio, Ferro, Alumínio) e cuidado com IBP!",
+      "source": "FGV (Endocrinologia)"
     }
   ],
   "fgv_tables": [
