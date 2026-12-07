@@ -4676,6 +4676,16 @@
       "front": "Idoso hipertenso com dor interescapular, PA 180/110, FC 110 e TC mostrando dissecção de aorta DESCENDENTE (sem isquemia renal). Qual a 1ª droga, os alvos de FC/PA e quando operar ou fazer TEVAR?",
       "back": "✅ 1ª Droga Absoluta (+ analgesia com opioide): BETABLOQUEADOR IV (esmolol, metoprolol ou labetalol)!\n• Alvos: 1º FC < 60 bpm → 2º PAS 100–120 mmHg.\n• ⚠️ NUNCA dar nitroprussiato ANTES do BB (taquicardia reflexa piora o cisalhamento e rasga mais a aorta!).\n\n🔪 Conduta por Tipo (Stanford):\n• Stanford A (envolve aorta ASCENDENTE): CIRURGIA ABERTA DE EMERGÊNCIA (+ BB IV).\n• Stanford B (APENAS aorta DESCENDENTE) NÃO complicada: TRATAMENTO CLÍNICO (BB IV + controle pressórico).\n• Stanford B COMPLICADA (isquemia renal/mesentérica/membros, rotura, dor/PA refratária): TRATAMENTO ENDOVASCULAR (TEVAR)!",
       "audioText": "Na dissecção aguda de aorta, a primeira droga absoluta junto com analgesia é o betabloqueador venoso para reduzir a frequência cardíaca abaixo de sessenta antes de baixar a pressão sistólica para cem a cento e vinte, nunca dando vasodilatador antes do betabloqueador. Stanford A na aorta ascendente é cirurgia aberta de emergência. Stanford B na aorta descendente não complicada é tratamento clínico, e se complicada por isquemia ou rotura faz-se tratamento endovascular."
+    },
+    {
+      "id": 1122,
+      "area": "cardiologia",
+      "cat": "arritmias",
+      "year": "FGV",
+      "name": "Síndrome de Wolff-Parkinson-White (WPW): ECG, Ablação & FA Pré-Excitada",
+      "front": "Jovem com palpitações/TSV e ECG em ritmo sinusal com PR curto (< 120 ms), onda delta e QRS largo. Qual o diagnóstico, a via acessória, o tratamento definitivo e quais drogas são PROIBIDAS na FA pré-excitada?",
+      "back": "✅ Diagnóstico: SÍNDROME DE WOLFF-PARKINSON-WHITE (WPW) — via acessória = FEIXE DE KENT!\n• Tríade no ECG: PR curto (< 120 ms) + ONDA DELTA + QRS largo (> 120 ms).\n• Tratamento definitivo: ABLAÇÃO POR CATETER da via acessória!\n\n🚨 PEGADINHA MORTAL — FA Pré-Excitada no WPW (taquicardia IRREGULAR de QRS largo):\n• 🚫 PROIBIDOS bloqueadores do nó AV: Adenosina, Verapamil, Diltiazem, Betabloqueador, Digoxina (e evitar amiodarona) → risco de FIBRILAÇÃO VENTRICULAR!\n• ✅ Estável: Procainamida IV | Instável: Cardioversão Elétrica Sincronizada imediata!\n\n🧠 Diferenciais rápidos (FGV):\n• Lown-Ganong-Levine: PR curto SEM onda delta e QRS estreito.\n• Brugada: supra de ST em V1–V2 ('barbatana de tubarão') → CDI.",
+      "audioText": "A síndrome de Wolff-Parkinson-White, causada pela via acessória chamada feixe de Kent, tem a tríade clássica no ECG: intervalo PR curto, onda delta e QRS alargado. O tratamento definitivo é ablação por cateter. Na fibrilação atrial pré-excitada são proibidos bloqueadores do nó AV como adenosina, verapamil, diltiazem, betabloqueador e digoxina pelo risco de fibrilação ventricular; usa-se procainamida se estável ou cardioversão elétrica imediata se instável."
     }
   ],
   "fgv_tables": [
