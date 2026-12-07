@@ -4686,6 +4686,16 @@
       "front": "Jovem com palpitações/TSV e ECG em ritmo sinusal com PR curto (< 120 ms), onda delta e QRS largo. Qual o diagnóstico, a via acessória, o tratamento definitivo e quais drogas são PROIBIDAS na FA pré-excitada?",
       "back": "✅ Diagnóstico: SÍNDROME DE WOLFF-PARKINSON-WHITE (WPW) — via acessória = FEIXE DE KENT!\n• Tríade no ECG: PR curto (< 120 ms) + ONDA DELTA + QRS largo (> 120 ms).\n• Tratamento definitivo: ABLAÇÃO POR CATETER da via acessória!\n\n🚨 PEGADINHA MORTAL — FA Pré-Excitada no WPW (taquicardia IRREGULAR de QRS largo):\n• 🚫 PROIBIDOS bloqueadores do nó AV: Adenosina, Verapamil, Diltiazem, Betabloqueador, Digoxina (e evitar amiodarona) → risco de FIBRILAÇÃO VENTRICULAR!\n• ✅ Estável: Procainamida IV | Instável: Cardioversão Elétrica Sincronizada imediata!\n\n🧠 Diferenciais rápidos (FGV):\n• Lown-Ganong-Levine: PR curto SEM onda delta e QRS estreito.\n• Brugada: supra de ST em V1–V2 ('barbatana de tubarão') → CDI.",
       "audioText": "A síndrome de Wolff-Parkinson-White, causada pela via acessória chamada feixe de Kent, tem a tríade clássica no ECG: intervalo PR curto, onda delta e QRS alargado. O tratamento definitivo é ablação por cateter. Na fibrilação atrial pré-excitada são proibidos bloqueadores do nó AV como adenosina, verapamil, diltiazem, betabloqueador e digoxina pelo risco de fibrilação ventricular; usa-se procainamida se estável ou cardioversão elétrica imediata se instável."
+    },
+    {
+      "id": 1123,
+      "area": "neurologia",
+      "cat": "epilepsia",
+      "year": "FGV",
+      "name": "Status Epilepticus: Definição (≥ 5 min) & Escada 1ª → 2ª → 3ª Linha",
+      "front": "Qual a definição operacional de Status Epilepticus e qual a sequência exata de medicamentos (1ª, 2ª e 3ª linha) na emergência?",
+      "back": "⏱️ Definição: Crise convulsiva ≥ 5 minutos OU ≥ 2 crises sem recuperação da consciência entre elas.\n• 0–5 min: ABCDE + O2 + GLICEMIA CAPILAR (+ Tiamina B1 antes de glicose se etilista/desnutrido!).\n\n💉 Escada Terapêutica:\n• 1ª LINHA (imediata): BENZODIAZEPÍNICO → Diazepam IV (10 mg lento, pode repetir 1x) OU Midazolam IM (10 mg — 1ª escolha SEM acesso venoso!).\n• 2ª LINHA (se refratário ao BZD): Fenitoína IV (20 mg/kg, máx 50 mg/min, SÓ em SF 0,9%!), Valproato IV ou Levetiracetam IV.\n• 3ª LINHA (Status Refratário): IOT + Anestésico em bomba contínua (Midazolam, Propofol ou Tiopental).",
+      "audioText": "O status epilepticus é definido por crise maior ou igual a cinco minutos ou crises repetidas sem recuperação da consciência. A primeira linha imediata é benzodiazepínico: diazepam venoso se houver acesso, ou midazolam intramuscular sem acesso. A segunda linha é fenitoína venosa, valproato venoso ou levetiracetam venoso. A terceira linha, no status refratário, é intubação e anestésico contínuo como midazolam ou propofol."
     }
   ],
   "fgv_tables": [
