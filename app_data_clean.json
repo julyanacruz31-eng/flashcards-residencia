@@ -4716,6 +4716,16 @@
       "front": "No esquema RIPE para Tuberculose, qual a conduta do MS para cada efeito adverso MENOR (urina laranja, prurido leve, artralgia, neuropatia periférica, hiperuricemia) e quais os principais efeitos MAIORES?",
       "back": "✅ Efeitos Adversos MENORES (NÃO suspender o RIPE!):\n• Urina/suor avermelhado (Rifampicina) → APENAS ORIENTAR!\n• Prurido / exantema leve (Rifampicina / Isoniazida) → ANTI-HISTAMÍNICO (NÃO corticoide!).\n• Dor articular / artralgia (Pirazinamida / Isoniazida) → ANALGÉSICOS ou AINEs! (Gabarito FGV!)\n• Neuropatia periférica (Isoniazida / Etambutol) → VITAMINA B6 / PIRIDOXINA (NÃO B12!).\n• Hiperuricemia (Pirazinamida / Etambutol — NÃO Rifampicina!) → Dieta hipopurínica (AINE/colchicina só se crise de gota).\n\n🚨 Efeitos Adversos MAIORES (SUSPENDER RIPE!):\n• Hepatotoxicidade (Pirazinamida é a MAIS hepatotóxica! Depois Isoniazida > Rifampicina): icterícia, TGO/TGP ≥ 3x c/ sintomas ou ≥ 5x sem sintomas.\n• Neurite óptica → ETAMBUTOL.\n• Nefrite intersticial / plaquetopenia / anemia hemolítica → RIFAMPICINA.",
       "audioText": "Nos efeitos adversos menores do esquema RIPE não se suspende o tratamento: urina alaranjada pela rifampicina apenas orienta; prurido leve trata com anti-histamínico; dor articular por pirazinamida ou isoniazida trata com analgésico ou AINE; neuropatia periférica por isoniazida trata com vitamina B6 piridoxina e não B12; e hiperuricemia por pirazinamida ou etambutol faz dieta hipopurínica. Nos maiores, lembrar que pirazinamida é a mais hepatotóxica, etambutol causa neurite óptica e rifampicina causa nefrite intersticial ou plaquetopenia."
+    },
+    {
+      "id": 1126,
+      "area": "pneumologia",
+      "cat": "infeccoes",
+      "year": "FGV",
+      "name": "Tuberculose Bacilífera: Critérios para Fim do Isolamento / Retorno ao Trabalho",
+      "front": "Até quando o paciente com tuberculose pulmonar bacilífera (BAAR+) deve permanecer afastado do trabalho / em isolamento respiratório?",
+      "back": "✅ Critério Clássico (FGV / MS):\n• DUAS baciloscopias (BAAR) NEGATIVAS CONSECUTIVAS + RECUPERAÇÃO CLÍNICA FAVORÁVEL (continuando o tratamento até completar os 6 meses!).\n• (Na prática ambulatorial geral, a infectividade já cai drasticamente após 15 dias de RIPE eficaz.)\n\n⚠️ Pegadinhas FGV (o que NÃO é exigido):\n• NÃO precisa esperar os 6 meses de tratamento completo!\n• NÃO exige melhora radiológica no RX de tórax (RX demora meses para limpar e não mede transmissibilidade!).\n• 1 baciloscopia negativa isolada não basta — são DUAS consecutivas!",
+      "audioText": "O paciente com tuberculose pulmonar bacilífera deve permanecer afastado até apresentar duas baciloscopias negativas consecutivas associadas à recuperação clínica favorável, continuando o tratamento até completar os seis meses. Não é necessário esperar os seis meses completos nem exigir melhora radiológica no raio-X de tórax."
     }
   ],
   "fgv_tables": [
