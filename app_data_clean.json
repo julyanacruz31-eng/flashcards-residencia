@@ -4856,6 +4856,16 @@
       "back": "• <strong>Mais comum:</strong> <strong>Hipopotassemia (hipocalemia)</strong> — frequentemente associada à <strong>hipomagnesemia</strong> (repor Mg²⁺ se K⁺ refratário!).<br>• <strong>Tiazídicos (HCTZ, Clortalidona, Indapamida):</strong><br>  – <strong>CAEM (3):</strong> <strong>K⁺ ↓</strong> (hipocalemia), <strong>Na⁺ ↓</strong> (hiponatremia — mais comum c/ tiazídicos!) e <strong>Mg²⁺ ↓</strong> (hipomagnesemia) + alcalose metabólica.<br>  – <strong>SOBEM (4 — \"GLUC\"):</strong> <strong>G</strong>licose ↑ (hiperglicemia), <strong>L</strong>ipídios ↑ (dislipidemia), ácido <strong>Ú</strong>rico ↑ (hiperuricemia/gota) e <strong>C</strong>álcio ↑ (hipercalcemia — reduz calciúria; útil em litíase cálcica/osteoporose).<br>• <strong>Diuréticos de Alça (Furosemida):</strong> K⁺ ↓, Mg²⁺ ↓, Ác. úrico ↑, porém <strong>Cálcio ↓ (hipocalcemia / hipercalciúria)</strong> + ototoxicidade!<br>• <strong>Poupadores de K⁺ (Espironolactona):</strong> <strong>Hiperpotassemia (K⁺ ↑)</strong>, acidose metabólica e ginecomastia.",
       "mnemonic": "Tiazídico: CAI K⁺/Na⁺/Mg²⁺ | SOBE 'GLUC' (Glicose, Lipídios, Úrico, Cálcio)! Mais comum de todos = Hipopotassemia. Alça JOGA cálcio fora!",
       "source": "FGV (Cardiologia / HAS)"
+    },
+    {
+      "id": 1140,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Hipotireoidismo Induzido por Drogas (Lítio, Amiodarona, Contraste Iodado)",
+      "front": "Quais drogas clássicas interferem na síntese ou liberação dos hormônios tireoidianos causando hipotireoidismo? Qual a diferença entre efeito Wolff-Chaikoff e efeito Jod-Basedow?",
+      "back": "• <strong>Tríade clássica de prova (TODAS causam hipotireoidismo):</strong><br>  1. <strong>Lítio:</strong> inibe diretamente a <strong>liberação de T3/T4</strong> (e síntese) → hipotireoidismo e bócio <em>(além de diabetes insipidus nefrogênico)</em>.<br>  2. <strong>Amiodarona (~37% de iodo):</strong> excesso de iodo (<strong>efeito Wolff-Chaikoff</strong>) + inibe conversão periférica T4 → T3.<br>  3. <strong>Agentes de contraste iodado:</strong> alta carga de iodo → <strong>efeito Wolff-Chaikoff</strong> (especialmente em quem tem Hashimoto latente).<br>• <strong>Outras drogas:</strong> interferon-α, inibidores de tirosina quinase (sunitinibe), imunoterapia (anti-PD-1/CTLA-4), tionamidas.<br>• <strong>Excesso de Iodo (2 efeitos opostos):</strong><br>  – <strong>Wolff-ChaikOFF:</strong> DESLIGA a tireoide (bloqueia síntese/liberação) → <strong>HIPOtireoidismo</strong>.<br>  – <strong>Jod-Basedow:</strong> excesso de iodo em bócio multinodular/autônomo → <strong>HIPERtireoidismo</strong>.",
+      "mnemonic": "Wolff-ChaikOFF = OFF (DESLIGA → HIPO)! Lítio + Amiodarona + Contraste iodado = TODOS causam hipotireoidismo.",
+      "source": "FGV (Endocrinologia)"
     }
   ],
   "fgv_tables": [
