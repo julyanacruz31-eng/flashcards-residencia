@@ -4736,6 +4736,16 @@
       "front": "Quais os achados clínicos, a assinatura laboratorial clássica, os achados na radiografia simples e o tratamento de 1ª escolha da Doença Óssea de Paget?",
       "back": "🦴 Clínica (remodelamento ósseo acelerado e desorganizado):\n• Frequentemente assintomática; quando sintomática: dor óssea profunda, FRATURAS espontâneas/patológicas, deformidades (tíbia em sabre, 'chapéu ficou apertado') e surdez (VIII par).\n\n🧪 Assinatura Laboratorial Clássica (FGV):\n• AUMENTO ISOLADO DA FOSFATASE ALCALINA (fração óssea) com GGT, CÁLCIO, FÓSFORO e PTH NORMAIS!\n\n📸 Imagem (FACILMENTE caracterizada no RX simples!):\n• Osteosclerose + espessamento cortical + lesões líticas ('crânio em algodão', 'vértebra em moldura'); cintilografia mapeia extensão.\n\n💊 Tratamento de 1ª Escolha:\n• BISFOSFONATOS (Ácido Zoledrônico IV dose única — freia osteoclastos!).",
       "audioText": "Na doença óssea de Paget, a clínica inclui dor óssea, fraturas espontâneas, deformidades como tíbia em sabre e aumento do crânio com surdez. A assinatura laboratorial é o aumento isolado da fosfatase alcalina com GGT, cálcio, fósforo e PTH normais. A osteosclerose e o espessamento cortical são facilmente vistos na radiografia simples, e o tratamento de primeira escolha são os bisfosfonatos, especialmente ácido zoledrônico venoso."
+    },
+    {
+      "id": 1128,
+      "area": "gastroenterologia",
+      "cat": "hepatites",
+      "year": "FGV",
+      "name": "Sorologia da Hepatite B & A: Decodificador Rápido (FGV)",
+      "front": "Como interpretar rapidamente os 6 perfis clássicos de sorologia da Hepatite B (HBsAg, anti-HBc, anti-HBs) e o anti-VHA IgG?",
+      "back": "🧬 Decodificador da Hepatite B (3 marcadores):\n• HBsAg (-) | anti-HBc (-) | anti-HBs (-) → SUSCETÍVEL (vacinar!).\n• HBsAg (-) | anti-HBc (-) | anti-HBs (+) → IMUNE POR VACINA (só anti-HBs+ isolado!).\n• HBsAg (-) | anti-HBc (+) | anti-HBs (+) → IMUNE POR INFECÇÃO PRÉVIA (curado).\n• HBsAg (+) | anti-HBc IgM (+) | anti-HBs (-) → Hepatite B AGUDA.\n• HBsAg (+) | anti-HBc IgG/total (+) (> 6m) | anti-HBs (-) → Hepatite B CRÔNICA.\n• HBsAg (-) | anti-HBc IgM (+) | anti-HBs (-) → JANELA IMUNOLÓGICA!\n\n🦠 Hepatite A:\n• anti-VHA IgM (+) = aguda | anti-VHA IgG (+) = IMUNE (infecção prévia ou vacina — não precisa vacinar!).",
+      "audioText": "Decodificador de sorologia da hepatite B. Tudo negativo é suscetível. Apenas anti-HBs positivo com anti-HBc negativo é imune por vacinação. Anti-HBs e anti-HBc positivos é cura após infecção natural. HBsAg positivo com anti-HBc IgM é hepatite aguda; com anti-HBc IgG ou total por mais de seis meses é hepatite crônica. Apenas anti-HBc IgM positivo é janela imunológica. Na hepatite A, anti-VHA IgG positivo indica imunidade."
     }
   ],
   "fgv_tables": [
