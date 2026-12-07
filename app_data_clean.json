@@ -4806,6 +4806,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Cefaleia em salvas</strong> (cefaleia trigêmino-autonômica).<br>• <strong>Quadro clássico:</strong> predomínio em <strong>homens jovens</strong>; dor <strong>excruciante</strong>, estritamente <strong>unilateral</strong>, curta (<strong>15–180 min</strong>), várias vezes/dia + <strong>sinais autonômicos ipsilaterais</strong> (lacrimejamento, hiperemia conjuntival, congestão/rinorreia, rubor/sudorese, miose/ptose) + <strong>agitação psicomotora</strong> (diferente da migrânea, que prefere repouso no escuro).<br>• <strong>Abortivo (crise aguda):</strong> <strong>Oxigênio 100% em alto fluxo</strong> (12–15 L/min em máscara não reinalante por 15–20 min) e/ou <strong>Sumatriptano subcutâneo</strong> (6 mg SC).<br>• <strong>Profilaxia de 1ª linha:</strong> <strong>Verapamil</strong> (pedir ECG pelo risco de BAV) + ponte curta com <strong>prednisona</strong>.",
       "mnemonic": "SALVAS = Sexo masculino + Autonômicos ipsilaterais + Ligeira (15–180 min) + Verapamil (profilaxia) + Ar puro O₂ 100% / Sumatriptano SC (crise).",
       "source": "FGV (Neurologia)"
+    },
+    {
+      "id": 1135,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Mapa das Cefaleias — Escada do Tempo (Nunca Mais Confundir)",
+      "front": "Como diferenciar rapidamente pela ESCADA DO TEMPO e pelo tratamento: Neuralgia do Trigêmeo, Hemicrania Paroxística, Cefaleia em Salvas, Migrânea e Cefaleia Tensional?",
+      "back": "1. <strong>Segundos (choque elétrico + gatilho ao tocar/mastigar, SEM autonômicos):</strong> <strong>Neuralgia do Trigêmeo</strong> (V2/V3) → <strong>Carbamazepina</strong>.<br>2. <strong>2–30 min (&gt;5x/dia, unilateral + autonômicos, mulher):</strong> <strong>Hemicrania Paroxística</strong> → resposta <strong>absoluta à Indometacina</strong>.<br>3. <strong>15–180 min (1–8x/dia, homem, excruciante + autonômicos + agitação):</strong> <strong>Cefaleia em Salvas</strong> → Crise: <strong>O₂ 100% + Sumatriptano SC</strong> | Profilaxia: <strong>Verapamil</strong>.<br>4. <strong>4–72 horas (mulher, pulsátil, piora c/ esforço, náusea + foto/fonofobia, quarto escuro):</strong> <strong>Migrânea</strong> → Crise: <strong>AINE / Triptano</strong> | Profilaxia: <strong>Propranolol, Topiramato, Amitriptilina, Valproato, anti-CGRP</strong>. <em>(Aura = contraindica ACO combinado!)</em><br>5. <strong>30 min–7 dias (bilateral em faixa/aperto, leve-moderada, SEM náusea, SEM piora c/ esforço):</strong> <strong>Tensional</strong> → Crise: <strong>Analgésico/AINE</strong> | Profilaxia: <strong>Amitriptilina</strong>.",
+      "mnemonic": "Segundos = Trigêmeo (Carbamazepina) | 2-30m = Hemicrania (Indometacina) | 15-180m = Salvas (O₂ + Verapamil) | 4-72h = Migrânea (Triptano) | Faixa bilateral = Tensional (Amitriptilina).",
+      "source": "Revisão FGV (Neurologia)"
     }
   ],
   "fgv_tables": [
@@ -5827,6 +5837,58 @@
       ],
       "note": "*Em ferimento de alto risco, mesmo com ≥ 3 doses (última ≥ 5 anos), considerar SAT ou IGHAT em imunodeprimidos, idosos ou desnutridos graves. Nunca associar SAT + IGHAT simultaneamente.",
       "source": "FGV / Guia de Vigilância em Saúde (MS)"
+    },
+    {
+      "id": 2084,
+      "area": "clinica",
+      "category": "neurologia",
+      "title": "Mapa Definitivo das Cefaleias Primárias & Neuralgia do Trigêmeo",
+      "headers": [
+        "Cefaleia",
+        "Duração & Perfil",
+        "Dor & Sinais Clássicos",
+        "Crise (Abortivo)",
+        "Profilaxia / 1ª Linha"
+      ],
+      "rows": [
+        [
+          "Neuralgia do Trigêmeo",
+          "Segundos (várias/dia); > 50 anos",
+          "Choque elétrico em V2/V3; gatilho (escovar dentes, vento); SEM autonômicos",
+          "— (crise muito curta)",
+          "Carbamazepina (ou Oxcarbazepina)"
+        ],
+        [
+          "Hemicrania Paroxística (CTA)",
+          "2–30 min (> 5x/dia); Mulheres",
+          "Unilateral forte + sinais autonômicos ipsilaterais",
+          "—",
+          "Indometacina (resposta 100% absoluta!)"
+        ],
+        [
+          "Cefaleia em Salvas (CTA)",
+          "15–180 min (1–8x/dia); Homens jovens",
+          "Excruciante unilateral + lacrimejamento/suor/ptose + AGITAÇÃO",
+          "O₂ 100% alto fluxo + Sumatriptano SC",
+          "Verapamil (+ ponte c/ prednisona)"
+        ],
+        [
+          "Migrânea (Enxaqueca)",
+          "4–72 horas; Mulheres jovens",
+          "Unilateral pulsátil, piora c/ esforço, náusea, foto/fonofobia, quer quarto escuro (± aura)",
+          "AINE/Analgésico (leve) | Triptano (mod/grave)",
+          "Propranolol, Topiramato, Amitriptilina, Valproato, anti-CGRP"
+        ],
+        [
+          "Cefaleia Tensional",
+          "30 min–7 dias; Mais comum",
+          "Bilateral em aperto/faixa, leve-mod, NÃO piora c/ esforço, SEM náusea/vômito",
+          "Analgésico simples / AINE",
+          "Amitriptilina (se crônica)"
+        ]
+      ],
+      "note": "Atenção: Salvas e Hemicrania Paroxística são Cefaleias Trigêmino-Autonômicas (CTAs = dor no território do trigêmeo + sinais autonômicos). Sinais de alarme para cefaleia secundária (SNOOP): início súbito em trovoada (HSA), febre/rigidez (meningite), > 50 anos (arterite temporal/tumor), imunossupressão, papiledema ou déficit focal.",
+      "source": "Revisão FGV (Neurologia)"
     }
   ]
 }
