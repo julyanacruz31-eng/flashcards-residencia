@@ -4896,6 +4896,16 @@
       "back": "• <strong>AHAI QUENTE (80–90% — mais comum, age a 37 °C):</strong><br>  – <strong>Anticorpo / Coombs:</strong> <strong>IgG</strong> (TAD IgG+ ± C3d).<br>  – <strong>Local / Esfregaço:</strong> extravascular no <strong>BAÇO</strong> → <strong>esferócitos</strong>.<br>  – <strong>Causas:</strong> idiopática, <strong>LES</strong>, <strong>LLC</strong>, linfomas, drogas (metildopa, penicilinas, cefalosporinas, AINEs).<br>  – <strong>Tratamento:</strong> <strong>1ª linha = Corticoide</strong> (prednisona 1 mg/kg/d) + ácido fólico; 2ª linha = <strong>Rituximabe</strong> ou <strong>Esplenectomia</strong> (funciona porque destrói no baço!).<br>• <strong>AHAI FRIA / Crioaglutininas (10–20%, age &lt; 37 °C):</strong><br>  – <strong>Anticorpo / Coombs:</strong> <strong>IgM</strong> → TAD positivo apenas para <strong>C3d</strong>.<br>  – <strong>Local / Clínica:</strong> extravascular no <strong>FÍGADO</strong> + intravascular → <strong>acrocianose / Raynaud no frio</strong> + aglutinação de hemácias no esfregaço.<br>  – <strong>Causas:</strong> <strong><em>Mycoplasma pneumoniae</em></strong>, <strong>EBV</strong> (agudas), <strong>Macroglobulinemia de Waldenström</strong> / linfomas B (crônica).<br>  – <strong>Tratamento:</strong> <strong>evitar o frio</strong>; se sintomática/crônica = <strong>Rituximabe</strong> (± bendamustina) ou <strong>Sutimlimabe</strong> (anti-C1s). <strong>⚠️ Corticoide e Esplenectomia NÃO funcionam bem!</strong>",
       "mnemonic": "Quente = IgG + Baço + Esferócitos + Corticoide/Esplenectomia! Fria = IgM ('Muito frio') + C3d + Fígado + Mycoplasma/EBV + Evitar frio/Rituximabe (SEM corticoide/esplenectomia!).",
       "source": "Revisão FGV (Hematologia)"
+    },
+    {
+      "id": 1144,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Pré-Diabetes — História Natural (3–5 anos), Critérios e Conduta (SBD)",
+      "front": "Segundo a SBD, qual a evolução do pré-diabetes em 3 a 5 anos (percentuais de progressão, estabilidade e reversão)? Qual tem maior risco de progredir: intolerância à glicose ou glicemia de jejum alterada?",
+      "back": "• <strong>História natural em 3–5 anos (regra simétrica 25–50–25):</strong><br>  – <strong>25%</strong> progridem para <strong>DM2</strong><br>  – <strong>50%</strong> permanecem como <strong>pré-diabetes</strong><br>  – <strong>25%</strong> revertem para a <strong>normalidade</strong><br>• <strong>Risco de progressão:</strong> levemente <strong>MAIOR</strong> na <strong>intolerância à glicose</strong> (TOTG 2h 140–199 mg/dL, que também tem maior risco CV) do que na <strong>glicemia de jejum alterada</strong> (100–125 mg/dL).<br>• <strong>Critérios de pré-diabetes (SBD/ADA):</strong> GJ 100–125 mg/dL | TOTG 2h 140–199 mg/dL | HbA1c 5,7–6,4%.<br>• <strong>Conduta:</strong> base = <strong>MEV</strong> (perda de ≥ 7% do peso + exercício). Considerar <strong>Metformina</strong> se: &lt; 60 anos com IMC ≥ 35, história de DMG, ou risco elevado (ex.: GJ &gt; 110 + HbA1c &gt; 6,0%).",
+      "mnemonic": "Pré-DM em 3–5 anos = '25 – 50 – 25' (1/4 vira DM2, 1/2 fica igual, 1/4 normaliza)! Intolerância (TOTG 2h) = risco MAIOR que jejum alterado.",
+      "source": "FGV (Endocrinologia / SBD)"
     }
   ],
   "fgv_tables": [
