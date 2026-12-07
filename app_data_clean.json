@@ -4946,6 +4946,16 @@
       "back": "• <strong>Fibras causadoras:</strong> <strong>Asbesto (amianto)</strong> (latência longa: 20–40 anos) + outras fibras minerais alongadas como <strong>erionita</strong> e <strong>fluoroedenita</strong>.<br>• <strong>4 sítios possíveis (revestidos por mesotélio):</strong> <strong>Pleura</strong> (~80%, mais comum), <strong>Peritônio</strong> (~15%), <strong>Pericárdio</strong> e <strong>Túnica vaginalis</strong> do testículo.<br>• <strong>Diagnóstico diferencial:</strong> <strong>metástases pleurais</strong> e <strong>câncer de pulmão</strong> → exige biópsia pleural (VATS) + <strong>imuno-histoquímica</strong> (calretinina +, WT1 +, D2-40 +; TTF-1 −).<br>• <strong>Pegadinha clássica do Asbesto:</strong><br>  – <strong>Achado mais comum de exposição:</strong> placas pleurais calcificadas (benigno).<br>  – <strong>Câncer MAIS COMUM:</strong> <strong>Câncer de pulmão</strong> (forte sinergismo com tabagismo!).<br>  – <strong>Câncer MAIS ESPECÍFICO:</strong> <strong>Mesotelioma maligno</strong> (<strong>NÃO</strong> depende do tabagismo!).",
       "mnemonic": "Asbesto: +Comum = Ca de Pulmão (cigarro piora muito!) | +Específico = Mesotelioma (independe do cigarro). Sítios serosos: Pleura, Peritônio, Pericárdio e Túnica vaginalis!",
       "source": "FGV (Pneumologia / Med. Trabalho)"
+    },
+    {
+      "id": 1149,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Saturnismo (Intoxicação por Chumbo) — Clínica, Marcadores e Tratamento",
+      "front": "Quais são os principais sistemas acometidos e achados clássicos do saturnismo (intoxicação por chumbo — tintas, baterias, sucatas)? Quais os marcadores laboratoriais e o tratamento?",
+      "back": "• <strong>Principais sistemas acometidos (FGV):</strong> <strong>Sanguíneo</strong>, <strong>Digestivo</strong> e <strong>Nervoso Central</strong> (+ rins, reprodutor e SNP nos casos graves).<br>• <strong>Achados clássicos de prova:</strong><br>  – <strong>Sanguíneo:</strong> inibe síntese do heme (ALA-desidratase / ferroquelatase) → anemia com <strong>pontilhado basofílico</strong>.<br>  – <strong>Digestivo (muito frequente!):</strong> <strong>cólica saturnina</strong> (dor abdominal intensa), náuseas/vômitos, constipação e <strong>linha gengival azulada de Burton</strong>.<br>  – <strong>Neurológico:</strong> SNC (cefaleia, irritabilidade, déficit cognitivo, <strong>encefalopatia</strong>); SNP (menos frequente hoje, casos graves → <strong>paralisia do nervo radial / \"mão caída\"</strong>).<br>  – <strong>Renal / Reprodutor:</strong> nefropatia crônica + hiperuricemia (<strong>gota saturnina</strong>), impotência/infertilidade.<br>• <strong>Biomarcadores:</strong> <strong>Plumbemia</strong> (chumbo no sangue) + <strong>ALA urinário</strong> (ácido delta-aminolevulínico) / ZPP.<br>• <strong>Tratamento:</strong> afastar exposição + <strong>quelantes</strong> nos casos graves (<strong>EDTA cálcico</strong>, <strong>DMSA/succímero</strong> ou BAL).",
+      "mnemonic": "Saturnismo (Chumbo) = Pontilhado basofílico + Linha de Burton + Cólica saturnina + Encefalopatia/Mão caída + Gota saturnina! Marcadores: Plumbemia + ALA-U.",
+      "source": "FGV (TRT-16 / Med. Trabalho)"
     }
   ],
   "fgv_tables": [
