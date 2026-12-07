@@ -4936,6 +4936,16 @@
       "back": "• <strong>ECG da Fibrilação Atrial (FA):</strong><br>  1. <strong>Intervalos R-R irregularmente irregulares</strong>.<br>  2. <strong>Ausência de onda P</strong> (linha de base tremida com <strong>ondas f</strong> irregulares).<br>  3. <strong>QRS estreito</strong> (&lt; 120 ms, salvo se houver bloqueio de ramo ou aberrância).<br>• <strong>Conduta na Emergência:</strong><br>  – <strong>Instável</strong> (hipotensão, choque, dor anginosa grave, EAP, rebaixamento): <strong>Cardioversão Elétrica Sincronizada IMEDIATA</strong>!<br>  – <strong>Estável &lt; 48h:</strong> controle de FC ou cardioversão (química: amiodarona/propafenona; ou elétrica) + avaliar anticoagulação (CHA₂DS₂-VASc).<br>  – <strong>Estável ≥ 48h ou tempo indeterminado:</strong> <strong>NÃO cardioverter direto!</strong> Controlar FC (BB ou BCC não-DHP) + <strong>anticoagular ≥ 3 semanas antes</strong> (ou <strong>ECO transesofágico</strong> sem trombo) + <strong>≥ 4 semanas após</strong> cardioversão.",
       "mnemonic": "FA no ECG = R-R irregular + SEM onda P (ondas 'f') + QRS estreito! Instável = choque sincronizado; Estável ≥ 48h = 3 sem antes + 4 sem depois (ou ECO TE).",
       "source": "FGV (Cardiologia / ECG)"
+    },
+    {
+      "id": 1148,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "Mesotelioma Maligno & Exposição ao Asbesto (Amianto)",
+      "front": "Sobre o Mesotelioma Maligno e a exposição ao asbesto: quais fibras estão associadas, quais os 4 sítios anatômicos possíveis, e qual a diferença entre o câncer mais COMUM vs mais ESPECÍFICO do asbesto?",
+      "back": "• <strong>Fibras causadoras:</strong> <strong>Asbesto (amianto)</strong> (latência longa: 20–40 anos) + outras fibras minerais alongadas como <strong>erionita</strong> e <strong>fluoroedenita</strong>.<br>• <strong>4 sítios possíveis (revestidos por mesotélio):</strong> <strong>Pleura</strong> (~80%, mais comum), <strong>Peritônio</strong> (~15%), <strong>Pericárdio</strong> e <strong>Túnica vaginalis</strong> do testículo.<br>• <strong>Diagnóstico diferencial:</strong> <strong>metástases pleurais</strong> e <strong>câncer de pulmão</strong> → exige biópsia pleural (VATS) + <strong>imuno-histoquímica</strong> (calretinina +, WT1 +, D2-40 +; TTF-1 −).<br>• <strong>Pegadinha clássica do Asbesto:</strong><br>  – <strong>Achado mais comum de exposição:</strong> placas pleurais calcificadas (benigno).<br>  – <strong>Câncer MAIS COMUM:</strong> <strong>Câncer de pulmão</strong> (forte sinergismo com tabagismo!).<br>  – <strong>Câncer MAIS ESPECÍFICO:</strong> <strong>Mesotelioma maligno</strong> (<strong>NÃO</strong> depende do tabagismo!).",
+      "mnemonic": "Asbesto: +Comum = Ca de Pulmão (cigarro piora muito!) | +Específico = Mesotelioma (independe do cigarro). Sítios serosos: Pleura, Peritônio, Pericárdio e Túnica vaginalis!",
+      "source": "FGV (Pneumologia / Med. Trabalho)"
     }
   ],
   "fgv_tables": [
