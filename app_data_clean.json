@@ -4766,6 +4766,16 @@
       "front": "Qual a composição (inativada/recombinante vs viva atenuada) e o esquema básico no adulto (PNI) das vacinas: Hepatite B, dT, Febre Amarela e Tríplice Viral (SCR)?",
       "back": "💉 Vacinas INATIVADAS / Subunidades (podem em gestantes e imunossuprimidos):\n• Hepatite B: antígeno recombinante de superfície purificado (HBsAg) → 3 doses (0–1–6m).\n• Difteria e Tétano (dT): toxoides diftérico e tetânico purificados (inativada) → 3 doses + reforço a cada 10 anos (ou 5 anos se ferimento grave).\n\n🦠 Vacinas de VÍRUS VIVO ATENUADO (evitar em gestantes e imunossuprimidos graves!):\n• Febre Amarela (cepa 17DD): dose única (avaliar risco-benefício em ≥ 60 anos!).\n• Tríplice Viral (Sarampo, Caxumba e Rubéola — SCR): 2 doses até 29 anos | 1 dose dos 30 aos 59 anos (não rotineira ≥ 60 anos).",
       "audioText": "Composição e esquema das vacinas do adulto no PNI. Inativadas: hepatite B é antígeno recombinante de superfície purificado em três doses; dT são toxoides diftérico e tetânico inativados em três doses com reforço a cada dez anos. Vírus vivo atenuado: febre amarela em dose única e tríplice viral com duas doses até vinte e nove anos e uma dose dos trinta aos cinquenta e nove anos."
+    },
+    {
+      "id": 1131,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Tétano Acidental — Profilaxia Pós-Exposição (MS)",
+      "front": "Homem de 20 anos com ferimento profundo, sujo e com corpo estranho (alto risco) e registro de ≥ 3 doses de vacina antitetânica com último reforço há 3 anos: qual a conduta profilática?",
+      "back": "<strong>Apenas cuidados com a ferida</strong> — <strong>NÃO</strong> há indicação de reforço vacinal, SAT ou IGHAT!<br><br>• <strong>Regra dos cortes (≥ 3 doses comprovadas):</strong><br>  – Ferimento de <strong>baixo risco</strong> (limpo, superficial): corte de <strong>10 anos</strong>.<br>  – Ferimento de <strong>alto risco</strong> (profundo, sujo, corpo estranho, queimadura, mordedura, fratura exposta): corte de <strong>5 anos</strong>.<br>• Como o último reforço foi há <strong>3 anos (< 5 anos)</strong>, o paciente está protegido.<br>• <strong>SAT ou IGHAT:</strong> indicados em ferimento de alto risco se <strong>&lt; 3 doses / história incerta</strong> (ou exceções: imunodeprimido, idoso, desnutrido grave). <strong>Nunca</strong> fazer SAT e IGHAT juntos (é um OU outro).",
+      "mnemonic": "Limpo corta em 10 anos; Sujo/Profundo corta em 5 anos. Menos de 3 doses em ferida suja = Vacina + SAT/IGHAT.",
+      "source": "FGV (Emergência / MS)"
     }
   ],
   "fgv_tables": [
@@ -5752,6 +5762,41 @@
       "col2Title": "Esclerose Sistêmica (Esclerodermia) & Investigação",
       "col2": "• Fibrose (DPI — principal causa de morte!): mais comum na forma cutânea DIFUSA + anti-Scl-70 → padrão mais comum na TCAR é PINE / NSIP (vidro fosco basal)\n• Hipertensão Pulmonar (HAP): mais comum na forma LIMITADA (CREST) + anti-centrômero (DLCO cai muito com CVF normal!)\n• Investigação (ambas): TCAR (padrão-ouro) + Espirometria/DLCO (padrão RESTRITIVO + queda precoce da DLCO) + Eco anual na Esclerodermia\n• Tto DPI Esclerodermia: Micofenolato (1ª linha) ± nintedanibe",
       "audioText": "Pulmão nas colagenoses. Na artrite reumatoide, a fibrose pulmonar tem como padrão mais comum PIU com faveolamento basal, além de nódulos pulmonares periféricos que podem cavitar, síndrome de Caplan com pneumoconiose, e derrame pleural com glicose muito baixa. Na esclerodermia, a forma difusa com anti-Scl-70 causa fibrose padrão PINE com vidro fosco, enquanto a forma limitada com anti-centrômero causa hipertensão pulmonar. Investiga-se com TCAR, espirometria com DLCO mostrando padrão restritivo e ecocardiograma."
+    },
+    {
+      "id": 2083,
+      "area": "clinica",
+      "category": "infectologia",
+      "title": "Profilaxia do Tétano após Ferimento (MS / PNI)",
+      "headers": [
+        "História Vacinal",
+        "Ferimento Risco Mínimo (Limpo/Superficial)",
+        "Ferimento Alto Risco (Sujo/Profundo/Corpo Estranho)"
+      ],
+      "rows": [
+        [
+          "Incerta ou < 3 doses",
+          "Vacina (iniciar/completar) | Sem SAT/IGHAT",
+          "Vacina (iniciar/completar) + SAT ou IGHAT"
+        ],
+        [
+          "≥ 3 doses (última < 5 anos)",
+          "NADA (só cuidar da ferida)",
+          "NADA (só cuidar da ferida)"
+        ],
+        [
+          "≥ 3 doses (última 5–10 anos)",
+          "NADA (só cuidar da ferida)",
+          "1 dose de reforço (dT) | Sem SAT/IGHAT*"
+        ],
+        [
+          "≥ 3 doses (última ≥ 10 anos)",
+          "1 dose de reforço (dT) | Sem SAT/IGHAT",
+          "1 dose de reforço (dT) | Sem SAT/IGHAT*"
+        ]
+      ],
+      "note": "*Em ferimento de alto risco, mesmo com ≥ 3 doses (última ≥ 5 anos), considerar SAT ou IGHAT em imunodeprimidos, idosos ou desnutridos graves. Nunca associar SAT + IGHAT simultaneamente.",
+      "source": "FGV / Guia de Vigilância em Saúde (MS)"
     }
   ]
 }
