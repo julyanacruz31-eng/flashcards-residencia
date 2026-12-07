@@ -4906,6 +4906,16 @@
       "back": "• <strong>História natural em 3–5 anos (regra simétrica 25–50–25):</strong><br>  – <strong>25%</strong> progridem para <strong>DM2</strong><br>  – <strong>50%</strong> permanecem como <strong>pré-diabetes</strong><br>  – <strong>25%</strong> revertem para a <strong>normalidade</strong><br>• <strong>Risco de progressão:</strong> levemente <strong>MAIOR</strong> na <strong>intolerância à glicose</strong> (TOTG 2h 140–199 mg/dL, que também tem maior risco CV) do que na <strong>glicemia de jejum alterada</strong> (100–125 mg/dL).<br>• <strong>Critérios de pré-diabetes (SBD/ADA):</strong> GJ 100–125 mg/dL | TOTG 2h 140–199 mg/dL | HbA1c 5,7–6,4%.<br>• <strong>Conduta:</strong> base = <strong>MEV</strong> (perda de ≥ 7% do peso + exercício). Considerar <strong>Metformina</strong> se: &lt; 60 anos com IMC ≥ 35, história de DMG, ou risco elevado (ex.: GJ &gt; 110 + HbA1c &gt; 6,0%).",
       "mnemonic": "Pré-DM em 3–5 anos = '25 – 50 – 25' (1/4 vira DM2, 1/2 fica igual, 1/4 normaliza)! Intolerância (TOTG 2h) = risco MAIOR que jejum alterado.",
       "source": "FGV (Endocrinologia / SBD)"
+    },
+    {
+      "id": 1145,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Antidiabéticos — Mecanismos de Ação (Metformina, iSGLT2, aGLP-1 e iDPP-4)",
+      "front": "Qual o mecanismo de ação de Metformina, iSGLT2, Agonista de GLP-1 e iDPP-4? Como diferenciar na prova o mecanismo do Agonista de GLP-1 do Inibidor da DPP-4?",
+      "back": "• <strong>Metformina (biguanida):</strong> ativa <strong>AMPK</strong> → <strong>reduz produção hepática de glicose</strong> (gliconeogênese) + aumenta captação muscular. <em>(Contraindicada se TFG &lt; 30; pode reduzir vit. B12).</em><br>• <strong>Inibidores do SGLT2 (-gliflozinas: dapa/empagliflozina):</strong> inibem reabsorção de glicose + Na⁺ no túbulo proximal → <strong>glicosúria e natriurese</strong>. <em>(Proteção renal + IC; risco de candidíase genital/ITU e CAD euglicêmica).</em><br>• <strong>Inibidores da DPP-4 (-gliptinas: sita/vilda/linagliptina):</strong> bloqueiam a enzima que degrada o GLP-1 endógeno → <strong>aumentam nível do GLP-1 fisiológico</strong> (↑ insulina, ↓ glucagon). <em>(Neutros no peso; NÃO retardam esvaziamento gástrico!).</em><br>• <strong>Agonistas do receptor GLP-1 (-glutidas: lira/semaglutida):</strong> ação direta farmacológica → ↑ insulina glicose-dependente, ↓ glucagon, <strong>RETARDA esvaziamento gástrico</strong> + saciedade central. <em>(Grande perda de peso + proteção CV!).</em>",
+      "mnemonic": "iDPP-4 ('gliptina') só SOBE o GLP-1 natural (peso neutro). aGLP-1 ('glutida') RETARDA esvaziamento gástrico e emagrece! Metformina = AMPK no fígado. iSGLT2 = glicosúria/natriurese.",
+      "source": "FGV (Endocrinologia)"
     }
   ],
   "fgv_tables": [
