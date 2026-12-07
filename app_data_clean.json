@@ -4986,6 +4986,16 @@
       "back": "• <strong>pHmetria esofágica de 24 horas (padrão-ouro!):</strong> <strong>CONFIRMA e QUANTIFICA</strong> o refluxo ácido (tempo de exposição ácida, nº de episódios, correlação com sintomas e <strong>escore de DeMeester &gt; 14,72</strong>). <em>(Impedâncio-pHmetria detecta também refluxo não ácido).</em><br>• <strong>EDA (Endoscopia Digestiva Alta):</strong> avalia <strong>lesão de mucosa e complicações</strong> (esofagite erosiva Los Angeles, estenose péptica, esôfago de Barrett, excluir neoplasia em &gt; 40–45a ou sinais de alarme). <strong>PEGADINHA:</strong> EDA é <strong>NORMAL em 50–70% dos casos de DRGE</strong> (DRGE não erosiva) e <strong>NÃO quantifica</strong> o refluxo!<br>• <strong>Manometria esofágica:</strong> avalia <strong>motilidade</strong> (padrão-ouro para <strong>acalasia</strong>; na DRGE serve para localizar o EEI antes da pHmetria e no pré-op de fundoplicatura para escolher Nissen vs parcial).<br>• <strong>Seriografia EED:</strong> avalia <strong>anatomia</strong> (hérnia de hiato, divertículos, estenoses).",
       "mnemonic": "DRGE: Confirmar & Quantificar = pHmetria 24h (DeMeester)! Ver complicações/Barrett/CA = EDA (mas pode vir normal)! Motilidade/pré-op = Manometria!",
       "source": "FGV (Gastroenterologia)"
+    },
+    {
+      "id": 1153,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Neoplasias Endócrinas Múltiplas — NEM-1 vs NEM-2A vs NEM-2B",
+      "front": "Quais são os tumores característicos e os genes envolvidos na NEM-1, NEM-2A e NEM-2B? Qual a pegadinha clássica sobre o tumor de pâncreas na NEM-1 e qual tumor operar primeiro na NEM-2?",
+      "back": "• <strong>NEM-1 (Síndrome de Wermer — gene <em>MEN1</em>) = Os \"3 Ps\":</strong><br>  1. <strong>P</strong>aratireoide: <strong>hiperparatireoidismo primário</strong> (~95%, o mais comum!).<br>  2. <strong>P</strong>âncreas <strong>NEUROENDÓCRINO</strong>: <strong>gastrinoma</strong> (Zollinger-Ellison — mais comum funcionante), insulinoma, VIPoma, glucagonoma. <em>(⚠️ Pegadinha: NÃO é adenocarcinoma ductal de pâncreas!).</em><br>  3. <strong>P</strong>ituitária (Hipófise): <strong>adenoma hipofisário</strong> (mais comum: prolactinoma; também GH/ACTH).<br>• <strong>NEM-2 (proto-oncogene <em>RET</em>) — TODAS têm CMT (~100%) + Feocromocitoma (~50%):</strong><br>  – <strong>NEM-2A (Sipple):</strong> Carcinoma Medular de Tireoide + Feocromocitoma + <strong>Hiperparatireoidismo primário</strong>.<br>  – <strong>NEM-2B:</strong> Carcinoma Medular de Tireoide (precoce/agressivo) + Feocromocitoma + <strong>Neuromas de mucosa</strong> (língua/lábios) + <strong>Hábito marfanoide</strong> (SEM hiperparatireoidismo!).<br>• <strong>Regra cirúrgica na NEM-2:</strong> operar o <strong>FEOCROMOCITOMA PRIMEIRO</strong> (após bloqueio α-adrenérgico)!",
+      "mnemonic": "NEM-1 = 3 Ps (Paratireoide, Pâncreas neuroendócrino, Pituitária)! NEM-2 = CMT + Feo (2A soma Paratireoide; 2B soma Marfanoide + Mucosas)! Na NEM-2, opera o FEO primeiro!",
+      "source": "FGV (Endocrinologia)"
     }
   ],
   "fgv_tables": [
@@ -6104,6 +6114,40 @@
       ],
       "note": "Pegadinha clássica: na AHAI fria, a hemólise mediada por complemento ocorre no fígado (células de Kupffer), por isso esplenectomia e corticoide têm baixa eficácia!",
       "source": "Revisão FGV (Hematologia)"
+    },
+    {
+      "id": 2086,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "title": "Neoplasias Endócrinas Múltiplas: NEM-1 vs NEM-2A vs NEM-2B",
+      "headers": [
+        "Síndrome",
+        "Gene",
+        "Tumores / Achados Clássicos",
+        "Pegadinha de Prova"
+      ],
+      "rows": [
+        [
+          "NEM-1 (Wermer)",
+          "MEN1 (supressor tumoral)",
+          "3 Ps: Paratireoide (hiperpara 95%) + Pâncreas neuroendócrino (gastrinoma, insulinoma, VIPoma, glucagonoma) + Pituitária/Hipófise (prolactinoma)",
+          "Pâncreas = NEUROENDÓCRINO (NÃO adenocarcinoma ductal!)"
+        ],
+        [
+          "NEM-2A (Sipple)",
+          "RET (proto-oncogene)",
+          "Carcinoma Medular de Tireoide (CMT ~100%) + Feocromocitoma (~50%) + Hiperparatireoidismo primário (~20–30%)",
+          "Sempre excluir e operar FEOCROMOCITOMA primeiro (com bloqueio α)!"
+        ],
+        [
+          "NEM-2B",
+          "RET (proto-oncogene)",
+          "CMT (muito precoce/agressivo) + Feocromocitoma + Neuromas de mucosa (língua/lábios) + Hábito marfanoide + ganglioneuromatose intestinal",
+          "NÃO tem hiperparatireoidismo! Tireoidectomia profilática já na infância."
+        ]
+      ],
+      "note": "Todas têm herança autossômica dominante. Na suspeita de NEM-2, pesquisar mutação no gene RET em familiares de 1º grau para indicar tireoidectomia profilática.",
+      "source": "FGV (Endocrinologia)"
     }
   ]
 }
