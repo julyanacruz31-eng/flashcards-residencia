@@ -4816,6 +4816,16 @@
       "back": "1. <strong>Segundos (choque elétrico + gatilho ao tocar/mastigar, SEM autonômicos):</strong> <strong>Neuralgia do Trigêmeo</strong> (V2/V3) → <strong>Carbamazepina</strong>.<br>2. <strong>2–30 min (&gt;5x/dia, unilateral + autonômicos, mulher):</strong> <strong>Hemicrania Paroxística</strong> → resposta <strong>absoluta à Indometacina</strong>.<br>3. <strong>15–180 min (1–8x/dia, homem, excruciante + autonômicos + agitação):</strong> <strong>Cefaleia em Salvas</strong> → Crise: <strong>O₂ 100% + Sumatriptano SC</strong> | Profilaxia: <strong>Verapamil</strong>.<br>4. <strong>4–72 horas (mulher, pulsátil, piora c/ esforço, náusea + foto/fonofobia, quarto escuro):</strong> <strong>Migrânea</strong> → Crise: <strong>AINE / Triptano</strong> | Profilaxia: <strong>Propranolol, Topiramato, Amitriptilina, Valproato, anti-CGRP</strong>. <em>(Aura = contraindica ACO combinado!)</em><br>5. <strong>30 min–7 dias (bilateral em faixa/aperto, leve-moderada, SEM náusea, SEM piora c/ esforço):</strong> <strong>Tensional</strong> → Crise: <strong>Analgésico/AINE</strong> | Profilaxia: <strong>Amitriptilina</strong>.",
       "mnemonic": "Segundos = Trigêmeo (Carbamazepina) | 2-30m = Hemicrania (Indometacina) | 15-180m = Salvas (O₂ + Verapamil) | 4-72h = Migrânea (Triptano) | Faixa bilateral = Tensional (Amitriptilina).",
       "source": "Revisão FGV (Neurologia)"
+    },
+    {
+      "id": 1136,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "AIT — Escore ABCD² (Pontuação, Estratificação e Conduta)",
+      "front": "Quais são os critérios, pontuações (0–7) e faixas de risco do escore ABCD² após um Ataque Isquêmico Transitório (AIT)? Qual o risco de um escore igual a 5?",
+      "back": "• <strong>Estratificação de risco (0–7 pontos):</strong><br>  – <strong>0–3 pontos:</strong> <strong>Baixo</strong> risco<br>  – <strong>4–5 pontos:</strong> Risco <strong>MODERADO</strong> ← <em>(Escore 5 = moderado!)</em><br>  – <strong>6–7 pontos:</strong> <strong>Alto</strong> risco<br>• <strong>Critérios e pontos:</strong><br>  – <strong>A</strong>ge (Idade ≥ 60 anos): <strong>1 pt</strong><br>  – <strong>B</strong>lood Pressure (PA ≥ 140 × 90 mmHg): <strong>1 pt</strong><br>  – <strong>C</strong>linical features: fraqueza unilateral = <strong>2 pts</strong> | alteração de fala sem fraqueza = <strong>1 pt</strong><br>  – <strong>D</strong>uration: ≥ 60 min = <strong>2 pts</strong> | 10–59 min = <strong>1 pt</strong> | &lt; 10 min = 0 pt<br>  – <strong>D</strong>iabetes mellitus: <strong>1 pt</strong><br>• <strong>Pérola prática:</strong> <strong>ABCD² ≥ 4</strong> já indica internação/investigação urgente e (se AIT não cardioembólico) <strong>dupla antiagregação (AAS + Clopidogrel) por 21 dias</strong> (CHANCE/POINT).",
+      "mnemonic": "ABCD² vai até 7: 0-3 Baixo | 4-5 Moderado | 6-7 Alto! Só C (fraqueza) e D (duração ≥ 60 min) valem 2 pontos.",
+      "source": "FGV (TRT-16 / Neurologia)"
     }
   ],
   "fgv_tables": [
