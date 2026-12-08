@@ -5056,6 +5056,16 @@
       "back": "• <strong>4 Síndromes de Polipose HAMARTOMATOSA:</strong><br>  1. <strong>Peutz-Jeghers</strong> (<em>STK11</em>): pólipos hamartomatosos (delgado → intussuscepção) + <strong>manchas melanóticas</strong> em lábios/mucosa oral/dedos.<br>  2. <strong>Polipose Juvenil</strong> (<em>SMAD4 / BMPR1A</em>): pólipos hamartomatosos no cólon/estômago.<br>  3. <strong>Síndrome de Cowden</strong> (<em>PTEN</em>): hamartomas + macrocefalia + triquilemomas faciais + CA de <strong>mama, tireoide e endométrio</strong>.<br>  4. <strong>Bannayan-Riley-Ruvalcaba</strong> (<em>PTEN</em>): mesmo espectro de Cowden (macrocefalia, lipomas, hamartomas, máculas penianas).<br>• <strong>Síndrome de Lynch (HNPCC — NÃO é polipose!):</strong><br>  – Causa hereditária <strong>MAIS COMUM</strong> de CCR (câncer colorretal hereditário <strong>NÃO-polipose</strong>)!<br>  – Genes de reparo de DNA (<strong>MMR: MLH1, MSH2, MSH6, PMS2</strong>) → <strong>instabilidade de microssatélites (MSI-H)</strong>.<br>  – Predomínio no <strong>cólon direito</strong> + 2º tumor mais comum: <strong>ENDOMÉTRIO</strong> (+ ovário, estômago, urotélio).<br>  – <strong>Critérios de Amsterdam II (\"3-2-1\"):</strong> ≥ <strong>3</strong> parentes afetados, ≥ <strong>2</strong> gerações sucessivas, ≥ <strong>1</strong> com diagnóstico <strong>&lt; 50 anos</strong> (excluída PAF).",
       "mnemonic": "Hamartomatosas = Peutz-Jeghers + Juvenil + Cowden + Bannayan (PTEN)! Lynch = HNPCC (NÃO-polipose!) = MMR/MSI-H + Cólon Direito + Endométrio + Amsterdam 3-2-1!",
       "source": "FGV (Cirurgia / Coloproctologia)"
+    },
+    {
+      "id": 1160,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "Sarcoidose — Escada Terapêutica & Condutas por Cenário",
+      "front": "Quais são as condutas terapêuticas possíveis na sarcoidose conforme o cenário clínico (assintomático, doença visceral/pulmonar, cutânea/hipercalcemia e refratária)?",
+      "back": "• <strong>1. Conduta Expectante (observação):</strong> sarcoidose <strong>assintomática / estágio I</strong> (adenopatia hilar bilateral isolada) ou <strong>Síndrome de Löfgren</strong> → alta taxa de <strong>remissão espontânea</strong> (~60–80%)!<br>• <strong>2. Corticosteroides (1ª linha):</strong><br>  – <strong>Sistêmicos (prednisona):</strong> doença pulmonar sintomática/progressiva, cardíaca, neurossarcoidose, ocular grave, hipercalcemia.<br>  – <strong>Tópicos / Intralesionais:</strong> lesões cutâneas localizadas (e colírio na uveíte anterior).<br>• <strong>3. Metotrexato (2ª linha — poupador de corticoide):</strong> imunossupressor mais usado na doença crônica/refratária ou intolerância ao corticoide (ou azatioprina/leflunomida). <em>(3ª linha: anti-TNF — infliximabe/adalimumabe).</em><br>• <strong>4. Cloroquina / Hidroxicloroquina:</strong> <strong>sarcoidose cutânea</strong> (ex.: lúpus pérnio) e <strong>hipercalcemia</strong> (inibem a 1α-hidroxilase dos macrófagos no granuloma!).",
+      "mnemonic": "Sarcoidose usa TUDO conforme o caso: Assintomático = Expectante | 1ª linha = Corticoide (sistêmico ou intralesional) | 2ª linha = Metotrexato | Pele/Cálcio = Cloroquina!",
+      "source": "FGV (Pneumologia / Reumatologia / Dermatologia)"
     }
   ],
   "fgv_tables": [
