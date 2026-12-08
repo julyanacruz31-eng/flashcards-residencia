@@ -5206,6 +5206,16 @@
       "back": "• <strong>1ª escolha farmacológica (quando medidas não farmacológicas falham e há risco):</strong> <strong>Haloperidol</strong> em dose baixa (antipsicótico típico de alta potência com <strong>baixo efeito anticolinérgico</strong>; monitorar <strong>QTc</strong> no ECG).<br>• <strong>Por que evitar os outros?</strong><br>  – <strong>Benzodiazepínicos (Midazolam, Flunitrazepam, Diazepam):</strong> <strong>PIORAM e prolongam o delirium!</strong><br>  – <strong>Zolpidem (droga Z):</strong> piora confusão mental e risco de quedas.<br>  – <strong>Tioridazina (antipsicótico de baixa potência):</strong> fortíssimo efeito anticolinérgico (piora delirium) + grave prolongamento de QT.<br>• <strong>As 2 EXCEÇÕES de ouro na prova:</strong><br>  1. <strong>Delirium por abstinência alcoólica (Delirium Tremens) ou de BZD:</strong> 1ª linha = <strong>Benzodiazepínico</strong> (diazepam/lorazepam)!<br>  2. <strong>Delirium em Doença de Parkinson ou Demência por Corpos de Lewy:</strong> evitar haloperidol → usar <strong>Quetiapina</strong>!",
       "mnemonic": "Delirium agitado = Haloperidol! Benzo = SÓ na abstinência alcoólica (Delirium Tremens)! Parkinson / Lewy = Quetiapina!",
       "source": "FGV (Psiquiatria / Geriatria / Clínica)"
+    },
+    {
+      "id": 1175,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Hepatite D (Delta) — Coinfecção vs Superinfecção em Portador de HBV",
+      "front": "Portador crônico estável de HBV (HBsAg+, Anti-HBc total+, Anti-HBc IgM−), usuário de drogas ilícitas, abre quadro súbito de hepatite aguda (ALT > 1.200, icterícia). Qual a principal suspeita, o exame a pedir e a diferença entre Coinfecção vs Superinfecção?",
+      "back": "• <strong>Principal suspeita:</strong> <strong>Superinfecção pelo Vírus da Hepatite Delta (HDV)</strong> → pedir <strong>Anti-HDV (IgM e IgG)</strong>!<br>• <strong>Regra do HDV:</strong> vírus <strong>defectivo</strong> — <strong>exige HBsAg</strong> (infecção pelo HBV) para se replicar! Transmissão parenteral (drogas injetáveis) e sexual (endêmico na Região Amazônica!).<br>• <strong>Coinfecção (HBV agudo + HDV agudo juntos):</strong><br>  – <strong>Anti-HBc IgM POSITIVO</strong> + Anti-HDV (+).<br>  – Evolução: maioria (~95%) <strong>CURA</strong> (baixa cronificação).<br>• <strong>Superinfecção (HDV agudo em portador CRÔNICO de HBV — este caso!):</strong><br>  – <strong>HBsAg (+), Anti-HBc total (+), Anti-HBc IgM NEGATIVO</strong> + Anti-HDV (+).<br>  – Evolução: <strong>PIOR PROGNÓSTICO!</strong> Alto risco de <strong>hepatite fulminante</strong> e <strong>cronificação rápida para cirrose (~70–90%)</strong>!",
+      "mnemonic": "Portador CRÔNICO de HBV (Anti-HBc IgM −) + flare agudo de hepatite = SUPERINFECÇÃO por HDV (pior prognóstico: fulminante/cirrose)! Coinfecção (Anti-HBc IgM +) = maioria cura!",
+      "source": "FGV (Infectologia / Hepatologia)"
     }
   ],
   "fgv_tables": [
