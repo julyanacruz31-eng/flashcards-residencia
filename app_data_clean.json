@@ -5136,6 +5136,16 @@
       "back": "• <strong>Diagnóstico dermatológico:</strong> <strong>Candidíase intertriginosa (intertrigo por <em>Candida</em>)</strong> — placas eritematosas úmidas/maceradas com induto brancacento em dobras + clássicas <strong>pústulas/pápulas satélites</strong> ao redor.<br>• <strong>Doença sistêmica prioritária a investigar:</strong> <strong>Diabetes Mellitus</strong> (além de obesidade, HIV/imunossupressão, uso de corticoides ou antibióticos) → exame mais importante: <strong>Glicemia de jejum</strong> (e HbA1c).<br>• <strong>Tratamento:</strong> manter dobras secas + antifúngico tópico (nistatina, miconazol, cetoconazol, clotrimazol) ou <strong>fluconazol VO</strong> se extenso/refratário + controle glicêmico.",
       "mnemonic": "Candidíase em VÁRIAS dobras (úmida, brancacenta + lesões satélites) em adulto = pedir GLICEMIA DE JEJUM (pensar em Diabetes Mellitus!).",
       "source": "FGV (FUNSAÚDE / Dermatologia)"
+    },
+    {
+      "id": 1168,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "Dermatomiosite — Critérios Diagnósticos, Biópsia Cutânea & Neoplasia",
+      "front": "Quais são os 5 critérios clássicos (Bohan e Peter) da Dermatomiosite? Por que a biópsia CUTÂNEA tem menor valor diagnóstico? E o que é obrigatório investigar em todo adulto com dermatomiosite?",
+      "back": "• <strong>5 Critérios de Bohan e Peter (Dermatomiosite):</strong><br>  1. <strong>Fraqueza muscular proximal simétrica</strong> (avaliação da força).<br>  2. <strong>Enzimas musculares ↑</strong> (CPK, aldolase, TGO, LDH).<br>  3. <strong>Eletromiografia (ENMG)</strong> com padrão miopático.<br>  4. <strong>Biópsia MUSCULAR</strong> (infiltrado inflamatório perivascular + atrofia perifascicular).<br>  5. <strong>Lesões cutâneas patognomônicas:</strong> <strong>Pápulas de Gottron</strong> (dorso das MCF/IFP) e/ou <strong>Heliótropo</strong> (violáceo periorbitário).<br>• <strong>Por que a biópsia CUTÂNEA tem MENOR valor?</strong> Mostra dermatite de interface + mucina dérmica que é <strong>histologicamente INDISTINGUÍVEL do Lúpus Eritematoso Cutâneo</strong>!<br>• <strong>Obrigatório em adultos:</strong> <strong>RASTREAR NEOPLASIA OCULTA</strong> (síndrome paraneoplásica em 15–30%: ovário, pulmão, mama, TGI; anticorpo <strong>anti-TIF1-γ</strong>).<br>• <strong>Autoanticorpos:</strong> <strong>Anti-Mi-2</strong> (clássica, bom prognóstico) | <strong>Anti-Jo-1</strong> (síndrome antissintetase: fibrose pulmonar + mãos de mecânico).",
+      "mnemonic": "Dermatomiosite: Biópsia de PELE = igual Lúpus (menor valor!) | Biópsia MUSCULAR + ENMG + Força + Gottron/Heliótropo = fecham! Adulto = RASTREAR CÂNCER!",
+      "source": "FGV (Reumatologia / Dermatologia)"
     }
   ],
   "fgv_tables": [
