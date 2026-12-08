@@ -5196,6 +5196,16 @@
       "back": "• <strong>Doença infectocontagiosa clássica associada:</strong> <strong>TUBERCULOSE (Silicotuberculose)</strong> — a sílica é tóxica aos macrófagos alveolares, prejudicando a imunidade celular contra o <em>M. tuberculosis</em>!<br>• <strong>Rastreio de ILTB (MS):</strong> silicose é indicação clássica de rastreio e tratamento de ILTB (ponto de corte da Prova Tuberculínica = <strong>≥ 5 mm</strong> ou IGRA+).<br>• <strong>Ocupações clássicas:</strong> mineração, jateamento de areia, pedreiras, marmorarias, cerâmica, fundições.<br>• <strong>RX / TC de tórax clássicos:</strong> micronódulos predominando em <strong>lobos SUPERIORES (ápices)</strong> + <strong>calcificação linfonodal hilar em \"casca de ovo\"</strong>.<br>• <strong>Contraste com Asbestose:</strong> Asbestose = <strong>lobos INFERIORES (bases)</strong> + <strong>placas pleurais calcificadas</strong> + Ca de pulmão / Mesotelioma.",
       "mnemonic": "Silicose = 'S' de Superiores (ápices) + Casca de ovo + SilicoTUBERCULOSE (PT ≥ 5 mm)! Asbestose = Bases + Placas pleurais!",
       "source": "FGV (Pneumologia / Med. Trabalho)"
+    },
+    {
+      "id": 1174,
+      "area": "clinica",
+      "category": "delirium",
+      "topic": "Delirium Hiperativo — Manejo Farmacológico (Haloperidol vs Exceções)",
+      "front": "Qual é o medicamento de 1ª escolha para controle de agitação grave no delirium (ex.: por encefalopatia)? Por que benzodiazepínicos, zolpidem e tioridazina são evitados? E quais são as 2 exceções clássicas?",
+      "back": "• <strong>1ª escolha farmacológica (quando medidas não farmacológicas falham e há risco):</strong> <strong>Haloperidol</strong> em dose baixa (antipsicótico típico de alta potência com <strong>baixo efeito anticolinérgico</strong>; monitorar <strong>QTc</strong> no ECG).<br>• <strong>Por que evitar os outros?</strong><br>  – <strong>Benzodiazepínicos (Midazolam, Flunitrazepam, Diazepam):</strong> <strong>PIORAM e prolongam o delirium!</strong><br>  – <strong>Zolpidem (droga Z):</strong> piora confusão mental e risco de quedas.<br>  – <strong>Tioridazina (antipsicótico de baixa potência):</strong> fortíssimo efeito anticolinérgico (piora delirium) + grave prolongamento de QT.<br>• <strong>As 2 EXCEÇÕES de ouro na prova:</strong><br>  1. <strong>Delirium por abstinência alcoólica (Delirium Tremens) ou de BZD:</strong> 1ª linha = <strong>Benzodiazepínico</strong> (diazepam/lorazepam)!<br>  2. <strong>Delirium em Doença de Parkinson ou Demência por Corpos de Lewy:</strong> evitar haloperidol → usar <strong>Quetiapina</strong>!",
+      "mnemonic": "Delirium agitado = Haloperidol! Benzo = SÓ na abstinência alcoólica (Delirium Tremens)! Parkinson / Lewy = Quetiapina!",
+      "source": "FGV (Psiquiatria / Geriatria / Clínica)"
     }
   ],
   "fgv_tables": [
