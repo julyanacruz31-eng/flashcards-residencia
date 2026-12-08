@@ -5146,6 +5146,16 @@
       "back": "• <strong>5 Critérios de Bohan e Peter (Dermatomiosite):</strong><br>  1. <strong>Fraqueza muscular proximal simétrica</strong> (avaliação da força).<br>  2. <strong>Enzimas musculares ↑</strong> (CPK, aldolase, TGO, LDH).<br>  3. <strong>Eletromiografia (ENMG)</strong> com padrão miopático.<br>  4. <strong>Biópsia MUSCULAR</strong> (infiltrado inflamatório perivascular + atrofia perifascicular).<br>  5. <strong>Lesões cutâneas patognomônicas:</strong> <strong>Pápulas de Gottron</strong> (dorso das MCF/IFP) e/ou <strong>Heliótropo</strong> (violáceo periorbitário).<br>• <strong>Por que a biópsia CUTÂNEA tem MENOR valor?</strong> Mostra dermatite de interface + mucina dérmica que é <strong>histologicamente INDISTINGUÍVEL do Lúpus Eritematoso Cutâneo</strong>!<br>• <strong>Obrigatório em adultos:</strong> <strong>RASTREAR NEOPLASIA OCULTA</strong> (síndrome paraneoplásica em 15–30%: ovário, pulmão, mama, TGI; anticorpo <strong>anti-TIF1-γ</strong>).<br>• <strong>Autoanticorpos:</strong> <strong>Anti-Mi-2</strong> (clássica, bom prognóstico) | <strong>Anti-Jo-1</strong> (síndrome antissintetase: fibrose pulmonar + mãos de mecânico).",
       "mnemonic": "Dermatomiosite: Biópsia de PELE = igual Lúpus (menor valor!) | Biópsia MUSCULAR + ENMG + Força + Gottron/Heliótropo = fecham! Adulto = RASTREAR CÂNCER!",
       "source": "FGV (Reumatologia / Dermatologia)"
+    },
+    {
+      "id": 1169,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Aciclovir VO — Escada de Doses (HSV Imunocompetente vs Imunossuprimido vs Zóster)",
+      "front": "Qual é a dose padrão de Aciclovir VO para lesões localizadas de Herpes Simples em imunossuprimidos? E como lembrar a escada de doses 5x/dia do Aciclovir (HSV imunocompetente, HSV imunossuprimido e Herpes Zóster)?",
+      "back": "• <strong>Escada do Dobro do Aciclovir VO (sempre 5x/dia):</strong><br>  1. <strong>200 mg 5x/dia</strong> (ou 400 mg 8/8h): <strong>Herpes Simples (HSV) em IMUNOCOMPETENTE</strong>.<br>  2. <strong>400 mg 5x/dia</strong> (7–10 dias ou até reepitelização): <strong>Herpes Simples localizado em IMUNOSSUPRIMIDO</strong>! <em>(Se disseminado/visceral/grave → Aciclovir EV 5–10 mg/kg 8/8h).</em><br>  3. <strong>800 mg 5x/dia</strong> (7 dias): <strong>Herpes Zóster</strong> (iniciar idealmente ≤ 72h do início das vesículas!).<br>• <strong>Dica extra:</strong> Valaciclovir no Herpes Zóster = 1 g 8/8h por 7 dias (e no HSV = 500 mg–1 g 12/12h).",
+      "mnemonic": "Aciclovir 5x/dia = Escada 200 → 400 → 800 mg: 200 = HSV imunocompetente | 400 = HSV IMUNOSSUPRIMIDO | 800 = Herpes Zóster!",
+      "source": "FGV (FUNSAÚDE / Dermatologia / Infectologia)"
     }
   ],
   "fgv_tables": [
