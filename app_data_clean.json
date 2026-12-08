@@ -5086,6 +5086,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Reação Hansênica Tipo 2 (Eritema Nodoso Hansênico — ENH) pós-alta</strong> — <strong>NÃO</strong> é recidiva e <strong>NÃO reinicia PQT!</strong><br>• <strong>Como diferenciar Reação Pós-Alta vs Recidiva (MB):</strong><br>  – <strong>Reação Pós-Alta:</strong> surge em geral <strong>&lt; 5 anos</strong> após alta (frequentemente 1º–2º ano), início <strong>AGUDO</strong>, sintomas sistêmicos/nódulos dolorosos, e o <strong>IB está CAINDO</strong> (fragmentos de bacilos mortos continuam estimulando imunocomplexos; IB cai ~1 ponto/ano).<br>  – <strong>Recidiva:</strong> geralmente <strong>&gt; 5 anos</strong> após alta, evolução <strong>insidiosa</strong>, novas lesões anestésicas e <strong>IB SOBE ≥ 2 logs</strong> (com bacilos íntegros).<br>• <strong>Conduta na Reação Tipo 2 (ENH):</strong><br>  1. Realizar <strong>Avaliação Neurológica Simplificada (ANS)</strong>.<br>  2. Sem neurite (e sendo homem / sem risco de gestação): <strong>Talidomida</strong> (100–400 mg/dia) + revisão frequente (15/15 dias).<br>  3. <strong>Quando associar/usar Prednisona na Tipo 2:</strong> neurite, orquite, iridociclite, mãos/pés reacionais, nefrite, eritema nodoso necrotizante ou mulher em idade fértil!",
       "mnemonic": "IB caiu + início agudo + nódulos dolorosos = Reação Tipo 2 pós-alta (NÃO reinicia PQT!). Homem sem neurite = Talidomida! Com neurite/orquite/olho/mulher fértil = Prednisona!",
       "source": "FGV (Infectologia / Dermatologia / MS)"
+    },
+    {
+      "id": 1163,
+      "area": "clinica",
+      "category": "calazar",
+      "topic": "Leishmaniose — Glucantime®: Contraindicações, Toxicidades & Gestante",
+      "front": "Antes de iniciar Glucantime® (antimoniato de N-metilglucamina) em uma mulher com leishmaniose, qual exame laboratorial pode impedir de forma absoluta sua administração? Qual o tratamento na gestante e o exame cardiológico obrigatório?",
+      "back": "• <strong>Exame laboratorial impeditivo absoluto:</strong> <strong>Beta-HCG</strong> (<strong>gestação é contraindicação ABSOLUTA</strong> ao Glucantime® por risco de <strong>teratogenicidade e abortamento</strong>!).<br>• <strong>Tratamento de escolha na gestante</strong> (LTA ou Calazar): <strong>Anfotericina B lipossomal</strong>.<br>• <strong>Principais toxicidades do Glucantime® (monitorar!):</strong><br>  – <strong>Cardiotoxicidade:</strong> prolongamento do <strong>intervalo QT</strong> / arritmias → pedir <strong>ECG</strong> antes e durante o tratamento! (Contraindicado se QTc &gt; 500 ms ou cardiopatia grave).<br>  – <strong>Nefrotoxicidade, Hepatotoxicidade e Pancreatite</strong> (monitorar Cr, TGO/TGP, amilase/lipase).<br>• <strong>Quando preferir Anfotericina B lipossomal logo de início no Calazar (MS):</strong> gestantes, idade &lt; 1 ano ou &gt; 50 anos, insuficiência renal/hepática/cardíaca, QTc alargado, HIV/imunodeprimidos ou sinais de gravidade.",
+      "mnemonic": "Mulher + Glucantime® = Pedir Beta-HCG (Gestação PROÍBE Glucantime → dar Anfo B lipossomal!) + ECG (alarga QT!).",
+      "source": "FGV (Infectologia / MS)"
     }
   ],
   "fgv_tables": [
