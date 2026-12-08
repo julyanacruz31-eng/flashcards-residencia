@@ -5116,6 +5116,16 @@
       "back": "• <strong>Eritema Polimorfo (Eritema Multiforme):</strong><br>  – <strong>Lesão clássica:</strong> <strong>lesão em ALVO típica</strong> (3 zonas concêntricas: centro escuro/vesiculoso + anel médio pálido edematoso + halo eritematoso externo), simétrica em <strong>extremidades (palmas/plantas)</strong>.<br>  – <strong>Principal gatilho (~90% infeccioso):</strong> <strong>Herpes Simples (HSV)</strong> no adulto e <strong><em>Mycoplasma pneumoniae</em></strong> em crianças.<br>• <strong>Diferencial — SSJ / NET:</strong> <strong>alvos ATÍPICOS</strong> (2 zonas, máculas purpúricas), descolamento epidérmico (Nikolsky +), acometimento mucoso grave → principal gatilho: <strong>DROGAS</strong> (alopurinol, sulfas, carbamazepina/fenitoína/lamotrigina, AINEs).<br>• <strong>Bônus (Letra B):</strong> <strong>Eritema Indurado de Bazin</strong> = nódulos violáceos que ulceram na <strong>face posterior das panturrilhas</strong> (associado à <strong>tuberculose</strong>! Diferente do eritema nodoso, que é anterior/canela e não ulcera!).",
       "mnemonic": "Alvo TÍPICO (3 anéis) = Eritema Polimorfo (INFECÇÃO: HSV / Mycoplasma)! Alvo ATÍPICO + descolamento = SSJ/NET (DROGAS)! Bazin = panturrilha atrás + TB!",
       "source": "FGV (Dermatologia)"
+    },
+    {
+      "id": 1166,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Dermatoses Benignas do Recém-Nascido (Eritema Tóxico vs Melanose Pustulosa)",
+      "front": "Como diferenciar Eritema Tóxico Neonatal de Melanose Pustulosa Transitória Neonatal (início, palmas/plantas, célula no raspado)? E o que são Mília, Hiperplasia Sebácea, Miliária, Mancha Mongólica e Mancha Salmão?",
+      "back": "• <strong>Eritema Tóxico Neonatal:</strong> surge no <strong>2º–3º dia de vida</strong>; máculas/pústulas com <strong>eritema ao redor</strong>; <strong>POUPA palmas e plantas</strong>; raspado com <strong>EOSINÓFILOS</strong>! Benigno (não tratar).<br>• <strong>Melanose Pustulosa Transitória:</strong> <strong>AO NASCIMENTO</strong> (mais comum em RN negros); pústulas <strong>SEM eritema</strong> → rompem e deixam <strong>máculas hiperpigmentadas com colarete</strong>; <strong>PEGA palmas e plantas</strong>; raspado com <strong>NEUTRÓFILOS</strong>! Benigna (não tratar).<br>• <strong>Mília:</strong> pápulas <strong>brancas/peroladas</strong> (cistos de queratina) em nariz/face (no palato = <em>Pérolas de Epstein</em>).<br>• <strong>Hiperplasia Sebácea:</strong> pápulas <strong>amareladas</strong> no nariz (estímulo androgênico materno).<br>• <strong>Miliária (brotoeja):</strong> obstrução sudorípara por calor/excesso de roupa (cristalina = gotas de orvalho; rubra = pápulas vermelhas) → refrescar.<br>• <strong>Mancha Mongólica:</strong> azul-acinzentada em região <strong>lombossacra/glútea</strong> (não confundir com maus-tratos!).<br>• <strong>Mancha Salmão:</strong> rósea em glabela/pálpebras (<em>\"beijo do anjo\"</em> — some) ou nuca (<em>\"bicada da cegonha\"</em> — pode persistir), escurece ao chorar.",
+      "mnemonic": "Eritema Tóxico = 'E' de Eosinófilos, 2º–3º dia, POUPA palmas! Melanose Pustulosa = AO NASCER, Neutrófilos, PEGA palmas + mancha escura c/ colarete!",
+      "source": "Revisão FGV (Pediatria / Neonatologia)"
     }
   ],
   "fgv_tables": [
@@ -6308,6 +6318,72 @@
       ],
       "note": "Dos 3 tumores benignos do fígado, o ADENOMA é o único que pode romper (hemoperitônio) e malignizar (especialmente subtipo beta-catenina mutada e em homens)!",
       "source": "FGV (Gastroenterologia / Cirurgia)"
+    },
+    {
+      "id": 2088,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "title": "Dermatoses Benignas Transitórias do Recém-Nascido",
+      "headers": [
+        "Dermatose",
+        "Início",
+        "Aspecto & Local",
+        "Achado-Chave / Célula",
+        "Conduta"
+      ],
+      "rows": [
+        [
+          "Eritema Tóxico Neonatal",
+          "2º–3º dia de vida",
+          "Pápulas/pústulas com halo eritematoso; POUPA palmas e plantas",
+          "EOSINÓFILOS",
+          "Expectante (some em 1–2 sem)"
+        ],
+        [
+          "Melanose Pustulosa Transitória",
+          "AO NASCIMENTO",
+          "Pústulas SEM eritema → máculas escuras c/ colarete; PEGA palmas e plantas",
+          "NEUTRÓFILOS (mais comum em RN negros)",
+          "Expectante (manchas somem em semanas/meses)"
+        ],
+        [
+          "Mília",
+          "Ao nascer / 1ª sem",
+          "Pápulas BRANCAS peroladas (1–2 mm) em nariz/bochechas",
+          "Cistos de queratina (palato = Pérolas de Epstein)",
+          "Expectante"
+        ],
+        [
+          "Hiperplasia Sebácea",
+          "Ao nascer",
+          "Pápulas AMARELADAS puntiformes no nariz/face",
+          "Estímulo de andrógenos maternos",
+          "Expectante"
+        ],
+        [
+          "Miliária (brotoeja)",
+          "Primeiras semanas",
+          "Cristalina (vesículas claras) ou Rubra (pápulas vermelhas) em dobras/tronco",
+          "Obstrução do ducto sudoríparo (calor/excesso de roupa)",
+          "Ambiente fresco, roupas leves"
+        ],
+        [
+          "Mancha Mongólica",
+          "Ao nascer",
+          "Mácula azul-acinzentada em região lombossacra / glútea",
+          "Melanocitose dérmica (NÃO confundir c/ hematoma!)",
+          "Expectante (regride na infância)"
+        ],
+        [
+          "Mancha Salmão (Nevus simplex)",
+          "Ao nascer",
+          "Mácula rósea na glabela/pálpebras (beijo do anjo) ou nuca (bicada da cegonha)",
+          "Piora com choro/calor",
+          "Expectante (face some; nuca pode persistir)"
+        ]
+      ],
+      "note": "Todas são 100% BENIGNAS e autolimitadas! Atenção ao diferencial de pústulas/vesículas com mal estado geral, febre ou base eritematosa agrupada (Herpes neonatal / Infecção bacteriana — aí trata!).",
+      "source": "Revisão FGV (Pediatria / Neonatologia)"
     }
   ]
 }
