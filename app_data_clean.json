@@ -5126,6 +5126,16 @@
       "back": "• <strong>Eritema Tóxico Neonatal:</strong> surge no <strong>2º–3º dia de vida</strong>; máculas/pústulas com <strong>eritema ao redor</strong>; <strong>POUPA palmas e plantas</strong>; raspado com <strong>EOSINÓFILOS</strong>! Benigno (não tratar).<br>• <strong>Melanose Pustulosa Transitória:</strong> <strong>AO NASCIMENTO</strong> (mais comum em RN negros); pústulas <strong>SEM eritema</strong> → rompem e deixam <strong>máculas hiperpigmentadas com colarete</strong>; <strong>PEGA palmas e plantas</strong>; raspado com <strong>NEUTRÓFILOS</strong>! Benigna (não tratar).<br>• <strong>Mília:</strong> pápulas <strong>brancas/peroladas</strong> (cistos de queratina) em nariz/face (no palato = <em>Pérolas de Epstein</em>).<br>• <strong>Hiperplasia Sebácea:</strong> pápulas <strong>amareladas</strong> no nariz (estímulo androgênico materno).<br>• <strong>Miliária (brotoeja):</strong> obstrução sudorípara por calor/excesso de roupa (cristalina = gotas de orvalho; rubra = pápulas vermelhas) → refrescar.<br>• <strong>Mancha Mongólica:</strong> azul-acinzentada em região <strong>lombossacra/glútea</strong> (não confundir com maus-tratos!).<br>• <strong>Mancha Salmão:</strong> rósea em glabela/pálpebras (<em>\"beijo do anjo\"</em> — some) ou nuca (<em>\"bicada da cegonha\"</em> — pode persistir), escurece ao chorar.",
       "mnemonic": "Eritema Tóxico = 'E' de Eosinófilos, 2º–3º dia, POUPA palmas! Melanose Pustulosa = AO NASCER, Neutrófilos, PEGA palmas + mancha escura c/ colarete!",
       "source": "Revisão FGV (Pediatria / Neonatologia)"
+    },
+    {
+      "id": 1167,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Candidíase Intertriginosa Extensa em Adulto — Investigação Sistêmica",
+      "front": "Adulto apresenta lesões úmidas, maceradas e brancacentas em várias dobras cutâneas (intertrigo candidiásico múltiplo). Qual a principal doença sistêmica a investigar e qual o exame prioritário?",
+      "back": "• <strong>Diagnóstico dermatológico:</strong> <strong>Candidíase intertriginosa (intertrigo por <em>Candida</em>)</strong> — placas eritematosas úmidas/maceradas com induto brancacento em dobras + clássicas <strong>pústulas/pápulas satélites</strong> ao redor.<br>• <strong>Doença sistêmica prioritária a investigar:</strong> <strong>Diabetes Mellitus</strong> (além de obesidade, HIV/imunossupressão, uso de corticoides ou antibióticos) → exame mais importante: <strong>Glicemia de jejum</strong> (e HbA1c).<br>• <strong>Tratamento:</strong> manter dobras secas + antifúngico tópico (nistatina, miconazol, cetoconazol, clotrimazol) ou <strong>fluconazol VO</strong> se extenso/refratário + controle glicêmico.",
+      "mnemonic": "Candidíase em VÁRIAS dobras (úmida, brancacenta + lesões satélites) em adulto = pedir GLICEMIA DE JEJUM (pensar em Diabetes Mellitus!).",
+      "source": "FGV (FUNSAÚDE / Dermatologia)"
     }
   ],
   "fgv_tables": [
