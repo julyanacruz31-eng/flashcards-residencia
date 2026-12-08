@@ -5036,6 +5036,16 @@
       "back": "• <strong>Rastreio em parentes de 1º grau (sem teste genético conclusivo):</strong><br>  – <strong>Início:</strong> <strong>10–12 anos</strong> (retossigmoidoscopia/colonoscopia anual ou bienal).<br>  – <strong>Mudar para rastreio populacional normal:</strong> aos <strong>40 anos</strong> se nenhum pólipo for encontrado (penetrância ~100% antes dos 40a!).<br>• <strong>Genética e risco:</strong> autossômica dominante, gene supressor tumoral <strong>APC</strong> (5q21); ≥ 100 pólipos adenomatosos → <strong>100% de risco de CCR</strong> por volta dos 40 anos se não operar!<br>• <strong>Tratamento profilático:</strong> <strong>Proctocolectomia total com anastomose ileoanal + bolsa ileal (em J)</strong>.<br>• <strong>Vigilância extra:</strong> <strong>EDA</strong> (risco de <strong>adenocarcinoma periampular/duodenal</strong> — 2ª neoplasia mais comum!) + atenção a <strong>tumores desmoides</strong>.<br>• <strong>Variantes:</strong> <strong>Gardner</strong> = PAF + osteomas + tumores desmoides + cistos epidermoides | <strong>Turcot</strong> = PAF/Lynch + tumor do SNC.",
       "mnemonic": "PAF (gene APC) = Rastreia dos 12 aos 40 anos! 100 pólipos = 100% câncer se não operar. Gardner = osso/desmoide | Turcot = cérebro (SNC).",
       "source": "FGV (Cirurgia / Coloproctologia)"
+    },
+    {
+      "id": 1158,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Doença Diverticular & Diverticulite Aguda (Hinchey, Imunodeprimidos e Reto)",
+      "front": "Qual a particularidade do divertículo de reto? Qual a conduta na diverticulite aguda segundo o tamanho do abscesso (< 4 cm vs ≥ 4 cm), classificação de Hinchey e em pacientes imunodeprimidos?",
+      "back": "• <strong>Divertículo de reto:</strong> <strong>raro (&lt; 0,1%)</strong>, geralmente <strong>único</strong> e <strong>VERDADEIRO</strong> (inclui todas as camadas da parede retal — diferente dos pseudodivertículos múltiplos do sigmoide!).<br>• <strong>Classificação de Hinchey &amp; Conduta:</strong><br>  – <strong>Não complicada:</strong> tratamento clínico (ATB VO ou EV se grave/imunodeprimido/idoso).<br>  – <strong>Hinchey I (abscesso pericólico) e II (abscesso pélvico/distante):</strong><br>    • <strong>&lt; 4 cm:</strong> <strong>ATB venoso isolado</strong> (geralmente resolve sem drenagem!).<br>    • <strong>≥ 4 cm:</strong> <strong>ATB venoso + drenagem percutânea guiada por TC</strong>.<br>  – <strong>Hinchey III (peritonite purulenta) e IV (peritonite fecal):</strong> <strong>cirurgia de urgência</strong> (ressecção + anastomose primária ± ileostomia protetora em estáveis, ou <strong>Hartmann</strong> em instáveis/Hinchey IV).<br>• <strong>Imunodeprimidos:</strong> maior risco de complicação, mas <strong>NÃO</strong> têm indicação mandatória de laparotomia/colostomia imediata em toda diverticulite (quadros não complicados tratam clinicamente c/ ATB EV + vigilância rigorosa).<br>• <strong>Seguimento:</strong> <strong>colonoscopia após 6–8 semanas</strong> para excluir CCR.",
+      "mnemonic": "Divertículo de reto = raro, único e VERDADEIRO! Abscesso < 4 cm = só ATB EV | ≥ 4 cm = Drenar por TC | Hinchey III/IV = Cirurgia!",
+      "source": "FGV (Cirurgia / Coloproctologia)"
     }
   ],
   "fgv_tables": [
