@@ -5076,6 +5076,16 @@
       "back": "• <strong>Diagnóstico padrão-ouro:</strong> <strong>Cultura micológica</strong> do material da lesão (raspado/aspirado/exsudato em ágar Sabouraud — fungo <strong>dimórfico</strong> do complexo <em>Sporothrix</em>).<br>• <strong>Por que NÃO histopatológico?</strong> Em humanos os fungos são escassos no tecido (baixa sensibilidade; achados raros de livro: corpos em charuto / corpos asteroides).<br>• <strong>Transmissão clássica:</strong> <strong>arranhadura/mordedura de GATO doente</strong> (<em>S. brasiliensis</em> — epidemia urbana no Brasil!) ou trauma com <strong>espinho de roseira / vegetais / solo</strong> (<em>\"doença do jardineiro\"</em>).<br>• <strong>Clínica mais comum:</strong> <strong>Linfocutânea</strong> — cancro de inoculação + <strong>linfangite nodular ascendente</strong> (nódulos em fila / \"rosário\" subindo pelo braço).<br>• <strong>Tratamento de 1ª linha:</strong> <strong>Itraconazol VO</strong> (manter 2–4 sem após cura clínica). <em>(Alternativa: iodeto de potássio; <strong>gestantes:</strong> termoterapia local ou Anfotericina B se grave/disseminada — itraconazol é teratogênico!).</em>",
       "mnemonic": "Esporotricose = Gato/Roseira + Nódulos em fila no braço + Padrão-ouro CULTURA + 1ª linha ITRACONAZOL (gestante = termoterapia / Anfo B)!",
       "source": "FGV (Infectologia / Dermatologia)"
+    },
+    {
+      "id": 1162,
+      "area": "clinica",
+      "category": "hanseniase",
+      "topic": "Hanseníase — Reação Tipo 2 (ENH) Pós-Alta vs Recidiva",
+      "front": "Homem de 55 anos tratado de hanseníase virchowiana (alta há 18 meses, IB caiu de 2,5 → 1,5) abre quadro agudo (5 dias) de nódulos dolorosos disseminados + febre + artralgia. É reação ou recidiva? Reinicia PQT? Qual a conduta?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Reação Hansênica Tipo 2 (Eritema Nodoso Hansênico — ENH) pós-alta</strong> — <strong>NÃO</strong> é recidiva e <strong>NÃO reinicia PQT!</strong><br>• <strong>Como diferenciar Reação Pós-Alta vs Recidiva (MB):</strong><br>  – <strong>Reação Pós-Alta:</strong> surge em geral <strong>&lt; 5 anos</strong> após alta (frequentemente 1º–2º ano), início <strong>AGUDO</strong>, sintomas sistêmicos/nódulos dolorosos, e o <strong>IB está CAINDO</strong> (fragmentos de bacilos mortos continuam estimulando imunocomplexos; IB cai ~1 ponto/ano).<br>  – <strong>Recidiva:</strong> geralmente <strong>&gt; 5 anos</strong> após alta, evolução <strong>insidiosa</strong>, novas lesões anestésicas e <strong>IB SOBE ≥ 2 logs</strong> (com bacilos íntegros).<br>• <strong>Conduta na Reação Tipo 2 (ENH):</strong><br>  1. Realizar <strong>Avaliação Neurológica Simplificada (ANS)</strong>.<br>  2. Sem neurite (e sendo homem / sem risco de gestação): <strong>Talidomida</strong> (100–400 mg/dia) + revisão frequente (15/15 dias).<br>  3. <strong>Quando associar/usar Prednisona na Tipo 2:</strong> neurite, orquite, iridociclite, mãos/pés reacionais, nefrite, eritema nodoso necrotizante ou mulher em idade fértil!",
+      "mnemonic": "IB caiu + início agudo + nódulos dolorosos = Reação Tipo 2 pós-alta (NÃO reinicia PQT!). Homem sem neurite = Talidomida! Com neurite/orquite/olho/mulher fértil = Prednisona!",
+      "source": "FGV (Infectologia / Dermatologia / MS)"
     }
   ],
   "fgv_tables": [
