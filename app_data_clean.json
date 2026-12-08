@@ -5186,6 +5186,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Lúpus Eritematoso Discoide (LED — Lúpus cutâneo crônico)</strong>.<br>• <strong>Achados clássicos de prova:</strong><br>  – Placas eritematovioláceas bem delimitadas com <strong>atrofia central</strong>, discromia e <strong>descamação aderente com rolhas foliculares</strong> (<em>sinal do tapete de tachas</em>).<br>  – Áreas fotoexpostas: <strong>face</strong>, <strong>concha do pavilhão auricular</strong> (pista clássica!) e <strong>couro cabeludo</strong> → <strong>alopecia CICATRICIAL</strong> (irreversível!).<br>• <strong>Evolução:</strong> ~5–10% evoluem para LES sistêmico (maior risco se lesões disseminadas abaixo do pescoço).<br>• <strong>Tratamento:</strong> <strong>fotoproteção rigorosa</strong> + <strong>corticoide tópico potente/intralesional</strong> + <strong>antimalárico (Hidroxicloroquina)</strong>.<br>• <strong>Diferenciais rápidos:</strong> Psoríase e Dermatite seborreica <em>NÃO</em> causam atrofia central nem alopecia cicatricial; Líquen plano = pápulas poligonais violáceas pruriginosas em punhos/boca.",
       "mnemonic": "Lúpus Discoide = Atrofia central + Concha auricular + Alopecia CICATRICIAL! Trata com Protetor solar + Corticoide + Hidroxicloroquina.",
       "source": "FGV (Dermatologia / Reumatologia)"
+    },
+    {
+      "id": 1173,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "Silicose — Ocupações, RX Clássico & Silicotuberculose",
+      "front": "Qual doença infectocontagiosa está classicamente associada à silicose? Quais os achados radiológicos típicos da silicose e qual a conduta quanto à ILTB?",
+      "back": "• <strong>Doença infectocontagiosa clássica associada:</strong> <strong>TUBERCULOSE (Silicotuberculose)</strong> — a sílica é tóxica aos macrófagos alveolares, prejudicando a imunidade celular contra o <em>M. tuberculosis</em>!<br>• <strong>Rastreio de ILTB (MS):</strong> silicose é indicação clássica de rastreio e tratamento de ILTB (ponto de corte da Prova Tuberculínica = <strong>≥ 5 mm</strong> ou IGRA+).<br>• <strong>Ocupações clássicas:</strong> mineração, jateamento de areia, pedreiras, marmorarias, cerâmica, fundições.<br>• <strong>RX / TC de tórax clássicos:</strong> micronódulos predominando em <strong>lobos SUPERIORES (ápices)</strong> + <strong>calcificação linfonodal hilar em \"casca de ovo\"</strong>.<br>• <strong>Contraste com Asbestose:</strong> Asbestose = <strong>lobos INFERIORES (bases)</strong> + <strong>placas pleurais calcificadas</strong> + Ca de pulmão / Mesotelioma.",
+      "mnemonic": "Silicose = 'S' de Superiores (ápices) + Casca de ovo + SilicoTUBERCULOSE (PT ≥ 5 mm)! Asbestose = Bases + Placas pleurais!",
+      "source": "FGV (Pneumologia / Med. Trabalho)"
     }
   ],
   "fgv_tables": [
