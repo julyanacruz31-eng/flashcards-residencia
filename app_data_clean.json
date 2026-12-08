@@ -5066,6 +5066,16 @@
       "back": "• <strong>1. Conduta Expectante (observação):</strong> sarcoidose <strong>assintomática / estágio I</strong> (adenopatia hilar bilateral isolada) ou <strong>Síndrome de Löfgren</strong> → alta taxa de <strong>remissão espontânea</strong> (~60–80%)!<br>• <strong>2. Corticosteroides (1ª linha):</strong><br>  – <strong>Sistêmicos (prednisona):</strong> doença pulmonar sintomática/progressiva, cardíaca, neurossarcoidose, ocular grave, hipercalcemia.<br>  – <strong>Tópicos / Intralesionais:</strong> lesões cutâneas localizadas (e colírio na uveíte anterior).<br>• <strong>3. Metotrexato (2ª linha — poupador de corticoide):</strong> imunossupressor mais usado na doença crônica/refratária ou intolerância ao corticoide (ou azatioprina/leflunomida). <em>(3ª linha: anti-TNF — infliximabe/adalimumabe).</em><br>• <strong>4. Cloroquina / Hidroxicloroquina:</strong> <strong>sarcoidose cutânea</strong> (ex.: lúpus pérnio) e <strong>hipercalcemia</strong> (inibem a 1α-hidroxilase dos macrófagos no granuloma!).",
       "mnemonic": "Sarcoidose usa TUDO conforme o caso: Assintomático = Expectante | 1ª linha = Corticoide (sistêmico ou intralesional) | 2ª linha = Metotrexato | Pele/Cálcio = Cloroquina!",
       "source": "FGV (Pneumologia / Reumatologia / Dermatologia)"
+    },
+    {
+      "id": 1161,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Esporotricose — Diagnóstico Padrão-Ouro, Clínica & Tratamento",
+      "front": "Qual é o exame laboratorial padrão-ouro/preferencial para o diagnóstico da esporotricose? Qual a transmissão clássica no Brasil, a forma clínica mais comum e o tratamento de 1ª linha?",
+      "back": "• <strong>Diagnóstico padrão-ouro:</strong> <strong>Cultura micológica</strong> do material da lesão (raspado/aspirado/exsudato em ágar Sabouraud — fungo <strong>dimórfico</strong> do complexo <em>Sporothrix</em>).<br>• <strong>Por que NÃO histopatológico?</strong> Em humanos os fungos são escassos no tecido (baixa sensibilidade; achados raros de livro: corpos em charuto / corpos asteroides).<br>• <strong>Transmissão clássica:</strong> <strong>arranhadura/mordedura de GATO doente</strong> (<em>S. brasiliensis</em> — epidemia urbana no Brasil!) ou trauma com <strong>espinho de roseira / vegetais / solo</strong> (<em>\"doença do jardineiro\"</em>).<br>• <strong>Clínica mais comum:</strong> <strong>Linfocutânea</strong> — cancro de inoculação + <strong>linfangite nodular ascendente</strong> (nódulos em fila / \"rosário\" subindo pelo braço).<br>• <strong>Tratamento de 1ª linha:</strong> <strong>Itraconazol VO</strong> (manter 2–4 sem após cura clínica). <em>(Alternativa: iodeto de potássio; <strong>gestantes:</strong> termoterapia local ou Anfotericina B se grave/disseminada — itraconazol é teratogênico!).</em>",
+      "mnemonic": "Esporotricose = Gato/Roseira + Nódulos em fila no braço + Padrão-ouro CULTURA + 1ª linha ITRACONAZOL (gestante = termoterapia / Anfo B)!",
+      "source": "FGV (Infectologia / Dermatologia)"
     }
   ],
   "fgv_tables": [
