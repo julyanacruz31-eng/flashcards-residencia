@@ -5176,6 +5176,16 @@
       "back": "• <strong>Contraindicações ABSOLUTAS ao Metotrexato:</strong><br>  1. <strong>GESTAÇÃO (Categoria X!)</strong> e <strong>LACTAÇÃO</strong> — antagonista do ácido fólico, altamente <strong>teratogênico e abortivo</strong> (usado inclusive na gravidez ectópica!). Suspender 1–3 meses antes de engravidar.<br>  2. <strong>Hepatopatia crônica grave / cirrose / etilismo importante</strong>.<br>  3. <strong>Insuficiência renal grave (ClCr &lt; 30 mL/min)</strong>.<br>  4. <strong>Discrasia sanguínea grave (pancitopenia)</strong> ou <strong>imunodeficiência / infecção grave ativa</strong>.<br>• <strong>NÃO são contraindicações absolutas:</strong> Doença de Crohn (o MTX até <em>trata</em> Crohn!), diabetes (só monitorar fígado), anemia leve, histórico de hepatite prévia curada.<br>• <strong>Regra de ouro no uso semanal de MTX:</strong> associar sempre <strong>Ácido Fólico</strong> (5 mg/semana, 24–48h após o MTX) para prevenir estomatite/aftas, mielotoxicidade e hepatotoxicidade! <em>(Na intoxicação grave por MTX → antídoto: <strong>Ácido Folínico / Leucovorina</strong>!).</em>",
       "mnemonic": "MTX = Categoria X na GESTAÇÃO (trata ectópica!) + Lactação + Cirrose + ClCr < 30! Sempre associar Ácido Fólico (e antídoto da intoxicação = Ácido Folínico/Leucovorina!).",
       "source": "FGV (Reumatologia / Dermatologia / GO)"
+    },
+    {
+      "id": 1172,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "Lúpus Eritematoso Discoide (LED) — Clínica Clássica & Tratamento",
+      "front": "Placas rosadas/violáceas com atrofia central e descamação aderente em face, couro cabeludo (com alopecia cicatricial) e pavilhões auriculares: qual o diagnóstico e o tratamento de 1ª linha?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Lúpus Eritematoso Discoide (LED — Lúpus cutâneo crônico)</strong>.<br>• <strong>Achados clássicos de prova:</strong><br>  – Placas eritematovioláceas bem delimitadas com <strong>atrofia central</strong>, discromia e <strong>descamação aderente com rolhas foliculares</strong> (<em>sinal do tapete de tachas</em>).<br>  – Áreas fotoexpostas: <strong>face</strong>, <strong>concha do pavilhão auricular</strong> (pista clássica!) e <strong>couro cabeludo</strong> → <strong>alopecia CICATRICIAL</strong> (irreversível!).<br>• <strong>Evolução:</strong> ~5–10% evoluem para LES sistêmico (maior risco se lesões disseminadas abaixo do pescoço).<br>• <strong>Tratamento:</strong> <strong>fotoproteção rigorosa</strong> + <strong>corticoide tópico potente/intralesional</strong> + <strong>antimalárico (Hidroxicloroquina)</strong>.<br>• <strong>Diferenciais rápidos:</strong> Psoríase e Dermatite seborreica <em>NÃO</em> causam atrofia central nem alopecia cicatricial; Líquen plano = pápulas poligonais violáceas pruriginosas em punhos/boca.",
+      "mnemonic": "Lúpus Discoide = Atrofia central + Concha auricular + Alopecia CICATRICIAL! Trata com Protetor solar + Corticoide + Hidroxicloroquina.",
+      "source": "FGV (Dermatologia / Reumatologia)"
     }
   ],
   "fgv_tables": [
