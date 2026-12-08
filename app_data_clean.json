@@ -5016,6 +5016,16 @@
       "back": "• <strong>Clínica:</strong> maioria <strong>ASSINTOMÁTICA</strong> (achado incidental em USG; ALT &gt; AST). Estigmas de hepatopatia crônica só na <strong>cirrose avançada</strong>.<br>• <strong>Principal causa de morte:</strong> <strong>Doença cardiovascular</strong> (síndrome metabólica) — antes mesmo da cirrose!<br>• <strong>Histologia (biópsia):</strong> <strong>INDISTINGUÍVEL</strong> da doença hepática alcoólica (ambas têm esteatose, balonização e <strong>corpúsculos de Mallory-Denk</strong>!) → diferenciação é pela <strong>história clínica de etilismo</strong>.<br>• <strong>Estadiamento de fibrose:</strong> <strong>NÃO</strong> biopsiar todos! Usar primeiro métodos <strong>não invasivos</strong> (<strong>FIB-4</strong> + <strong>elastografia/FibroScan</strong>); biópsia só em casos selecionados.<br>• <strong>Cirurgia bariátrica:</strong> excelente opção na obesidade grave com NASH, <strong>EXCETO</strong> na <strong>cirrose descompensada / hipertensão portal grave</strong> (alto risco!).<br>• <strong>Transplante hepático:</strong> indicado na <strong>cirrose descompensada / CHC</strong>, mesmo sabendo-se da maior mortalidade cardiovascular pós-transplante (exige rigorosa avaliação cardíaca pré-op).",
       "mnemonic": "NASH/MASH = 1ª causa de morte é CARDIOVASCULAR! Biópsia = igual ao álcool (tem Mallory!) e NÃO faz em todo mundo (usar FIB-4 + FibroScan). Cirrose descompensada = Transplante (NÃO bariátrica!).",
       "source": "FGV (Gastroenterologia / Hepatologia)"
+    },
+    {
+      "id": 1156,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Nódulos Hepáticos — Adenoma vs HNF vs Hemangioma vs CHC",
+      "front": "Mulher jovem em uso prolongado de ACO com nódulo hepático único de 7 cm, hipervascular na fase arterial e foco hemorrágico intralesional: qual o diagnóstico e a conduta? Como diferenciar dos outros 3 nódulos hepáticos clássicos na TC?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Adenoma hepático</strong> (único tumor hepático benigno com risco de <strong>ruptura/hemorragia</strong> e <strong>malignização para CHC</strong>!).<br>• <strong>Conduta no Adenoma:</strong> <strong>suspender ACO/anabolizante</strong> + <strong>RESSECÇÃO CIRÚRGICA</strong> se:<br>  – <strong>Mulheres:</strong> nódulo <strong>≥ 5 cm</strong> (ou sintomático, sangramento, ou sem regressão após 6 meses sem ACO).<br>  – <strong>Homens:</strong> <strong>SEMPRE operar</strong>, independente do tamanho!<br>• <strong>Diferenciais na TC trifásica:</strong><br>  – <strong>Hemangioma (mais comum):</strong> realce periférico globular com <strong>preenchimento centrípeto progressivo</strong> → <strong>expectante</strong> (NÃO biopsiar, NÃO suspender ACO).<br>  – <strong>Hiperplasia Nodular Focal (HNF):</strong> hipervascular arterial + <strong>CICATRIZ CENTRAL</strong> → <strong>expectante</strong> (sem risco de ruptura/câncer).<br>  – <strong>CHC (maligno):</strong> fígado <strong>cirrótico</strong> + hipervascular arterial + <strong><em>washout</em></strong> na fase portal/tardia.",
+      "mnemonic": "Hemangioma = centrípeto (não mexe!) | HNF = Cicatriz central (não mexe!) | Adenoma = ACO + sangue → ≥ 5 cm ou Homem = OPERA! | CHC = Cirrose + Washout.",
+      "source": "FGV (Gastroenterologia / Cirurgia)"
     }
   ],
   "fgv_tables": [
@@ -6168,6 +6178,46 @@
       ],
       "note": "Todas têm herança autossômica dominante. Na suspeita de NEM-2, pesquisar mutação no gene RET em familiares de 1º grau para indicar tireoidectomia profilática.",
       "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 2087,
+      "area": "clinica",
+      "category": "gastro",
+      "title": "Nódulos Hepáticos: Hemangioma vs HNF vs Adenoma vs CHC",
+      "headers": [
+        "Lesão",
+        "Perfil Clássico",
+        "TC Trifásica / RM (Achado-Chave)",
+        "Conduta"
+      ],
+      "rows": [
+        [
+          "Hemangioma (benigno — mais comum)",
+          "Mulheres, assintomático",
+          "Realce periférico globular descontínuo com enchimento CENTRÍPETO progressivo",
+          "Conservadora (NÃO operar, NÃO biopsiar, NÃO suspender ACO)"
+        ],
+        [
+          "Hiperplasia Nodular Focal — HNF (benigno)",
+          "Mulheres jovens",
+          "Realce arterial intenso homogêneo + CICATRIZ CENTRAL (realce tardio)",
+          "Conservadora (sem risco de ruptura ou malignização)"
+        ],
+        [
+          "Adenoma Hepático (benigno — PERIGOSO!)",
+          "Mulher jovem + ACO | Homem + anabolizante",
+          "Realce arterial homogêneo, SEM cicatriz central, pode ter foco hemorrágico/gordura",
+          "Suspender ACO + RESSECÇÃO se ≥ 5 cm (mulher), sangramento/sintomas, ou TODOS os homens"
+        ],
+        [
+          "Carcinoma Hepatocelular — CHC (maligno)",
+          "Cirrose (HBV, HCV, álcool, NASH)",
+          "Hipervascular na fase arterial + WASHOUT (lavagem rápida) na fase portal/tardia",
+          "Ressecção / Transplante (Critérios de Milão) / Ablação / TACE"
+        ]
+      ],
+      "note": "Dos 3 tumores benignos do fígado, o ADENOMA é o único que pode romper (hemoperitônio) e malignizar (especialmente subtipo beta-catenina mutada e em homens)!",
+      "source": "FGV (Gastroenterologia / Cirurgia)"
     }
   ]
 }
