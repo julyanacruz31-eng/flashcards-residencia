@@ -5006,6 +5006,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Acalasia (megaesôfago)</strong> — no Brasil lembrar de <strong>Doença de Chagas</strong> (destruição do plexo mioentérico de Auerbach) ou idiopática.<br>• <strong>Exames:</strong><br>  – <strong>EDA:</strong> obrigatória para excluir neoplasia (<strong>pseudoacalasia</strong>).<br>  – <strong>Esofagografia baritada:</strong> afilamento distal em <strong>\"bico de pássaro\"</strong> + dilatação.<br>  – <strong>Manometria esofágica (padrão-ouro!):</strong> <strong>aperistalse</strong> do corpo + <strong>falha de relaxamento do EEI</strong> (esfíncter esofageano <em>INFERIOR</em>).<br>• <strong>Classificação de Mascarenhas &amp; Conduta:</strong><br>  – <strong>Grau I (&lt; 4 cm):</strong> clínico / dilatação / POEM / Heller.<br>  – <strong>Grau II (4–7 cm) &amp; Grau III (7–10 cm):</strong> <strong>Esofagomiotomia distal (Heller) + Fundoplicatura parcial (antirrefluxo: Dor/Toupet/Pinotti)</strong> (ou POEM).<br>  – <strong>Grau IV (&gt; 10 cm — dolicomegaesôfago):</strong> <strong>Esofagectomia</strong>.<br>• <strong>Toxina botulínica (no EEI!):</strong> apenas em <strong>idosos frágeis / alto risco cirúrgico</strong> (efeito temporário).",
       "mnemonic": "Acalasia 'bico de pássaro': Padrão-ouro = Manometria (EEI não relaxa). 4–10 cm (Graus II–III) = Heller + Antirrefluxo! > 10 cm (Grau IV) = Esofagectomia!",
       "source": "FGV (Gastroenterologia / Cirurgia)"
+    },
+    {
+      "id": 1155,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "DHGNA / NASH (MASLD / MASH) — Diagnóstico, Histologia e Conduta",
+      "front": "Sobre DHGNA/NASH (atual MASLD/MASH): qual a principal causa de morte, como diferenciar histologicamente da hepatite alcoólica, como rastrear fibrose e quando indicar bariátrica ou transplante?",
+      "back": "• <strong>Clínica:</strong> maioria <strong>ASSINTOMÁTICA</strong> (achado incidental em USG; ALT &gt; AST). Estigmas de hepatopatia crônica só na <strong>cirrose avançada</strong>.<br>• <strong>Principal causa de morte:</strong> <strong>Doença cardiovascular</strong> (síndrome metabólica) — antes mesmo da cirrose!<br>• <strong>Histologia (biópsia):</strong> <strong>INDISTINGUÍVEL</strong> da doença hepática alcoólica (ambas têm esteatose, balonização e <strong>corpúsculos de Mallory-Denk</strong>!) → diferenciação é pela <strong>história clínica de etilismo</strong>.<br>• <strong>Estadiamento de fibrose:</strong> <strong>NÃO</strong> biopsiar todos! Usar primeiro métodos <strong>não invasivos</strong> (<strong>FIB-4</strong> + <strong>elastografia/FibroScan</strong>); biópsia só em casos selecionados.<br>• <strong>Cirurgia bariátrica:</strong> excelente opção na obesidade grave com NASH, <strong>EXCETO</strong> na <strong>cirrose descompensada / hipertensão portal grave</strong> (alto risco!).<br>• <strong>Transplante hepático:</strong> indicado na <strong>cirrose descompensada / CHC</strong>, mesmo sabendo-se da maior mortalidade cardiovascular pós-transplante (exige rigorosa avaliação cardíaca pré-op).",
+      "mnemonic": "NASH/MASH = 1ª causa de morte é CARDIOVASCULAR! Biópsia = igual ao álcool (tem Mallory!) e NÃO faz em todo mundo (usar FIB-4 + FibroScan). Cirrose descompensada = Transplante (NÃO bariátrica!).",
+      "source": "FGV (Gastroenterologia / Hepatologia)"
     }
   ],
   "fgv_tables": [
