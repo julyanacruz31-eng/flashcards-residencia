@@ -5226,6 +5226,16 @@
       "back": "• <strong>Exame que confirma DM1 autoimune (DM1A):</strong> <strong>Autoanticorpos pancreáticos</strong> — principal e mais pedido na prática: <strong>Anticorpo Anti-GAD</strong> (antidescarboxilase do ácido glutâmico)!<br>• <strong>Outros autoanticorpos do DM1:</strong> <strong>ICA</strong> (anti-ilhotas), <strong>IAA</strong> (anti-insulina — mais comum em crianças pequenas), <strong>Anti-IA2</strong> (antitirosina fosfatase) e <strong>Anti-ZnT8</strong>.<br>• <strong>Peptídeo C baixo/indetectável:</strong> indica falência da produção endógena de insulina.<br>• <strong>Por que NÃO HbA1c nem TOTG?</strong> Ambos diagnosticam <em>diabetes</em>, mas <strong>NÃO diferenciam</strong> DM1 de DM2! <em>(Anti-microssomal/anti-TPO = Tireoidite de Hashimoto!).</em><br>• <strong>Pérola extra:</strong> <strong>Anti-GAD (+)</strong> em adulto &gt; 30 anos magro que inicialmente não precisa de insulina = <strong>LADA</strong> (DM autoimune latente do adulto).",
       "mnemonic": "DM1 clássico / LADA = Anti-GAD (+) (+ ICA, IAA, IA2, ZnT8) e Peptídeo C baixo! HbA1c/TOTG não diferenciam DM1 de DM2!",
       "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 1177,
+      "area": "clinica",
+      "category": "has",
+      "topic": "IECA (Enalapril) — Angioedema por Bradicinina & Tosse Seca",
+      "front": "Hipertensa em uso de Enalapril, Anlodipino, HCTZ, AAS e Sinvastatina apresenta edema gradual de lábios e região periorbitária há 2 dias (sem urticária). Qual a droga culpada, o mediador envolvido e a conduta?",
+      "back": "• <strong>Droga culpada:</strong> <strong>Maleato de Enalapril (IECA)</strong> → <strong>Angioedema induzido por IECA</strong>!<br>• <strong>Mecanismo:</strong> inibição da ECA (cininase II) → <strong>acúmulo de BRADICININA</strong> (mesmo mediador da <strong>tosse seca</strong>!).<br>• <strong>3 Pérolas de prova:</strong><br>  1. Pode surgir <strong>mesmo após anos</strong> de uso contínuo do IECA.<br>  2. Por ser mediado por <strong>bradicinina</strong> (e NÃO histamina), <strong>NÃO responde bem a anti-histamínicos, corticoide ou adrenalina</strong> — prioridade máxima é <strong>proteger a via aérea</strong> se edema de língua/laringe!<br>  3. <strong>Conduta:</strong> <strong>SUSPENDER o IECA definitivamente</strong> (contraindicado qualquer IECA e <strong>sacubitril-valsartana</strong>!).<br>• <strong>Contraste rápido:</strong> <strong>Anlodipino (BCC)</strong> causa edema de <strong>tornozelos / MMII</strong> (por vasodilatação arteriolar), não angioedema de lábios/pálpebras!",
+      "mnemonic": "IECA (Enalapril) acumula BRADICININA = Tosse seca + Angioedema (lábios/olhos/língua — NÃO responde a anti-histamínico!). Anlodipino = edema de tornozelo!",
+      "source": "FGV (Cardiologia / HAS)"
     }
   ],
   "fgv_tables": [
