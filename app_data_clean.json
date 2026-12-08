@@ -5156,6 +5156,16 @@
       "back": "• <strong>Escada do Dobro do Aciclovir VO (sempre 5x/dia):</strong><br>  1. <strong>200 mg 5x/dia</strong> (ou 400 mg 8/8h): <strong>Herpes Simples (HSV) em IMUNOCOMPETENTE</strong>.<br>  2. <strong>400 mg 5x/dia</strong> (7–10 dias ou até reepitelização): <strong>Herpes Simples localizado em IMUNOSSUPRIMIDO</strong>! <em>(Se disseminado/visceral/grave → Aciclovir EV 5–10 mg/kg 8/8h).</em><br>  3. <strong>800 mg 5x/dia</strong> (7 dias): <strong>Herpes Zóster</strong> (iniciar idealmente ≤ 72h do início das vesículas!).<br>• <strong>Dica extra:</strong> Valaciclovir no Herpes Zóster = 1 g 8/8h por 7 dias (e no HSV = 500 mg–1 g 12/12h).",
       "mnemonic": "Aciclovir 5x/dia = Escada 200 → 400 → 800 mg: 200 = HSV imunocompetente | 400 = HSV IMUNOSSUPRIMIDO | 800 = Herpes Zóster!",
       "source": "FGV (FUNSAÚDE / Dermatologia / Infectologia)"
+    },
+    {
+      "id": 1170,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "Dermatomiosite — Rastreio de Neoplasia Oculta (Paraneoplásica)",
+      "front": "Em qual perfil de paciente com Dermatomiosite é obrigatório investigar neoplasia oculta? Quais são os tumores mais associados, o autoanticorpo de maior risco e os exames de rastreio? (E como NÃO confundir com Esclerodermia?)",
+      "back": "• <strong>Quem rastrear:</strong> <strong>TODO ADULTO</strong> (especialmente &gt; 40 anos) com diagnóstico de <strong>Dermatomiosite</strong> — risco de câncer de <strong>15–30%</strong> (pico nos <strong>3 anos antes até 3 anos após</strong> o diagnóstico!). <em>(Dermatomiosite <strong>juvenil</strong> em crianças NÃO se associa a câncer — dá calcinose!).</em><br>• <strong>Tumores mais associados:</strong> <strong>Ovário</strong> e <strong>Mama</strong> (mulheres), <strong>Pulmão</strong>, <strong>Trato gastrointestinal</strong> (cólon, estômago, pâncreas), <strong>Próstata</strong> e <strong>Linfoma</strong>.<br>• <strong>Autoanticorpos de alto risco para câncer:</strong> <strong>Anti-TIF1-γ</strong> (principal!) e <strong>Anti-NXP2</strong>.<br>• <strong>Exames de rastreio:</strong> anamnese/exame físico completos + exames etários (mamografia, preventivo, colonoscopia, PSA) + <strong>USG transvaginal/pélvico</strong> + <strong>TC de tórax, abdome e pelve</strong>.<br>• <strong>Não confundir com Esclerodermia:</strong> quem divide em <strong>Cutânea Limitada</strong> (CREST, anti-centrômero, HAP) vs <strong>Cutânea Difusa</strong> (anti-Scl-70, fibrose pulmonar, crise renal) é a <strong>Esclerodermia</strong>!",
+      "mnemonic": "DM no adulto = RASTREAR CÂNCER (3 anos antes/depois | Anti-TIF1-γ | Ovário, Mama, Pulmão, TGI)! Limitada vs Difusa = ESCLERODERMIA!",
+      "source": "Revisão FGV (Reumatologia)"
     }
   ],
   "fgv_tables": [
