@@ -5096,6 +5096,16 @@
       "back": "• <strong>Exame laboratorial impeditivo absoluto:</strong> <strong>Beta-HCG</strong> (<strong>gestação é contraindicação ABSOLUTA</strong> ao Glucantime® por risco de <strong>teratogenicidade e abortamento</strong>!).<br>• <strong>Tratamento de escolha na gestante</strong> (LTA ou Calazar): <strong>Anfotericina B lipossomal</strong>.<br>• <strong>Principais toxicidades do Glucantime® (monitorar!):</strong><br>  – <strong>Cardiotoxicidade:</strong> prolongamento do <strong>intervalo QT</strong> / arritmias → pedir <strong>ECG</strong> antes e durante o tratamento! (Contraindicado se QTc &gt; 500 ms ou cardiopatia grave).<br>  – <strong>Nefrotoxicidade, Hepatotoxicidade e Pancreatite</strong> (monitorar Cr, TGO/TGP, amilase/lipase).<br>• <strong>Quando preferir Anfotericina B lipossomal logo de início no Calazar (MS):</strong> gestantes, idade &lt; 1 ano ou &gt; 50 anos, insuficiência renal/hepática/cardíaca, QTc alargado, HIV/imunodeprimidos ou sinais de gravidade.",
       "mnemonic": "Mulher + Glucantime® = Pedir Beta-HCG (Gestação PROÍBE Glucantime → dar Anfo B lipossomal!) + ECG (alarga QT!).",
       "source": "FGV (Infectologia / MS)"
+    },
+    {
+      "id": 1164,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Fasciíte Necrotizante — Tipo 1 vs Tipo 2, Clínica & Conduta de Emergência",
+      "front": "Qual o tipo mais frequente de fasciíte necrotizante (Tipo 1 vs Tipo 2)? Ela exige ferida prévia na pele? Qual o sinal clínico mais precoce e o esquema terapêutico de emergência?",
+      "back": "• <strong>Tipo 1 (Polimicrobiana — MAIS FREQUENTE, ~70–80%):</strong> aeróbios + anaeróbios (diabéticos, imunossuprimidos, pós-op, <strong>Síndrome de Fournier</strong> no períneo).<br>• <strong>Tipo 2 (Monomicrobiana — ~20–30%):</strong> <em>Streptococcus pyogenes</em> (grupo A) ou <em>S. aureus</em> (MRSA) — pode ocorrer em jovens hígidos.<br>• <strong>Porta de entrada:</strong> <strong>PODE ocorrer SEM solução de continuidade da pele</strong> (ex.: trauma contuso/hematoma + via hematogênica)!<br>• <strong>Sinal mais precoce:</strong> <strong>DOR DESPROPORCIONAL</strong> ao exame cutâneo + toxemia/taquicardia (tardiamente: bolhas hemorrágicas, equimoses, necrose, crepitação, anestesia).<br>• <strong>Conduta (EMERGÊNCIA!):</strong><br>  1. <strong>Desbridamento cirúrgico amplo IMEDIATO</strong> (NUNCA atrasar cirurgia por TC/RM!).<br>  2. <strong>ATB EV empírico imediato:</strong> <strong>Vancomicina</strong> (ou Linezolida) + <strong>Pip-Tazo ou Meropenem</strong> + <strong>CLINDAMICINA</strong> (efeito <strong>antitoxina</strong>!).",
+      "mnemonic": "Fasciíte: Tipo 1 = Polimicrobiana (+comum, Fournier/DM) | Pode ser SEM ferida na pele! | Dor desproporcional → Desbridamento IMEDIATO + Vanco + Pip-Tazo/Mero + CLINDAMICINA (antitoxina)!",
+      "source": "FGV (Cirurgia / Infectologia)"
     }
   ],
   "fgv_tables": [
