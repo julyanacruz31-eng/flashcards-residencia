@@ -5216,6 +5216,16 @@
       "back": "• <strong>Principal suspeita:</strong> <strong>Superinfecção pelo Vírus da Hepatite Delta (HDV)</strong> → pedir <strong>Anti-HDV (IgM e IgG)</strong>!<br>• <strong>Regra do HDV:</strong> vírus <strong>defectivo</strong> — <strong>exige HBsAg</strong> (infecção pelo HBV) para se replicar! Transmissão parenteral (drogas injetáveis) e sexual (endêmico na Região Amazônica!).<br>• <strong>Coinfecção (HBV agudo + HDV agudo juntos):</strong><br>  – <strong>Anti-HBc IgM POSITIVO</strong> + Anti-HDV (+).<br>  – Evolução: maioria (~95%) <strong>CURA</strong> (baixa cronificação).<br>• <strong>Superinfecção (HDV agudo em portador CRÔNICO de HBV — este caso!):</strong><br>  – <strong>HBsAg (+), Anti-HBc total (+), Anti-HBc IgM NEGATIVO</strong> + Anti-HDV (+).<br>  – Evolução: <strong>PIOR PROGNÓSTICO!</strong> Alto risco de <strong>hepatite fulminante</strong> e <strong>cronificação rápida para cirrose (~70–90%)</strong>!",
       "mnemonic": "Portador CRÔNICO de HBV (Anti-HBc IgM −) + flare agudo de hepatite = SUPERINFECÇÃO por HDV (pior prognóstico: fulminante/cirrose)! Coinfecção (Anti-HBc IgM +) = maioria cura!",
       "source": "FGV (Infectologia / Hepatologia)"
+    },
+    {
+      "id": 1176,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "DM1 Autoimune (DM1A) & LADA — Autoanticorpos (Anti-GAD) e Peptídeo C",
+      "front": "Jovem de 18 anos, IMC normal, poliúria/polidipsia e glicemia ao acaso de 288 mg/dL (DM já fechado!). Qual exame indica que se trata de DM1 clássico (autoimune) — e por que HbA1c e TOTG não servem para isso?",
+      "back": "• <strong>Exame que confirma DM1 autoimune (DM1A):</strong> <strong>Autoanticorpos pancreáticos</strong> — principal e mais pedido na prática: <strong>Anticorpo Anti-GAD</strong> (antidescarboxilase do ácido glutâmico)!<br>• <strong>Outros autoanticorpos do DM1:</strong> <strong>ICA</strong> (anti-ilhotas), <strong>IAA</strong> (anti-insulina — mais comum em crianças pequenas), <strong>Anti-IA2</strong> (antitirosina fosfatase) e <strong>Anti-ZnT8</strong>.<br>• <strong>Peptídeo C baixo/indetectável:</strong> indica falência da produção endógena de insulina.<br>• <strong>Por que NÃO HbA1c nem TOTG?</strong> Ambos diagnosticam <em>diabetes</em>, mas <strong>NÃO diferenciam</strong> DM1 de DM2! <em>(Anti-microssomal/anti-TPO = Tireoidite de Hashimoto!).</em><br>• <strong>Pérola extra:</strong> <strong>Anti-GAD (+)</strong> em adulto &gt; 30 anos magro que inicialmente não precisa de insulina = <strong>LADA</strong> (DM autoimune latente do adulto).",
+      "mnemonic": "DM1 clássico / LADA = Anti-GAD (+) (+ ICA, IAA, IA2, ZnT8) e Peptídeo C baixo! HbA1c/TOTG não diferenciam DM1 de DM2!",
+      "source": "FGV (Endocrinologia)"
     }
   ],
   "fgv_tables": [
