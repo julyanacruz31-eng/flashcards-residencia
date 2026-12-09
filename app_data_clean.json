@@ -5346,6 +5346,16 @@
       "back": "• <strong>Botrópico (<em>Bothrops</em> — Jararaca, ~85–90% — o mais comum!):</strong> <strong>PROTEOLÍTICA + COAGULANTE + HEMORRÁGICA</strong> (<em>SEM ação neurotóxica!</em>) → dor, edema, bolhas, necrose local + sangramentos + TC incoagulável. Soro: <strong>SAB</strong>.<br>• <strong>Crotálico (<em>Crotalus</em> — Cascavel, ~8%):</strong> <strong>NEUROTÓXICA + MIOTÓXICA + COAGULANTE</strong> → pouca lesão local + <strong>fácies miastênica</strong> (ptose/diplopia) + <strong>rabdomiólise / mioglobinúria (urina escura → IRA!)</strong>. Soro: <strong>SAC</strong>.<br>• <strong>Laquético (<em>Lachesis</em> — Surucucu, ~2–3%):</strong> <strong>Proteolítica + Coagulante + Hemorrágica + NEUROTÓXICA VAGAL</strong> → igual jararaca + <strong>síndrome vagal</strong> (bradicardia, hipotensão, diarreia, sudorese!). Soro: <strong>SABL</strong>.<br>• <strong>Elapídico (<em>Micrurus</em> — Coral Verdadeira, &lt; 1%):</strong> <strong>SOMENTE NEUROTÓXICA</strong> → sem lesão local + fácies miastênica + risco rápido de <strong>paralisia respiratória</strong> (TODO caso é grave!). Soro: <strong>SAE</strong>.",
       "mnemonic": "Jararaca (Botrópico) = Proteolítica + Coagulante + Hemorrágica (ZERO neurotóxica!). Cascavel = Neuro + Mio (urina escura) + Coag! Surucucu = Jararaca + Vagal! Coral = SÓ Neurotóxica!",
       "source": "FGV (Infectologia / Toxicologia / MS)"
+    },
+    {
+      "id": 1189,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "IRA por AINE — Vasoconstrição Aferente (Hemodinâmica) & Triple Whammy",
+      "front": "Qual é o principal mecanismo pelo qual os AINEs causam Injúria Renal Aguda (IRA), retenção hídrica e descompensação da HAS em idosos/hipertensos/diabéticos? O que é o 'Triple Whammy'?",
+      "back": "• <strong>Principal mecanismo:</strong> <strong>Alteração hemodinâmica na microcirculação renal</strong>!<br>  – No rim, as <strong>prostaglandinas (PGE₂/PGI₂)</strong> mantêm a <strong>arteríola AFERENTE (entrada) DILATADA</strong>.<br>  – O <strong>AINE</strong> inibe a COX → bloqueia prostaglandinas → <strong>VASOCONSTRIÇÃO da arteríola AFERENTE</strong> → cai fluxo plasmático renal e TFG (IRA pré-renal/hemodinâmica) + <strong>retenção de Na⁺ e água</strong> (edema + piora da HAS!).<br>• <strong>\"Triple Whammy\" (combo nefrotóxico clássico!):</strong><br>  1. <strong>Diurético</strong> (depleção de volume)<br>  2. <strong>AINE</strong> (fecha a entrada — vasoconstrição <strong>aferente</strong>)<br>  3. <strong>IECA ou BRA</strong> (abre a saída — vasodilatação <strong>eferente</strong>)<br>• <strong>Outros efeitos renais mais raros dos AINEs:</strong> NIA (febre/rash/eosinofilia), hipercalemia (hipoaldosteronismo hiporreninêmico), doença de lesões mínimas e necrose papilar (uso crônico).",
+      "mnemonic": "AINE inibe prostaglandina = FECHA a entrada (arteríola AFERENTE) → IRA hemodinâmica + inchaço + PA sobe! Triple Whammy = Diurético + AINE + IECA/BRA!",
+      "source": "FGV (Nefrologia / Farmacologia)"
     }
   ],
   "fgv_tables": [
