@@ -5356,6 +5356,16 @@
       "back": "• <strong>Principal mecanismo:</strong> <strong>Alteração hemodinâmica na microcirculação renal</strong>!<br>  – No rim, as <strong>prostaglandinas (PGE₂/PGI₂)</strong> mantêm a <strong>arteríola AFERENTE (entrada) DILATADA</strong>.<br>  – O <strong>AINE</strong> inibe a COX → bloqueia prostaglandinas → <strong>VASOCONSTRIÇÃO da arteríola AFERENTE</strong> → cai fluxo plasmático renal e TFG (IRA pré-renal/hemodinâmica) + <strong>retenção de Na⁺ e água</strong> (edema + piora da HAS!).<br>• <strong>\"Triple Whammy\" (combo nefrotóxico clássico!):</strong><br>  1. <strong>Diurético</strong> (depleção de volume)<br>  2. <strong>AINE</strong> (fecha a entrada — vasoconstrição <strong>aferente</strong>)<br>  3. <strong>IECA ou BRA</strong> (abre a saída — vasodilatação <strong>eferente</strong>)<br>• <strong>Outros efeitos renais mais raros dos AINEs:</strong> NIA (febre/rash/eosinofilia), hipercalemia (hipoaldosteronismo hiporreninêmico), doença de lesões mínimas e necrose papilar (uso crônico).",
       "mnemonic": "AINE inibe prostaglandina = FECHA a entrada (arteríola AFERENTE) → IRA hemodinâmica + inchaço + PA sobe! Triple Whammy = Diurético + AINE + IECA/BRA!",
       "source": "FGV (Nefrologia / Farmacologia)"
+    },
+    {
+      "id": 1190,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "Ureterolitíase — Conduta por Tamanho, Sinais de Urgência & Procedimentos",
+      "front": "Qual a conduta em uma ureterolitíase distal de 4 mm não complicada? Quando indicar terapia expulsiva, desobstrução de urgência (Duplo J) e cada procedimento urológico (URS, LECO, NLPC)?",
+      "back": "• <strong>Cálculo ureteral ≤ 5 mm (especialmente distal) NÃO complicado:</strong> <strong>Conduta CONSERVADORA</strong> (<strong>hidratação + analgesia</strong> — <strong>AINE</strong> é 1ª escolha na cólica nefrética!) → 70–90% saem espontaneamente!<br>• <strong>Cálculo ureteral 5–10 mm distal não complicado:</strong> conservador + <strong>Terapia Médica Expulsiva (Tansulosina — α-bloqueador)</strong> por até 4–6 semanas.<br>• <strong>EMERGÊNCIA UROLÓGICA (desobstrução IMEDIATA: Duplo J ou Nefrostomia + ATB EV!):</strong><br>  – <strong>Pielonefrite obstrutiva / febre / sepse</strong> (NUNCA fazer URS/LECO na infecção ativa!)<br>  – <strong>IRA pós-renal / anúria / rim único obstruído</strong><br>  – <strong>Dor refratária / vômitos incoercíveis</strong><br>• <strong>Procedimentos eletivos (falha conservador ou &gt; 10 mm):</strong><br>  – <strong>Ureteroscopia (URS):</strong> ureter distal/médio, obesos, gestantes, coagulopatia.<br>  – <strong>LECO:</strong> rim ou ureter proximal &lt; 2 cm (ruim em obesos; contraindicada em gestante/infecção/coagulopatia).<br>  – <strong>Nefrolitotomia percutânea (NLPC):</strong> cálculo renal <strong>&gt; 2 cm</strong> ou <strong>coraliforme</strong>.",
+      "mnemonic": "Pedra ≤ 5 mm distal sem febre/IRA = Conservador (Hidratação + AINE)! Febre + obstrução = Duplo J / Nefrostomia URGENTE! Renal > 2 cm / coraliforme = NLPC!",
+      "source": "FGV (Urologia / Emergência)"
     }
   ],
   "fgv_tables": [
