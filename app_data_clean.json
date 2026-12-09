@@ -5256,6 +5256,16 @@
       "back": "• <strong>Hemorragia Intraparenquimatosa (HIP) primária:</strong><br>  – <strong>1ª causa geral:</strong> <strong>Hipertensão Arterial (HAS)</strong> — ruptura de microaneurismas de Charcot-Bouchard em <strong>núcleos da base (putâmen), tálamo, ponte e cerebelo</strong>.<br>  – <strong>Idosos com hemorragias LOBARES recorrentes:</strong> <strong>Angiopatia amiloide cerebral</strong>.<br>• <strong>Hemorragia Subaracnoidea (HSA):</strong><br>  – <strong>Causa mais comum no GERAL:</strong> <strong>TCE (trauma)</strong>.<br>  – <strong>Causa mais comum de HSA ESPONTÂNEA (não traumática):</strong> <strong>Ruptura de aneurisma intracraniano sacular (~80–85%)</strong> (clínica: cefaleia súbita \"em trovoada\" + rigidez de nuca; complicação clássica entre 4º–14º dia: <strong>vasoespasmo</strong> → profilaxia com <strong>Nimodipino</strong>!).<br>• <strong>Exame inicial de escolha em TODO AVE:</strong> <strong>TC de crânio SEM contraste</strong> — sensibilidade ~95–100% para <strong>sangue agudo</strong> (hiperdenso/branco)! <em>(A clínica sozinha não diferencia AVCi de AVCh; FA é causa de AVCi cardioembólico!).</em>",
       "mnemonic": "HIP = HAS (putâmen/tálamo/ponte/cerebelo) ou Amiloide (lobar/idoso)! HSA: Geral = TCE | Espontânea = Aneurisma sacular (85%) + Nimodipino contra vasoespasmo! TC s/ contraste = quase 100% p/ sangue!",
       "source": "FGV (Neurologia / Emergência)"
+    },
+    {
+      "id": 1180,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "DRC / Nefropatia Diabética — Indicador de Redução da Progressão Renal",
+      "front": "Após otimizar o tratamento nefroprotetor de um paciente com DRC por DM + HAS e albuminúria (IECA/BRA + iSGLT2 + controle pressórico), qual é o principal indicador de redução da progressão da doença renal? Por que NÃO é a queda da creatinina?",
+      "back": "• <strong>Indicador principal de redução da progressão da DRC:</strong> <strong>REDUÇÃO DA PROTEINÚRIA / ALBUMINÚRIA</strong> (meta KDIGO: redução <strong>≥ 30%</strong> na relação albumina/creatinina urinária!).<br>• <strong>Por quê?</strong> A proteinúria é diretamente nefrotóxica (lesão tubulointersticial/fibrose) e é o <strong>melhor preditor clínico</strong> de resposta à nefroproteção.<br>• <strong>Por que NÃO 'diminuição da creatinina sérica'?</strong> Na DRC estabelecida, ao iniciar/otimizar <strong>IECA/BRA</strong> e <strong>iSGLT2</strong>, a redução da pressão intraglomerular pode inclusive causar <strong>elevação discreta inicial da creatinina (até 25–30% é aceitável!)</strong> — o objetivo não é normalizar a Cr, e sim <strong>reduzir a proteinúria e frear a queda futura da TFG</strong>!<br>• <strong>Lembrete de nefroproteção na DRC diabética (KDIGO):</strong> <strong>IECA ou BRA</strong> (dose máx tolerada) + <strong>iSGLT2</strong> (dapa/empagliflozina) + <strong>Finerenona</strong> (se albuminúria persistente) + controle de PA (&lt; 130×80).",
+      "mnemonic": "DRC otimizada = Olhar REDUÇÃO DA PROTEINÚRIA (≥ 30%)! Creatinina pode até subir um pouco (≤ 30%) ao iniciar IECA/iSGLT2!",
+      "source": "FGV (Nefrologia / Endocrinologia)"
     }
   ],
   "fgv_tables": [
