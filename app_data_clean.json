@@ -5386,6 +5386,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Espondilodiscite / Osteomielite vertebral hematogênica</strong> (coluna lombar é o local mais acometido!).<br>• <strong>Principal agente (geral e em UDI):</strong> <strong><em>Staphylococcus aureus</em></strong> (&gt; 50–70% dos casos; em UDI lembrar também de MRSA e <em>Pseudomonas</em>; na anemia falciforme: <em>S. aureus</em> + <em>Salmonella</em>; na forma crônica/fria: <em>M. tuberculosis</em> — Mal de Pott!).<br>• <strong>Exame de imagem padrão-ouro:</strong> <strong>Ressonância Magnética (RM) de coluna com contraste</strong>.<br>• <strong>Tratamento (por 6 semanas):</strong><br>  – <strong>MSSA (sensível):</strong> <strong>Oxacilina</strong> (ou Cefazolina) EV!<br>  – <strong>Empírico inicial em UDI/grave (cobrindo MRSA):</strong> <strong>Vancomicina</strong> (± cobertura para Gram-negativos/<em>Pseudomonas</em> até resultado das hemoculturas!).<br>• <strong>Dica extra em UDI com bacteremia por <em>S. aureus</em>:</strong> sempre pesquisar <strong>Endocardite infecciosa</strong> (valva tricúspide!).",
       "mnemonic": "Espondilodiscite (L2–L3 + febre + UDI) = S. aureus nº 1 → Oxacilina (MSSA) / Vancomicina (MRSA) por 6 semanas! Imagem = RM de coluna!",
       "source": "FGV (Infectologia)"
+    },
+    {
+      "id": 1193,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Dengue (Ministério da Saúde) — Grupos A, B, C e D (Prova do Laço = Grupo B!)",
+      "front": "Suspeita de dengue SEM sinais de alarme, porém com PROVA DO LAÇO POSITIVA: qual o grupo de estadiamento (MS) e a conduta recomendada? Qual a diferença entre Grupos A, B, C e D?",
+      "back": "• <strong>Grupo B (este caso!):</strong> SEM sinais de alarme, mas com <strong>Prova do Laço positiva</strong> (≥ 20 petéquias em adulto / ≥ 10 em criança em 2,5×2,5 cm), sangramento espontâneo de pele (petéquias), ou condições especiais/comorbidades (&lt; 2a, gestante, &gt; 65a, HAS, DM, DRC, risco social).<br>  → <strong>Conduta:</strong> <strong>Hidratação ORAL (60 mL/kg/dia)</strong> + <strong>leito de OBSERVAÇÃO até resultado do HEMOGRAMA</strong> (Ht/plaquetas)! (Ht normal → alta c/ retorno diário; Ht ↑ → Grupo C!).<br>• <strong>Grupo A:</strong> sem alarme, prova do laço (−), sem comorbidades → <strong>hidratação oral domiciliar + acompanhamento ambulatorial</strong>.<br>• <strong>Grupo C (Sinais de Alarme):</strong> dor abdominal intensa/contínua, vômitos persistentes, derrames cavitários, hipotensão postural, hepatomegalia &gt; 2 cm, sangramento de mucosa, letargia/irritabilidade, aumento progressivo do Ht → <strong>hidratação VENOSA + internação ≥ 48h</strong>.<br>• <strong>Grupo D (Dengue Grave):</strong> choque, sangramento grave ou disfunção grave de órgãos → <strong>expansão EV rápida (20 mL/kg em até 20 min) + UTI</strong>.",
+      "mnemonic": "Dengue MS: A = casa (oral) | B (Laço + / comorbidade) = ORAL em OBSERVAÇÃO até hemograma! | C (Alarme) = EV + enfermaria 48h | D (Choque/Grave) = EV 20 min + UTI!",
+      "source": "FGV (Infectologia / Ministério da Saúde)"
     }
   ],
   "fgv_tables": [
@@ -6683,6 +6693,46 @@
         ]
       ],
       "note": "Nunca fazer torniquete, sucção, incisão ou aplicar substâncias na picada! Lavar com água e sabão, manter membro elevado e administrar soroterapia específica conforme gravidade.",
+      "source": "FGV / Ministério da Saúde"
+    },
+    {
+      "id": 2090,
+      "area": "clinica",
+      "category": "infectologia",
+      "title": "Classificação Clínica e Conduta na Dengue (Ministério da Saúde)",
+      "headers": [
+        "Grupo",
+        "Critérios Clínicos",
+        "Local / Seguimento",
+        "Hidratação & Exames"
+      ],
+      "rows": [
+        [
+          "Grupo A",
+          "Sem sinais de alarme, prova do laço (−), sem sangramentos, sem comorbidades/risco social",
+          "Ambulatorial (domiciliar)",
+          "VO 60 mL/kg/dia (1/3 SRO + 2/3 líquidos); hemograma a critério médico"
+        ],
+        [
+          "Grupo B",
+          "Sem sinais de alarme + Prova do Laço (+) OU petéquias OU comorbidades/gestante/<2a/>65a/risco social",
+          "Leito de OBSERVAÇÃO até resultado de exames",
+          "VO 60 mL/kg/dia + HEMOGRAMA obrigatório (se Ht normal → alta c/ retorno diário)"
+        ],
+        [
+          "Grupo C",
+          "SINAIS DE ALARME (dor abdominal intensa, vômitos persistentes, sangramento mucosa, derrames, letargia, Ht ↑)",
+          "Internação hospitalar (mínimo 48h)",
+          "Hidratação VENOSA (10 mL/kg na 1ª hora) + exames completos (hemograma, albumina, TGO/TGP)"
+        ],
+        [
+          "Grupo D",
+          "DENGUE GRAVE (choque, extravasamento grave c/ desconforto respiratório, sangramento grave, disfunção orgânica)",
+          "Leito de UTI (emergência)",
+          "Expansão EV rápida 20 mL/kg em até 20 min (até 3×) + suporte intensivo"
+        ]
+      ],
+      "note": "Proibidos em TODOS os grupos: AINEs e AAS (risco de sangramento e Síndrome de Reye)! Analgésicos permitidos: Dipirona ou Paracetamol.",
       "source": "FGV / Ministério da Saúde"
     }
   ]
