@@ -5326,6 +5326,16 @@
       "back": "• <strong>5 Critérios (precisa de ≥ 3 de 5):</strong><br>  1. <strong>Circunferência abdominal:</strong> Homens <strong>&gt; 102 cm</strong> | Mulheres <strong>&gt; 88 cm</strong> <em>(IDF/SBD: ≥ 90–94 / ≥ 80 cm)</em>.<br>  2. <strong>Triglicerídeos:</strong> <strong>≥ 150 mg/dL</strong> (ou em tratamento).<br>  3. <strong>HDL-c baixo:</strong> Homens <strong>&lt; 40 mg/dL</strong> | Mulheres <strong>&lt; 50 mg/dL</strong>.<br>  4. <strong>Pressão arterial:</strong> <strong>≥ 130 × 85 mmHg</strong> (ou em uso de anti-hipertensivo).<br>  5. <strong>Glicemia de jejum:</strong> <strong>≥ 100 mg/dL</strong> (ou DM2 em tratamento).<br>• <strong>⚠️ PEGADINHA:</strong> <strong>LDL-colesterol NÃO entra</strong> nos critérios de Síndrome Metabólica!<br>• <strong>Abordagem primária:</strong> <strong>redução do peso corporal</strong> (MEV: dieta + atividade física) para combater a resistência insulínica.<br>• <strong>Manifestação hepática:</strong> <strong>DHGNA / MASLD</strong> (além de SOP, hiperuricemia/gota, SAOS e alto risco CV!).",
       "mnemonic": "Síndrome Metabólica (≥ 3 de 5): Barriga + TG ≥ 150 + HDL < 40/50 + PA ≥ 130×85 + GJ ≥ 100! LDL NÃO entra! 1ª medida = Perder peso!",
       "source": "FGV (Endocrinologia / Clínica Médica)"
+    },
+    {
+      "id": 1187,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Doença de Graves / Hipertireoidismo — Manifestações Cardiovasculares",
+      "front": "Qual é a manifestação cardiovascular MAIS FREQUENTE na Doença de Graves (hipertireoidismo)? Qual a pegadinha com Fibrilação Atrial e com o tipo de Insuficiência Cardíaca?",
+      "back": "• <strong>Manifestação cardiovascular MAIS FREQUENTE:</strong> <strong>Taquicardia sinusal</strong> (~60–90% dos pacientes, presente mesmo em repouso/sono — por ↑ receptores β-adrenérgicos e ação direta do T3 no nó sinusal!).<br>• <strong>Pegadinha 1 — Fibrilação Atrial (FA):</strong> é a arritmia sustentada mais comum no hipertireoidismo, porém ocorre em <strong>~10–15%</strong> dos casos (especialmente <strong>idosos &gt; 60 anos</strong>) → menos frequente que taquicardia sinusal!<br>• <strong>Pegadinha 2 — Insuficiência Cardíaca:</strong> o hipertireoidismo causa <strong>IC de ALTO DÉBITO</strong> (↓ resistência vascular sistêmica + ↑ FC/contratilidade — junto com anemia grave, beribéri/deficiência de B1, fístula AV e Paget extenso!), <em>NUNCA baixo débito</em>!<br>• <strong>Outro achado clássico:</strong> <strong>hipertensão arterial sistólica</strong> com <strong>pressão de pulso alargada</strong> (divergente).<br>• <strong>Sintomático de escolha:</strong> <strong>Betabloqueador</strong> (propranolol — controla FC, tremor e ainda reduz conversão periférica T4 → T3!).",
+      "mnemonic": "Graves no coração: +Frequente = Taquicardia Sinusal! Idoso = FA (10–15%)! IC = ALTO débito! Sintomático = Propranolol!",
+      "source": "FGV (Endocrinologia / Cardiologia)"
     }
   ],
   "fgv_tables": [
