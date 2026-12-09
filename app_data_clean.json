@@ -5266,6 +5266,16 @@
       "back": "• <strong>Indicador principal de redução da progressão da DRC:</strong> <strong>REDUÇÃO DA PROTEINÚRIA / ALBUMINÚRIA</strong> (meta KDIGO: redução <strong>≥ 30%</strong> na relação albumina/creatinina urinária!).<br>• <strong>Por quê?</strong> A proteinúria é diretamente nefrotóxica (lesão tubulointersticial/fibrose) e é o <strong>melhor preditor clínico</strong> de resposta à nefroproteção.<br>• <strong>Por que NÃO 'diminuição da creatinina sérica'?</strong> Na DRC estabelecida, ao iniciar/otimizar <strong>IECA/BRA</strong> e <strong>iSGLT2</strong>, a redução da pressão intraglomerular pode inclusive causar <strong>elevação discreta inicial da creatinina (até 25–30% é aceitável!)</strong> — o objetivo não é normalizar a Cr, e sim <strong>reduzir a proteinúria e frear a queda futura da TFG</strong>!<br>• <strong>Lembrete de nefroproteção na DRC diabética (KDIGO):</strong> <strong>IECA ou BRA</strong> (dose máx tolerada) + <strong>iSGLT2</strong> (dapa/empagliflozina) + <strong>Finerenona</strong> (se albuminúria persistente) + controle de PA (&lt; 130×80).",
       "mnemonic": "DRC otimizada = Olhar REDUÇÃO DA PROTEINÚRIA (≥ 30%)! Creatinina pode até subir um pouco (≤ 30%) ao iniciar IECA/iSGLT2!",
       "source": "FGV (Nefrologia / Endocrinologia)"
+    },
+    {
+      "id": 1181,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Pé Diabético Infectado Grave + Sepse — Controle Cirúrgico do Foco",
+      "front": "Diabética com pé infectado grave (úlcera purulenta, edema, calor, rubor) e sepse permanece febril, taquicárdica e hiperglicêmica após 36h de ATB EV amplo (Pip-Tazo + Metronidazol), fluidos e insulina. Qual a conduta com maior chance de reverter a sepse?",
+      "back": "• <strong>Conduta prioritária:</strong> <strong>Referenciar para TRATAMENTO CIRÚRGICO (controle do foco infeccioso!)</strong> — <strong>desbridamento amplo, drenagem de abscessos profundos</strong> (e avaliação vascular / amputação se necrose extensa ou isquemia crítica).<br>• <strong>Regra de ouro da Sepse (Surviving Sepsis / IWGDF):</strong> <strong>nenhum antibiótico</strong> (nem escalonar para Meropenem + Vancomicina!) substitui o <strong>controle cirúrgico do foco</strong> em tecido necrótico, abscesso fechado ou infecção profunda do pé diabético!<br>• <strong>Outras armadilhas clássicas:</strong> esperar 14 dias de ATB (mortal!), só hiper-hidratar ou dar O₂ com SatO₂ 94% não eliminam a fonte séptica.",
+      "mnemonic": "Pé diabético grave + pus + sepse que não melhora com ATB amplo = CONTROLE DE FOCO CIRÚRGICO (desbridar/drenar)! ATB não penetra em necrose/pus!",
+      "source": "FGV (Cirurgia / Infectologia / Emergência)"
     }
   ],
   "fgv_tables": [
