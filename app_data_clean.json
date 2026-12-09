@@ -5236,6 +5236,16 @@
       "back": "• <strong>Droga culpada:</strong> <strong>Maleato de Enalapril (IECA)</strong> → <strong>Angioedema induzido por IECA</strong>!<br>• <strong>Mecanismo:</strong> inibição da ECA (cininase II) → <strong>acúmulo de BRADICININA</strong> (mesmo mediador da <strong>tosse seca</strong>!).<br>• <strong>3 Pérolas de prova:</strong><br>  1. Pode surgir <strong>mesmo após anos</strong> de uso contínuo do IECA.<br>  2. Por ser mediado por <strong>bradicinina</strong> (e NÃO histamina), <strong>NÃO responde bem a anti-histamínicos, corticoide ou adrenalina</strong> — prioridade máxima é <strong>proteger a via aérea</strong> se edema de língua/laringe!<br>  3. <strong>Conduta:</strong> <strong>SUSPENDER o IECA definitivamente</strong> (contraindicado qualquer IECA e <strong>sacubitril-valsartana</strong>!).<br>• <strong>Contraste rápido:</strong> <strong>Anlodipino (BCC)</strong> causa edema de <strong>tornozelos / MMII</strong> (por vasodilatação arteriolar), não angioedema de lábios/pálpebras!",
       "mnemonic": "IECA (Enalapril) acumula BRADICININA = Tosse seca + Angioedema (lábios/olhos/língua — NÃO responde a anti-histamínico!). Anlodipino = edema de tornozelo!",
       "source": "FGV (Cardiologia / HAS)"
+    },
+    {
+      "id": 1178,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Síndrome Hepatorrenal (SHR) — Fisiopatologia, Diagnóstico & Tratamento",
+      "front": "Qual a fisiopatologia e o tratamento de 1ª linha da Síndrome Hepatorrenal (SHR) na cirrose com ascite? O que devemos SUSPENDER imediatamente e qual o único tratamento definitivo?",
+      "back": "• <strong>Fisiopatologia:</strong> hipertensão portal → <strong>vasodilatação esplâncnica</strong> → queda do volume arterial efetivo → ativação do SRAA/simpático → <strong>vasoconstrição renal grave</strong> (IRA funcional — rim estruturalmente normal, sem resposta à expansão com albumina após 48h!).<br>• <strong>Tratamento farmacológico (2 pilares):</strong> <strong>ALBUMINA IV + VASOCONSTRITOR ESPLÂNCNICO</strong>:<br>  1. <strong>Albumina + Terlipressina</strong> (1ª escolha onde disponível).<br>  2. <strong>Albumina + Noradrenalina</strong> (em UTI, acesso central).<br>  3. <strong>Albumina + Midodrina + Octreotida</strong> (esquema clássico de enfermaria!).<br>• <strong>O que SUSPENDER imediatamente:</strong> <strong>DIURÉTICOS</strong> (espironolactona, furosemida — pegadinha da letra D!), <strong>betabloqueadores</strong> (propranolol se hipotenso) e nefrotóxicos (AINEs, aminoglicosídeos)!<br>• <strong>Único tratamento DEFINITIVO:</strong> <strong>Transplante hepático</strong>.",
+      "mnemonic": "SHR = ALBUMINA + Vasoconstritor (Terlipressina | Noradrenalina | Midodrina + Octreotida)! SUSPENDER diuréticos e BB! Definitivo = Transplante!",
+      "source": "FGV (Gastroenterologia / Hepatologia)"
     }
   ],
   "fgv_tables": [
