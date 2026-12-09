@@ -5246,6 +5246,16 @@
       "back": "• <strong>Fisiopatologia:</strong> hipertensão portal → <strong>vasodilatação esplâncnica</strong> → queda do volume arterial efetivo → ativação do SRAA/simpático → <strong>vasoconstrição renal grave</strong> (IRA funcional — rim estruturalmente normal, sem resposta à expansão com albumina após 48h!).<br>• <strong>Tratamento farmacológico (2 pilares):</strong> <strong>ALBUMINA IV + VASOCONSTRITOR ESPLÂNCNICO</strong>:<br>  1. <strong>Albumina + Terlipressina</strong> (1ª escolha onde disponível).<br>  2. <strong>Albumina + Noradrenalina</strong> (em UTI, acesso central).<br>  3. <strong>Albumina + Midodrina + Octreotida</strong> (esquema clássico de enfermaria!).<br>• <strong>O que SUSPENDER imediatamente:</strong> <strong>DIURÉTICOS</strong> (espironolactona, furosemida — pegadinha da letra D!), <strong>betabloqueadores</strong> (propranolol se hipotenso) e nefrotóxicos (AINEs, aminoglicosídeos)!<br>• <strong>Único tratamento DEFINITIVO:</strong> <strong>Transplante hepático</strong>.",
       "mnemonic": "SHR = ALBUMINA + Vasoconstritor (Terlipressina | Noradrenalina | Midodrina + Octreotida)! SUSPENDER diuréticos e BB! Definitivo = Transplante!",
       "source": "FGV (Gastroenterologia / Hepatologia)"
+    },
+    {
+      "id": 1179,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "AVE Hemorrágico — HIP (HAS / Amiloide) vs HSA (TCE / Aneurisma)",
+      "front": "Quais são as causas mais comuns de Hemorragia Intraparenquimatosa (HIP) e de Hemorragia Subaracnoidea (HSA — geral vs espontânea)? Qual o exame inicial de escolha e por quê?",
+      "back": "• <strong>Hemorragia Intraparenquimatosa (HIP) primária:</strong><br>  – <strong>1ª causa geral:</strong> <strong>Hipertensão Arterial (HAS)</strong> — ruptura de microaneurismas de Charcot-Bouchard em <strong>núcleos da base (putâmen), tálamo, ponte e cerebelo</strong>.<br>  – <strong>Idosos com hemorragias LOBARES recorrentes:</strong> <strong>Angiopatia amiloide cerebral</strong>.<br>• <strong>Hemorragia Subaracnoidea (HSA):</strong><br>  – <strong>Causa mais comum no GERAL:</strong> <strong>TCE (trauma)</strong>.<br>  – <strong>Causa mais comum de HSA ESPONTÂNEA (não traumática):</strong> <strong>Ruptura de aneurisma intracraniano sacular (~80–85%)</strong> (clínica: cefaleia súbita \"em trovoada\" + rigidez de nuca; complicação clássica entre 4º–14º dia: <strong>vasoespasmo</strong> → profilaxia com <strong>Nimodipino</strong>!).<br>• <strong>Exame inicial de escolha em TODO AVE:</strong> <strong>TC de crânio SEM contraste</strong> — sensibilidade ~95–100% para <strong>sangue agudo</strong> (hiperdenso/branco)! <em>(A clínica sozinha não diferencia AVCi de AVCh; FA é causa de AVCi cardioembólico!).</em>",
+      "mnemonic": "HIP = HAS (putâmen/tálamo/ponte/cerebelo) ou Amiloide (lobar/idoso)! HSA: Geral = TCE | Espontânea = Aneurisma sacular (85%) + Nimodipino contra vasoespasmo! TC s/ contraste = quase 100% p/ sangue!",
+      "source": "FGV (Neurologia / Emergência)"
     }
   ],
   "fgv_tables": [
