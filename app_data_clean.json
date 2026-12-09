@@ -5366,6 +5366,16 @@
       "back": "• <strong>Cálculo ureteral ≤ 5 mm (especialmente distal) NÃO complicado:</strong> <strong>Conduta CONSERVADORA</strong> (<strong>hidratação + analgesia</strong> — <strong>AINE</strong> é 1ª escolha na cólica nefrética!) → 70–90% saem espontaneamente!<br>• <strong>Cálculo ureteral 5–10 mm distal não complicado:</strong> conservador + <strong>Terapia Médica Expulsiva (Tansulosina — α-bloqueador)</strong> por até 4–6 semanas.<br>• <strong>EMERGÊNCIA UROLÓGICA (desobstrução IMEDIATA: Duplo J ou Nefrostomia + ATB EV!):</strong><br>  – <strong>Pielonefrite obstrutiva / febre / sepse</strong> (NUNCA fazer URS/LECO na infecção ativa!)<br>  – <strong>IRA pós-renal / anúria / rim único obstruído</strong><br>  – <strong>Dor refratária / vômitos incoercíveis</strong><br>• <strong>Procedimentos eletivos (falha conservador ou &gt; 10 mm):</strong><br>  – <strong>Ureteroscopia (URS):</strong> ureter distal/médio, obesos, gestantes, coagulopatia.<br>  – <strong>LECO:</strong> rim ou ureter proximal &lt; 2 cm (ruim em obesos; contraindicada em gestante/infecção/coagulopatia).<br>  – <strong>Nefrolitotomia percutânea (NLPC):</strong> cálculo renal <strong>&gt; 2 cm</strong> ou <strong>coraliforme</strong>.",
       "mnemonic": "Pedra ≤ 5 mm distal sem febre/IRA = Conservador (Hidratação + AINE)! Febre + obstrução = Duplo J / Nefrostomia URGENTE! Renal > 2 cm / coraliforme = NLPC!",
       "source": "FGV (Urologia / Emergência)"
+    },
+    {
+      "id": 1191,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "DPOC — Diagnóstico (VEF1/CVF < 0,70), GOLD 1–4, Sobrevida & Enfisema na TC",
+      "front": "Qual o critério espirométrico que confirma DPOC, qual exame confirma a presença de enfisema pulmonar e quais medidas comprovadamente aumentam a sobrevida na DPOC?",
+      "back": "• <strong>Diagnóstico de DPOC (GOLD):</strong> <strong>Espirometria</strong> com <strong>VEF1/CVF pós-BD &lt; 0,70</strong> (ex.: 0,65 = compatível com DPOC!). Sibilos expiratórios ocorrem na DPOC e <em>NÃO</em> a afastam!<br>• <strong>Classificação espirométrica (VEF1 % predito):</strong> <strong>GOLD 1</strong> ≥ 80% | <strong>GOLD 2</strong> 50–79% | <strong>GOLD 3</strong> 30–49% | <strong>GOLD 4</strong> &lt; 30%.<br>• <strong>Confirmação de ENFISEMA:</strong> como enfisema tem definição anatômica (destruição de paredes alveolares), a <strong>Tomografia Computadorizada de Tórax (TCAR)</strong> é o exame definitivo para confirmar e quantificar sua presença!<br>• <strong>Medidas clássicas que AUMENTAM SOBREVIDA na DPOC:</strong><br>  1. <strong>Cessação do tabagismo</strong> — aumenta sobrevida e freia perda de VEF1 em <strong>QUALQUER estágio!</strong><br>  2. <strong>Oxigenoterapia domiciliar prolongada (≥ 15h/dia)</strong> se PaO₂ ≤ 55 mmHg (ou SatO₂ ≤ 88%, ou PaO₂ 56–59 com cor pulmonale/policitemia Ht &gt; 55%).",
+      "mnemonic": "DPOC = Espirometria (VEF1/CVF < 0,70)! Enfisema = TC de tórax! Aumentam sobrevida = Parar de fumar (SEMPRE!) + O₂ domiciliar se PaO₂ ≤ 55!",
+      "source": "FGV (Pneumologia / GOLD)"
     }
   ],
   "fgv_tables": [
