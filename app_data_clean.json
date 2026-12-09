@@ -5336,6 +5336,16 @@
       "back": "• <strong>Manifestação cardiovascular MAIS FREQUENTE:</strong> <strong>Taquicardia sinusal</strong> (~60–90% dos pacientes, presente mesmo em repouso/sono — por ↑ receptores β-adrenérgicos e ação direta do T3 no nó sinusal!).<br>• <strong>Pegadinha 1 — Fibrilação Atrial (FA):</strong> é a arritmia sustentada mais comum no hipertireoidismo, porém ocorre em <strong>~10–15%</strong> dos casos (especialmente <strong>idosos &gt; 60 anos</strong>) → menos frequente que taquicardia sinusal!<br>• <strong>Pegadinha 2 — Insuficiência Cardíaca:</strong> o hipertireoidismo causa <strong>IC de ALTO DÉBITO</strong> (↓ resistência vascular sistêmica + ↑ FC/contratilidade — junto com anemia grave, beribéri/deficiência de B1, fístula AV e Paget extenso!), <em>NUNCA baixo débito</em>!<br>• <strong>Outro achado clássico:</strong> <strong>hipertensão arterial sistólica</strong> com <strong>pressão de pulso alargada</strong> (divergente).<br>• <strong>Sintomático de escolha:</strong> <strong>Betabloqueador</strong> (propranolol — controla FC, tremor e ainda reduz conversão periférica T4 → T3!).",
       "mnemonic": "Graves no coração: +Frequente = Taquicardia Sinusal! Idoso = FA (10–15%)! IC = ALTO débito! Sintomático = Propranolol!",
       "source": "FGV (Endocrinologia / Cardiologia)"
+    },
+    {
+      "id": 1188,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Acidentes Ofídicos no Brasil — Peçonhas dos 4 Gêneros (MS)",
+      "front": "Qual a ação da peçonha nos acidentes Botrópico (Jararaca), Crotálico (Cascavel), Laquético (Surucucu) e Elapídico (Coral)?",
+      "back": "• <strong>Botrópico (<em>Bothrops</em> — Jararaca, ~85–90% — o mais comum!):</strong> <strong>PROTEOLÍTICA + COAGULANTE + HEMORRÁGICA</strong> (<em>SEM ação neurotóxica!</em>) → dor, edema, bolhas, necrose local + sangramentos + TC incoagulável. Soro: <strong>SAB</strong>.<br>• <strong>Crotálico (<em>Crotalus</em> — Cascavel, ~8%):</strong> <strong>NEUROTÓXICA + MIOTÓXICA + COAGULANTE</strong> → pouca lesão local + <strong>fácies miastênica</strong> (ptose/diplopia) + <strong>rabdomiólise / mioglobinúria (urina escura → IRA!)</strong>. Soro: <strong>SAC</strong>.<br>• <strong>Laquético (<em>Lachesis</em> — Surucucu, ~2–3%):</strong> <strong>Proteolítica + Coagulante + Hemorrágica + NEUROTÓXICA VAGAL</strong> → igual jararaca + <strong>síndrome vagal</strong> (bradicardia, hipotensão, diarreia, sudorese!). Soro: <strong>SABL</strong>.<br>• <strong>Elapídico (<em>Micrurus</em> — Coral Verdadeira, &lt; 1%):</strong> <strong>SOMENTE NEUROTÓXICA</strong> → sem lesão local + fácies miastênica + risco rápido de <strong>paralisia respiratória</strong> (TODO caso é grave!). Soro: <strong>SAE</strong>.",
+      "mnemonic": "Jararaca (Botrópico) = Proteolítica + Coagulante + Hemorrágica (ZERO neurotóxica!). Cascavel = Neuro + Mio (urina escura) + Coag! Surucucu = Jararaca + Vagal! Coral = SÓ Neurotóxica!",
+      "source": "FGV (Infectologia / Toxicologia / MS)"
     }
   ],
   "fgv_tables": [
@@ -6594,6 +6604,46 @@
       ],
       "note": "Todas são 100% BENIGNAS e autolimitadas! Atenção ao diferencial de pústulas/vesículas com mal estado geral, febre ou base eritematosa agrupada (Herpes neonatal / Infecção bacteriana — aí trata!).",
       "source": "Revisão FGV (Pediatria / Neonatologia)"
+    },
+    {
+      "id": 2089,
+      "area": "clinica",
+      "category": "infectologia",
+      "title": "Acidentes Ofídicos no Brasil — Ação da Peçonha, Clínica e Soro (MS)",
+      "headers": [
+        "Acidente (Serpente)",
+        "Ações da Peçonha",
+        "Clínica Clássica",
+        "Soro"
+      ],
+      "rows": [
+        [
+          "Botrópico (Jararaca — ~90%)",
+          "Proteolítica + Coagulante + Hemorrágica (NÃO neurotóxica!)",
+          "Dor, edema, bolhas, necrose local + gengivorragia/sangramentos + TC alterado",
+          "SAB (Antibotrópico)"
+        ],
+        [
+          "Crotálico (Cascavel — ~8%)",
+          "Neurotóxica + Miotóxica + Coagulante",
+          "Pouca lesão local + fácies miastênica (ptose) + mialgia/rabdomiólise (urina escura → IRA)",
+          "SAC (Anticrotálico)"
+        ],
+        [
+          "Laquético (Surucucu — ~2%)",
+          "Proteolítica + Coagulante + Hemorrágica + Vagal",
+          "Lesão local intensa (igual jararaca) + SÍNDROME VAGAL (bradicardia, hipotensão, diarreia)",
+          "SABL (Antibotrópico-laquético)"
+        ],
+        [
+          "Elapídico (Coral Verdadeira — <1%)",
+          "SOMENTE Neurotóxica",
+          "Sem lesão local + ptose + risco de PARALISIA RESPIRATÓRIA (todos graves!)",
+          "SAE (Antielapídico)"
+        ]
+      ],
+      "note": "Nunca fazer torniquete, sucção, incisão ou aplicar substâncias na picada! Lavar com água e sabão, manter membro elevado e administrar soroterapia específica conforme gravidade.",
+      "source": "FGV / Ministério da Saúde"
     }
   ]
 }
