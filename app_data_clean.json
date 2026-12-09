@@ -5376,6 +5376,16 @@
       "back": "• <strong>Diagnóstico de DPOC (GOLD):</strong> <strong>Espirometria</strong> com <strong>VEF1/CVF pós-BD &lt; 0,70</strong> (ex.: 0,65 = compatível com DPOC!). Sibilos expiratórios ocorrem na DPOC e <em>NÃO</em> a afastam!<br>• <strong>Classificação espirométrica (VEF1 % predito):</strong> <strong>GOLD 1</strong> ≥ 80% | <strong>GOLD 2</strong> 50–79% | <strong>GOLD 3</strong> 30–49% | <strong>GOLD 4</strong> &lt; 30%.<br>• <strong>Confirmação de ENFISEMA:</strong> como enfisema tem definição anatômica (destruição de paredes alveolares), a <strong>Tomografia Computadorizada de Tórax (TCAR)</strong> é o exame definitivo para confirmar e quantificar sua presença!<br>• <strong>Medidas clássicas que AUMENTAM SOBREVIDA na DPOC:</strong><br>  1. <strong>Cessação do tabagismo</strong> — aumenta sobrevida e freia perda de VEF1 em <strong>QUALQUER estágio!</strong><br>  2. <strong>Oxigenoterapia domiciliar prolongada (≥ 15h/dia)</strong> se PaO₂ ≤ 55 mmHg (ou SatO₂ ≤ 88%, ou PaO₂ 56–59 com cor pulmonale/policitemia Ht &gt; 55%).",
       "mnemonic": "DPOC = Espirometria (VEF1/CVF < 0,70)! Enfisema = TC de tórax! Aumentam sobrevida = Parar de fumar (SEMPRE!) + O₂ domiciliar se PaO₂ ≤ 55!",
       "source": "FGV (Pneumologia / GOLD)"
+    },
+    {
+      "id": 1192,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Espondilodiscite / Osteomielite Vertebral em UDI — Agente & Tratamento",
+      "front": "Jovem usuário de drogas injetáveis (UDI) com febre, calafrios, dor lombar e lesões em L2–L3 (espondilodiscite): qual o principal agente etiológico, o exame de imagem padrão-ouro e o antibiótico de escolha para MSSA?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Espondilodiscite / Osteomielite vertebral hematogênica</strong> (coluna lombar é o local mais acometido!).<br>• <strong>Principal agente (geral e em UDI):</strong> <strong><em>Staphylococcus aureus</em></strong> (&gt; 50–70% dos casos; em UDI lembrar também de MRSA e <em>Pseudomonas</em>; na anemia falciforme: <em>S. aureus</em> + <em>Salmonella</em>; na forma crônica/fria: <em>M. tuberculosis</em> — Mal de Pott!).<br>• <strong>Exame de imagem padrão-ouro:</strong> <strong>Ressonância Magnética (RM) de coluna com contraste</strong>.<br>• <strong>Tratamento (por 6 semanas):</strong><br>  – <strong>MSSA (sensível):</strong> <strong>Oxacilina</strong> (ou Cefazolina) EV!<br>  – <strong>Empírico inicial em UDI/grave (cobrindo MRSA):</strong> <strong>Vancomicina</strong> (± cobertura para Gram-negativos/<em>Pseudomonas</em> até resultado das hemoculturas!).<br>• <strong>Dica extra em UDI com bacteremia por <em>S. aureus</em>:</strong> sempre pesquisar <strong>Endocardite infecciosa</strong> (valva tricúspide!).",
+      "mnemonic": "Espondilodiscite (L2–L3 + febre + UDI) = S. aureus nº 1 → Oxacilina (MSSA) / Vancomicina (MRSA) por 6 semanas! Imagem = RM de coluna!",
+      "source": "FGV (Infectologia)"
     }
   ],
   "fgv_tables": [
