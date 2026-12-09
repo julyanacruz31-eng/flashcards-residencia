@@ -5296,6 +5296,16 @@
       "back": "• <strong>PRÓXIMA etapa imediata no paciente HIPOTENSO / instável (Gabarito FGV):</strong> <strong>Inserir Balão de Sengstaken-Blakemore</strong> (tamponamento como <strong>ponte imediata</strong> por no máximo <strong>24 horas</strong>, após <strong>IOT para proteger via aérea</strong>!) para conter o sangramento exsanguinante e estabilizar o paciente!<br>• <strong>Terapia de resgate DEFINITIVA (após estabilização / ponte):</strong> <strong>TIPS</strong> (<em>Shunt</em> Portossistêmico Intra-hepático Transjugular — descomprime o sistema porta; principal complicação: <em>encefalopatia hepática</em>).<br>• <strong>Pacote inicial na chegada:</strong> reposição volêmica cautelosa (alvo Hb 7–8) + <strong>vasoconstritor</strong> (terlipressina/octreotide) + <strong>ATB profilático</strong> (ceftriaxona EV) + EDA ≤ 12h (esofágicas = ligadura elástica; fundo gástrico = cianoacrilato).<br>• <strong>Betabloqueador:</strong> <strong>PROIBIDO</strong> na hemorragia aguda / hipotensão (só profilaxia!).",
       "mnemonic": "Falhou EDA + segue HIPOTENSO (choque ativo) = 1º Balão de Sengstaken-Blakemore (ponte ≤ 24h + IOT!) → 2º TIPS definitivo!",
       "source": "FGV (Gabarito Oficial D — Emergência / Gastro)"
+    },
+    {
+      "id": 1184,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Pancreatite Aguda Biliar + Colangite — Indicações de CPRE de Urgência",
+      "front": "Quais são as 2 indicações clássicas de CPRE de urgência (≤ 24h) na Pancreatite Aguda Biliar? E quando indicar colecistectomia?",
+      "back": "• <strong>2 Indicações de CPRE de URGÊNCIA (≤ 24h) na Pancreatite Aguda Biliar:</strong><br>  1. <strong>COLANGITE AGUDA associada</strong> (Tríade de Charcot: febre + dor em QSD + icterícia/colestase + leucocitose) — associar <strong>ATB EV</strong>!<br>  2. <strong>Obstrução biliar persistente</strong> (cálculo impactado no colédoco com dilatação/hiperbilirrubinemia progressiva).<br>• <strong>Pancreatite biliar SEM colangite e SEM obstrução persistente:</strong> <strong>NÃO</strong> indicar CPRE de urgência! Tratamento clínico (hidratação + analgesia + dieta precoce).<br>• <strong>Quando fazer Colecistectomia?</strong><br>  – Pancreatite biliar <strong>leve:</strong> na <strong>MESMA internação</strong> após resolução do quadro agudo (para evitar recorrência!).<br>  – Pancreatite <strong>grave / necrose:</strong> postergar (~6 semanas) após resolução da inflamação/coleções.<br>• <strong>Colangiografia percutânea (CPT):</strong> somente se a CPRE falhar ou for tecnicamente impossível (ex.: Y-de-Roux).",
+      "mnemonic": "Pancreatite biliar + Colangite (febre + leuco + colédoco obstruído) = CPRE de URGÊNCIA (≤ 24h) + ATB EV! Colecistectomia = só DEPOIS que resolver a crise aguda!",
+      "source": "FGV (Cirurgia / Gastroenterologia)"
     }
   ],
   "fgv_tables": [
