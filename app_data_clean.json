@@ -5276,6 +5276,16 @@
       "back": "• <strong>Conduta prioritária:</strong> <strong>Referenciar para TRATAMENTO CIRÚRGICO (controle do foco infeccioso!)</strong> — <strong>desbridamento amplo, drenagem de abscessos profundos</strong> (e avaliação vascular / amputação se necrose extensa ou isquemia crítica).<br>• <strong>Regra de ouro da Sepse (Surviving Sepsis / IWGDF):</strong> <strong>nenhum antibiótico</strong> (nem escalonar para Meropenem + Vancomicina!) substitui o <strong>controle cirúrgico do foco</strong> em tecido necrótico, abscesso fechado ou infecção profunda do pé diabético!<br>• <strong>Outras armadilhas clássicas:</strong> esperar 14 dias de ATB (mortal!), só hiper-hidratar ou dar O₂ com SatO₂ 94% não eliminam a fonte séptica.",
       "mnemonic": "Pé diabético grave + pus + sepse que não melhora com ATB amplo = CONTROLE DE FOCO CIRÚRGICO (desbridar/drenar)! ATB não penetra em necrose/pus!",
       "source": "FGV (Cirurgia / Infectologia / Emergência)"
+    },
+    {
+      "id": 1182,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Suspeita de TVP — Escore de Wells & Algoritmo (D-Dímero vs USG Doppler)",
+      "front": "Qual é o algoritmo diagnóstico na suspeita de TVP conforme o Escore de Wells (< 2 vs ≥ 2)? Por que um corredor com dor na panturrilha sem edema faz D-dímero antes do USG Doppler?",
+      "back": "• <strong>1º passo sempre:</strong> calcular o <strong>Escore de Wells para TVP</strong>!<br>  – <strong>+1 pt cada:</strong> câncer ativo; paralisia/imobilização gessada; acamado ≥ 3d ou cirurgia maior ≤ 12 sem; dor no trajeto venoso profundo; edema de toda a perna; panturrilha ≥ 3 cm maior; edema com cacifo assimétrico; veias superficiais colaterais; TVP prévia.<br>  – <strong>−2 pts:</strong> <strong>diagnóstico alternativo tão ou mais provável</strong> (ex.: lesão muscular pós-exercício!).<br>• <strong>Wells &lt; 2 (TVP improvável / baixa probabilidade):</strong><br>  → <strong>1º exame: DOSAR D-DÍMERO!</strong><br>  → <strong>Negativo:</strong> <strong>DESCARTA TVP</strong> (altíssimo Valor Preditivo Negativo!).<br>  → <strong>Positivo:</strong> realizar <strong>USG com Doppler venoso de MMII</strong>.<br>• <strong>Wells ≥ 2 (TVP provável / alta probabilidade):</strong><br>  → Ir <strong>DIRETO para USG com Doppler venoso de MMII</strong> (não pedir D-dímero para excluir!).<br>• <strong>Venografia:</strong> padrão-ouro histórico, porém invasiva e em desuso.",
+      "mnemonic": "TVP: Wells < 2 (baixo risco) = D-DÍMERO primeiro (VPN altíssimo)! Wells ≥ 2 (alto risco) = USG Doppler DIRETO!",
+      "source": "FGV (Clínica Médica / Vascular)"
     }
   ],
   "fgv_tables": [
