@@ -5316,6 +5316,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Neuralgia do Glossofaríngeo (IX par craniano)</strong>.<br>• <strong>Diferença rápida para Neuralgia do Trigêmeo (V par):</strong><br>  – <strong>Glossofaríngeo (IX):</strong> dor lancinante em <strong>OROFARINGE / base da língua / amígdala + OUVIDO</strong> (conduto auditivo), gatilho = <strong>DEGLUTIÇÃO (engolir)</strong>, fala, tosse, bocejo. <em>(Pode causar bradicardia/síncope reflexa!).</em><br>  – <strong>Trigêmeo (V):</strong> dor em choque na <strong>FACE (V2/V3 — bochecha/mandíbula)</strong>, gatilho = tocar rosto, vento, escovar dentes, mastigar.<br>• <strong>Tratamento de 1ª linha (para AMBAS!):</strong> <strong>Carbamazepina</strong> (ou Oxcarbazepina); nos refratários, descompressão microvascular.",
       "mnemonic": "Choque de segundos: Face ao tocar = Trigêmeo (V) | Garganta + Ouvido ao ENGOLIR = Glossofaríngeo (IX)! Ambas tratam com Carbamazepina!",
       "source": "FGV (Neurologia)"
+    },
+    {
+      "id": 1186,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Síndrome Metabólica — Os 5 Critérios (≥ 3/5), Abordagem & DHGNA",
+      "front": "Quais são os 5 critérios clássicos da Síndrome Metabólica (NCEP-ATP III — precisa de ≥ 3), qual lipídio NÃO entra nos critérios, qual a abordagem primária e qual a manifestação hepática associada?",
+      "back": "• <strong>5 Critérios (precisa de ≥ 3 de 5):</strong><br>  1. <strong>Circunferência abdominal:</strong> Homens <strong>&gt; 102 cm</strong> | Mulheres <strong>&gt; 88 cm</strong> <em>(IDF/SBD: ≥ 90–94 / ≥ 80 cm)</em>.<br>  2. <strong>Triglicerídeos:</strong> <strong>≥ 150 mg/dL</strong> (ou em tratamento).<br>  3. <strong>HDL-c baixo:</strong> Homens <strong>&lt; 40 mg/dL</strong> | Mulheres <strong>&lt; 50 mg/dL</strong>.<br>  4. <strong>Pressão arterial:</strong> <strong>≥ 130 × 85 mmHg</strong> (ou em uso de anti-hipertensivo).<br>  5. <strong>Glicemia de jejum:</strong> <strong>≥ 100 mg/dL</strong> (ou DM2 em tratamento).<br>• <strong>⚠️ PEGADINHA:</strong> <strong>LDL-colesterol NÃO entra</strong> nos critérios de Síndrome Metabólica!<br>• <strong>Abordagem primária:</strong> <strong>redução do peso corporal</strong> (MEV: dieta + atividade física) para combater a resistência insulínica.<br>• <strong>Manifestação hepática:</strong> <strong>DHGNA / MASLD</strong> (além de SOP, hiperuricemia/gota, SAOS e alto risco CV!).",
+      "mnemonic": "Síndrome Metabólica (≥ 3 de 5): Barriga + TG ≥ 150 + HDL < 40/50 + PA ≥ 130×85 + GJ ≥ 100! LDL NÃO entra! 1ª medida = Perder peso!",
+      "source": "FGV (Endocrinologia / Clínica Médica)"
     }
   ],
   "fgv_tables": [
