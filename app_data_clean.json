@@ -5306,6 +5306,16 @@
       "back": "• <strong>2 Indicações de CPRE de URGÊNCIA (≤ 24h) na Pancreatite Aguda Biliar:</strong><br>  1. <strong>COLANGITE AGUDA associada</strong> (Tríade de Charcot: febre + dor em QSD + icterícia/colestase + leucocitose) — associar <strong>ATB EV</strong>!<br>  2. <strong>Obstrução biliar persistente</strong> (cálculo impactado no colédoco com dilatação/hiperbilirrubinemia progressiva).<br>• <strong>Pancreatite biliar SEM colangite e SEM obstrução persistente:</strong> <strong>NÃO</strong> indicar CPRE de urgência! Tratamento clínico (hidratação + analgesia + dieta precoce).<br>• <strong>Quando fazer Colecistectomia?</strong><br>  – Pancreatite biliar <strong>leve:</strong> na <strong>MESMA internação</strong> após resolução do quadro agudo (para evitar recorrência!).<br>  – Pancreatite <strong>grave / necrose:</strong> postergar (~6 semanas) após resolução da inflamação/coleções.<br>• <strong>Colangiografia percutânea (CPT):</strong> somente se a CPRE falhar ou for tecnicamente impossível (ex.: Y-de-Roux).",
       "mnemonic": "Pancreatite biliar + Colangite (febre + leuco + colédoco obstruído) = CPRE de URGÊNCIA (≤ 24h) + ATB EV! Colecistectomia = só DEPOIS que resolver a crise aguda!",
       "source": "FGV (Cirurgia / Gastroenterologia)"
+    },
+    {
+      "id": 1185,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Neuralgia do Glossofaríngeo (IX) vs Neuralgia do Trigêmeo (V)",
+      "front": "Homem de 58 anos com dor intensa paroxística (30–60 seg) na orofaringe e conduto auditivo externo à direita, desencadeada por deglutição ou fala: qual o diagnóstico, a diferença para neuralgia do trigêmeo e o tratamento de 1ª linha?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Neuralgia do Glossofaríngeo (IX par craniano)</strong>.<br>• <strong>Diferença rápida para Neuralgia do Trigêmeo (V par):</strong><br>  – <strong>Glossofaríngeo (IX):</strong> dor lancinante em <strong>OROFARINGE / base da língua / amígdala + OUVIDO</strong> (conduto auditivo), gatilho = <strong>DEGLUTIÇÃO (engolir)</strong>, fala, tosse, bocejo. <em>(Pode causar bradicardia/síncope reflexa!).</em><br>  – <strong>Trigêmeo (V):</strong> dor em choque na <strong>FACE (V2/V3 — bochecha/mandíbula)</strong>, gatilho = tocar rosto, vento, escovar dentes, mastigar.<br>• <strong>Tratamento de 1ª linha (para AMBAS!):</strong> <strong>Carbamazepina</strong> (ou Oxcarbazepina); nos refratários, descompressão microvascular.",
+      "mnemonic": "Choque de segundos: Face ao tocar = Trigêmeo (V) | Garganta + Ouvido ao ENGOLIR = Glossofaríngeo (IX)! Ambas tratam com Carbamazepina!",
+      "source": "FGV (Neurologia)"
     }
   ],
   "fgv_tables": [
