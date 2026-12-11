@@ -5426,6 +5426,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Tromboembolismo Pulmonar (TEP)</strong>.<br>• <strong>Achados MAIS COMUNS (pegadinhas clássicas!):</strong><br>  – <strong>Sintoma / Sinal mais comuns:</strong> <strong>Dispneia</strong> / <strong>Taquipneia</strong> (e taquicardia).<br>  – <strong>ECG mais comum:</strong> <strong>Taquicardia sinusal</strong>! <em>(S1Q3T3 é famoso/específico, mas raro ~15–20%!).</em><br>  – <strong>Gasometria clássica:</strong> <strong>Alcalose respiratória</strong> + hipoxemia + ↑ D(A-a)O₂.<br>  – <strong>RX de tórax mais comum:</strong> <strong>NORMAL</strong>! <em>(Sinais raros clássicos: Corcova de Hampton, Sinal de Westermark, Sinal de Palla).</em><br>• <strong>Investigação (Wells para TEP):</strong><br>  – <strong>TEP improvável (Wells ≤ 4):</strong> <strong>D-dímero</strong> (negativo descarta!).<br>  – <strong>TEP provável (Wells &gt; 4):</strong> <strong>AngioTC de tórax</strong> direto!<br>• <strong>Tratamento:</strong> <strong>Anticoagulação</strong> (estável) | <strong>Trombólise sistêmica</strong> se <strong>instabilidade hemodinâmica / choque (PAS &lt; 90)</strong>!",
       "mnemonic": "TEP: Dor pleurítica súbita + SatO₂ ↓ + Taquicardia + Taquipneia (afebril)! ECG = Taqui sinusal | Gaso = Alcalose resp | RX = NORMAL | Wells > 4 = AngioTC!",
       "source": "FGV (Pneumologia / Emergência)"
+    },
+    {
+      "id": 1197,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Tinea Pedis (Dermatofitose) — Terbinafina vs Nistatina vs Corticoide",
+      "front": "Homem com prurido, descamação/espessamento nas bordas laterais dos pés (mocassim) e fissuras interdigitais (Tinea pedis): qual o tratamento tópico mais apropriado? Por que Nistatina e Corticoides estão errados?",
+      "back": "• <strong>Diagnóstico:</strong> <strong><em>Tinea pedis</em></strong> (pé de atleta — dermatofitose, principalmente <em>Trichophyton rubrum</em>).<br>• <strong>Tratamento tópico de escolha:</strong> <strong>Terbinafina</strong> (alilamina fungicida — 1ª escolha!) ou azólicos tópicos (cetoconazol, clotrimazol, miconazol). <em>(Lembrar que fissura interdigital de Tinea pedis é a principal porta de entrada para <strong>erisipela</strong> de MMII!).</em><br>• <strong>⚠️ PEGADINHA CLÁSSICA — Nistatina:</strong> a <strong>Nistatina SÓ age contra <em>Candida</em></strong> (leveduras: candidíase oral, assadura, intertrigo) e <strong>NÃO tem ação contra dermatófitos (<em>Tineas</em>)!</strong><br>• <strong>Corticoides tópicos (betametasona, triancinolona):</strong> <strong>CONTRAINDICADOS</strong> isoladamente em micoses → pioram e mascaram a infecção (<strong><em>Tinea incognito</em></strong>)!<br>• <strong>Neomicina + bacitracina:</strong> antibióticos tópicos (sem ação antifúngica).",
+      "mnemonic": "Tinea (dermatófito) = TERBINAFINA (ou azólico)! Nistatina = SÓ Candida! Corticoide na micose = Tinea incognito!",
+      "source": "FGV (Dermatologia / MFC)"
     }
   ],
   "fgv_tables": [
