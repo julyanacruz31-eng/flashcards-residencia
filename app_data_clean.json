@@ -5516,6 +5516,16 @@
       "back": "• <strong>Artéria acometida:</strong> <strong>Artéria Cerebelar Inferior Posterior (PICA)</strong> — irriga cerebelo posteroinferior e bulbo dorsolateral!<br>• <strong>Síndrome clássica da PICA (Síndrome de Wallenberg / Bulbar Lateral):</strong><br>  – Vertigem, náuseas/vômitos, nistagmo + <strong>ataxia/dismetria ipsilateral</strong>.<br>  – <strong>Disfagia / disfonia</strong> (IX/X) + <strong>Horner ipsilateral</strong>.<br>  – <strong>Hipoestesia térmico-dolorosa CRUZADA</strong> (hemiface ipsilateral + hemicorpo contralateral).<br>  – <strong>SEM piramidalismo / SEM hemiparesia!</strong><br>• <strong>Contraste rápido com os outros territórios:</strong><br>  – <strong>Artéria Basilar:</strong> <strong>coma</strong>, tetraparesia (piramidalismo bilateral), oftalmoplegia, <em>locked-in</em>.<br>  – <strong>Artéria Cerebral Média (ACM):</strong> hemiparesia/hipoestesia contralateral (braquiofacial — COM piramidalismo!) + afasia (esq.) ou heminegligência (dir.).<br>  – <strong>Artéria Cerebral Anterior (ACA):</strong> hemiparesia de predomínio <strong>crural (perna)</strong> + abulia/incontinência.<br>• <strong>Alerta no AVC cerebelar grande:</strong> risco de edema comprimindo o 4º ventrículo/tronco → <strong>craniectomia descompressiva</strong>!",
       "mnemonic": "PICA = Cerebelo (vertigem + vômitos + dismetria/ataxia) + Wallenberg — SEM piramidalismo! Basilar = coma/tetraparesia! ACM = braço/face + afasia!",
       "source": "FGV (Neurologia)"
+    },
+    {
+      "id": 1206,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Bacteriúria Assintomática (BAS) vs ITU — Quando Tratar & Quando NÃO Tratar",
+      "front": "Qual a diferença entre Bacteriúria Assintomática (BAS) e ITU? Em quais situações (exceções!) devemos TRATAR a BAS e em quais NÃO devemos tratar?",
+      "back": "• <strong>Definição:</strong> <strong>BAS</strong> = crescimento bacteriano significativo na urocultura (≥ 10⁵ UFC/mL) na <strong>ausência de sintomas urinários</strong> → <strong>em geral NÃO necessita de tratamento!</strong><br>• <strong>As 2 grandes indicações de TRATAR BAS (IDSA / MS):</strong><br>  1. <strong>GESTANTES</strong> (rastreio obrigatório no pré-natal! Evita pielonefrite, parto prematuro e baixo peso — tratar com cefalexina, nitrofurantoína, fosfomicina ou amoxi-clavulanato).<br>  2. <strong>Antes de procedimento urológico invasivo com sangramento de mucosa</strong> (ex.: RTU de próstata, ureteroscopia).<br>• <strong>QUEM NÃO TRATAR BAS (pegadinhas de prova!):</strong><br>  – <strong>Mulheres com Diabetes Mellitus</strong> (têm taxa <em>maior</em> de BAS, mas NÃO se trata!).<br>  – <strong>Idosos</strong>, mulheres não gestantes, <strong>pacientes com sonda vesical de demora</strong> e lesados medulares.",
+      "mnemonic": "BAS = SEM sintomas, em geral NÃO trata! SÓ trata 2 grupos: GESTANTE e PRÉ-PROCEDIMENTO UROLÓGICO INVASIVO! Diabético, idoso e sondado = NÃO tratar!",
+      "source": "FGV (Infectologia / GO / MFC)"
     }
   ],
   "fgv_tables": [
