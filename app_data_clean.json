@@ -5476,6 +5476,16 @@
       "back": "• <strong>Pacote inicial do IAMSSST:</strong><br>  1. <strong>Dupla antiagregação plaquetária (DAPT):</strong> <strong>AAS</strong> (150–300 mg mastigado) + <strong>inibidor P2Y12</strong> (<strong>Clopidogrel</strong>, Ticagrelor ou Prasugrel).<br>  2. <strong>Anticoagulação plena:</strong> <strong>Enoxaparina</strong> (1 mg/kg SC 12/12h), Fondaparinux ou HNF.<br>  3. <strong>Anti-isquêmicos:</strong> <strong>Betabloqueador</strong> (se sem choque, IC descompensada, BAV ou broncoespasmo) + Nitrato (se dor persistente/HAS; proibido se IAM de VD ou sildenafila!).<br>  4. <strong>Estatina de alta potência</strong> (atorvastatina 40–80 mg / rosuvastatina 20–40 mg) + <strong>CATE precoce (&lt; 24h)</strong>.<br>• <strong>⚠️ PROIBIDO NO IAMSSST:</strong> <strong>TROMBOLÍTICOS (Estreptoquinase, Alteplase, Tenecteplase)!</strong> No IAMSSST o trombo é suboclusivo/plaquetário → trombólise <strong>AUMENTA mortalidade e sangramento</strong>! (Trombólise é exclusiva do <strong>IAM COM supra de ST</strong>!).",
       "mnemonic": "IAM SEM Supra = AAS + Clopidogrel + Enoxaparina + BB (+ Estatina + CATE)! TROMBOLÍTICO (estreptoquinase) = PROIBIDO no IAMSSST!",
       "source": "FGV (Cardiologia / Emergência)"
+    },
+    {
+      "id": 1202,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "Asma — Manutenção (Corticoide Inalatório) & Proibição de LABA Isolado",
+      "front": "Paciente com asma usando salbutamol (SABA) 4–7×/semana: qual a conduta mais aconselhável (GINA)? Por que NÃO adicionar LABA isolado?",
+      "back": "• <strong>Diagnóstico funcional:</strong> uso de SABA de resgate <strong>&gt; 2×/semana</strong> = <strong>Asma NÃO controlada</strong> (inflamação brônquica ativa!).<br>• <strong>Conduta essencial (base da asma — GINA):</strong> <strong>Acrescentar CORTICOIDE INALATÓRIO (CI)</strong> (budesonida, beclometasona, fluticasona) → trata a inflamação de base, reduz exacerbações e mortalidade! <em>(Na GINA atual, Trilha 1 preferencial = <strong>CI + Formoterol</strong> como alívio/manutenção; Trilha 2 = CI diário + SABA de resgate; SABA isolado não é mais recomendado!).</em><br>• <strong>⚠️ PEGADINHA CLÁSSICA:</strong> <strong>NUNCA usar LABA isolado (sem corticoide inalatório!)</strong> na asma → mascara a inflamação e <strong>AUMENTA MORTALIDADE!</strong> <em>(Na DPOC pode usar LABA/LAMA isolado; na ASMA, NUNCA sem CI!).</em><br>• <strong>Ipratrópio (SAMA):</strong> usado na <strong>crise aguda grave</strong> na emergência, não como manutenção inicial da asma.",
+      "mnemonic": "Asma com SABA > 2×/sem = Acrescentar CORTICOIDE INALATÓRIO! LABA isolado na ASMA = PROIBIDO (aumenta morte)! Na DPOC pode!",
+      "source": "FGV (Pneumologia / GINA)"
     }
   ],
   "fgv_tables": [
