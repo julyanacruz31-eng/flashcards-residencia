@@ -5526,6 +5526,16 @@
       "back": "• <strong>Definição:</strong> <strong>BAS</strong> = crescimento bacteriano significativo na urocultura (≥ 10⁵ UFC/mL) na <strong>ausência de sintomas urinários</strong> → <strong>em geral NÃO necessita de tratamento!</strong><br>• <strong>As 2 grandes indicações de TRATAR BAS (IDSA / MS):</strong><br>  1. <strong>GESTANTES</strong> (rastreio obrigatório no pré-natal! Evita pielonefrite, parto prematuro e baixo peso — tratar com cefalexina, nitrofurantoína, fosfomicina ou amoxi-clavulanato).<br>  2. <strong>Antes de procedimento urológico invasivo com sangramento de mucosa</strong> (ex.: RTU de próstata, ureteroscopia).<br>• <strong>QUEM NÃO TRATAR BAS (pegadinhas de prova!):</strong><br>  – <strong>Mulheres com Diabetes Mellitus</strong> (têm taxa <em>maior</em> de BAS, mas NÃO se trata!).<br>  – <strong>Idosos</strong>, mulheres não gestantes, <strong>pacientes com sonda vesical de demora</strong> e lesados medulares.",
       "mnemonic": "BAS = SEM sintomas, em geral NÃO trata! SÓ trata 2 grupos: GESTANTE e PRÉ-PROCEDIMENTO UROLÓGICO INVASIVO! Diabético, idoso e sondado = NÃO tratar!",
       "source": "FGV (Infectologia / GO / MFC)"
+    },
+    {
+      "id": 1207,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Leptospirose (Síndrome de Weil) — IRA com Hipocalemia, Clínica & Tratamento",
+      "front": "Qual distúrbio eletrolítico plasmático é marca registrada clássica da Injúria Renal Aguda na Leptospirose (Síndrome de Weil)? Qual a tríade de Weil, os achados clínicos típicos e o tratamento?",
+      "back": "• <strong>Achado plasmático clássico de prova:</strong> <strong>HIPOCALEMIA!</strong> A <em>Leptospira</em> causa lesão tubular (↓ NHE3/NKCC2) → <strong>IRA NÃO-OLIGÚRICA com espoliação renal de K⁺</strong> (exceção clássica às IRAs comuns, que cursam com hipercalemia!). <em>(Outras IRAs com hipocalemia: Anfotericina B, Aminoglicosídeos, Cisplatina).</em><br>• <strong>Tríade da Síndrome de Weil (forma grave):</strong><br>  1. <strong>Icterícia rubínica</strong> (alaranjada — BD ↑↑ com TGO/TGP discretas e CPK ↑↑!).<br>  2. <strong>IRA</strong> (não-oligúrica + <strong>hipocalemia</strong>).<br>  3. <strong>Hemorragias</strong> (principal causa de morte: <strong>hemorragia alveolar pulmonar</strong>!).<br>• <strong>Sinais clássicos:</strong> <strong>mialgia intensa nas panturrilhas</strong> + <strong>sufusão conjuntival</strong> + contato com água de enchente/roedores.<br>• <strong>Tratamento:</strong> <strong>Leve</strong> = Doxiciclina ou Amoxicilina VO | <strong>Grave (Weil)</strong> = <strong>Penicilina G cristalina</strong> ou <strong>Ceftriaxona EV</strong>.",
+      "mnemonic": "Leptospirose (Weil) = IRA NÃO-oligúrica + HIPOCALEMIA + Icterícia rubínica + Panturrilha doendo + Sufusão conjuntival! Grave = Penicilina cristalina / Ceftriaxona!",
+      "source": "FGV (Infectologia / Nefrologia)"
     }
   ],
   "fgv_tables": [
