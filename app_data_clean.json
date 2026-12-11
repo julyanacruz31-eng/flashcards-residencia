@@ -5556,6 +5556,16 @@
       "back": "• <strong>Esquema na gestante (MS):</strong> <strong>MESMO esquema básico RIPE</strong> (2RHZE / 4RH — seguro na gestação!).<br>• <strong>Medicação OBRIGATÓRIA associada:</strong> <strong>Piridoxina (Vitamina B6 — 50 mg/dia)</strong> → a Isoniazida depleta B6; a piridoxina previne <strong>neuropatia periférica</strong> na mãe e <strong>convulsões / complicações neurológicas no recém-nascido</strong>!<br>• <strong>Droga PROIBIDA na gestação:</strong> <strong>Estreptomicina</strong> (aminoglicosídeo → <strong>ototoxicidade fetal / surdez congênita</strong>!).<br>• <strong>Amamentação:</strong> <strong>NÃO é contraindicada!</strong> Mãe bacilífera amamenta usando <strong>máscara cirúrgica</strong> (exceto se mastite tuberculosa).<br>• <strong>RN de mãe bacilífera:</strong> <strong>NÃO dar BCG ao nascer</strong> → iniciar <strong>quimioprofilaxia primária</strong> (Isoniazida ou Rifampicina) por 3 meses → fazer PT aos 3 meses (PT &lt; 5 mm: suspender e vacinar BCG; PT ≥ 5 mm: completar ILTB!).",
       "mnemonic": "Gestante com TB = RIPE normal + PIRIDOXINA (B6, 50 mg/d)! Proibida = Estreptomicina (surdez fetal)! Amamenta de máscara!",
       "source": "FGV (Obstetrícia / Infectologia / MS)"
+    },
+    {
+      "id": 1210,
+      "area": "clinica",
+      "category": "hanseniase",
+      "topic": "Hanseníase — Classificação de Madri (4 Formas Clínicas)",
+      "front": "Lesão cutânea única há 3 meses, hipocrômica, com bordos irregulares e hipoestesia: qual forma clínica de hanseníase (Madri)? Como diferenciar as 4 formas (Indeterminada, Tuberculoide, Dimorfa e Virchowiana)?",
+      "back": "• <strong>Indeterminada (PB — fase inicial — este caso!):</strong> <strong>mancha/mácula hipocrômica única</strong> (ou poucas), <strong>bordos irregulares / mal delimitados</strong>, <strong>hipoestesia</strong> (térmica → dolorosa → tátil), sem espessamento neural, baciloscopia (−).<br>• <strong>Tuberculoide (PB — boa imunidade celular / Mitsuda +):</strong> poucas <strong>placas com bordas elevadas e BEM delimitadas</strong>, anestesia marcante, espessamento neural assimétrico precoce, baciloscopia (−).<br>• <strong>Dimorfa / Borderline (MB — instável):</strong> múltiplas placas eritematosas/ferruginosas <strong>foveolares (\"queijo suíço\")</strong> — borda interna nítida e externa imprecisa; alto risco de <strong>Reação Tipo 1</strong> e neurite!<br>• <strong>Virchowiana (MB — anergia celular / Mitsuda −):</strong> lesões múltiplas, simétricas, difusas, <strong>hansenomas</strong>, <strong>fácies leonina</strong>, <strong>madarose</strong> (queda de sobrancelhas), baciloscopia fortemente (+), risco de <strong>Reação Tipo 2 (ENH)</strong>!",
+      "mnemonic": "Madri: Indeterminada = mancha hipocrômica + bordos irregulares | Tuberculoide = placa BEM delimitada + Mitsuda (+) | Dimorfa = 'queijo suíço' (Tipo 1) | Virchowiana = fácies leonina + madarose (Tipo 2)!",
+      "source": "FGV (Infectologia / Dermatologia / MS)"
     }
   ],
   "fgv_tables": [
