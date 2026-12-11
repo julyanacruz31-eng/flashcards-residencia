@@ -5506,6 +5506,16 @@
       "back": "• <strong>Exame prioritário obrigatório:</strong> <strong>Paracentese diagnóstica</strong>! Todo cirrótico com ascite que interna ou descompensa (encefalopatia, IRA, HDA, dor/febre) DEVE fazer paracentese para excluir <strong>PBE</strong> (que frequentemente é <em>oligo/assintomática</em>!).<br>• <strong>Critério diagnóstico de PBE:</strong> <strong>PMN (neutrófilos) ≥ 250 células/mm³</strong> no líquido ascítico (monomicrobiana — principal agente: <strong><em>E. coli</em></strong>; tratar mesmo com cultura negativa!).<br>• <strong>Tratamento completo da PBE:</strong><br>  1. <strong>Cefotaxima</strong> ou <strong>Ceftriaxona EV</strong> (5 dias).<br>  2. <strong>Albumina IV:</strong> <strong>1,5 g/kg no D1 + 1,0 g/kg no D3</strong> → previne <strong>Síndrome Hepatorrenal</strong> e reduz mortalidade!<br>  3. <strong>Profilaxia secundária pós-PBE (eterna até transplante):</strong> <strong>Norfloxacino 400 mg/dia</strong> (ou SMX-TMP / Ciprofloxacino).<br>• <strong>Lembrete — GASA ≥ 1,1 g/dL:</strong> confirma ascite por <strong>hipertensão portal</strong> (cirrose, IC, Budd-Chiari).",
       "mnemonic": "Cirrótico c/ ascite descompensou (encefalopatia!) = PARACENTESE! PBE = PMN ≥ 250 → Ceftriaxona + Albumina (1,5 g/kg D1 + 1 g/kg D3) + Norfloxacino depois!",
       "source": "FGV (Gastroenterologia / Hepatologia)"
+    },
+    {
+      "id": 1205,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Territórios Vasculares do AVC — PICA (Cerebelo / Wallenberg) vs Basilar vs ACM",
+      "front": "Hipertenso com início súbito de cefaleia, vertigem, vômitos, ataxia de marcha, dismetria e disbasia, acordado e SEM sinais piramidais: qual a artéria acometida? Qual síndrome clássica está ligada a essa artéria?",
+      "back": "• <strong>Artéria acometida:</strong> <strong>Artéria Cerebelar Inferior Posterior (PICA)</strong> — irriga cerebelo posteroinferior e bulbo dorsolateral!<br>• <strong>Síndrome clássica da PICA (Síndrome de Wallenberg / Bulbar Lateral):</strong><br>  – Vertigem, náuseas/vômitos, nistagmo + <strong>ataxia/dismetria ipsilateral</strong>.<br>  – <strong>Disfagia / disfonia</strong> (IX/X) + <strong>Horner ipsilateral</strong>.<br>  – <strong>Hipoestesia térmico-dolorosa CRUZADA</strong> (hemiface ipsilateral + hemicorpo contralateral).<br>  – <strong>SEM piramidalismo / SEM hemiparesia!</strong><br>• <strong>Contraste rápido com os outros territórios:</strong><br>  – <strong>Artéria Basilar:</strong> <strong>coma</strong>, tetraparesia (piramidalismo bilateral), oftalmoplegia, <em>locked-in</em>.<br>  – <strong>Artéria Cerebral Média (ACM):</strong> hemiparesia/hipoestesia contralateral (braquiofacial — COM piramidalismo!) + afasia (esq.) ou heminegligência (dir.).<br>  – <strong>Artéria Cerebral Anterior (ACA):</strong> hemiparesia de predomínio <strong>crural (perna)</strong> + abulia/incontinência.<br>• <strong>Alerta no AVC cerebelar grande:</strong> risco de edema comprimindo o 4º ventrículo/tronco → <strong>craniectomia descompressiva</strong>!",
+      "mnemonic": "PICA = Cerebelo (vertigem + vômitos + dismetria/ataxia) + Wallenberg — SEM piramidalismo! Basilar = coma/tetraparesia! ACM = braço/face + afasia!",
+      "source": "FGV (Neurologia)"
     }
   ],
   "fgv_tables": [
