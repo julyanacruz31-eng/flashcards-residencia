@@ -5536,6 +5536,16 @@
       "back": "• <strong>Achado plasmático clássico de prova:</strong> <strong>HIPOCALEMIA!</strong> A <em>Leptospira</em> causa lesão tubular (↓ NHE3/NKCC2) → <strong>IRA NÃO-OLIGÚRICA com espoliação renal de K⁺</strong> (exceção clássica às IRAs comuns, que cursam com hipercalemia!). <em>(Outras IRAs com hipocalemia: Anfotericina B, Aminoglicosídeos, Cisplatina).</em><br>• <strong>Tríade da Síndrome de Weil (forma grave):</strong><br>  1. <strong>Icterícia rubínica</strong> (alaranjada — BD ↑↑ com TGO/TGP discretas e CPK ↑↑!).<br>  2. <strong>IRA</strong> (não-oligúrica + <strong>hipocalemia</strong>).<br>  3. <strong>Hemorragias</strong> (principal causa de morte: <strong>hemorragia alveolar pulmonar</strong>!).<br>• <strong>Sinais clássicos:</strong> <strong>mialgia intensa nas panturrilhas</strong> + <strong>sufusão conjuntival</strong> + contato com água de enchente/roedores.<br>• <strong>Tratamento:</strong> <strong>Leve</strong> = Doxiciclina ou Amoxicilina VO | <strong>Grave (Weil)</strong> = <strong>Penicilina G cristalina</strong> ou <strong>Ceftriaxona EV</strong>.",
       "mnemonic": "Leptospirose (Weil) = IRA NÃO-oligúrica + HIPOCALEMIA + Icterícia rubínica + Panturrilha doendo + Sufusão conjuntival! Grave = Penicilina cristalina / Ceftriaxona!",
       "source": "FGV (Infectologia / Nefrologia)"
+    },
+    {
+      "id": 1208,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Intoxicação por Metanol vs Etilenoglicol — Clínica, Lab & Antídotos",
+      "front": "Quais os 2 achados clássicos que fazem suspeitar de intoxicação por metanol? Qual o metabólito tóxico, o antídoto e a diferença para a intoxicação por etilenoglicol?",
+      "back": "• <strong>Intoxicação por METANOL (bebida adulterada / solventes):</strong><br>  – <strong>Metabólito tóxico:</strong> <strong>Ácido fórmico</strong> (via enzima álcool desidrogenase — ADH).<br>  – <strong>2 achados patognomônicos:</strong> <strong>Acidose metabólica com Ânion Gap ↑</strong> (+ <em>gap osmolar ↑</em>) + <strong>LESÃO DO NERVO ÓPTICO / retina</strong> (visão em \"campo de neve\", escotomas, cegueira!).<br>  – <strong>Tratamento:</strong> <strong>Fomepizol</strong> (1ª escolha) ou <strong>Etanol</strong> (bloqueiam ADH!) + <strong>Ácido folínico (leucovorina)</strong> + Bicarbonato + <strong>Hemodiálise</strong> nos casos graves.<br>• <strong>Contraste — Intoxicação por ETILENOGLICOL (fluido de radiador):</strong><br>  – Também dá <strong>acidose com AG ↑ + gap osmolar ↑</strong> e trata com <strong>Fomepizol / Etanol</strong> + hemodiálise, porém lesa o <strong>RIM</strong> → <strong>IRA + cristais de oxalato de cálcio</strong> na urina + hipocalcemia!<br>• <strong>Bônus (Letra C):</strong> miofasciculações + hipersecreção brônquica = <strong>Síndrome colinérgica</strong> (organofosforados/carbamatos → <strong>Atropina</strong>!).",
+      "mnemonic": "Metanol = Ácido fórmico → Acidose AG ↑ + CEGUEIRA (nervo óptico)! Etilenoglicol = Acidose AG ↑ + RIM (oxalato de cálcio)! Antídoto de ambos = Fomepizol ou Etanol!",
+      "source": "FGV (Toxicologia / Emergência)"
     }
   ],
   "fgv_tables": [
