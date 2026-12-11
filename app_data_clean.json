@@ -5446,6 +5446,16 @@
       "back": "• <strong>Hematúria vs Hemoglobinúria vs Mioglobinúria:</strong><br>  – <strong>Fita reagente (dipstick):</strong> positiva para \"sangue/heme\" nas <strong>3</strong>!<br>  – <strong>Microscopia do EAS:</strong> <strong>Hematúria</strong> = <strong>COM hemácias</strong> | <strong>Hemoglobinúria</strong> (hemólise intravascular) e <strong>Mioglobinúria</strong> (rabdomiólise, CPK ↑↑) = <strong>AUSÊNCIA de hemácias</strong>!<br>• <strong>Pegadinha da Haptoglobina na Cirrose:</strong> é sintetizada pelo <strong>fígado</strong> → na <strong>doença hepática avançada</strong> já fica <strong>baixa mesmo SEM hemólise</strong> (perde especificidade!). <em>(E por ser proteína de fase aguda, pode ficar falsamente normal na inflamação!).</em><br>• <strong>Intrínsecas vs Extrínsecas:</strong><br>  – <strong>Congênitas (hereditárias) = defeitos INTRÍNSECOS</strong> (membrana, enzima, Hb) — podem se manifestar só na <strong>vida adulta</strong> (ex.: G6PD, esferocitose leve)!<br>  – <strong>Adquiridas = defeitos EXTRÍNSECOS</strong> (AHAI, PTT/SHU, prótese valvar, malária) — <strong>Única grande exceção de defeito INTRÍNSECO ADQUIRIDO:</strong> <strong>Hemoglobinúria Paroxística Noturna (HPN — gene PIGA)!</strong>",
       "mnemonic": "Fita (+) SEM hemácias no EAS = Hemoglobinúria (hemólise) ou Mioglobinúria (CPK ↑↑)! Haptoglobina nasce no fígado (cirrose falseia!). Intrínseco adquirido = HPN!",
       "source": "FGV (Hematologia)"
+    },
+    {
+      "id": 1199,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Vacina Hepatite A (PNI / SUS) — Esquema, Idade & CRIE",
+      "front": "Como é ofertada a vacina contra Hepatite A no Calendário Nacional de Vacinação (PNI/SUS)? Qual sua composição e quando se fazem 2 doses?",
+      "back": "• <strong>Calendário Nacional (PNI / SUS):</strong> <strong>DOSE ÚNICA aos 15 meses de idade</strong> (resgate oportuno até <strong>4 anos, 11 meses e 29 dias</strong> — &lt; 5 anos!).<br>• <strong>Composição:</strong> vírus <strong>INATIVADO</strong>.<br>• <strong>Quando são 2 doses (intervalo de 6 meses)?</strong><br>  – <strong>Rede privada / SBP:</strong> 12 e 18 meses.<br>  – <strong>CRIE (SUS — grupos especiais):</strong> hepatopatas crônicos, PVHIV, imunossuprimidos, usuários de PrEP, candidatos a transplante, fibrose cística, coagulopatias, etc.<br>• <strong>Lembrete de todas as vacinas dos 15 meses no PNI:</strong> <strong>DTP (1º reforço) + VIP/VOP (1º reforço) + Hepatite A (dose única) + Tetra viral (SCR+Varicela)</strong>!",
+      "mnemonic": "Hepatite A no PNI = DOSE ÚNICA aos 15 meses (até < 5 anos)! 2 doses = só na privada (SBP) ou no CRIE!",
+      "source": "FGV (Pediatria / PNI / SUS)"
     }
   ],
   "fgv_tables": [
