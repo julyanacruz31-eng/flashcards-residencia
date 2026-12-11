@@ -5436,6 +5436,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong><em>Tinea pedis</em></strong> (pé de atleta — dermatofitose, principalmente <em>Trichophyton rubrum</em>).<br>• <strong>Tratamento tópico de escolha:</strong> <strong>Terbinafina</strong> (alilamina fungicida — 1ª escolha!) ou azólicos tópicos (cetoconazol, clotrimazol, miconazol). <em>(Lembrar que fissura interdigital de Tinea pedis é a principal porta de entrada para <strong>erisipela</strong> de MMII!).</em><br>• <strong>⚠️ PEGADINHA CLÁSSICA — Nistatina:</strong> a <strong>Nistatina SÓ age contra <em>Candida</em></strong> (leveduras: candidíase oral, assadura, intertrigo) e <strong>NÃO tem ação contra dermatófitos (<em>Tineas</em>)!</strong><br>• <strong>Corticoides tópicos (betametasona, triancinolona):</strong> <strong>CONTRAINDICADOS</strong> isoladamente em micoses → pioram e mascaram a infecção (<strong><em>Tinea incognito</em></strong>)!<br>• <strong>Neomicina + bacitracina:</strong> antibióticos tópicos (sem ação antifúngica).",
       "mnemonic": "Tinea (dermatófito) = TERBINAFINA (ou azólico)! Nistatina = SÓ Candida! Corticoide na micose = Tinea incognito!",
       "source": "FGV (Dermatologia / MFC)"
+    },
+    {
+      "id": 1198,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "Anemias Hemolíticas — Hemoglobinúria vs Hematúria, Haptoglobina & Classificação",
+      "front": "Como diferenciar hemoglobinúria de hematúria no exame de urina? Por que a haptoglobina perde valor na cirrose? E qual a regra (e única grande exceção!) de defeitos intrínsecos vs extrínsecos nas anemias hemolíticas?",
+      "back": "• <strong>Hematúria vs Hemoglobinúria vs Mioglobinúria:</strong><br>  – <strong>Fita reagente (dipstick):</strong> positiva para \"sangue/heme\" nas <strong>3</strong>!<br>  – <strong>Microscopia do EAS:</strong> <strong>Hematúria</strong> = <strong>COM hemácias</strong> | <strong>Hemoglobinúria</strong> (hemólise intravascular) e <strong>Mioglobinúria</strong> (rabdomiólise, CPK ↑↑) = <strong>AUSÊNCIA de hemácias</strong>!<br>• <strong>Pegadinha da Haptoglobina na Cirrose:</strong> é sintetizada pelo <strong>fígado</strong> → na <strong>doença hepática avançada</strong> já fica <strong>baixa mesmo SEM hemólise</strong> (perde especificidade!). <em>(E por ser proteína de fase aguda, pode ficar falsamente normal na inflamação!).</em><br>• <strong>Intrínsecas vs Extrínsecas:</strong><br>  – <strong>Congênitas (hereditárias) = defeitos INTRÍNSECOS</strong> (membrana, enzima, Hb) — podem se manifestar só na <strong>vida adulta</strong> (ex.: G6PD, esferocitose leve)!<br>  – <strong>Adquiridas = defeitos EXTRÍNSECOS</strong> (AHAI, PTT/SHU, prótese valvar, malária) — <strong>Única grande exceção de defeito INTRÍNSECO ADQUIRIDO:</strong> <strong>Hemoglobinúria Paroxística Noturna (HPN — gene PIGA)!</strong>",
+      "mnemonic": "Fita (+) SEM hemácias no EAS = Hemoglobinúria (hemólise) ou Mioglobinúria (CPK ↑↑)! Haptoglobina nasce no fígado (cirrose falseia!). Intrínseco adquirido = HPN!",
+      "source": "FGV (Hematologia)"
     }
   ],
   "fgv_tables": [
