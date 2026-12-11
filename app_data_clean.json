@@ -5496,6 +5496,16 @@
       "back": "• <strong>APACHE II (corte grave: ≥ 8 — calculado na admissão e diariamente!):</strong><br>  – 12 variáveis fisiológicas de UTI: Temp, PAM, FC, FR, Oxigenação, pH, Na⁺, K⁺, Creatinina, <strong>Hematócrito (HEMOCONCENTRAÇÃO!)</strong>, Leucócitos, Glasgow + Idade + Doença crônica.<br>  – <strong>NÃO</strong> entram no APACHE II: cálcio, TGO/TGP, derrame pleural ou amilase!<br>• <strong>Critérios de RANSON (grave: ≥ 3 — exige 48h para completar!):</strong><br>  – <em>Admissão:</em> Idade, Leucócitos, Glicemia, LDH, <strong>TGO/AST</strong>.<br>  – <em>48h:</em> queda Ht, ↑ Ureia, <strong>Hipocalcemia (&lt; 8 mg/dL)</strong>, PaO₂ &lt; 60, déficit de base, sequestro de fluidos.<br>• <strong>Escore BISAP (grave: ≥ 3 — nas primeiras 24h):</strong> <strong>B</strong>UN (Ureia &gt; 25) | <strong>I</strong>mpaired mental status | <strong>S</strong>IRS | <strong>A</strong>ge &gt; 60 | <strong>P</strong>leural effusion (<strong>Derrame pleural!</strong>).<br>• <strong>⚠️ PEGADINHA CLÁSSICA:</strong> <strong>Amilase e Lipase servem APENAS para DIAGNÓSTICO</strong> — <strong>NUNCA</strong> medem gravidade e não entram em nenhum escore!",
       "mnemonic": "APACHE II (≥ 8) = parâmetros de UTI + HEMATÓCRITO (hemoconcentração)! TGO & Ca²⁺ < 8 = Ranson! Derrame pleural = BISAP! Amilase = NUNCA gravidade!",
       "source": "FGV (Gastroenterologia / UTI)"
+    },
+    {
+      "id": 1204,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Peritonite Bacteriana Espontânea (PBE) — Paracentese, Critério & Tratamento",
+      "front": "Cirrótico com ascite tensa chega com encefalopatia hepática (confusão, flapping), FC 110 e Tax 37,5 °C (sem sangramento nem déficit focal). Qual o exame prioritário, o critério diagnóstico de PBE e o tratamento completo?",
+      "back": "• <strong>Exame prioritário obrigatório:</strong> <strong>Paracentese diagnóstica</strong>! Todo cirrótico com ascite que interna ou descompensa (encefalopatia, IRA, HDA, dor/febre) DEVE fazer paracentese para excluir <strong>PBE</strong> (que frequentemente é <em>oligo/assintomática</em>!).<br>• <strong>Critério diagnóstico de PBE:</strong> <strong>PMN (neutrófilos) ≥ 250 células/mm³</strong> no líquido ascítico (monomicrobiana — principal agente: <strong><em>E. coli</em></strong>; tratar mesmo com cultura negativa!).<br>• <strong>Tratamento completo da PBE:</strong><br>  1. <strong>Cefotaxima</strong> ou <strong>Ceftriaxona EV</strong> (5 dias).<br>  2. <strong>Albumina IV:</strong> <strong>1,5 g/kg no D1 + 1,0 g/kg no D3</strong> → previne <strong>Síndrome Hepatorrenal</strong> e reduz mortalidade!<br>  3. <strong>Profilaxia secundária pós-PBE (eterna até transplante):</strong> <strong>Norfloxacino 400 mg/dia</strong> (ou SMX-TMP / Ciprofloxacino).<br>• <strong>Lembrete — GASA ≥ 1,1 g/dL:</strong> confirma ascite por <strong>hipertensão portal</strong> (cirrose, IC, Budd-Chiari).",
+      "mnemonic": "Cirrótico c/ ascite descompensou (encefalopatia!) = PARACENTESE! PBE = PMN ≥ 250 → Ceftriaxona + Albumina (1,5 g/kg D1 + 1 g/kg D3) + Norfloxacino depois!",
+      "source": "FGV (Gastroenterologia / Hepatologia)"
     }
   ],
   "fgv_tables": [
