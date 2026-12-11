@@ -5466,6 +5466,16 @@
       "back": "• <strong>Epidemiologia:</strong> representa <strong>~50% (METADE!)</strong> de todos os casos de IC (predomina em idosos, mulheres, hipertensos, obesos, diabéticos e FA — <em>NÃO é parcela mínima!</em>).<br>• <strong>Prognóstico:</strong> mortalidade e hospitalização são <strong>SEMELHANTES</strong> às da ICFEr (<em>NÃO tem sobrevida 'bem maior'!</em>).<br>• <strong>Resposta ao SRAA:</strong> IECA/BRA têm impacto muito maior na <strong>ICFEr</strong> (na ICFEp não reduziram mortalidade!).<br>• <strong>Pilares do manejo na ICFEp:</strong><br>  1. <strong>Controlar PA</strong> (reduz pós-carga/rigidez) e <strong>estabilizar a FC</strong> (otimizar tempo de enchimento diastólico!).<br>  2. <strong>Diuréticos</strong> se congestão + <strong>exercício/reabilitação</strong> (melhora tolerância ao esforço).<br>  3. <strong>iSGLT2 (Empagliflozina / Dapagliflozina):</strong> classe estrela atual com redução comprovada de hospitalização/desfechos na ICFEp (junto com manejo de comorbidades — obesidade/FA/DM)!",
       "mnemonic": "ICFEp = ~50% das ICs + Sobrevida IGUAL à ICFEr! Manejo = Controlar PA + FC (dá tempo pra diástole!) + Exercício + Diurético (se congesto) + iSGLT2!",
       "source": "FGV (Cardiologia)"
+    },
+    {
+      "id": 1201,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "IAM Sem Supra de ST (IAMSSST) — Terapia Inicial & Proibição de Trombólise",
+      "front": "Qual a terapia medicamentosa inicial de escolha no IAM Sem Supra de ST (IAMSSST — troponina + e ECG sem supra)? E qual classe medicamentosa é PROIBIDA no IAMSSST?",
+      "back": "• <strong>Pacote inicial do IAMSSST:</strong><br>  1. <strong>Dupla antiagregação plaquetária (DAPT):</strong> <strong>AAS</strong> (150–300 mg mastigado) + <strong>inibidor P2Y12</strong> (<strong>Clopidogrel</strong>, Ticagrelor ou Prasugrel).<br>  2. <strong>Anticoagulação plena:</strong> <strong>Enoxaparina</strong> (1 mg/kg SC 12/12h), Fondaparinux ou HNF.<br>  3. <strong>Anti-isquêmicos:</strong> <strong>Betabloqueador</strong> (se sem choque, IC descompensada, BAV ou broncoespasmo) + Nitrato (se dor persistente/HAS; proibido se IAM de VD ou sildenafila!).<br>  4. <strong>Estatina de alta potência</strong> (atorvastatina 40–80 mg / rosuvastatina 20–40 mg) + <strong>CATE precoce (&lt; 24h)</strong>.<br>• <strong>⚠️ PROIBIDO NO IAMSSST:</strong> <strong>TROMBOLÍTICOS (Estreptoquinase, Alteplase, Tenecteplase)!</strong> No IAMSSST o trombo é suboclusivo/plaquetário → trombólise <strong>AUMENTA mortalidade e sangramento</strong>! (Trombólise é exclusiva do <strong>IAM COM supra de ST</strong>!).",
+      "mnemonic": "IAM SEM Supra = AAS + Clopidogrel + Enoxaparina + BB (+ Estatina + CATE)! TROMBOLÍTICO (estreptoquinase) = PROIBIDO no IAMSSST!",
+      "source": "FGV (Cardiologia / Emergência)"
     }
   ],
   "fgv_tables": [
