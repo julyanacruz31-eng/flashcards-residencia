@@ -5486,6 +5486,16 @@
       "back": "• <strong>Diagnóstico funcional:</strong> uso de SABA de resgate <strong>&gt; 2×/semana</strong> = <strong>Asma NÃO controlada</strong> (inflamação brônquica ativa!).<br>• <strong>Conduta essencial (base da asma — GINA):</strong> <strong>Acrescentar CORTICOIDE INALATÓRIO (CI)</strong> (budesonida, beclometasona, fluticasona) → trata a inflamação de base, reduz exacerbações e mortalidade! <em>(Na GINA atual, Trilha 1 preferencial = <strong>CI + Formoterol</strong> como alívio/manutenção; Trilha 2 = CI diário + SABA de resgate; SABA isolado não é mais recomendado!).</em><br>• <strong>⚠️ PEGADINHA CLÁSSICA:</strong> <strong>NUNCA usar LABA isolado (sem corticoide inalatório!)</strong> na asma → mascara a inflamação e <strong>AUMENTA MORTALIDADE!</strong> <em>(Na DPOC pode usar LABA/LAMA isolado; na ASMA, NUNCA sem CI!).</em><br>• <strong>Ipratrópio (SAMA):</strong> usado na <strong>crise aguda grave</strong> na emergência, não como manutenção inicial da asma.",
       "mnemonic": "Asma com SABA > 2×/sem = Acrescentar CORTICOIDE INALATÓRIO! LABA isolado na ASMA = PROIBIDO (aumenta morte)! Na DPOC pode!",
       "source": "FGV (Pneumologia / GINA)"
+    },
+    {
+      "id": 1203,
+      "area": "clinica",
+      "category": "gastro",
+      "topic": "Pancreatite Aguda — Escores de Gravidade (APACHE II vs Ranson vs BISAP)",
+      "front": "Quais parâmetros entram no APACHE II na pancreatite aguda (e qual o corte de gravidade)? De qual escore são Derrame Pleural, Hipocalcemia e TGO/AST? E qual o papel da Amilase/Lipase na gravidade?",
+      "back": "• <strong>APACHE II (corte grave: ≥ 8 — calculado na admissão e diariamente!):</strong><br>  – 12 variáveis fisiológicas de UTI: Temp, PAM, FC, FR, Oxigenação, pH, Na⁺, K⁺, Creatinina, <strong>Hematócrito (HEMOCONCENTRAÇÃO!)</strong>, Leucócitos, Glasgow + Idade + Doença crônica.<br>  – <strong>NÃO</strong> entram no APACHE II: cálcio, TGO/TGP, derrame pleural ou amilase!<br>• <strong>Critérios de RANSON (grave: ≥ 3 — exige 48h para completar!):</strong><br>  – <em>Admissão:</em> Idade, Leucócitos, Glicemia, LDH, <strong>TGO/AST</strong>.<br>  – <em>48h:</em> queda Ht, ↑ Ureia, <strong>Hipocalcemia (&lt; 8 mg/dL)</strong>, PaO₂ &lt; 60, déficit de base, sequestro de fluidos.<br>• <strong>Escore BISAP (grave: ≥ 3 — nas primeiras 24h):</strong> <strong>B</strong>UN (Ureia &gt; 25) | <strong>I</strong>mpaired mental status | <strong>S</strong>IRS | <strong>A</strong>ge &gt; 60 | <strong>P</strong>leural effusion (<strong>Derrame pleural!</strong>).<br>• <strong>⚠️ PEGADINHA CLÁSSICA:</strong> <strong>Amilase e Lipase servem APENAS para DIAGNÓSTICO</strong> — <strong>NUNCA</strong> medem gravidade e não entram em nenhum escore!",
+      "mnemonic": "APACHE II (≥ 8) = parâmetros de UTI + HEMATÓCRITO (hemoconcentração)! TGO & Ca²⁺ < 8 = Ranson! Derrame pleural = BISAP! Amilase = NUNCA gravidade!",
+      "source": "FGV (Gastroenterologia / UTI)"
     }
   ],
   "fgv_tables": [
@@ -6824,6 +6834,40 @@
       ],
       "note": "Proibidos em TODOS os grupos: AINEs e AAS (risco de sangramento e Síndrome de Reye)! Analgésicos permitidos: Dipirona ou Paracetamol.",
       "source": "FGV / Ministério da Saúde"
+    },
+    {
+      "id": 2091,
+      "area": "clinica",
+      "category": "gastro",
+      "title": "Escores de Gravidade na Pancreatite Aguda: APACHE II vs Ranson vs BISAP",
+      "headers": [
+        "Escore",
+        "Quando calcular & Corte Grave",
+        "O que ENTRA (Destaque de Prova)",
+        "O que NÃO entra (Pegadinha!)"
+      ],
+      "rows": [
+        [
+          "APACHE II (AGA)",
+          "Admissão e diariamente | Grave ≥ 8",
+          "Sinais vitais (T, PAM, FC, FR), PaO₂, pH, Na⁺, K⁺, Cr, HEMATÓCRITO (hemoconcentração!), WBC, Glasgow, Idade, Comorbidades",
+          "NÃO entra cálcio, TGO, derrame pleural ou amilase!"
+        ],
+        [
+          "Ranson",
+          "Admissão + 48h (lento!) | Grave ≥ 3",
+          "Admissão: Idade, WBC, Glicose, LDH, TGO/AST | 48h: ↓Ht, ↑Ureia, CÁLCIO < 8, PaO₂ < 60, BE, sequestro líquido",
+          "NÃO entra amilase/lipase nem derrame pleural!"
+        ],
+        [
+          "BISAP",
+          "Primeiras 24h (rápido!) | Grave ≥ 3",
+          "BUN (Ureia > 25), Impaired mental status, SIRS, Age > 60, Pleural effusion (DERRAME PLEURAL!)",
+          "NÃO entra amilase/lipase, cálcio nem TGO!"
+        ]
+      ],
+      "note": "REGRA DE OURO: Amilase e Lipase NÃO têm relação com gravidade nem prognóstico da pancreatite aguda (servem apenas para o diagnóstico: ≥ 3× o limite superior da normalidade)!",
+      "source": "FGV (Gastroenterologia / Cirurgia)"
     }
   ]
 }
