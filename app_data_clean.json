@@ -5546,6 +5546,16 @@
       "back": "• <strong>Intoxicação por METANOL (bebida adulterada / solventes):</strong><br>  – <strong>Metabólito tóxico:</strong> <strong>Ácido fórmico</strong> (via enzima álcool desidrogenase — ADH).<br>  – <strong>2 achados patognomônicos:</strong> <strong>Acidose metabólica com Ânion Gap ↑</strong> (+ <em>gap osmolar ↑</em>) + <strong>LESÃO DO NERVO ÓPTICO / retina</strong> (visão em \"campo de neve\", escotomas, cegueira!).<br>  – <strong>Tratamento:</strong> <strong>Fomepizol</strong> (1ª escolha) ou <strong>Etanol</strong> (bloqueiam ADH!) + <strong>Ácido folínico (leucovorina)</strong> + Bicarbonato + <strong>Hemodiálise</strong> nos casos graves.<br>• <strong>Contraste — Intoxicação por ETILENOGLICOL (fluido de radiador):</strong><br>  – Também dá <strong>acidose com AG ↑ + gap osmolar ↑</strong> e trata com <strong>Fomepizol / Etanol</strong> + hemodiálise, porém lesa o <strong>RIM</strong> → <strong>IRA + cristais de oxalato de cálcio</strong> na urina + hipocalcemia!<br>• <strong>Bônus (Letra C):</strong> miofasciculações + hipersecreção brônquica = <strong>Síndrome colinérgica</strong> (organofosforados/carbamatos → <strong>Atropina</strong>!).",
       "mnemonic": "Metanol = Ácido fórmico → Acidose AG ↑ + CEGUEIRA (nervo óptico)! Etilenoglicol = Acidose AG ↑ + RIM (oxalato de cálcio)! Antídoto de ambos = Fomepizol ou Etanol!",
       "source": "FGV (Toxicologia / Emergência)"
+    },
+    {
+      "id": 1209,
+      "area": "go",
+      "category": "infectologia",
+      "topic": "Tuberculose na Gestação — RIPE + Piridoxina (B6), Estreptomicina & Amamentação",
+      "front": "Qual medicamento deve ser obrigatoriamente acrescentado ao esquema básico RIPE na gestante com tuberculose pulmonar? Qual droga antituberculose é PROIBIDA na gestação e como manejar a amamentação?",
+      "back": "• <strong>Esquema na gestante (MS):</strong> <strong>MESMO esquema básico RIPE</strong> (2RHZE / 4RH — seguro na gestação!).<br>• <strong>Medicação OBRIGATÓRIA associada:</strong> <strong>Piridoxina (Vitamina B6 — 50 mg/dia)</strong> → a Isoniazida depleta B6; a piridoxina previne <strong>neuropatia periférica</strong> na mãe e <strong>convulsões / complicações neurológicas no recém-nascido</strong>!<br>• <strong>Droga PROIBIDA na gestação:</strong> <strong>Estreptomicina</strong> (aminoglicosídeo → <strong>ototoxicidade fetal / surdez congênita</strong>!).<br>• <strong>Amamentação:</strong> <strong>NÃO é contraindicada!</strong> Mãe bacilífera amamenta usando <strong>máscara cirúrgica</strong> (exceto se mastite tuberculosa).<br>• <strong>RN de mãe bacilífera:</strong> <strong>NÃO dar BCG ao nascer</strong> → iniciar <strong>quimioprofilaxia primária</strong> (Isoniazida ou Rifampicina) por 3 meses → fazer PT aos 3 meses (PT &lt; 5 mm: suspender e vacinar BCG; PT ≥ 5 mm: completar ILTB!).",
+      "mnemonic": "Gestante com TB = RIPE normal + PIRIDOXINA (B6, 50 mg/d)! Proibida = Estreptomicina (surdez fetal)! Amamenta de máscara!",
+      "source": "FGV (Obstetrícia / Infectologia / MS)"
     }
   ],
   "fgv_tables": [
