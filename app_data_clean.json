@@ -5456,6 +5456,16 @@
       "back": "• <strong>Calendário Nacional (PNI / SUS):</strong> <strong>DOSE ÚNICA aos 15 meses de idade</strong> (resgate oportuno até <strong>4 anos, 11 meses e 29 dias</strong> — &lt; 5 anos!).<br>• <strong>Composição:</strong> vírus <strong>INATIVADO</strong>.<br>• <strong>Quando são 2 doses (intervalo de 6 meses)?</strong><br>  – <strong>Rede privada / SBP:</strong> 12 e 18 meses.<br>  – <strong>CRIE (SUS — grupos especiais):</strong> hepatopatas crônicos, PVHIV, imunossuprimidos, usuários de PrEP, candidatos a transplante, fibrose cística, coagulopatias, etc.<br>• <strong>Lembrete de todas as vacinas dos 15 meses no PNI:</strong> <strong>DTP (1º reforço) + VIP/VOP (1º reforço) + Hepatite A (dose única) + Tetra viral (SCR+Varicela)</strong>!",
       "mnemonic": "Hepatite A no PNI = DOSE ÚNICA aos 15 meses (até < 5 anos)! 2 doses = só na privada (SBP) ou no CRIE!",
       "source": "FGV (Pediatria / PNI / SUS)"
+    },
+    {
+      "id": 1200,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "ICFEp (Fração de Ejeção Preservada / Disfunção Diastólica) — Mitos & Manejo",
+      "front": "Sobre a Insuficiência Cardíaca com Fração de Ejeção Preservada (ICFEp — FE ≥ 50%): qual sua proporção entre todas as ICs, como é sua sobrevida comparada à ICFEr e quais são os pilares do tratamento?",
+      "back": "• <strong>Epidemiologia:</strong> representa <strong>~50% (METADE!)</strong> de todos os casos de IC (predomina em idosos, mulheres, hipertensos, obesos, diabéticos e FA — <em>NÃO é parcela mínima!</em>).<br>• <strong>Prognóstico:</strong> mortalidade e hospitalização são <strong>SEMELHANTES</strong> às da ICFEr (<em>NÃO tem sobrevida 'bem maior'!</em>).<br>• <strong>Resposta ao SRAA:</strong> IECA/BRA têm impacto muito maior na <strong>ICFEr</strong> (na ICFEp não reduziram mortalidade!).<br>• <strong>Pilares do manejo na ICFEp:</strong><br>  1. <strong>Controlar PA</strong> (reduz pós-carga/rigidez) e <strong>estabilizar a FC</strong> (otimizar tempo de enchimento diastólico!).<br>  2. <strong>Diuréticos</strong> se congestão + <strong>exercício/reabilitação</strong> (melhora tolerância ao esforço).<br>  3. <strong>iSGLT2 (Empagliflozina / Dapagliflozina):</strong> classe estrela atual com redução comprovada de hospitalização/desfechos na ICFEp (junto com manejo de comorbidades — obesidade/FA/DM)!",
+      "mnemonic": "ICFEp = ~50% das ICs + Sobrevida IGUAL à ICFEr! Manejo = Controlar PA + FC (dá tempo pra diástole!) + Exercício + Diurético (se congesto) + iSGLT2!",
+      "source": "FGV (Cardiologia)"
     }
   ],
   "fgv_tables": [
