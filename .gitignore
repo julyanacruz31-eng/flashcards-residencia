@@ -2,6 +2,7 @@
 *.pdf
 *.wav
 *.mp3
+!audios_sessao/audios/*.mp3
 *.tif
 *.tiff
 *.docx
