@@ -5756,6 +5756,16 @@
       "back": "• <strong>Diagnóstico:</strong><br>  – <strong>Fase AGUDA (alta parasitemia):</strong> <strong>exame parasitológico DIRETO</strong> no sangue ao microscópio (gota espessa, esfregaço, exame a fresco, Strout / micro-hematócrito) demonstrando o <em>Trypanosoma cruzi</em>.<br>  – <strong>Fase CRÔNICA (baixa parasitemia):</strong> <strong>sorologia (IgG)</strong> com <strong>2 testes de métodos diferentes</strong> (ex.: ELISA + IFI / quimioluminescência).<br>• <strong>Tratamento etiológico:</strong> <strong>BENZNIDAZOL</strong> (1ª escolha, 60 dias; alternativa: Nifurtimox). Obrigatório na fase aguda, congênita e crianças; NÃO indicado na cardiopatia crônica avançada.<br>• <strong>Cardiopatia Chagásica Crônica:</strong> arritmias (<strong>palpitações</strong>, BAV, <strong>BRD + BDAS</strong> no ECG), IC biventricular (<strong>edemas, dispneia paroxística noturna, tosse</strong>), <strong>desdobramento/hipofonese de B2</strong> (pelo BRD!) e <strong>sopro sistólico</strong> (regurgitação mitral/tricúspide funcional).",
       "mnemonic": "Chagas: Aguda = Parasitológico DIRETO no sangue | Crônica = 2 Sorologias | Droga = BENZNIDAZOL | Coração = BRD + BDAS → desdobramento de B2 + sopro sistólico + IC + palpitações!",
       "source": "FGV (Infectologia / Cardiologia / MS)"
+    },
+    {
+      "id": 1230,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Chikungunya — Poliartralgia Incapacitante, Fases & Tratamento",
+      "front": "Jovem com febre alta abrupta, poliartralgia simétrica intensa incapacitante, edema e rigidez em articulações de mãos e pés e exantema: qual o diagnóstico e como conduzir o tratamento nas fases aguda, subaguda e crônica?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Chikungunya</strong> (febre alta + poliartralgia simétrica intensa/incapacitante com <strong>edema e rigidez articular</strong>; exantema em ~50% dos casos, podendo pegar palmas/plantas).<br>• <strong>Tratamento por fases (MS):</strong><br>  – <strong>Fase Aguda (até 14 dias):</strong> hidratação + <strong>dipirona ou paracetamol</strong> (opioide fraco como tramadol/codeína se dor intensa). <strong>EVITAR AINEs e corticoides</strong> na fase aguda (risco de dengue/sangramento e rebote)!<br>  – <strong>Fase Subaguda (15 dias a 3 meses):</strong> <strong>AINEs</strong> ou <strong>prednisona</strong> em dose baixa (após excluir dengue).<br>  – <strong>Fase Crônica (> 3 meses):</strong> se artrite persistente → <strong>hidroxicloroquina</strong> ou <strong>metotrexato</strong> (semelhante à AR).<br>• <strong>Diferenciais:</strong> Dengue (mialgia/dor retro-orbitária, sem artrite exuberante); Zika (febre baixa + conjuntivite + prurido); Rubéola (linfonodos retroauriculares/occipitais); Sarampo (tosse, coriza, conjuntivite, Koplik).",
+      "mnemonic": "Chikungunya = Febre alta + Poliartralgia incapacitante + Edema/rigidez mãos e pés | Aguda (≤14d): Dipirona/Paracetamol (SEM AINE/corticoide!) | Subaguda: AINE/Prednisona | Crônica (>3m): HCQ/MTX!",
+      "source": "FGV (Infectologia / MS)"
     }
   ],
   "fgv_tables": [
