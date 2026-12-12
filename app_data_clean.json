@@ -5746,6 +5746,16 @@
       "back": "• <strong>Formas leves e moderadas em adultos — 1ª ESCOLHA:</strong> <strong>ITRACONAZOL</strong> (200 mg/dia por 9–18 meses — mais rápido, maior taxa de cura e menor recidiva!).<br>• <strong>Alternativa (2ª escolha):</strong> <strong>Cotrimoxazol (SMX-TMP)</strong> por 18–24 meses (muito usado no SUS; também preferido na <strong>neuroparacoccidioidomicose</strong> por ótima penetração no líquor).<br>• <strong>Formas graves / disseminadas / gestantes:</strong> <strong>Anfotericina B EV</strong> (2–4 semanas, seguida de manutenção oral com itraconazol ou SMX-TMP).<br>• <strong>Pistas de PCM na prova:</strong> trabalhador rural + infiltrado pulmonar bilateral em <strong>\"asa de borboleta\"</strong> + <strong>estomatite moriforme</strong> (úlcera oral com pontilhado hemorrágico) + microscopia em <strong>\"roda de leme\" / \"orelha de Mickey\"</strong>.<br>• <strong>Descartados:</strong> <em>Fluconazol</em> (baixa eficácia); <em>Voriconazol</em> (resgate / <em>Aspergillus</em>); <em>Cetoconazol</em> (abandonado por hepatotoxicidade).",
       "mnemonic": "Paracoco leve/moderada = ITRACONAZOL (1ª escolha, 9–18m) | Alternativa / SNC = SMX-TMP (18–24m) | Grave / Gestante = Anfotericina B!",
       "source": "FGV 2024 (Infectologia)"
+    },
+    {
+      "id": 1229,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Doença de Chagas — Diagnóstico (Aguda vs Crônica), Benznidazol & Cardiopatia",
+      "front": "Sobre Doença de Chagas: (1) como é o diagnóstico na fase aguda vs fase crônica? (2) Qual a droga de escolha? (3) Quais manifestações e achados de ausculta ocorrem na cardiopatia chagásica crônica?",
+      "back": "• <strong>Diagnóstico:</strong><br>  – <strong>Fase AGUDA (alta parasitemia):</strong> <strong>exame parasitológico DIRETO</strong> no sangue ao microscópio (gota espessa, esfregaço, exame a fresco, Strout / micro-hematócrito) demonstrando o <em>Trypanosoma cruzi</em>.<br>  – <strong>Fase CRÔNICA (baixa parasitemia):</strong> <strong>sorologia (IgG)</strong> com <strong>2 testes de métodos diferentes</strong> (ex.: ELISA + IFI / quimioluminescência).<br>• <strong>Tratamento etiológico:</strong> <strong>BENZNIDAZOL</strong> (1ª escolha, 60 dias; alternativa: Nifurtimox). Obrigatório na fase aguda, congênita e crianças; NÃO indicado na cardiopatia crônica avançada.<br>• <strong>Cardiopatia Chagásica Crônica:</strong> arritmias (<strong>palpitações</strong>, BAV, <strong>BRD + BDAS</strong> no ECG), IC biventricular (<strong>edemas, dispneia paroxística noturna, tosse</strong>), <strong>desdobramento/hipofonese de B2</strong> (pelo BRD!) e <strong>sopro sistólico</strong> (regurgitação mitral/tricúspide funcional).",
+      "mnemonic": "Chagas: Aguda = Parasitológico DIRETO no sangue | Crônica = 2 Sorologias | Droga = BENZNIDAZOL | Coração = BRD + BDAS → desdobramento de B2 + sopro sistólico + IC + palpitações!",
+      "source": "FGV (Infectologia / Cardiologia / MS)"
     }
   ],
   "fgv_tables": [
