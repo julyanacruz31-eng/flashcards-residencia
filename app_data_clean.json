@@ -5666,6 +5666,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Artrite Reumatoide (AR)</strong> (poliartrite simétrica aditiva de pequenas e grandes articulações, poupando IFD + rigidez matinal > 1h + FR/anti-CCP positivo).<br>• <strong>Medicamento modificador da evolução (DMARD / MMCD de 1ª escolha):</strong> <strong>METOTREXATO (MTX)</strong> — droga âncora da AR, iniciada precocemente para frear erosão/destruição articular!<br>  – Sempre associar <strong>ácido fólico</strong> (reduz toxicidade hepática/hematológica/mucocutânea).<br>  – <strong>Contraindicação absoluta:</strong> gestação (teratogênico)!<br>• <strong>Por que NÃO AINEs / AAS / Corticoides?</strong> São <strong>sintomáticos</strong> (ou terapia \"ponte\" de curto prazo no caso de corticoide em dose baixa) — aliviam dor/inflamação, mas <strong>não substituem a DMARD</strong> para alterar o curso da doença!<br>• <strong>Pregabalina:</strong> dor neuropática / fibromialgia.",
       "mnemonic": "Artrite Reumatoide (MCF + IFP + Punhos + Rigidez > 1h) → Reduzir inflamação E EVOLUÇÃO = DMARD 1ª escolha = METOTREXATO (+ Ác. Fólico)!",
       "source": "FGV 2024 (Reumatologia)"
+    },
+    {
+      "id": 1221,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "Pólipos Colônicos — Adenoma Viloso & Vigilância Pós-Polipectomia",
+      "front": "Colonoscopia com 3 pólipos sésseis < 1 cm ressecados com biópsia de adenoma viloso: qual a conduta de seguimento? Quais são os critérios de adenoma avançado (alto risco) e o intervalo de repetição?",
+      "back": "• <strong>Conduta:</strong> <strong>Vigilância com colonoscopia em intervalos regulares</strong> conforme diretrizes (para adenoma avançado / viloso → <strong>repetir colonoscopia em 3 anos</strong>)!<br>• <strong>Hierarquia de risco maligno dos adenomas:</strong> Tubular (menor) &lt; Tubuloviloso &lt; <strong>Viloso (MAIOR potencial maligno!)</strong>.<br>• <strong>Critérios de Adenoma Avançado (Alto Risco):</strong><br>  1. <strong>Tamanho ≥ 10 mm (≥ 1 cm)</strong><br>  2. <strong>Histologia vilosa ou tubulovilosa</strong> (presente neste caso!)<br>  3. <strong>Displasia de alto grau</strong><br>  – <em>(Múltiplos adenomas — ex.: ≥ 3–4 — também aumentam o risco!)</em><br>• <strong>Erros clássicos:</strong> NÃO é benigno/baixo risco (NÃO expectante); NÃO volta para sangue oculto anual; NÃO usar retossigmoidoscopia (só vê cólon esquerdo!).",
+      "mnemonic": "Adenoma Viloso = MAIOR risco maligno (Avançado!) → Vigilância com COLONOSCOPIA (em 3 anos)! Nunca expectante, sangue oculto ou retosigmoidoscopia!",
+      "source": "FGV (Gastroenterologia / Cirurgia)"
     }
   ],
   "fgv_tables": [
