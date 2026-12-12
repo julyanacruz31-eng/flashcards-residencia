@@ -5626,6 +5626,16 @@
       "back": "• <strong>Diagnóstico de obstrução (DPOC):</strong> relação <strong>VEF1/CVF < 0,70</strong> pós-broncodilatador.<br>• <strong>Gravidade da obstrução (GOLD — baseada no VEF1 % do predito pós-BD):</strong><br>  – <strong>GOLD 1 (Leve):</strong> VEF1 <strong>≥ 80%</strong><br>  – <strong>GOLD 2 (Moderada — este paciente, 60%!):</strong> <strong>50% ≤ VEF1 < 80%</strong><br>  – <strong>GOLD 3 (Grave):</strong> <strong>30% ≤ VEF1 < 50%</strong><br>  – <strong>GOLD 4 (Muito grave):</strong> VEF1 <strong>< 30%</strong><br>• <em>Obs.:</em> A classificação clínica para tratamento atual usa o sistema <strong>ABE</strong> (sintomas mMRC/CAT + exacerbações), mas o <strong>GOLD 1–4</strong> continua definindo a <strong>gravidade espirométrica da obstrução</strong>!",
       "mnemonic": "GOLD 1–4 = Regra do 80–50–30! (≥80 Leve | 50–79 Moderada | 30–49 Grave | <30 Muito Grave)",
       "source": "FGV (Pneumologia)"
+    },
+    {
+      "id": 1217,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Neurotoxoplasmose no HIV — Realce Anelar, Conduta & Diferenciais",
+      "front": "Paciente HIV em uso irregular de TARV com convulsão e TC de crânio mostrando lesão cerebral com realce anelar ao contraste: qual o provável agente, o tratamento empírico, quando reavaliar e qual o principal diagnóstico diferencial se não responder?",
+      "back": "• <strong>Agente:</strong> <strong><em>Toxoplasma gondii</em> (Neurotoxoplasmose)</strong> — principal causa de lesão expansiva cerebral no HIV (geralmente <strong>CD4 < 100</strong>; lesão com realce anelar + edema perilesional).<br>• <strong>Conduta (teste terapêutico):</strong> <strong>Sulfadiazina + Pirimetamina + Ácido folínico</strong> (alternativa: SMX-TMP) por 6 semanas → <strong>reavaliar clínica/TC em 14 dias</strong>!<br>• <strong>Se NÃO melhorar em 14 dias:</strong> pensar em <strong>Linfoma Primário do SNC (associado ao EBV)</strong> → indicar biópsia estereotáxica.<br>• <strong>Profilaxia primária:</strong> CD4 < 100 + IgG anti-Toxo (+) → <strong>SMX-TMP</strong>.<br>• <strong>Diferenciais no HIV:</strong> <em>Pneumocystis jirovecii</em> (pneumonia intersticial, CD4 < 200); <em>Cryptococcus neoformans</em> (meningite + HIC grave, TC normal); <em>M. tuberculosis</em> (meningite de base de crânio); <em>MAC</em> (doença disseminada, CD4 < 50).",
+      "mnemonic": "HIV + Convulsão/Déficit + Lesão com Realce Anelar = Toxoplasma gondii! Trata empírico (Sulfa + Pirimetamina + Ác. Folínico) → reavalia em 14d (não melhorou = Linfoma SNC / EBV)!",
+      "source": "FGV (Infectologia)"
     }
   ],
   "fgv_tables": [
