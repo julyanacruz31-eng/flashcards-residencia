@@ -5676,6 +5676,16 @@
       "back": "• <strong>Conduta:</strong> <strong>Vigilância com colonoscopia em intervalos regulares</strong> conforme diretrizes (para adenoma avançado / viloso → <strong>repetir colonoscopia em 3 anos</strong>)!<br>• <strong>Hierarquia de risco maligno dos adenomas:</strong> Tubular (menor) &lt; Tubuloviloso &lt; <strong>Viloso (MAIOR potencial maligno!)</strong>.<br>• <strong>Critérios de Adenoma Avançado (Alto Risco):</strong><br>  1. <strong>Tamanho ≥ 10 mm (≥ 1 cm)</strong><br>  2. <strong>Histologia vilosa ou tubulovilosa</strong> (presente neste caso!)<br>  3. <strong>Displasia de alto grau</strong><br>  – <em>(Múltiplos adenomas — ex.: ≥ 3–4 — também aumentam o risco!)</em><br>• <strong>Erros clássicos:</strong> NÃO é benigno/baixo risco (NÃO expectante); NÃO volta para sangue oculto anual; NÃO usar retossigmoidoscopia (só vê cólon esquerdo!).",
       "mnemonic": "Adenoma Viloso = MAIOR risco maligno (Avançado!) → Vigilância com COLONOSCOPIA (em 3 anos)! Nunca expectante, sangue oculto ou retosigmoidoscopia!",
       "source": "FGV (Gastroenterologia / Cirurgia)"
+    },
+    {
+      "id": 1222,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Doença de Alzheimer — Diagnóstico Clínico & 4 Pegadinhas Clássicas",
+      "front": "No diagnóstico da Doença de Alzheimer, queixas não mnésicas (como apatia) podem anteceder a perda de memória? E o que esperar da RM de crânio inicial, da memória episódica vs semântica, da anomia e do exame neurológico?",
+      "back": "• <strong>SIM (Correto!):</strong> Queixas <strong>não mnésicas</strong> — especialmente <strong>apatia</strong> (perda de iniciativa/motivação), além de depressão/irritabilidade e variantes atípicas — <strong>podem anteceder a dismnésia</strong> (perda de memória)!<br>• <strong>4 Pegadinhas Clássicas de Prova (todas FALSAS!):</strong><br>  1. <strong>RM de crânio normal descarta DA?</strong> <strong>NÃO!</strong> Pode ser normal nas fases iniciais (serve principalmente para excluir causas estruturais/secundárias; atrofia hipocampal/temporoparietal ajuda, mas não é obrigatória no início).<br>  2. <strong>Memória semântica cai junto com a episódica?</strong> <strong>NÃO!</strong> Cai primeiro a <strong>memória EPISÓDICA recente</strong> (eventos/conversas); a semântica (significados/conceitos) fica relativamente preservada no início.<br>  3. <strong>Dificuldade para encontrar palavras (anomia) afasta DA?</strong> <strong>NÃO!</strong> Anomia é muito comum na DA.<br>  4. <strong>Exame neurológico habitualmente alterado?</strong> <strong>NÃO!</strong> É habitualmente <strong>NORMAL</strong> nas fases iniciais/moderadas (sinais focais precoces → vascular/tumor; parkinsonismo precoce → Lewy).",
+      "mnemonic": "Alzheimer: Apatia pode vir ANTES da memória | Memória EPISÓDICA recente cai 1º | Anomia é comum | RM inicial e Exame Neurológico podem ser NORMAIS!",
+      "source": "FGV (Neurologia / Geriatria)"
     }
   ],
   "fgv_tables": [
