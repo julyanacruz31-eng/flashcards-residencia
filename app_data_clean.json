@@ -5686,6 +5686,16 @@
       "back": "• <strong>SIM (Correto!):</strong> Queixas <strong>não mnésicas</strong> — especialmente <strong>apatia</strong> (perda de iniciativa/motivação), além de depressão/irritabilidade e variantes atípicas — <strong>podem anteceder a dismnésia</strong> (perda de memória)!<br>• <strong>4 Pegadinhas Clássicas de Prova (todas FALSAS!):</strong><br>  1. <strong>RM de crânio normal descarta DA?</strong> <strong>NÃO!</strong> Pode ser normal nas fases iniciais (serve principalmente para excluir causas estruturais/secundárias; atrofia hipocampal/temporoparietal ajuda, mas não é obrigatória no início).<br>  2. <strong>Memória semântica cai junto com a episódica?</strong> <strong>NÃO!</strong> Cai primeiro a <strong>memória EPISÓDICA recente</strong> (eventos/conversas); a semântica (significados/conceitos) fica relativamente preservada no início.<br>  3. <strong>Dificuldade para encontrar palavras (anomia) afasta DA?</strong> <strong>NÃO!</strong> Anomia é muito comum na DA.<br>  4. <strong>Exame neurológico habitualmente alterado?</strong> <strong>NÃO!</strong> É habitualmente <strong>NORMAL</strong> nas fases iniciais/moderadas (sinais focais precoces → vascular/tumor; parkinsonismo precoce → Lewy).",
       "mnemonic": "Alzheimer: Apatia pode vir ANTES da memória | Memória EPISÓDICA recente cai 1º | Anomia é comum | RM inicial e Exame Neurológico podem ser NORMAIS!",
       "source": "FGV (Neurologia / Geriatria)"
+    },
+    {
+      "id": 1223,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Leptospirose — Quadro Clínico Clássico, Tratamento & Diferenciais",
+      "front": "Homem após enchente há 1 semana com febre abrupta, cefaleia, mialgia intensa em panturrilhas, fotofobia, icterícia e sufusão conjuntival: qual o diagnóstico, o tratamento (leve vs grave) e como diferenciar de Febre Amarela e Febre Tifoide?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Leptospirose</strong> (<em>Leptospira interrogans</em> — água/lama de enchente com urina de roedores).<br>• <strong>Marcas registradas:</strong> <strong>mialgia em panturrilhas</strong> + <strong>sufusão conjuntival</strong> (hiperemia sem exsudato) + <strong>icterícia rubínica</strong> (alaranjada) + CPK ↑; forma grave = <strong>Síndrome de Weil</strong> (icterícia + hemorragia + IRA com <strong>hipocalemia</strong>!).<br>• <strong>Tratamento:</strong><br>  – <em>Leve (VO):</em> <strong>Doxiciclina</strong> (ou amoxicilina em gestantes/crianças).<br>  – <em>Grave (EV):</em> <strong>Penicilina G cristalina</strong> ou <strong>Ceftriaxona</strong>.<br>• <strong>Diferenciais clássicos:</strong><br>  – <strong>Febre Amarela:</strong> área silvestre/não vacinado, <strong>sinal de Faget</strong> (bradicardia relativa), transaminases muito altas (AST > ALT), hematêmese.<br>  – <strong>Febre Tifoide:</strong> febre prolongada \"em escada\", sinal de Faget, <strong>roséolas tíficas</strong>, hepatoesplenomegalia.<br>  – <strong>Hepatite A / Dengue grave:</strong> sem o combo enchente + dor em panturrilhas + sufusão conjuntival.",
+      "mnemonic": "Enchente + Mialgia em Panturrilhas + Sufusão Conjuntival + Icterícia Rubínica = LEPTOSPIROSE! (Leve = Doxiciclina | Grave = Penicilina G / Ceftriaxona!)",
+      "source": "FGV 2024 (Infectologia)"
     }
   ],
   "fgv_tables": [
