@@ -5566,6 +5566,26 @@
       "back": "• <strong>Indeterminada (PB — fase inicial — este caso!):</strong> <strong>mancha/mácula hipocrômica única</strong> (ou poucas), <strong>bordos irregulares / mal delimitados</strong>, <strong>hipoestesia</strong> (térmica → dolorosa → tátil), sem espessamento neural, baciloscopia (−).<br>• <strong>Tuberculoide (PB — boa imunidade celular / Mitsuda +):</strong> poucas <strong>placas com bordas elevadas e BEM delimitadas</strong>, anestesia marcante, espessamento neural assimétrico precoce, baciloscopia (−).<br>• <strong>Dimorfa / Borderline (MB — instável):</strong> múltiplas placas eritematosas/ferruginosas <strong>foveolares (\"queijo suíço\")</strong> — borda interna nítida e externa imprecisa; alto risco de <strong>Reação Tipo 1</strong> e neurite!<br>• <strong>Virchowiana (MB — anergia celular / Mitsuda −):</strong> lesões múltiplas, simétricas, difusas, <strong>hansenomas</strong>, <strong>fácies leonina</strong>, <strong>madarose</strong> (queda de sobrancelhas), baciloscopia fortemente (+), risco de <strong>Reação Tipo 2 (ENH)</strong>!",
       "mnemonic": "Madri: Indeterminada = mancha hipocrômica + bordos irregulares | Tuberculoide = placa BEM delimitada + Mitsuda (+) | Dimorfa = 'queijo suíço' (Tipo 1) | Virchowiana = fácies leonina + madarose (Tipo 2)!",
       "source": "FGV (Infectologia / Dermatologia / MS)"
+    },
+    {
+      "id": 1211,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "TEP — Papel e Limitações do Dímero-D",
+      "front": "Qual a principal utilidade do dímero-D na suspeita de TEP/TVP? Quais suas propriedades (sensibilidade, especificidade, VPN) e por que NÃO é útil em hospitalizados ou alta probabilidade clínica?",
+      "back": "• <strong>Utilidade principal:</strong> resultados <strong>NORMAIS (negativos) EXCLUEM TEP/TVP</strong> em pacientes com <strong>baixa ou intermediária probabilidade clínica</strong> (Wells)!<br>• <strong>Propriedades:</strong> <strong>ALTÍSSIMA sensibilidade (> 95%)</strong> e <strong>altíssimo Valor Preditivo Negativo (VPN)</strong>, porém <strong>BAIXÍSSIMA especificidade</strong>!<br>• <strong>Por que NÃO serve para confirmar?</strong> Eleva-se em várias condições não tromboembólicas: infecção/sepse, neoplasia, cirurgia/trauma recente, gestação, idosos (ajustar corte > 50 anos: <code>idade × 10 ng/mL</code>), IC, IAM.<br>• <strong>Hospitalizados:</strong> pouca utilidade (quase todos já têm dímero-D elevado de base!).<br>• <strong>Alta probabilidade clínica (ex.: viagem longa + Homans + edema assimétrico + dispneia + taquicardia):</strong> não pedir dímero-D na prática → ir direto para <strong>AngioTC de tórax</strong>!",
+      "mnemonic": "Dímero-D = Altíssima Sensibilidade + Altíssimo VPN → EXCLUI TEP (negativo) | Baixíssima Especificidade → NÃO confirma e NÃO presta em hospitalizados!",
+      "source": "FGV (Pneumologia / Clínica Médica)"
+    },
+    {
+      "id": 1212,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Hepatite C — Tratamento no SUS (DAAs: Genótipo 1 & Pangenotípicos)",
+      "front": "Qual associação de DAAs tem a melhor relação custo/benefício no SUS para Hepatite C genótipo 1 virgem de tratamento (questão FGV)? Quais os esquemas pangenotípicos atuais do PCDT-MS e o que foi abandonado?",
+      "back": "• <strong>Gabarito clássico FGV (Genótipo 1 virgem de tratamento no SUS):</strong> <strong>Sofosbuvir + Ledipasvir</strong> (dose fixa combinada VO, taxa de cura / RVS > 95%, excelente segurança).<br>• <strong>Atualização PCDT-MS (Esquemas Pangenotípicos — Genótipos 1 a 6):</strong><br>  – <strong>Sofosbuvir + Daclatasvir</strong> (12 semanas) ou <strong>Sofosbuvir + Velpatasvir</strong> (12 semanas — 1ª escolha pangenotípica atual!).<br>  – <strong>Glecaprevir + Pibrentasvir</strong> (pangenotípico, mais caro; útil na DRC avançada / TFG < 30, sem necessidade de ajuste renal!).<br>• <strong>Elbasvir + Grazoprevir:</strong> genótipos 1 e 4 (alternativa / DRC).<br>• <strong>Abandonados:</strong> <strong>Alfapeginterferona ± Ribavirina</strong> (muitos efeitos adversos, baixa RVS) — <em>pegadinha clássica:</em> nunca associar velpatasvir com interferon!",
+      "mnemonic": "Hepatite C SUS (Genótipo 1 FGV) = Sofosbuvir + Ledipasvir | Pangenotípicos atuais = Sofosbuvir + Velpatasvir (ou Daclatasvir) | DRC = Glecaprevir + Pibrentasvir | Interferon = ABANDONADO!",
+      "source": "FGV (Infectologia / Hepatologia / PCDT-MS)"
     }
   ],
   "fgv_tables": [
