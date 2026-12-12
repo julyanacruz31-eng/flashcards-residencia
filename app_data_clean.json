@@ -5736,6 +5736,16 @@
       "back": "• <strong>Forma grave:</strong> após início febril inespecífico (febre, cefaleia, mialgia, náuseas) → evolui com <strong>icterícia</strong>, <strong>manifestações hemorrágicas</strong> (hematêmese/\"vômito negro\") e <strong>oligúria (IRA)</strong>. Laboratório: <strong>plaquetopenia</strong>, <strong>creatinina ↑</strong> e <strong>elevação maciça de transaminases (AST > ALT)</strong>.<br>• <strong>Vacina (vírus vivos atenuados):</strong><br>  – <em>PNI atual (desde 2020):</em> <strong>1 dose aos 9 meses + 1 reforço aos 4 anos</strong>! <strong>Dose única</strong> para quem inicia <strong>≥ 5 anos</strong> (em provas pré-2020 aparecia \"dose única a partir dos 9 meses\").<br>• <strong>Principais contraindicações (vacina viva!):</strong><br>  – <strong>Crianças < 6 meses</strong> (e nutrizes amamentando bebês < 6 meses — se vacinar em surto, suspender aleitamento por 10 dias!).<br>  – <strong>HIV com imunossupressão grave (CD4 < 200 células/mm³)</strong>.<br>  – <strong>Transplantados de órgãos</strong> / imunossupressão grave / doenças do timo (timoma, miastenia gravis) / anafilaxia prévia ao ovo.",
       "mnemonic": "Febre Amarela grave = Icterícia + Hemorragia + Oligúria + AST >> ALT | Vacina viva (PNI atual): 9m + 4a (≥5a = dose única) | Contraindicações: <6 meses, HIV CD4 <200, transplantados, timo!",
       "source": "FGV (Infectologia / PNI-MS)"
+    },
+    {
+      "id": 1228,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Paracoccidioidomicose (PCM) — Tratamento (Itraconazol vs SMX-TMP vs Anfotericina B)",
+      "front": "Qual a droga de escolha para o tratamento da paracoccidioidomicose leve ou moderada em adultos? Qual a principal alternativa (2ª escolha) e o que usar nas formas graves ou gestantes?",
+      "back": "• <strong>Formas leves e moderadas em adultos — 1ª ESCOLHA:</strong> <strong>ITRACONAZOL</strong> (200 mg/dia por 9–18 meses — mais rápido, maior taxa de cura e menor recidiva!).<br>• <strong>Alternativa (2ª escolha):</strong> <strong>Cotrimoxazol (SMX-TMP)</strong> por 18–24 meses (muito usado no SUS; também preferido na <strong>neuroparacoccidioidomicose</strong> por ótima penetração no líquor).<br>• <strong>Formas graves / disseminadas / gestantes:</strong> <strong>Anfotericina B EV</strong> (2–4 semanas, seguida de manutenção oral com itraconazol ou SMX-TMP).<br>• <strong>Pistas de PCM na prova:</strong> trabalhador rural + infiltrado pulmonar bilateral em <strong>\"asa de borboleta\"</strong> + <strong>estomatite moriforme</strong> (úlcera oral com pontilhado hemorrágico) + microscopia em <strong>\"roda de leme\" / \"orelha de Mickey\"</strong>.<br>• <strong>Descartados:</strong> <em>Fluconazol</em> (baixa eficácia); <em>Voriconazol</em> (resgate / <em>Aspergillus</em>); <em>Cetoconazol</em> (abandonado por hepatotoxicidade).",
+      "mnemonic": "Paracoco leve/moderada = ITRACONAZOL (1ª escolha, 9–18m) | Alternativa / SNC = SMX-TMP (18–24m) | Grave / Gestante = Anfotericina B!",
+      "source": "FGV 2024 (Infectologia)"
     }
   ],
   "fgv_tables": [
