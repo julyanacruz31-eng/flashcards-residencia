@@ -5726,6 +5726,16 @@
       "back": "• <strong>Gonorreia na mulher:</strong> é <strong>ASSINTOMÁTICA em 70–80% dos casos</strong>! (No homem é que costuma ser sintomática — uretrite purulenta + disúria.)<br>• <strong>Tratamento da gonorreia (PCDT-IST / MS):</strong> <strong>Ceftriaxona 500 mg IM dose única</strong> (+ <strong>Azitromicina 1 g VO dose única</strong> para cobrir <em>Chlamydia</em>). <em>N. gonorrhoeae</em> tem alta resistência à penicilina e ao ciprofloxacino! (Penicilina benzatina trata <strong>sífilis</strong>!)<br>• <strong>Sífilis Secundária:</strong> roséola sifilítica, <strong>pápulas palmo-plantares</strong>, placas mucosas, poliadenopatia generalizada, <strong>alopecia em clareira</strong> (\"roída de traça\"), <strong>madarose</strong> e <strong>condilomas planos</strong> (altamente contagiosos).<br>• <strong>Evolução:</strong> duram em média <strong>4 a 12 semanas</strong> e <strong>desaparecem espontaneamente mesmo sem tratamento</strong> → paciente entra em <strong>sífilis latente</strong>!",
       "mnemonic": "Gonorreia na mulher = assintomática (70–80%) → Ceftriaxona 500 mg IM (+ Azitro 1g) | Sífilis secundária = palmo-plantar + alopecia em clareira + madarose + condiloma plano (some em 4–12 sem → latente)!",
       "source": "FGV (Infectologia / Ginecologia)"
+    },
+    {
+      "id": 1227,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Febre Amarela — Forma Grave, Vacina (PNI Atual) & Contraindicações",
+      "front": "Sobre Febre Amarela: (1) qual a evolução clínica e laboratorial da forma grave? (2) Qual o tipo de vacina e o esquema atual do PNI? (3) Quais as principais contraindicações da vacina?",
+      "back": "• <strong>Forma grave:</strong> após início febril inespecífico (febre, cefaleia, mialgia, náuseas) → evolui com <strong>icterícia</strong>, <strong>manifestações hemorrágicas</strong> (hematêmese/\"vômito negro\") e <strong>oligúria (IRA)</strong>. Laboratório: <strong>plaquetopenia</strong>, <strong>creatinina ↑</strong> e <strong>elevação maciça de transaminases (AST > ALT)</strong>.<br>• <strong>Vacina (vírus vivos atenuados):</strong><br>  – <em>PNI atual (desde 2020):</em> <strong>1 dose aos 9 meses + 1 reforço aos 4 anos</strong>! <strong>Dose única</strong> para quem inicia <strong>≥ 5 anos</strong> (em provas pré-2020 aparecia \"dose única a partir dos 9 meses\").<br>• <strong>Principais contraindicações (vacina viva!):</strong><br>  – <strong>Crianças < 6 meses</strong> (e nutrizes amamentando bebês < 6 meses — se vacinar em surto, suspender aleitamento por 10 dias!).<br>  – <strong>HIV com imunossupressão grave (CD4 < 200 células/mm³)</strong>.<br>  – <strong>Transplantados de órgãos</strong> / imunossupressão grave / doenças do timo (timoma, miastenia gravis) / anafilaxia prévia ao ovo.",
+      "mnemonic": "Febre Amarela grave = Icterícia + Hemorragia + Oligúria + AST >> ALT | Vacina viva (PNI atual): 9m + 4a (≥5a = dose única) | Contraindicações: <6 meses, HIV CD4 <200, transplantados, timo!",
+      "source": "FGV (Infectologia / PNI-MS)"
     }
   ],
   "fgv_tables": [
