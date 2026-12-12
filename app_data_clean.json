@@ -7108,6 +7108,51 @@
       ],
       "note": "REGRA DE OURO: Amilase e Lipase NÃO têm relação com gravidade nem prognóstico da pancreatite aguda (servem apenas para o diagnóstico: ≥ 3× o limite superior da normalidade)!",
       "source": "FGV (Gastroenterologia / Cirurgia)"
+    },
+    {
+      "id": 2092,
+      "area": "clinica",
+      "category": "infectologia",
+      "title": "Diagnóstico Diferencial — Febre Amarela vs Leptospirose vs Febre Maculosa",
+      "headers": [
+        "Critério",
+        "Febre Amarela",
+        "Leptospirose",
+        "Febre Maculosa (Carrapato)"
+      ],
+      "rows": [
+        [
+          "Agente / Vetor",
+          "Flavivírus (mosquitos Haemagogus / Sabethes; urbano: Aedes)",
+          "Leptospira interrogans (urina de roedores)",
+          "Rickettsia rickettsii (carrapato-estrela / Amblyomma)"
+        ],
+        [
+          "Epidemiologia",
+          "Área de mata / silvestre em NÃO vacinado",
+          "Enchente, lama, esgoto, roedores",
+          "Fazenda, pasto, mato, beira de rio com capivaras/cavalos"
+        ],
+        [
+          "Exame físico marcante",
+          "Curso bifásico (falsa melhora) + Sinal de Faget (bradicardia relativa) + icterícia forte + vômito negro",
+          "Mialgia intensa em PANTURRILHAS + sufusão conjuntival (sem pus) + icterícia rubínica (alaranjada)",
+          "Rash maculopapular → petequial em PUNHOS/TORNOZELOS e PALMAS/PLANTAS (evolução centrípeta); vasculite"
+        ],
+        [
+          "Laboratório que entrega",
+          "Transaminases EXPLODINDO (> 1.000; AST > ALT) + plaquetopenia + Cr ↑",
+          "Transaminases baixas/discretas (< 200–300) + CPK muito ↑ + IRA com HIPOCALEMIA",
+          "Plaquetopenia + HIPONATREMIA (icterícia NÃO é o carro-chefe)"
+        ],
+        [
+          "Tratamento",
+          "Suporte clínico (sem antiviral; evitar AINEs/AAS)",
+          "Leve: Doxiciclina VO | Grave: Penicilina G cristalina ou Ceftriaxona EV",
+          "DOXICICLINA empírica IMEDIATA na suspeita (não esperar sorologia; 1ª escolha até em crianças/gestantes!)"
+        ]
+      ],
+      "source": "FGV / Revisão Infectologia"
     }
   ]
 }
