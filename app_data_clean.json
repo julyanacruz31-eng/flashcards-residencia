@@ -5716,6 +5716,16 @@
       "back": "• <strong>Forma Virchowiana (Lepromatosa — MB):</strong> eritema e <strong>infiltração difusos</strong> (fácies leonina), placas infiltradas de bordas mal definidas, <strong>tubérculos/nódulos (hansenomas)</strong>, <strong>madarose</strong> (queda de sobrancelhas), lesões de mucosas (septo nasal) e alteração de sensibilidade.<br>• <strong>Tratamento (PQT-U — eminentemente ambulatorial):</strong> associação de <strong>Rifampicina + Dapsona + Clofazimina</strong> (PB: 6 doses em até 9 meses | MB: 12 doses em até 18 meses).<br>• <strong>Baciloscopia de pele (esfregaço intradérmico):</strong><br>  – <strong>Negativa NUNCA exclui hanseníase!</strong> (O diagnóstico é essencialmente <strong>CLÍNICO</strong>, e a baciloscopia é normalmente negativa nas formas paucibacilares — indeterminada e tuberculoide!).<br>  – <strong>Positiva:</strong> classifica automaticamente o caso como <strong>multibacilar (MB)</strong>, independentemente do número de lesões.",
       "mnemonic": "Hanseníase: Virchowiana = infiltração difusa + hansenomas + madarose + mucosas | PQT-U = Rifampicina + Dapsona + Clofazimina (6 PB / 12 MB) | Baciloscopia (−) NÃO exclui!",
       "source": "FGV (Infectologia / Dermatologia / MS)"
+    },
+    {
+      "id": 1226,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "ISTs — Gonorreia (Assintomática na Mulher / Ceftriaxona) & Sífilis Secundária",
+      "front": "Sobre Gonorreia e Sífilis Secundária: (1) a gonorreia na mulher costuma ser sintomática? (2) Penicilina benzatina trata gonorreia? (3) Quais são as lesões da sífilis secundária e quanto tempo duram sem tratamento?",
+      "back": "• <strong>Gonorreia na mulher:</strong> é <strong>ASSINTOMÁTICA em 70–80% dos casos</strong>! (No homem é que costuma ser sintomática — uretrite purulenta + disúria.)<br>• <strong>Tratamento da gonorreia (PCDT-IST / MS):</strong> <strong>Ceftriaxona 500 mg IM dose única</strong> (+ <strong>Azitromicina 1 g VO dose única</strong> para cobrir <em>Chlamydia</em>). <em>N. gonorrhoeae</em> tem alta resistência à penicilina e ao ciprofloxacino! (Penicilina benzatina trata <strong>sífilis</strong>!)<br>• <strong>Sífilis Secundária:</strong> roséola sifilítica, <strong>pápulas palmo-plantares</strong>, placas mucosas, poliadenopatia generalizada, <strong>alopecia em clareira</strong> (\"roída de traça\"), <strong>madarose</strong> e <strong>condilomas planos</strong> (altamente contagiosos).<br>• <strong>Evolução:</strong> duram em média <strong>4 a 12 semanas</strong> e <strong>desaparecem espontaneamente mesmo sem tratamento</strong> → paciente entra em <strong>sífilis latente</strong>!",
+      "mnemonic": "Gonorreia na mulher = assintomática (70–80%) → Ceftriaxona 500 mg IM (+ Azitro 1g) | Sífilis secundária = palmo-plantar + alopecia em clareira + madarose + condiloma plano (some em 4–12 sem → latente)!",
+      "source": "FGV (Infectologia / Ginecologia)"
     }
   ],
   "fgv_tables": [
