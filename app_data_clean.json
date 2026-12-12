@@ -5656,6 +5656,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Serosite</strong> (<strong>pericardite com derrame pericárdico → tamponamento cardíaco</strong>)!<br>• <strong>Pistas de livro:</strong><br>  – Dor torácica que piora em decúbito e <strong>melhora sentada inclinada para frente</strong> (pericardite).<br>  – <strong>Tríade de Beck (tamponamento):</strong> <strong>hipotensão</strong> (90/50) + <strong>hipofonese/abafamento de bulhas</strong> + turgência jugular (+ área cardíaca aumentada no RX — \"coração em moringa\").<br>  – <strong>Pericardite</strong> é a manifestação cardíaca mais comum do LES (e critério classificatório de <strong>serosite</strong>, junto com pleurite!).<br>• <strong>Diferenciais no LES:</strong><br>  – <strong>Endocardite de Libman-Sacks:</strong> vegetações <strong>estéreis</strong> valvares (mitral/aórtica) → assintomática, sopro ou embolia (NÃO dá dor posicional/tamponamento).<br>  – <strong>Vasculite leucocitoclástica:</strong> púrpura palpável na pele.<br>  – <strong>Microangiopatia trombótica:</strong> anemia hemolítica microangiopática (esquizócitos) + plaquetopenia.",
       "mnemonic": "LES + Dor melhora inclinada p/ frente + Bulhas abafadas + Hipotensão = Pericardite/Tamponamento = SEROSITE! (Libman-Sacks = vegetação valvar estéril!)",
       "source": "FGV 2024 (Reumatologia)"
+    },
+    {
+      "id": 1220,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "Artrite Reumatoide (AR) — Metotrexato como DMARD de 1ª Escolha",
+      "front": "Mulher com poliartrite simétrica (punhos, MCF, IFP, joelhos), rigidez matinal > 1h, VHS/PCR elevados e FR 1/160: qual o diagnóstico e qual o medicamento de 1ª escolha capaz de reduzir a atividade inflamatória E a evolução da doença?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Artrite Reumatoide (AR)</strong> (poliartrite simétrica aditiva de pequenas e grandes articulações, poupando IFD + rigidez matinal > 1h + FR/anti-CCP positivo).<br>• <strong>Medicamento modificador da evolução (DMARD / MMCD de 1ª escolha):</strong> <strong>METOTREXATO (MTX)</strong> — droga âncora da AR, iniciada precocemente para frear erosão/destruição articular!<br>  – Sempre associar <strong>ácido fólico</strong> (reduz toxicidade hepática/hematológica/mucocutânea).<br>  – <strong>Contraindicação absoluta:</strong> gestação (teratogênico)!<br>• <strong>Por que NÃO AINEs / AAS / Corticoides?</strong> São <strong>sintomáticos</strong> (ou terapia \"ponte\" de curto prazo no caso de corticoide em dose baixa) — aliviam dor/inflamação, mas <strong>não substituem a DMARD</strong> para alterar o curso da doença!<br>• <strong>Pregabalina:</strong> dor neuropática / fibromialgia.",
+      "mnemonic": "Artrite Reumatoide (MCF + IFP + Punhos + Rigidez > 1h) → Reduzir inflamação E EVOLUÇÃO = DMARD 1ª escolha = METOTREXATO (+ Ác. Fólico)!",
+      "source": "FGV 2024 (Reumatologia)"
     }
   ],
   "fgv_tables": [
