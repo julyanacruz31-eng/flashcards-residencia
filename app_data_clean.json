@@ -5706,6 +5706,16 @@
       "back": "• <strong>ZIKA:</strong> <strong>rash cutâneo precoce</strong> (1º–2º dia, 90–100%, muito pruriginoso) + <strong>conjuntivite não purulenta</strong> (50–90%) + febre baixa ou ausente + linfadenopatia.<br>• <strong>CHIKUNGUNYA:</strong> <strong>artralgia intensa/incapacitante</strong> (simétrica, com <strong>edema articular</strong>) + febre alta + <strong>linfopenia frequente</strong> (moderada a intensa na tabela do MS!).<br>• <strong>DENGUE:</strong> febre alta + <strong>mialgia intensa</strong> + <strong>dor retro-orbitária</strong> (conjuntivite é RARA!) + <strong>plaquetopenia, leucopenia/neutropenia e hemoconcentração</strong> (risco de choque/alarme!).<br>• <em>Pegadinha FGV:</em> Rash = Zika (V) | Linfopenia = Chikungunya (V) | Conjuntivite = Zika, NÃO Dengue (F)!",
       "mnemonic": "Zika = Rash precoce + Conjuntivite + Prurido | Chikungunya = Artralgia + Edema articular + LINFOPENIA | Dengue = Mialgia + Dor retro-orbitária + Plaquetopenia/Hemoconcentração!",
       "source": "FGV (Infectologia / MS)"
+    },
+    {
+      "id": 1225,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Hanseníase — Forma Virchowiana, PQT-U & Papel da Baciloscopia",
+      "front": "Na hanseníase: (1) o que caracteriza a forma virchowiana (lepromatosa)? (2) Qual é a composição da PQT-U ambulatorial? (3) Baciloscopia negativa exclui o diagnóstico?",
+      "back": "• <strong>Forma Virchowiana (Lepromatosa — MB):</strong> eritema e <strong>infiltração difusos</strong> (fácies leonina), placas infiltradas de bordas mal definidas, <strong>tubérculos/nódulos (hansenomas)</strong>, <strong>madarose</strong> (queda de sobrancelhas), lesões de mucosas (septo nasal) e alteração de sensibilidade.<br>• <strong>Tratamento (PQT-U — eminentemente ambulatorial):</strong> associação de <strong>Rifampicina + Dapsona + Clofazimina</strong> (PB: 6 doses em até 9 meses | MB: 12 doses em até 18 meses).<br>• <strong>Baciloscopia de pele (esfregaço intradérmico):</strong><br>  – <strong>Negativa NUNCA exclui hanseníase!</strong> (O diagnóstico é essencialmente <strong>CLÍNICO</strong>, e a baciloscopia é normalmente negativa nas formas paucibacilares — indeterminada e tuberculoide!).<br>  – <strong>Positiva:</strong> classifica automaticamente o caso como <strong>multibacilar (MB)</strong>, independentemente do número de lesões.",
+      "mnemonic": "Hanseníase: Virchowiana = infiltração difusa + hansenomas + madarose + mucosas | PQT-U = Rifampicina + Dapsona + Clofazimina (6 PB / 12 MB) | Baciloscopia (−) NÃO exclui!",
+      "source": "FGV (Infectologia / Dermatologia / MS)"
     }
   ],
   "fgv_tables": [
