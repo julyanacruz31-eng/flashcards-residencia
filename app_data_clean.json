@@ -5596,16 +5596,6 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Nefropatia Membranosa</strong> (uma das principais causas de síndrome nefrótica primária no adulto, junto com GESF).<br>• <strong>Características-chave:</strong> síndrome nefrótica pura, <strong>complemento (C3/C4) NORMAL</strong>, sedimento urinário inocente e função renal preservada inicialmente.<br>• <strong>3 extras que despencam na prova:</strong><br>  1. <strong>Forma primária (idiopática):</strong> anticorpo <strong>anti-PLA2R</strong> positivo.<br>  2. <strong>Causas secundárias:</strong> <strong>Hepatite B</strong>, <strong>neoplasias sólidas</strong> (pulmão, cólon, mama — sempre rastrear em adultos mais velhos!), <strong>LES classe V</strong>, AINEs/captopril/sais de ouro.<br>  3. <strong>Complicação campeã:</strong> <strong>trombose de veia renal</strong> (perda urinária de antitrombina III)!<br>• <strong>Diferenciais descartados:</strong> <em>Kimmelstiel-Wilson</em> (DM — glicemia normal); <em>Goodpasture / GN crescêntica</em> (GNRP — nefrítica grave + queda rápida da TFG); <em>GNPE</em> (nefrítica + <strong>C3 baixo</strong>).",
       "mnemonic": "Nefropatia Membranosa = Nefrótica pura + Complemento NORMAL + anti-PLA2R + Hep B / Câncer / LES V + Campeã de Trombose de Veia Renal!",
       "source": "FGV (Nefrologia)"
-    },
-    {
-      "id": 1214,
-      "area": "clinica",
-      "category": "hematologia",
-      "topic": "Deficiência de Cobalamina (Vitamina B12) — Anemia Megaloblástica",
-      "front": "Idoso com parestesias em extremidades + dificuldade motora nas mãos + Hb 9,8 + VCM 112 fL + leucopenia discreta + neutrófilos polissegmentados (hipersegmentados): qual o diagnóstico e como diferenciar B12 de Ácido Fólico?",
-      "back": "• <strong>Diagnóstico:</strong> <strong>Deficiência de Cobalamina (Vitamina B12)</strong> — <strong>anemia megaloblástica</strong> (VCM > 100 fL + neutrófilos hipersegmentados + pancitopenia discreta).<br>• <strong>B12 vs Ácido Fólico (B9):</strong><br>  – <em>Em comum:</em> anemia megaloblástica, neutrófilos hipersegmentados, <strong>homocisteína ↑</strong>, LDH e BI ↑ (eritropoiese ineficaz).<br>  – <em>EXCLUSIVO da B12:</em> <strong>sintomas neurológicos</strong> (degeneração combinada subaguda da medula: parestesias, ataxia, perda de propriocepção/vibração) + <strong>ácido metilmalônico ↑</strong>!<br>• <strong>Armadilha terapêutica:</strong> NUNCA repor ácido fólico isolado sem excluir deficiência de B12 (corrige a anemia, mas mascara/piora a lesão neurológica!).<br>• <strong>Diferenciais:</strong> Ferropriva/perda crônica = <strong>microcítica</strong> (VCM < 80); Doença crônica = normo-normo; Hemólise = sem neutrófilos hipersegmentados/parestesias.",
-      "mnemonic": "Megaloblástica (VCM > 100 + Neutrófilo Hipersegmentado) + Parestesia/Neuro = B12 (Cobalamina) + Ácido Metilmalônico ↑! Folato NÃO dá neuro!",
-      "source": "FGV (Hematologia)"
     }
   ],
   "fgv_tables": [
@@ -6978,51 +6968,6 @@
       ],
       "note": "REGRA DE OURO: Amilase e Lipase NÃO têm relação com gravidade nem prognóstico da pancreatite aguda (servem apenas para o diagnóstico: ≥ 3× o limite superior da normalidade)!",
       "source": "FGV (Gastroenterologia / Cirurgia)"
-    },
-    {
-      "id": 2092,
-      "area": "clinica",
-      "category": "nefrologia",
-      "title": "Mapa Definitivo — Causas de Síndrome Nefrótica (Macetes de Prova)",
-      "headers": [
-        "Glomerulopatia",
-        "Perfil Clássico",
-        "Complemento (C3)",
-        "Associações / Macete de Prova"
-      ],
-      "rows": [
-        [
-          "Lesões Mínimas (DLM)",
-          "CRIANÇAS (80–90% dos casos infantis)",
-          "Normal",
-          "Linfoma de Hodgkin, AINEs; resposta excelente a corticoide (sem biópsia inicial na criança)"
-        ],
-        [
-          "GESF",
-          "ADULTOS no Brasil (1ª causa primária BR), negros",
-          "Normal",
-          "HIV (forma colapsante), obesidade, hipertensão/hiperfluxo, anemia falciforme, heroína, rim único"
-        ],
-        [
-          "Nefropatia Membranosa",
-          "IDOSOS e adultos brancos",
-          "Normal",
-          "Macete do 'B': Hepatite B + Trombose de veia renal + Câncer sólido (idoso) + LES classe V + anti-PLA2R"
-        ],
-        [
-          "Membranoproliferativa (GNMP)",
-          "Adultos/jovens — quadro MISTO (nefrótica + nefrítica)",
-          "BAIXO (C3 ↓ > 8 sem)",
-          "Macete do 'C': Consome Complemento + Hepatite C + Crioglobulinemia + Esquistossomose"
-        ],
-        [
-          "Nefropatia Diabética (Kimmelstiel-Wilson)",
-          "Principal causa SECUNDÁRIA no mundo",
-          "Normal",
-          "DM de longa data (> 10 anos) + retinopatia diabética; glomeruloesclerose nodular"
-        ]
-      ],
-      "source": "FGV / Revisão Nefrologia"
     }
   ]
 }
