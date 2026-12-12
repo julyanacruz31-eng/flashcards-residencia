@@ -5636,6 +5636,16 @@
       "back": "• <strong>Agente:</strong> <strong><em>Toxoplasma gondii</em> (Neurotoxoplasmose)</strong> — principal causa de lesão expansiva cerebral no HIV (geralmente <strong>CD4 < 100</strong>; lesão com realce anelar + edema perilesional).<br>• <strong>Conduta (teste terapêutico):</strong> <strong>Sulfadiazina + Pirimetamina + Ácido folínico</strong> (alternativa: SMX-TMP) por 6 semanas → <strong>reavaliar clínica/TC em 14 dias</strong>!<br>• <strong>Se NÃO melhorar em 14 dias:</strong> pensar em <strong>Linfoma Primário do SNC (associado ao EBV)</strong> → indicar biópsia estereotáxica.<br>• <strong>Profilaxia primária:</strong> CD4 < 100 + IgG anti-Toxo (+) → <strong>SMX-TMP</strong>.<br>• <strong>Diferenciais no HIV:</strong> <em>Pneumocystis jirovecii</em> (pneumonia intersticial, CD4 < 200); <em>Cryptococcus neoformans</em> (meningite + HIC grave, TC normal); <em>M. tuberculosis</em> (meningite de base de crânio); <em>MAC</em> (doença disseminada, CD4 < 50).",
       "mnemonic": "HIV + Convulsão/Déficit + Lesão com Realce Anelar = Toxoplasma gondii! Trata empírico (Sulfa + Pirimetamina + Ác. Folínico) → reavalia em 14d (não melhorou = Linfoma SNC / EBV)!",
       "source": "FGV (Infectologia)"
+    },
+    {
+      "id": 1218,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "CA-MRSA em Infecções Cutâneas Comunitárias — SMX-TMP & Opções",
+      "front": "Qual o antimicrobiano VO mais indicado para infecções cutâneas comunitárias por Staphylococcus aureus resistente à meticilina/oxacilina (CA-MRSA)? Quais as 3 opções orais clássicas e por que cefalexina/cefazolina não funcionam?",
+      "back": "• <strong>Gabarito / 1ª linha VO para CA-MRSA cutâneo (abscessos, furúnculos, celulite purulenta):</strong><br>  – <strong>Sulfametoxazol + Trimetoprima (SMX-TMP)</strong><br>  – <strong>Clindamicina</strong> (atenção ao teste D para resistência induzível)<br>  – <strong>Doxiciclina</strong> (ou minociclina)<br>  – <em>(Reserva VO: Linezolida)</em><br>• <strong>Por que Cefalexina e Cefazolina NÃO funcionam?</strong> O MRSA possui o gene <code>mecA</code> (alteração da PBP2a) → resistência a <strong>todos os beta-lactâmicos comuns</strong> (único beta-lactâmico ativo contra MRSA = <strong>ceftarolina</strong>, cefalosporina de 5ª geração!).<br>• <strong>Casos graves / hospitalares (EV):</strong> Vancomicina, Teicoplanina, Daptomicina (não usar em pneumonia!), Linezolida ou Ceftarolina.<br>• <strong>Pegadinhas:</strong> <em>Ciprofloxacino</em> (péssima cobertura anti-MRSA); <em>Lincomicina</em> (não é escolha).",
+      "mnemonic": "CA-MRSA cutâneo VO = Trio 'SCD': SMX-TMP, Clindamicina ou Doxiciclina! Beta-lactâmico comum = ZERO efeito (só Ceftarolina 5ª gen)!",
+      "source": "FGV 2024 (Infectologia / Antibacterianos)"
     }
   ],
   "fgv_tables": [
