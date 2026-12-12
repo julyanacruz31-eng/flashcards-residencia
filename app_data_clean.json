@@ -5616,6 +5616,16 @@
       "back": "• <strong>Efeito adverso marcante do PTU:</strong> <strong>HEPÁTICOS (hepatotoxicidade grave)</strong> — desde elevação de transaminases até <strong>necrose hepática / hepatite fulminante</strong> (motivo pelo qual o <strong>metimazol</strong> é a 1ª escolha de rotina!).<br>• <strong>2 indicações clássicas do PTU:</strong><br>  1. <strong>1º trimestre da gestação</strong> (menor teratogenicidade que metimazol; trocar para metimazol no 2º trimestre).<br>  2. <strong>Tempestade tireoidiana</strong> (PTU também inibe a conversão periférica de T4 → T3!).<br>• <strong>Pegadinha (Hematológicos):</strong> tanto PTU quanto metimazol podem causar <strong>agranulocitose</strong> (0,2–0,5% → suspender e colher hemograma se febre ou odinofagia), mas o destaque específico do <strong>PTU</strong> é a <strong>hepatotoxicidade</strong>!",
       "mnemonic": "PTU = Toxicidade HEPÁTICA grave (hepatite fulminante) | Só usar no 1º trimestre da gestação e na Tempestade Tireoidiana! (Resto = Metimazol!)",
       "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 1216,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "DPOC — Classificação Espirométrica GOLD (1, 2, 3 e 4)",
+      "front": "Paciente com DPOC (VEF1/CVF = 0,65) e VEF1 = 60% do predito: como classificar a gravidade da obstrução pelos critérios GOLD? Quais são os pontos de corte do GOLD 1, 2, 3 e 4?",
+      "back": "• <strong>Diagnóstico de obstrução (DPOC):</strong> relação <strong>VEF1/CVF < 0,70</strong> pós-broncodilatador.<br>• <strong>Gravidade da obstrução (GOLD — baseada no VEF1 % do predito pós-BD):</strong><br>  – <strong>GOLD 1 (Leve):</strong> VEF1 <strong>≥ 80%</strong><br>  – <strong>GOLD 2 (Moderada — este paciente, 60%!):</strong> <strong>50% ≤ VEF1 < 80%</strong><br>  – <strong>GOLD 3 (Grave):</strong> <strong>30% ≤ VEF1 < 50%</strong><br>  – <strong>GOLD 4 (Muito grave):</strong> VEF1 <strong>< 30%</strong><br>• <em>Obs.:</em> A classificação clínica para tratamento atual usa o sistema <strong>ABE</strong> (sintomas mMRC/CAT + exacerbações), mas o <strong>GOLD 1–4</strong> continua definindo a <strong>gravidade espirométrica da obstrução</strong>!",
+      "mnemonic": "GOLD 1–4 = Regra do 80–50–30! (≥80 Leve | 50–79 Moderada | 30–49 Grave | <30 Muito Grave)",
+      "source": "FGV (Pneumologia)"
     }
   ],
   "fgv_tables": [
