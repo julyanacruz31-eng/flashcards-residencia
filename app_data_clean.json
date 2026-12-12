@@ -5596,6 +5596,26 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Nefropatia Membranosa</strong> (uma das principais causas de síndrome nefrótica primária no adulto, junto com GESF).<br>• <strong>Características-chave:</strong> síndrome nefrótica pura, <strong>complemento (C3/C4) NORMAL</strong>, sedimento urinário inocente e função renal preservada inicialmente.<br>• <strong>3 extras que despencam na prova:</strong><br>  1. <strong>Forma primária (idiopática):</strong> anticorpo <strong>anti-PLA2R</strong> positivo.<br>  2. <strong>Causas secundárias:</strong> <strong>Hepatite B</strong>, <strong>neoplasias sólidas</strong> (pulmão, cólon, mama — sempre rastrear em adultos mais velhos!), <strong>LES classe V</strong>, AINEs/captopril/sais de ouro.<br>  3. <strong>Complicação campeã:</strong> <strong>trombose de veia renal</strong> (perda urinária de antitrombina III)!<br>• <strong>Diferenciais descartados:</strong> <em>Kimmelstiel-Wilson</em> (DM — glicemia normal); <em>Goodpasture / GN crescêntica</em> (GNRP — nefrítica grave + queda rápida da TFG); <em>GNPE</em> (nefrítica + <strong>C3 baixo</strong>).",
       "mnemonic": "Nefropatia Membranosa = Nefrótica pura + Complemento NORMAL + anti-PLA2R + Hep B / Câncer / LES V + Campeã de Trombose de Veia Renal!",
       "source": "FGV (Nefrologia)"
+    },
+    {
+      "id": 1214,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Hipotireoidismo Pós-Radioterapia Mediastinal — Dosar TSH",
+      "front": "Mulher tratada há 5 anos de linfoma mediastinal com radioterapia apresenta fadiga, dificuldade de concentração, intolerância ao frio, anemia discreta e hipercolesterolemia, com exames de imagem normais. Qual a próxima abordagem diagnóstica?",
+      "back": "• <strong>Conduta:</strong> <strong>Dosagem sérica do TSH</strong> (exame inicial mais sensível para rastreio/diagnóstico de hipotireoidismo primário).<br>• <strong>Por quê?</strong> A <strong>radioterapia cervical/mediastinal</strong> (ex.: linfoma) é causa clássica de <strong>hipotireoidismo primário tardio</strong> (anos após o tratamento).<br>• <strong>Clínica + laboratório clássicos:</strong> fadiga, déficit de concentração, <strong>sensibilidade/intolerância ao frio</strong>, <strong>anemia discreta</strong> e <strong>hipercolesterolemia</strong> (redução do clearance de LDL).<br>• <strong>Pegadinha:</strong> PET-scan, biópsia linfonodal, cintilografia óssea ou biópsia de medula óssea NÃO são o próximo passo quando há imagem normal e clínica típica de hipotireoidismo!",
+      "mnemonic": "Linfoma + Radioterapia mediastinal (anos depois) + Frio + Fadiga + Colesterol ↑ + Anemia = Hipotireoidismo tardio → Dosar TSH!",
+      "source": "FGV (Endocrinologia)"
+    },
+    {
+      "id": 1215,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Propiltiouracil (PTU) — Hepatotoxicidade Grave & Indicações",
+      "front": "No uso de propiltiouracil (PTU) para Doença de Graves, a qual grupo de efeitos adversos o médico deve estar atento sobretudo? Quais as 2 indicações clássicas do PTU em vez de metimazol?",
+      "back": "• <strong>Efeito adverso marcante do PTU:</strong> <strong>HEPÁTICOS (hepatotoxicidade grave)</strong> — desde elevação de transaminases até <strong>necrose hepática / hepatite fulminante</strong> (motivo pelo qual o <strong>metimazol</strong> é a 1ª escolha de rotina!).<br>• <strong>2 indicações clássicas do PTU:</strong><br>  1. <strong>1º trimestre da gestação</strong> (menor teratogenicidade que metimazol; trocar para metimazol no 2º trimestre).<br>  2. <strong>Tempestade tireoidiana</strong> (PTU também inibe a conversão periférica de T4 → T3!).<br>• <strong>Pegadinha (Hematológicos):</strong> tanto PTU quanto metimazol podem causar <strong>agranulocitose</strong> (0,2–0,5% → suspender e colher hemograma se febre ou odinofagia), mas o destaque específico do <strong>PTU</strong> é a <strong>hepatotoxicidade</strong>!",
+      "mnemonic": "PTU = Toxicidade HEPÁTICA grave (hepatite fulminante) | Só usar no 1º trimestre da gestação e na Tempestade Tireoidiana! (Resto = Metimazol!)",
+      "source": "FGV (Endocrinologia)"
     }
   ],
   "fgv_tables": [
