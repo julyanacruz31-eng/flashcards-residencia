@@ -5646,6 +5646,16 @@
       "back": "• <strong>Gabarito / 1ª linha VO para CA-MRSA cutâneo (abscessos, furúnculos, celulite purulenta):</strong><br>  – <strong>Sulfametoxazol + Trimetoprima (SMX-TMP)</strong><br>  – <strong>Clindamicina</strong> (atenção ao teste D para resistência induzível)<br>  – <strong>Doxiciclina</strong> (ou minociclina)<br>  – <em>(Reserva VO: Linezolida)</em><br>• <strong>Por que Cefalexina e Cefazolina NÃO funcionam?</strong> O MRSA possui o gene <code>mecA</code> (alteração da PBP2a) → resistência a <strong>todos os beta-lactâmicos comuns</strong> (único beta-lactâmico ativo contra MRSA = <strong>ceftarolina</strong>, cefalosporina de 5ª geração!).<br>• <strong>Casos graves / hospitalares (EV):</strong> Vancomicina, Teicoplanina, Daptomicina (não usar em pneumonia!), Linezolida ou Ceftarolina.<br>• <strong>Pegadinhas:</strong> <em>Ciprofloxacino</em> (péssima cobertura anti-MRSA); <em>Lincomicina</em> (não é escolha).",
       "mnemonic": "CA-MRSA cutâneo VO = Trio 'SCD': SMX-TMP, Clindamicina ou Doxiciclina! Beta-lactâmico comum = ZERO efeito (só Ceftarolina 5ª gen)!",
       "source": "FGV 2024 (Infectologia / Antibacterianos)"
+    },
+    {
+      "id": 1219,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "LES — Serosite (Pericardite / Tamponamento) vs Libman-Sacks",
+      "front": "Jovem com LES apresenta dor torácica que melhora sentada e inclinada para frente, evoluindo com dispneia, PA 90/50, FC 110, bulhas abafadas e aumento da área cardíaca no RX: qual complicação do LES justifica o quadro? Como diferenciar de Libman-Sacks?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Serosite</strong> (<strong>pericardite com derrame pericárdico → tamponamento cardíaco</strong>)!<br>• <strong>Pistas de livro:</strong><br>  – Dor torácica que piora em decúbito e <strong>melhora sentada inclinada para frente</strong> (pericardite).<br>  – <strong>Tríade de Beck (tamponamento):</strong> <strong>hipotensão</strong> (90/50) + <strong>hipofonese/abafamento de bulhas</strong> + turgência jugular (+ área cardíaca aumentada no RX — \"coração em moringa\").<br>  – <strong>Pericardite</strong> é a manifestação cardíaca mais comum do LES (e critério classificatório de <strong>serosite</strong>, junto com pleurite!).<br>• <strong>Diferenciais no LES:</strong><br>  – <strong>Endocardite de Libman-Sacks:</strong> vegetações <strong>estéreis</strong> valvares (mitral/aórtica) → assintomática, sopro ou embolia (NÃO dá dor posicional/tamponamento).<br>  – <strong>Vasculite leucocitoclástica:</strong> púrpura palpável na pele.<br>  – <strong>Microangiopatia trombótica:</strong> anemia hemolítica microangiopática (esquizócitos) + plaquetopenia.",
+      "mnemonic": "LES + Dor melhora inclinada p/ frente + Bulhas abafadas + Hipotensão = Pericardite/Tamponamento = SEROSITE! (Libman-Sacks = vegetação valvar estéril!)",
+      "source": "FGV 2024 (Reumatologia)"
     }
   ],
   "fgv_tables": [
