@@ -5586,6 +5586,16 @@
       "back": "• <strong>Gabarito clássico FGV (Genótipo 1 virgem de tratamento no SUS):</strong> <strong>Sofosbuvir + Ledipasvir</strong> (dose fixa combinada VO, taxa de cura / RVS > 95%, excelente segurança).<br>• <strong>Atualização PCDT-MS (Esquemas Pangenotípicos — Genótipos 1 a 6):</strong><br>  – <strong>Sofosbuvir + Daclatasvir</strong> (12 semanas) ou <strong>Sofosbuvir + Velpatasvir</strong> (12 semanas — 1ª escolha pangenotípica atual!).<br>  – <strong>Glecaprevir + Pibrentasvir</strong> (pangenotípico, mais caro; útil na DRC avançada / TFG < 30, sem necessidade de ajuste renal!).<br>• <strong>Elbasvir + Grazoprevir:</strong> genótipos 1 e 4 (alternativa / DRC).<br>• <strong>Abandonados:</strong> <strong>Alfapeginterferona ± Ribavirina</strong> (muitos efeitos adversos, baixa RVS) — <em>pegadinha clássica:</em> nunca associar velpatasvir com interferon!",
       "mnemonic": "Hepatite C SUS (Genótipo 1 FGV) = Sofosbuvir + Ledipasvir | Pangenotípicos atuais = Sofosbuvir + Velpatasvir (ou Daclatasvir) | DRC = Glecaprevir + Pibrentasvir | Interferon = ABANDONADO!",
       "source": "FGV (Infectologia / Hepatologia / PCDT-MS)"
+    },
+    {
+      "id": 1213,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "Síndrome Nefrótica no Adulto — Nefropatia Membranosa",
+      "front": "Adulto de 35 anos com síndrome nefrótica pura (edema + proteinúria maciça + hipoalbuminemia + dislipidemia), PA normal, Cr normal, sedimento inocente, glicemia normal e C3/C4 normais: qual o achado mais provável na biópsia renal? Quais os 3 extras clássicos de prova?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Nefropatia Membranosa</strong> (uma das principais causas de síndrome nefrótica primária no adulto, junto com GESF).<br>• <strong>Características-chave:</strong> síndrome nefrótica pura, <strong>complemento (C3/C4) NORMAL</strong>, sedimento urinário inocente e função renal preservada inicialmente.<br>• <strong>3 extras que despencam na prova:</strong><br>  1. <strong>Forma primária (idiopática):</strong> anticorpo <strong>anti-PLA2R</strong> positivo.<br>  2. <strong>Causas secundárias:</strong> <strong>Hepatite B</strong>, <strong>neoplasias sólidas</strong> (pulmão, cólon, mama — sempre rastrear em adultos mais velhos!), <strong>LES classe V</strong>, AINEs/captopril/sais de ouro.<br>  3. <strong>Complicação campeã:</strong> <strong>trombose de veia renal</strong> (perda urinária de antitrombina III)!<br>• <strong>Diferenciais descartados:</strong> <em>Kimmelstiel-Wilson</em> (DM — glicemia normal); <em>Goodpasture / GN crescêntica</em> (GNRP — nefrítica grave + queda rápida da TFG); <em>GNPE</em> (nefrítica + <strong>C3 baixo</strong>).",
+      "mnemonic": "Nefropatia Membranosa = Nefrótica pura + Complemento NORMAL + anti-PLA2R + Hep B / Câncer / LES V + Campeã de Trombose de Veia Renal!",
+      "source": "FGV (Nefrologia)"
     }
   ],
   "fgv_tables": [
