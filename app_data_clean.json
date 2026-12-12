@@ -5696,6 +5696,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Leptospirose</strong> (<em>Leptospira interrogans</em> — água/lama de enchente com urina de roedores).<br>• <strong>Marcas registradas:</strong> <strong>mialgia em panturrilhas</strong> + <strong>sufusão conjuntival</strong> (hiperemia sem exsudato) + <strong>icterícia rubínica</strong> (alaranjada) + CPK ↑; forma grave = <strong>Síndrome de Weil</strong> (icterícia + hemorragia + IRA com <strong>hipocalemia</strong>!).<br>• <strong>Tratamento:</strong><br>  – <em>Leve (VO):</em> <strong>Doxiciclina</strong> (ou amoxicilina em gestantes/crianças).<br>  – <em>Grave (EV):</em> <strong>Penicilina G cristalina</strong> ou <strong>Ceftriaxona</strong>.<br>• <strong>Diferenciais clássicos:</strong><br>  – <strong>Febre Amarela:</strong> área silvestre/não vacinado, <strong>sinal de Faget</strong> (bradicardia relativa), transaminases muito altas (AST > ALT), hematêmese.<br>  – <strong>Febre Tifoide:</strong> febre prolongada \"em escada\", sinal de Faget, <strong>roséolas tíficas</strong>, hepatoesplenomegalia.<br>  – <strong>Hepatite A / Dengue grave:</strong> sem o combo enchente + dor em panturrilhas + sufusão conjuntival.",
       "mnemonic": "Enchente + Mialgia em Panturrilhas + Sufusão Conjuntival + Icterícia Rubínica = LEPTOSPIROSE! (Leve = Doxiciclina | Grave = Penicilina G / Ceftriaxona!)",
       "source": "FGV 2024 (Infectologia)"
+    },
+    {
+      "id": 1224,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Arboviroses (MS) — Dengue vs Zika vs Chikungunya",
+      "front": "Na tabela oficial do Ministério da Saúde (Dengue vs Zika vs Chikungunya), qual arbovirose mais causa: (1) rash cutâneo precoce pruriginoso, (2) conjuntivite não purulenta, (3) linfopenia frequente, (4) plaquetopenia/hemoconcentração e (5) artralgia intensa com edema?",
+      "back": "• <strong>ZIKA:</strong> <strong>rash cutâneo precoce</strong> (1º–2º dia, 90–100%, muito pruriginoso) + <strong>conjuntivite não purulenta</strong> (50–90%) + febre baixa ou ausente + linfadenopatia.<br>• <strong>CHIKUNGUNYA:</strong> <strong>artralgia intensa/incapacitante</strong> (simétrica, com <strong>edema articular</strong>) + febre alta + <strong>linfopenia frequente</strong> (moderada a intensa na tabela do MS!).<br>• <strong>DENGUE:</strong> febre alta + <strong>mialgia intensa</strong> + <strong>dor retro-orbitária</strong> (conjuntivite é RARA!) + <strong>plaquetopenia, leucopenia/neutropenia e hemoconcentração</strong> (risco de choque/alarme!).<br>• <em>Pegadinha FGV:</em> Rash = Zika (V) | Linfopenia = Chikungunya (V) | Conjuntivite = Zika, NÃO Dengue (F)!",
+      "mnemonic": "Zika = Rash precoce + Conjuntivite + Prurido | Chikungunya = Artralgia + Edema articular + LINFOPENIA | Dengue = Mialgia + Dor retro-orbitária + Plaquetopenia/Hemoconcentração!",
+      "source": "FGV (Infectologia / MS)"
     }
   ],
   "fgv_tables": [
