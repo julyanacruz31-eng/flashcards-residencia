@@ -5796,6 +5796,16 @@
       "back": "• <strong>Droga de 1ª escolha absoluta:</strong> <strong>DOXICICLINA</strong> (VO nos casos leves/moderados; EV nos casos graves) — indicada para <strong>todas as faixas etárias</strong>, inclusive <strong>crianças e gestantes</strong> (benefício supera largamente o risco diante da alta letalidade!).<br>• <strong>Quando iniciar:</strong> <strong>empiricamente e de imediato</strong> já na suspeita clínica (idealmente até o 4º–5º dia de sintomas) — <strong>NUNCA aguardar confirmação laboratorial!</strong><br>• <strong>Duração:</strong> manter até completar <strong>3 dias afebril</strong> (em geral 7 dias no total).<br>• <strong>Alternativa (2ª escolha):</strong> <strong>Cloranfenicol</strong>.<br>• <strong>NÃO funcionam contra <em>Rickettsia rickettsii</em>:</strong> macrolídeos (claritromicina, eritromicina, azitromicina), beta-lactâmicos e vancomicina!",
       "mnemonic": "Febre Maculosa = DOXICICLINA JÁ na suspeita (adultos, crianças e gestantes; manter 3 dias afebril) | Alternativa = Cloranfenicol!",
       "source": "FGV (Infectologia / MS)"
+    },
+    {
+      "id": 1234,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Profilaxia do Tétano — Corte de 5 Anos em Ferimento de Alto Risco",
+      "front": "Adulto de 24 anos com ferimento profundo/muscular em obra (alto risco), esquema completo na infância (≥ 3 doses) e último reforço há QUASE 5 anos: qual a conduta em relação à vacina antitetânica e ao soro?",
+      "back": "• <strong>Conduta:</strong> <strong>NÃO precisa vacinar novamente</strong> e <strong>NÃO precisa de soro/IGHAT</strong>!<br>• <strong>Por quê? (Tabela MS para quem tem ≥ 3 doses prévias):</strong><br>  – <strong>Ferimento de risco mínimo (limpo/superficial):</strong> reforço só se última dose <strong>≥ 10 anos</strong>.<br>  – <strong>Ferimento de ALTO RISCO (profundo, muscular, sujo, obra — este caso!):</strong><br>    • Última dose <strong>< 5 anos (\"há quase 5 anos\")</strong> → <strong>protegido!</strong> NÃO vacina e NÃO faz soro/IG!<br>    • Última dose <strong>≥ 5 anos</strong> → <strong>1 dose de reforço (dT)</strong>, sem soro/IG (exceto imunodeprimido/idoso/desnutrido grave).<br>• <strong>Pegadinha da DTP:</strong> DTP é usada apenas em crianças <strong>< 7 anos</strong>; em adultos usa-se <strong>dT</strong> (dupla adulto) ou <strong>dTpa</strong>!",
+      "mnemonic": "Tétano (≥3 doses): Limpo = vale 10 anos | Alto risco = vale 5 anos! 'Há QUASE 5 anos' = < 5 anos → PROTEGIDO (não vacina nem faz soro)!",
+      "source": "FGV (Infectologia / MS)"
     }
   ],
   "fgv_tables": [
