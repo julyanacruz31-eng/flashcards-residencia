@@ -5886,6 +5886,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Infecção por <em>Clostridioides difficile</em> (CDI) GRAVE</strong> (principais gatilhos: cefalosporinas, clindamicina, fluoroquinolonas, carbapenêmicos).<br>• <strong>Critérios de GRAVIDADE (IDSA/SHEA):</strong> <strong>Leucócitos ≥ 15.000/mm³</strong> OU <strong>Creatinina ≥ 1,5 mg/dL</strong>! <em>(Fulminante = hipotensão/choque, íleo paralítico ou megacólon tóxico.)</em><br>• <strong>Exame confirmatório (algoritmo em 2 etapas):</strong> <strong>teste molecular (NAAT/PCR para gene toxigênico) ou GDH ASSOCIADO à detecção de toxina A/B (EIA)</strong> — evita confundir colonização (PCR isolado) com doença ativa e compensa a baixa sensibilidade da toxina isolada!<br>• <strong>Tratamento de 1ª linha (VO, 10 dias):</strong> <strong>Fidaxomicina VO</strong> ou <strong>Vancomicina VO 125 mg 6/6h</strong> (principal escolha no SUS!).<br>  – <em>Fulminante:</em> Vancomicina VO 500 mg 6/6h (+ enema se íleo) <strong>+ Metronidazol EV</strong>!<br>  – <em>Metronidazol VO</em> não é mais 1ª linha!",
       "mnemonic": "CDI grave (Leuco ≥ 15k ou Cr ≥ 1,5): Diagnóstico em 2 etapas (PCR/GDH + Toxina A/B) | Tratamento = Vancomicina VO (ou Fidaxomicina) | Fulminante = Vanco VO + Metro EV!",
       "source": "FGV (Infectologia / Gastroenterologia)"
+    },
+    {
+      "id": 1243,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "Insuficiência Hepática Aguda (IHA) — Critérios de King's College",
+      "front": "Paciente previamente hígido (sem cirrose) evolui com icterícia + encefalopatia grau II + INR 4,2 + BT 19 + AST/ALT > 3.000, sem uso de paracetamol: qual o critério prognóstico mais validado para indicar transplante hepático urgente? Quais são seus parâmetros?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Insuficiência Hepática Aguda (IHA)</strong> = <strong>coagulopatia (INR ≥ 1,5) + encefalopatia hepática</strong> em paciente <strong>SEM hepatopatia crônica prévia</strong> (< 26 semanas).<br>• <strong>Critério prognóstico mais validado para transplante urgente:</strong> <strong>Critérios de King's College</strong>!<br>• <strong>King's College — NÃO-paracetamol (este caso!):</strong><br>  – <strong>INR > 6,5</strong> isoladamente, <strong>OU</strong><br>  – <strong>≥ 3 de 5 critérios:</strong> (1) idade <strong>< 10 ou > 40 anos</strong>; (2) etiologia desfavorável (não-A/não-B, droga idiossincrática, Wilson); (3) intervalo icterícia → encefalopatia <strong>> 7 dias</strong>; (4) <strong>INR > 3,5</strong>; (5) <strong>bilirrubina total > 17,5 mg/dL</strong>.<br>• <strong>King's College — PARACETAMOL:</strong> <strong>pH arterial < 7,30</strong> (após ressuscitação) OU tríade <strong>INR > 6,5 + Cr > 3,4 + encefalopatia grau III/IV</strong>.<br>• <strong>Pegadinha:</strong> <em>MELD</em> e <em>Child-Pugh</em> são validados para <strong>cirrose / hepatopatia crônica</strong>, não para IHA!",
+      "mnemonic": "IHA (sem cirrose + INR ≥ 1,5 + encefalopatia) → Transplante urgente = KING'S COLLEGE! (Não-paracetamol: INR > 6,5 OU ≥ 3 de 5: idade <10/>40, etiologia ruim, icterícia→EH >7d, INR >3,5, BT >17,5!)",
+      "source": "FGV (Gastroenterologia / Hepatologia)"
     }
   ],
   "fgv_tables": [
