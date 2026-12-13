@@ -5896,6 +5896,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Insuficiência Hepática Aguda (IHA)</strong> = <strong>coagulopatia (INR ≥ 1,5) + encefalopatia hepática</strong> em paciente <strong>SEM hepatopatia crônica prévia</strong> (< 26 semanas).<br>• <strong>Critério prognóstico mais validado para transplante urgente:</strong> <strong>Critérios de King's College</strong>!<br>• <strong>King's College — NÃO-paracetamol (este caso!):</strong><br>  – <strong>INR > 6,5</strong> isoladamente, <strong>OU</strong><br>  – <strong>≥ 3 de 5 critérios:</strong> (1) idade <strong>< 10 ou > 40 anos</strong>; (2) etiologia desfavorável (não-A/não-B, droga idiossincrática, Wilson); (3) intervalo icterícia → encefalopatia <strong>> 7 dias</strong>; (4) <strong>INR > 3,5</strong>; (5) <strong>bilirrubina total > 17,5 mg/dL</strong>.<br>• <strong>King's College — PARACETAMOL:</strong> <strong>pH arterial < 7,30</strong> (após ressuscitação) OU tríade <strong>INR > 6,5 + Cr > 3,4 + encefalopatia grau III/IV</strong>.<br>• <strong>Pegadinha:</strong> <em>MELD</em> e <em>Child-Pugh</em> são validados para <strong>cirrose / hepatopatia crônica</strong>, não para IHA!",
       "mnemonic": "IHA (sem cirrose + INR ≥ 1,5 + encefalopatia) → Transplante urgente = KING'S COLLEGE! (Não-paracetamol: INR > 6,5 OU ≥ 3 de 5: idade <10/>40, etiologia ruim, icterícia→EH >7d, INR >3,5, BT >17,5!)",
       "source": "FGV (Gastroenterologia / Hepatologia)"
+    },
+    {
+      "id": 1244,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "Colite Ulcerativa Aguda Grave + CMV — Diagnóstico & Ganciclovir EV",
+      "front": "Paciente com colite ulcerativa aguda grave (Truelove & Witts) em uso de infliximabe (nível terapêutico, sem anticorpos), sem perfuração na TC, com biópsia mostrando inclusões citomegálicas e imuno-histoquímica positiva para CMV: qual a conduta mais apropriada?",
+      "back": "• <strong>Conduta:</strong> <strong>iniciar Ganciclovir EV</strong> (5 mg/kg EV 12/12h por 2–3 semanas, podendo transicionar para valganciclovir VO após melhora) <strong>+ suspender temporariamente a imunossupressão biológica</strong>!<br>• <strong>Diagnóstico padrão-ouro de colite por CMV:</strong> biópsia intestinal com <strong>inclusões citomegálicas</strong> (\"olhos de coruja\") + <strong>imuno-histoquímica (IHQ) positiva</strong> (PCR sanguíneo isolado não basta!).<br>• <strong>Critérios de Truelove & Witts (RCU aguda grave):</strong> ≥ 6 evacuações sanguinolentas/dia + ≥ 1 sinal sistêmico (febre > 37,8°C, FC > 90, Hb < 10,5, VHS > 30 / PCR ↑).<br>• <strong>Por que NÃO as outras?</strong><br>  – <em>Intensificar infliximabe / trocar para vedolizumabe ou tofacitinibe:</em> agrava infecção oportunista ativa sem tratar o CMV!<br>  – <em>Colectomia imediata:</em> não há perfuração, megacólon tóxico nem hemorragia maciça refratária — tratar primeiro o CMV!",
+      "mnemonic": "RCU aguda grave + Biópsia com inclusões/IHQ (+) para CMV (sem perfuração) → GANCICLOVIR EV + pausar biológico! (Não escalonar imunossupressão nem operar antes de tratar CMV!)",
+      "source": "FGV (Gastroenterologia / Infectologia)"
     }
   ],
   "fgv_tables": [
