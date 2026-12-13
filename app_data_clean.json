@@ -5826,6 +5826,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Dissecção aguda de aorta tipo A (Stanford) complicada com hemopericárdio e tamponamento cardíaco!</strong><br>• <strong>Por que deu supra inferior (DII, DIII, aVF)?</strong> A dissecção retrógrada na raiz da aorta frequentemente comprime/envolve o <strong>óstio da Artéria Coronária Direita (ACD)</strong>!<br>• <strong>Por que piorou após 20 min?</strong> Suspeita de <strong>dissecção de aorta é contraindicação ABSOLUTA à trombólise!</strong> O fibrinolítico precipitou sangramento catastrófico para o pericárdio (<strong>hemopericárdio</strong>).<br>• <strong>Quadro de Tamponamento Cardíaco:</strong> <strong>Tríade de Beck</strong> (hipotensão + turgência jugular + bulhas hipofonéticas) + <strong>pulso paradoxal</strong> (queda da PAS > 10 mmHg na inspiração)!<br>• <strong>Diferenciais descartados:</strong> <em>Ruptura de músculo papilar</em> (EAP súbito + sopro sistólico, 2–7d pós-IAM); <em>Anafilaxia</em> (choque distributivo + urticária/broncoespasmo, sem Tríade de Beck).",
       "mnemonic": "Dor súbita p/ DORSO + Supra Inferior (ACD!) + Trombolítico → PA 70×40 + Turgência Jugular + Bulhas Abafadas + Pulso Paradoxal = Dissecção de Aorta Tipo A + Hemopericárdio/Tamponamento!",
       "source": "FGV (Cardiologia / Emergência)"
+    },
+    {
+      "id": 1237,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Sacubitril/Valsartana (ARNI) — BNP vs NT-proBNP, Fisiologia Renal & Washout",
+      "front": "Em paciente com ICFEr usando sacubitril/valsartana com melhora clínica (NYHA III → II), por que o BNP sobe enquanto o NT-proBNP cai? Qual o efeito renal na arteríola aferente e eferente? Qual o tempo de washout após IECA?",
+      "back": "• <strong>BNP ↑ vs NT-proBNP ↓:</strong><br>  – A <strong>neprilisina</strong> degrada o <strong>BNP</strong> (ativo), mas <strong>NÃO degrada o NT-proBNP</strong>!<br>  – Ao inibir a neprilisina, o <strong>sacubitril reduz a degradação do BNP</strong> (elevando-o no sangue — efeito desejado!).<br>  – Já o <strong>NT-proBNP cai</strong> fielmente com a redução do estresse parietal → é o biomarcador confiável para seguimento em uso de ARNI!<br>• <strong>Fisiologia renal da dupla:</strong><br>  – <strong>Sacubitril (↑ BNP → ↑ cGMP):</strong> <strong>vasodilatação da arteríola AFERENTE</strong> + natriurese/diurese.<br>  – <strong>Valsartana (bloqueio AT1):</strong> atenuação do tônus / <strong>vasodilatação da arteríola EFERENTE</strong> → <strong>reduz pressão intraglomerular</strong> (nefroproteção!).<br>• <strong>Washout obrigatório:</strong> aguardar <strong>≥ 36 horas</strong> ao trocar <strong>IECA → Sacubitril/Valsartana</strong> (evitar <strong>angioedema</strong> por bradicinina!).",
+      "mnemonic": "Sacubitril/Valsartana: Neprilisina degrada BNP (sobe!) mas NÃO NT-proBNP (cai = monitorar!) | cGMP dilata AFERENTE + BRA (AT1) dilata EFERENTE | Washout pós-IECA = 36h!",
+      "source": "FGV (Cardiologia / Farmacologia)"
     }
   ],
   "fgv_tables": [
