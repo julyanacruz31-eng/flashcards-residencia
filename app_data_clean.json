@@ -5936,6 +5936,16 @@
       "back": "• <strong>Segmento primariamente acometido:</strong> <strong>Túbulo proximal</strong> — especialmente o <strong>segmento S3 (porção reta)</strong> — com <strong>necrose/apoptose tubular aguda (NTA)</strong> e disfunção de reabsorção!<br>• <strong>Mecanismo:</strong> tanto <strong>aminoglicosídeos</strong> (amicacina, gentamicina) quanto <strong>polimixina B</strong> são captados pelas células do túbulo proximal via <strong>megalina/cubilina</strong>, acumulam-se nos lisossomos/mitocôndrias e causam lesão tubular direta.<br>• <strong>Clínica típica:</strong> IRA geralmente <strong>não oligúrica</strong> + perda urinária de <strong>Mg²⁺ (hipomagnesemia!)</strong> e <strong>K⁺ (hipocalemia!)</strong> (além de aminoglicosídeos também poderem induzir efeito Bartter-like).<br>• <strong>Inversões para eliminar as erradas:</strong> furosemida <em>inibe</em> NKCC2 (não ativa!); bloqueio de TRPM6 causa <em>hipo</em>magnesemia (não hiper!); ATR tipo 4 causa <em>hiper</em>calemia (paciente tem hipocalemia K 2,7!).",
       "mnemonic": "Polimixina B + Aminoglicosídeos (Amicacina) → Captação via megalina no TÚBULO PROXIMAL (segmento S3) → NTA + Hipomagnesemia + Hipocalemia!",
       "source": "FGV (Nefrologia / Infectologia)"
+    },
+    {
+      "id": 1248,
+      "area": "clinica",
+      "category": "endocrinologia",
+      "topic": "Tempestade Tireoidiana (Crise Tireotóxica) — 4 Pilares & Regra do Iodeto",
+      "front": "Paciente com Doença de Graves sem tratamento + contraste iodado há 10 dias chega com febre 39,7°C, FC 152, agitação/confusão e vômitos/diarreia (TSH < 0,01, T4L 5,8): qual o esquema inicial de escolha e por que o iodeto só é dado 1 hora após o PTU?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Tempestade Tireoidiana (Crise Tireotóxica)</strong> desencadeada por sobrecarga de iodo (contraste → efeito Jod-Basedow).<br>• <strong>Esquema inicial completo (4 pilares):</strong><br>  1. <strong>Propiltiouracil (PTU):</strong> bloqueia síntese hormonal <strong>E inibe conversão periférica T4 → T3</strong> (por isso é preferido ao metimazol na tempestade!).<br>  2. <strong>Propranolol:</strong> bloqueia efeitos adrenérgicos (FC/tremor) + reduz conversão T4 → T3.<br>  3. <strong>Hidrocortisona:</strong> inibe conversão T4 → T3 + trata insuficiência adrenal relativa.<br>  4. <strong>Iodeto (Lugol / KI) APÓS 1 HORA do PTU:</strong> bloqueia a <strong>liberação</strong> de hormônios pré-formados (efeito Wolff-Chaikoff).<br>• <strong>Por que esperar 1 hora após o PTU?</strong> Dar iodeto <strong>antes</strong> de bloquear a síntese fornece substrato para a tireoide fabricar ainda mais hormônio e <strong>agrava a tempestade</strong>!<br>• <strong>Plasmaférese:</strong> apenas resgate em casos refratários ou contraindicação às tionamidas.",
+      "mnemonic": "Tempestade Tireoidiana = PTU + Propranolol + Hidrocortisona + Iodeto 1h DEPOIS! (Iodeto antes do PTU = gasolina no fogo!)",
+      "source": "FGV (Endocrinologia / Emergência)"
     }
   ],
   "fgv_tables": [
