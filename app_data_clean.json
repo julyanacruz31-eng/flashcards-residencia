@@ -5806,6 +5806,16 @@
       "back": "• <strong>Conduta:</strong> <strong>NÃO precisa vacinar novamente</strong> e <strong>NÃO precisa de soro/IGHAT</strong>!<br>• <strong>Por quê? (Tabela MS para quem tem ≥ 3 doses prévias):</strong><br>  – <strong>Ferimento de risco mínimo (limpo/superficial):</strong> reforço só se última dose <strong>≥ 10 anos</strong>.<br>  – <strong>Ferimento de ALTO RISCO (profundo, muscular, sujo, obra — este caso!):</strong><br>    • Última dose <strong>< 5 anos (\"há quase 5 anos\")</strong> → <strong>protegido!</strong> NÃO vacina e NÃO faz soro/IG!<br>    • Última dose <strong>≥ 5 anos</strong> → <strong>1 dose de reforço (dT)</strong>, sem soro/IG (exceto imunodeprimido/idoso/desnutrido grave).<br>• <strong>Pegadinha da DTP:</strong> DTP é usada apenas em crianças <strong>< 7 anos</strong>; em adultos usa-se <strong>dT</strong> (dupla adulto) ou <strong>dTpa</strong>!",
       "mnemonic": "Tétano (≥3 doses): Limpo = vale 10 anos | Alto risco = vale 5 anos! 'Há QUASE 5 anos' = < 5 anos → PROTEGIDO (não vacina nem faz soro)!",
       "source": "FGV (Infectologia / MS)"
+    },
+    {
+      "id": 1235,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Sarcoidose Cardíaca Ativa — CDI + Imunossupressão Sistêmica",
+      "front": "Homem com sarcoidose sistêmica evoluindo com IC (FEVE 38%), pré-síncope, BAV 1º grau + BRD, TVNS, realce tardio extenso (LGE 18% em septo basal) na RMC, PET-FDG com captação intensa e TV sustentada instável induzida no EEF: qual a conduta mais apropriada?",
+      "back": "• <strong>Conduta (2 pilares simultâneos):</strong><br>  1. <strong>Implante de CDI (Cardioversor-Desfibrilador Implantável) imediato:</strong> alto risco de morte súbita (pré-síncope + FEVE reduzida + <strong>LGE/fibrose extensa</strong> na RMC + <strong>TV sustentada instável induzível no EEF</strong>). A fibrose NÃO some com corticoide — <strong>não postergar</strong> o CDI por 3 meses!<br>  2. <strong>Reinício imediato de imunossupressão sistêmica (corticoide) + considerar poupador de esteroide (ex.: metotrexato):</strong> o <strong>PET-FDG positivo</strong> confirma <strong>inflamação miocárdica ativa</strong>!<br>• <strong>Por que NÃO as outras?</strong><br>  – <em>Marcapasso isolado:</em> trata BAV, mas NÃO reverte TV/FV (na sarcoidose com risco arrítmico → preferir <strong>CDI</strong>!).<br>  – <em>Ablação isolada / só antiarrítmicos:</em> não substituem o CDI nem controlam a inflamação granulomatosa ativa!",
+      "mnemonic": "Sarcoidose Cardíaca: LGE extenso + TV induzível/FEVE baixa = CDI JÁ! | PET-FDG (+) = inflamação ativa → Imunossupressão (corticoide + poupador como metotrexato)!",
+      "source": "FGV (Cardiologia / Reumatologia)"
     }
   ],
   "fgv_tables": [
