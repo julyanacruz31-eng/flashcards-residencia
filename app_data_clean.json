@@ -5916,6 +5916,16 @@
       "back": "• <strong>1) Alcalose Respiratória:</strong> <strong>pH 7,49</strong> (alcalemia!) + <strong>PaCO₂ 23 mmHg</strong> (hiperventilação espontânea). <em>Regra:</em> compensação fisiológica <strong>NUNCA supercompensa</strong> (e Winter para HCO₃⁻ 17 esperaria PaCO₂ 31,5–35,5!).<br>• <strong>2) Acidose Metabólica de Ânion Gap Elevado:</strong><br>  – <code>AG = Na − (Cl + HCO₃) = 142 − (110 + 17) = 15</code>.<br>  – <strong>Correção pela albumina:</strong> soma <code>+2,5</code> para cada 1 g/dL abaixo de 4,0 → <code>(4 − 2) × 2,5 = +5</code> → <strong>AG corrigido = 20 mEq/L</strong> (VR 8–12) + <strong>lactato 6,0</strong>!<br>• <strong>3) Alcalose Metabólica Oculta:</strong><br>  – Com acidose lática (ΔAG ≈ 8–10) + alcalose respiratória derrubando o HCO₃⁻, o bicarbonato deveria estar ~10–12, mas está <strong>segurado em 17 mEq/L</strong>!<br>  – <strong>Causas no enunciado:</strong> <strong>furosemida repetida</strong> + <strong>aspiração gástrica contínua</strong> (perda de HCl) + <strong>hipocalemia (K 3,1)</strong>!",
       "mnemonic": "Distúrbio Triplo na UTI: pH 7,49 + PaCO₂ 23 (Alcalose Resp) + AG corrigido 20 + Lactato 6 (Acidose Metab AG ↑) + Furosemida/Sonda gástrica segurando HCO₃ em 17 (Alcalose Metab)!",
       "source": "FGV (Terapia Intensiva / Nefrologia)"
+    },
+    {
+      "id": 1246,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "IRA na UTI — Indicações Formais Imediatas de Diálise (TRS / AEIOU)",
+      "front": "Paciente séptica em UTI com LRA estágio 3 (Cr 4,9, Ur 178, diurese < 200 mL/24h, balanço +4,5 L com congestão pulmonar, K⁺ 6,9, pH 7,15, HCO₃⁻ 13): o que justifica formal e imediatamente o início da terapia renal substitutiva (TRS)?",
+      "back": "• <strong>Indicação formal imediata de TRS (Mnemônico AEIOU):</strong><br>  – <strong>A — Acidose metabólica grave</strong> refratária (pH < 7,15–7,20 → paciente com <strong>pH 7,15</strong>!).<br>  – <strong>E — Eletrólitos: Hipercalemia grave</strong>/refratária (K⁺ > 6,5 ou alteração ECG → paciente com <strong>K⁺ 6,9</strong>!).<br>  – <strong>I — Intoxicações</strong> dialisáveis (lítio, metanol, etilenoglicol, salicilatos).<br>  – <strong>O — Overload (Sobrecarga volêmica</strong> refratária / congestão pulmonar → <strong>+4,5 L + congestão</strong>!).<br>  – <strong>U — Uremia sintomática</strong> (pericardite, encefalopatia ou sangramento urêmico).<br>• <strong>O que NÃO é indicação isolada de TRS imediata (STARRT-AKI / IDEAL-ICU):</strong><br>  – Creatinina > 4 mg/dL isolada;<br>  – Ureia > 150 mg/dL sem sintomas urêmicos;<br>  – Oligúria isolada por > 24h;<br>  – Apenas estágio KDIGO 3 + sepse sem complicação ameaçadora à vida!",
+      "mnemonic": "Diálise de urgência = AEIOU (Acidose grave, Eletrólito/K⁺ ↑, Intoxicações, Overload/congestão, Uremia sintomática)! NÃO é por número isolado de Cr, Ur ou KDIGO 3!",
+      "source": "FGV (Nefrologia / Terapia Intensiva)"
     }
   ],
   "fgv_tables": [
