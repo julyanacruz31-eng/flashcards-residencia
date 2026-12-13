@@ -5846,6 +5846,16 @@
       "back": "• <strong>Conduta recomendada:</strong> <strong>reiniciar a anticoagulação entre o 3º e o 7º dia</strong> após controle do sangramento, preferencialmente com <strong>DOAC</strong> (ex.: <strong>apixabana</strong> — menor risco de sangramento GI), <strong>SEM terapia de ponte com heparina</strong>!<br>• <strong>Por que NÃO as outras opções?</strong><br>  – <em>Ponte com HNF:</em> aumenta risco de ressangramento sem benefício (DOAC já age em poucas horas!).<br>  – <em>Reiniciar em 24h:</em> precoce demais para úlcera Forrest IIa (maior risco de ressangramento nas primeiras 48–72h).<br>  – <em>Esperar 30 dias + AAS:</em> deixa alto risco de AVC + <strong>AAS NÃO protege na FA</strong> e ainda agride a mucosa duodenal!<br>  – <em>Suspender definitivamente:</em> aumenta AVC e mortalidade (causa do sangramento foi tratada; HAS-BLED não contraindica anticoagulação!).",
       "mnemonic": "FA + HDA controlada (Forrest IIa): Reiniciar DOAC (ex.: Apixabana) entre o 3º e o 7º dia | SEM ponte com heparina | NUNCA trocar por AAS nem suspender definitivamente!",
       "source": "FGV (Cardiologia / Gastroenterologia)"
+    },
+    {
+      "id": 1239,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "DPOC Exacerbado com Acidose Respiratória — VNI & Alvo de SatO₂",
+      "front": "DPOC exacerbado com FR 32, musculatura acessória, SatO₂ 82%, Glasgow 14, PA estável e gasometria com pH 7,27 e PaCO₂ 68 mmHg: qual a conduta ventilatória inicial, o alvo de SatO₂ e quando indicar IOT imediata?",
+      "back": "• <strong>Conduta ventilatória inicial (1ª escolha — reduz IOT e mortalidade!):</strong> <strong>VNI (BiPAP)</strong> + oxigênio titulado para <strong>SatO₂ 88–92%</strong> + broncodilatadores inalatórios (SABA + SAMA) + corticoide sistêmico (prednisona 40 mg/d por 5 dias) + antibiótico (se purulência do escarro / critérios de Anthonisen ou necessidade de VNI).<br>• <strong>Indicações de VNI na DPOC:</strong> <strong>acidose respiratória (pH ≤ 7,35 + PaCO₂ ≥ 45)</strong> e/ou dispneia grave com uso de musculatura acessória.<br>• <strong>Por que SatO₂ 88–92% (e NÃO > 98%)?</strong> Hiperóxia piora a hipercapnia (perda da vasoconstrição hipóxica / piora V/Q + efeito Haldane + ↓ drive) → risco de narcose por CO₂!<br>• <strong>Quando indicar IOT imediata?</strong> Coma / incapacidade de proteger via aérea, PCR, instabilidade hemodinâmica grave ou falha da VNI (sem melhora em 1–2h).<br>• <strong>Erro grave:</strong> NUNCA usar <strong>bicarbonato EV</strong> para acidose respiratória (vira CO₂ e piora a hipercapnia!).",
+      "mnemonic": "DPOC exacerbado + pH ≤ 7,35 + PaCO₂ ≥ 45 + Glasgow 14 → VNI (BiPAP) + SatO₂ 88–92% + BD + Corticoide (+ ATB)! Nunca hiperóxia (>98%) nem bicarbonato!",
+      "source": "FGV (Pneumologia / Emergência)"
     }
   ],
   "fgv_tables": [
