@@ -5816,6 +5816,16 @@
       "back": "• <strong>Conduta (2 pilares simultâneos):</strong><br>  1. <strong>Implante de CDI (Cardioversor-Desfibrilador Implantável) imediato:</strong> alto risco de morte súbita (pré-síncope + FEVE reduzida + <strong>LGE/fibrose extensa</strong> na RMC + <strong>TV sustentada instável induzível no EEF</strong>). A fibrose NÃO some com corticoide — <strong>não postergar</strong> o CDI por 3 meses!<br>  2. <strong>Reinício imediato de imunossupressão sistêmica (corticoide) + considerar poupador de esteroide (ex.: metotrexato):</strong> o <strong>PET-FDG positivo</strong> confirma <strong>inflamação miocárdica ativa</strong>!<br>• <strong>Por que NÃO as outras?</strong><br>  – <em>Marcapasso isolado:</em> trata BAV, mas NÃO reverte TV/FV (na sarcoidose com risco arrítmico → preferir <strong>CDI</strong>!).<br>  – <em>Ablação isolada / só antiarrítmicos:</em> não substituem o CDI nem controlam a inflamação granulomatosa ativa!",
       "mnemonic": "Sarcoidose Cardíaca: LGE extenso + TV induzível/FEVE baixa = CDI JÁ! | PET-FDG (+) = inflamação ativa → Imunossupressão (corticoide + poupador como metotrexato)!",
       "source": "FGV (Cardiologia / Reumatologia)"
+    },
+    {
+      "id": 1236,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Dissecção Aguda de Aorta Tipo A — IAM Inferior + Tamponamento Pós-Trombolítico",
+      "front": "Hipertenso com dor torácica súbita irradiada para o dorso e supra de ST em DII, DIII e aVF recebe trombolítico e evolui em 20 min com PA 70×40, turgência jugular, bulhas hipofonéticas e pulso paradoxal: qual o diagnóstico e por que houve supra inferior?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Dissecção aguda de aorta tipo A (Stanford) complicada com hemopericárdio e tamponamento cardíaco!</strong><br>• <strong>Por que deu supra inferior (DII, DIII, aVF)?</strong> A dissecção retrógrada na raiz da aorta frequentemente comprime/envolve o <strong>óstio da Artéria Coronária Direita (ACD)</strong>!<br>• <strong>Por que piorou após 20 min?</strong> Suspeita de <strong>dissecção de aorta é contraindicação ABSOLUTA à trombólise!</strong> O fibrinolítico precipitou sangramento catastrófico para o pericárdio (<strong>hemopericárdio</strong>).<br>• <strong>Quadro de Tamponamento Cardíaco:</strong> <strong>Tríade de Beck</strong> (hipotensão + turgência jugular + bulhas hipofonéticas) + <strong>pulso paradoxal</strong> (queda da PAS > 10 mmHg na inspiração)!<br>• <strong>Diferenciais descartados:</strong> <em>Ruptura de músculo papilar</em> (EAP súbito + sopro sistólico, 2–7d pós-IAM); <em>Anafilaxia</em> (choque distributivo + urticária/broncoespasmo, sem Tríade de Beck).",
+      "mnemonic": "Dor súbita p/ DORSO + Supra Inferior (ACD!) + Trombolítico → PA 70×40 + Turgência Jugular + Bulhas Abafadas + Pulso Paradoxal = Dissecção de Aorta Tipo A + Hemopericárdio/Tamponamento!",
+      "source": "FGV (Cardiologia / Emergência)"
     }
   ],
   "fgv_tables": [
