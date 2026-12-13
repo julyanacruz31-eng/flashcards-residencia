@@ -5786,6 +5786,16 @@
       "back": "• <strong>Padrão-ouro (OMS / MS):</strong> <strong>GOTA ESPESSA</strong> — simples, barata, eficaz, <strong>concentra o sangue</strong> (lise/desemoglobinização das hemácias) → <strong>alta sensibilidade</strong> (pega baixas parasitemias), quantifica a parasitemia e monitora cura.<br>• <strong>Esfregaço delgado (distensão sanguínea):</strong> menor sensibilidade (não concentra), usado de forma <strong>complementar</strong> para identificar melhor a <strong>espécie do <em>Plasmodium</em></strong> (preserva a morfologia da hemácia).<br>• <strong>Teste rápido (imunocromatográfico antigênico):</strong> útil em <strong>áreas remotas</strong> sem microscopia/microscopista, mas <strong>não</strong> quantifica parasitemia e não é o padrão-ouro.<br>• <strong>PCR:</strong> caro / pesquisa / centros de referência.<br>• <strong>Sorologia (Western blot etc.):</strong> NÃO serve para diagnóstico de malária aguda!",
       "mnemonic": "Malária padrão-ouro = GOTA ESPESSA (concentra → alta sensibilidade + quantifica) | Esfregaço delgado = complementar (vê melhor a espécie) | Teste rápido = área remota sem microscópio!",
       "source": "FGV 2024 (Infectologia / MS)"
+    },
+    {
+      "id": 1233,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Febre Maculosa Brasileira — Doxiciclina (1ª Escolha Absoluta)",
+      "front": "Qual a droga de escolha para o tratamento da febre maculosa brasileira? Quando iniciar, por quanto tempo manter e qual a alternativa caso não possa ser usada?",
+      "back": "• <strong>Droga de 1ª escolha absoluta:</strong> <strong>DOXICICLINA</strong> (VO nos casos leves/moderados; EV nos casos graves) — indicada para <strong>todas as faixas etárias</strong>, inclusive <strong>crianças e gestantes</strong> (benefício supera largamente o risco diante da alta letalidade!).<br>• <strong>Quando iniciar:</strong> <strong>empiricamente e de imediato</strong> já na suspeita clínica (idealmente até o 4º–5º dia de sintomas) — <strong>NUNCA aguardar confirmação laboratorial!</strong><br>• <strong>Duração:</strong> manter até completar <strong>3 dias afebril</strong> (em geral 7 dias no total).<br>• <strong>Alternativa (2ª escolha):</strong> <strong>Cloranfenicol</strong>.<br>• <strong>NÃO funcionam contra <em>Rickettsia rickettsii</em>:</strong> macrolídeos (claritromicina, eritromicina, azitromicina), beta-lactâmicos e vancomicina!",
+      "mnemonic": "Febre Maculosa = DOXICICLINA JÁ na suspeita (adultos, crianças e gestantes; manter 3 dias afebril) | Alternativa = Cloranfenicol!",
+      "source": "FGV (Infectologia / MS)"
     }
   ],
   "fgv_tables": [
