@@ -5776,6 +5776,16 @@
       "back": "• <strong>Epidemiologia no HIV:</strong> é a <strong>causa mais comum de lesões expansivas cerebrais</strong> em PVHIV.<br>• <strong>Corte de CD4:</strong> ocorre geralmente na imunodepressão grave, com <strong>CD4 < 100 céls/mm³</strong> (NUNCA > 350!).<br>• <strong>Diagnóstico PRESUNTIVO (usado na prática!):</strong> clínica + CD4 < 100 + IgG anti-<em>Toxoplasma</em> (+) + <strong>TC/RM de crânio</strong> (lesões com realce anelar e edema) + <strong>resposta ao tratamento empírico em 14 dias</strong>.<br>• <strong>Diagnóstico DEFINITIVO (de certeza):</strong> <strong>biópsia cerebral</strong> com demonstração histopatológica do <em>T. gondii</em> (reservada para casos que <strong>não respondem</strong> após 14 dias de tratamento empírico, para afastar linfoma primário do SNC!).",
       "mnemonic": "Neurotoxo no HIV: 1ª causa de lesão expansiva | CD4 < 100 | TC/RM = Diagnóstico PRESUNTIVO | Biópsia cerebral = Diagnóstico DEFINITIVO!",
       "source": "FGV (Infectologia)"
+    },
+    {
+      "id": 1232,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Malária — Diagnóstico Padrão-Ouro (Gota Espessa vs Esfregaço Delgado & Teste Rápido)",
+      "front": "Qual o método padrão-ouro (OMS/MS) amplamente adotado no Brasil para o diagnóstico da malária? Qual a diferença prática entre gota espessa, esfregaço delgado e teste rápido?",
+      "back": "• <strong>Padrão-ouro (OMS / MS):</strong> <strong>GOTA ESPESSA</strong> — simples, barata, eficaz, <strong>concentra o sangue</strong> (lise/desemoglobinização das hemácias) → <strong>alta sensibilidade</strong> (pega baixas parasitemias), quantifica a parasitemia e monitora cura.<br>• <strong>Esfregaço delgado (distensão sanguínea):</strong> menor sensibilidade (não concentra), usado de forma <strong>complementar</strong> para identificar melhor a <strong>espécie do <em>Plasmodium</em></strong> (preserva a morfologia da hemácia).<br>• <strong>Teste rápido (imunocromatográfico antigênico):</strong> útil em <strong>áreas remotas</strong> sem microscopia/microscopista, mas <strong>não</strong> quantifica parasitemia e não é o padrão-ouro.<br>• <strong>PCR:</strong> caro / pesquisa / centros de referência.<br>• <strong>Sorologia (Western blot etc.):</strong> NÃO serve para diagnóstico de malária aguda!",
+      "mnemonic": "Malária padrão-ouro = GOTA ESPESSA (concentra → alta sensibilidade + quantifica) | Esfregaço delgado = complementar (vê melhor a espécie) | Teste rápido = área remota sem microscópio!",
+      "source": "FGV 2024 (Infectologia / MS)"
     }
   ],
   "fgv_tables": [
