@@ -5866,6 +5866,16 @@
       "back": "• <strong>Interpretação:</strong> <strong>Asma quase fatal / falência ventilatória iminente!</strong> Na crise asmática taquipneica, o esperado é <strong>PaCO₂ baixo</strong> (alcalose respiratória). PaCO₂ normal ou elevado (<strong>54 mmHg</strong>) + acidose (<strong>pH 7,28</strong>) + <strong>tórax silencioso</strong> + <strong>sonolência/agitação</strong> = fadiga muscular extrema!<br>• <strong>Conduta imediata:</strong> <strong>preparar via aérea definitiva (IOT) e suporte ventilatório avançado!</strong><br>• <strong>Contraste com DPOC (VNI):</strong> na <strong>asma grave hipercápnica</strong> (especialmente com alteração de consciência e tórax silencioso), <strong>VNI NÃO é estratégia padrão inicial</strong> — atrasar a IOT aumenta mortalidade!<br>• <strong>Erros graves a evitar:</strong><br>  – <em>Morfina / sedativos sem via aérea:</em> deprimem o drive respiratório (+ morfina libera histamina)!<br>  – <em>Suspender beta-2-agonista por taquicardia:</em> NUNCA! A taquicardia é pela hipoxemia/esforço extremo.",
       "mnemonic": "Asma com FR 36 + PaCO₂ normal/alto (54) + pH 7,28 + Tórax silencioso + Sonolência = Falência ventilatória iminente → VIA AÉREA DEFINITIVA (IOT)! (DPOC = VNI | Asma grave hipercápnica = IOT!)",
       "source": "FGV (Pneumologia / Emergência)"
+    },
+    {
+      "id": 1241,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "Síndrome Hepatorrenal Aguda (SHR-IRA) — Critérios & Terlipressina + Albumina",
+      "front": "Cirrótico com ascite refratária evolui com IRA (Cr 0,9 → 2,6), Na urinário 12, EAS inocente, proteinúria < 300, USG renal normal, sem choque ou nefrotóxicos, SEM resposta após 48h de suspensão de diuréticos + albumina 1 g/kg/d: qual o diagnóstico e a conduta de 1ª escolha?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Síndrome Hepatorrenal — Injúria Renal Aguda (SHR-IRA / HRS-AKI)</strong> (todos os critérios preenchidos: cirrose + ascite + IRA sem melhora após 48h de suspensão de diuréticos e albumina 1 g/kg/d + ausência de choque, nefrotóxicos ou doença renal estrutural/obstrutiva).<br>• <strong>Conduta de 1ª linha:</strong> <strong>TERLIPRESSINA + ALBUMINA</strong>, com monitorização hemodinâmica e respiratória rigorosa (atenção a eventos isquêmicos e sobrecarga volêmica!).<br>  – <em>Alternativas:</em> <strong>Noradrenalina + Albumina</strong> (em UTI) ou <strong>Midodrina + Octreotide + Albumina</strong>.<br>  – <em>Tratamento definitivo:</em> <strong>transplante hepático</strong>.<br>• <strong>Condutas ERRADAS:</strong> dopamina em baixa dose (proscrita); cristaloide (piora ascite/congestão); reintroduzir diurético (piora perfusão renal); hemodiálise imediata sem critério dialítico de urgência.",
+      "mnemonic": "SHR-IRA (falhou 48h de albumina + sem choque/nefrotóxico/lesão estrutural) → 1ª escolha = TERLIPRESSINA + ALBUMINA! (Alternativa: Nora em UTI | Definitivo: Transplante hepático!)",
+      "source": "FGV (Gastroenterologia / Nefrologia)"
     }
   ],
   "fgv_tables": [
