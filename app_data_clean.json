@@ -5856,6 +5856,16 @@
       "back": "• <strong>Conduta ventilatória inicial (1ª escolha — reduz IOT e mortalidade!):</strong> <strong>VNI (BiPAP)</strong> + oxigênio titulado para <strong>SatO₂ 88–92%</strong> + broncodilatadores inalatórios (SABA + SAMA) + corticoide sistêmico (prednisona 40 mg/d por 5 dias) + antibiótico (se purulência do escarro / critérios de Anthonisen ou necessidade de VNI).<br>• <strong>Indicações de VNI na DPOC:</strong> <strong>acidose respiratória (pH ≤ 7,35 + PaCO₂ ≥ 45)</strong> e/ou dispneia grave com uso de musculatura acessória.<br>• <strong>Por que SatO₂ 88–92% (e NÃO > 98%)?</strong> Hiperóxia piora a hipercapnia (perda da vasoconstrição hipóxica / piora V/Q + efeito Haldane + ↓ drive) → risco de narcose por CO₂!<br>• <strong>Quando indicar IOT imediata?</strong> Coma / incapacidade de proteger via aérea, PCR, instabilidade hemodinâmica grave ou falha da VNI (sem melhora em 1–2h).<br>• <strong>Erro grave:</strong> NUNCA usar <strong>bicarbonato EV</strong> para acidose respiratória (vira CO₂ e piora a hipercapnia!).",
       "mnemonic": "DPOC exacerbado + pH ≤ 7,35 + PaCO₂ ≥ 45 + Glasgow 14 → VNI (BiPAP) + SatO₂ 88–92% + BD + Corticoide (+ ATB)! Nunca hiperóxia (>98%) nem bicarbonato!",
       "source": "FGV (Pneumologia / Emergência)"
+    },
+    {
+      "id": 1240,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "Asma Quase Fatal — Hipercapnia, Tórax Silencioso & Via Aérea Definitiva",
+      "front": "Asmático grave (IOT prévia) refratário a 3 nebulizações + corticoide EV, com 'tórax silencioso', agitação alternando com sonolência, FR 36 e gasometria com pH 7,28 e PaCO₂ 54 mmHg: qual a interpretação e conduta imediata? Por que NÃO VNI ou morfina?",
+      "back": "• <strong>Interpretação:</strong> <strong>Asma quase fatal / falência ventilatória iminente!</strong> Na crise asmática taquipneica, o esperado é <strong>PaCO₂ baixo</strong> (alcalose respiratória). PaCO₂ normal ou elevado (<strong>54 mmHg</strong>) + acidose (<strong>pH 7,28</strong>) + <strong>tórax silencioso</strong> + <strong>sonolência/agitação</strong> = fadiga muscular extrema!<br>• <strong>Conduta imediata:</strong> <strong>preparar via aérea definitiva (IOT) e suporte ventilatório avançado!</strong><br>• <strong>Contraste com DPOC (VNI):</strong> na <strong>asma grave hipercápnica</strong> (especialmente com alteração de consciência e tórax silencioso), <strong>VNI NÃO é estratégia padrão inicial</strong> — atrasar a IOT aumenta mortalidade!<br>• <strong>Erros graves a evitar:</strong><br>  – <em>Morfina / sedativos sem via aérea:</em> deprimem o drive respiratório (+ morfina libera histamina)!<br>  – <em>Suspender beta-2-agonista por taquicardia:</em> NUNCA! A taquicardia é pela hipoxemia/esforço extremo.",
+      "mnemonic": "Asma com FR 36 + PaCO₂ normal/alto (54) + pH 7,28 + Tórax silencioso + Sonolência = Falência ventilatória iminente → VIA AÉREA DEFINITIVA (IOT)! (DPOC = VNI | Asma grave hipercápnica = IOT!)",
+      "source": "FGV (Pneumologia / Emergência)"
     }
   ],
   "fgv_tables": [
