@@ -5766,6 +5766,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Chikungunya</strong> (febre alta + poliartralgia simétrica intensa/incapacitante com <strong>edema e rigidez articular</strong>; exantema em ~50% dos casos, podendo pegar palmas/plantas).<br>• <strong>Tratamento por fases (MS):</strong><br>  – <strong>Fase Aguda (até 14 dias):</strong> hidratação + <strong>dipirona ou paracetamol</strong> (opioide fraco como tramadol/codeína se dor intensa). <strong>EVITAR AINEs e corticoides</strong> na fase aguda (risco de dengue/sangramento e rebote)!<br>  – <strong>Fase Subaguda (15 dias a 3 meses):</strong> <strong>AINEs</strong> ou <strong>prednisona</strong> em dose baixa (após excluir dengue).<br>  – <strong>Fase Crônica (> 3 meses):</strong> se artrite persistente → <strong>hidroxicloroquina</strong> ou <strong>metotrexato</strong> (semelhante à AR).<br>• <strong>Diferenciais:</strong> Dengue (mialgia/dor retro-orbitária, sem artrite exuberante); Zika (febre baixa + conjuntivite + prurido); Rubéola (linfonodos retroauriculares/occipitais); Sarampo (tosse, coriza, conjuntivite, Koplik).",
       "mnemonic": "Chikungunya = Febre alta + Poliartralgia incapacitante + Edema/rigidez mãos e pés | Aguda (≤14d): Dipirona/Paracetamol (SEM AINE/corticoide!) | Subaguda: AINE/Prednisona | Crônica (>3m): HCQ/MTX!",
       "source": "FGV (Infectologia / MS)"
+    },
+    {
+      "id": 1231,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Neurotoxoplasmose no HIV — Diagnóstico Presuntivo vs Definitivo & CD4",
+      "front": "Na neurotoxoplasmose em PVHIV: (1) qual o corte habitual de CD4? (2) A TC de crânio com contraste dá o diagnóstico definitivo ou presuntivo? Como se faz o diagnóstico definitivo?",
+      "back": "• <strong>Epidemiologia no HIV:</strong> é a <strong>causa mais comum de lesões expansivas cerebrais</strong> em PVHIV.<br>• <strong>Corte de CD4:</strong> ocorre geralmente na imunodepressão grave, com <strong>CD4 < 100 céls/mm³</strong> (NUNCA > 350!).<br>• <strong>Diagnóstico PRESUNTIVO (usado na prática!):</strong> clínica + CD4 < 100 + IgG anti-<em>Toxoplasma</em> (+) + <strong>TC/RM de crânio</strong> (lesões com realce anelar e edema) + <strong>resposta ao tratamento empírico em 14 dias</strong>.<br>• <strong>Diagnóstico DEFINITIVO (de certeza):</strong> <strong>biópsia cerebral</strong> com demonstração histopatológica do <em>T. gondii</em> (reservada para casos que <strong>não respondem</strong> após 14 dias de tratamento empírico, para afastar linfoma primário do SNC!).",
+      "mnemonic": "Neurotoxo no HIV: 1ª causa de lesão expansiva | CD4 < 100 | TC/RM = Diagnóstico PRESUNTIVO | Biópsia cerebral = Diagnóstico DEFINITIVO!",
+      "source": "FGV (Infectologia)"
     }
   ],
   "fgv_tables": [
