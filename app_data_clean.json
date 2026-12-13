@@ -5876,6 +5876,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Síndrome Hepatorrenal — Injúria Renal Aguda (SHR-IRA / HRS-AKI)</strong> (todos os critérios preenchidos: cirrose + ascite + IRA sem melhora após 48h de suspensão de diuréticos e albumina 1 g/kg/d + ausência de choque, nefrotóxicos ou doença renal estrutural/obstrutiva).<br>• <strong>Conduta de 1ª linha:</strong> <strong>TERLIPRESSINA + ALBUMINA</strong>, com monitorização hemodinâmica e respiratória rigorosa (atenção a eventos isquêmicos e sobrecarga volêmica!).<br>  – <em>Alternativas:</em> <strong>Noradrenalina + Albumina</strong> (em UTI) ou <strong>Midodrina + Octreotide + Albumina</strong>.<br>  – <em>Tratamento definitivo:</em> <strong>transplante hepático</strong>.<br>• <strong>Condutas ERRADAS:</strong> dopamina em baixa dose (proscrita); cristaloide (piora ascite/congestão); reintroduzir diurético (piora perfusão renal); hemodiálise imediata sem critério dialítico de urgência.",
       "mnemonic": "SHR-IRA (falhou 48h de albumina + sem choque/nefrotóxico/lesão estrutural) → 1ª escolha = TERLIPRESSINA + ALBUMINA! (Alternativa: Nora em UTI | Definitivo: Transplante hepático!)",
       "source": "FGV (Gastroenterologia / Nefrologia)"
+    },
+    {
+      "id": 1242,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "Clostridioides difficile (CDI) — Diagnóstico em 2 Etapas, Gravidade & Tratamento",
+      "front": "Idoso internado há 8 dias em uso de ceftriaxona evolui com diarreia aquosa abundante (sem sangue), leuco 22.000, Cr 1,6 e albumina baixa: qual o diagnóstico, o exame confirmatório atual, os critérios de gravidade e o tratamento de 1ª escolha?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Infecção por <em>Clostridioides difficile</em> (CDI) GRAVE</strong> (principais gatilhos: cefalosporinas, clindamicina, fluoroquinolonas, carbapenêmicos).<br>• <strong>Critérios de GRAVIDADE (IDSA/SHEA):</strong> <strong>Leucócitos ≥ 15.000/mm³</strong> OU <strong>Creatinina ≥ 1,5 mg/dL</strong>! <em>(Fulminante = hipotensão/choque, íleo paralítico ou megacólon tóxico.)</em><br>• <strong>Exame confirmatório (algoritmo em 2 etapas):</strong> <strong>teste molecular (NAAT/PCR para gene toxigênico) ou GDH ASSOCIADO à detecção de toxina A/B (EIA)</strong> — evita confundir colonização (PCR isolado) com doença ativa e compensa a baixa sensibilidade da toxina isolada!<br>• <strong>Tratamento de 1ª linha (VO, 10 dias):</strong> <strong>Fidaxomicina VO</strong> ou <strong>Vancomicina VO 125 mg 6/6h</strong> (principal escolha no SUS!).<br>  – <em>Fulminante:</em> Vancomicina VO 500 mg 6/6h (+ enema se íleo) <strong>+ Metronidazol EV</strong>!<br>  – <em>Metronidazol VO</em> não é mais 1ª linha!",
+      "mnemonic": "CDI grave (Leuco ≥ 15k ou Cr ≥ 1,5): Diagnóstico em 2 etapas (PCR/GDH + Toxina A/B) | Tratamento = Vancomicina VO (ou Fidaxomicina) | Fulminante = Vanco VO + Metro EV!",
+      "source": "FGV (Infectologia / Gastroenterologia)"
     }
   ],
   "fgv_tables": [
