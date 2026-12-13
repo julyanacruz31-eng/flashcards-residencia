@@ -5836,6 +5836,16 @@
       "back": "• <strong>BNP ↑ vs NT-proBNP ↓:</strong><br>  – A <strong>neprilisina</strong> degrada o <strong>BNP</strong> (ativo), mas <strong>NÃO degrada o NT-proBNP</strong>!<br>  – Ao inibir a neprilisina, o <strong>sacubitril reduz a degradação do BNP</strong> (elevando-o no sangue — efeito desejado!).<br>  – Já o <strong>NT-proBNP cai</strong> fielmente com a redução do estresse parietal → é o biomarcador confiável para seguimento em uso de ARNI!<br>• <strong>Fisiologia renal da dupla:</strong><br>  – <strong>Sacubitril (↑ BNP → ↑ cGMP):</strong> <strong>vasodilatação da arteríola AFERENTE</strong> + natriurese/diurese.<br>  – <strong>Valsartana (bloqueio AT1):</strong> atenuação do tônus / <strong>vasodilatação da arteríola EFERENTE</strong> → <strong>reduz pressão intraglomerular</strong> (nefroproteção!).<br>• <strong>Washout obrigatório:</strong> aguardar <strong>≥ 36 horas</strong> ao trocar <strong>IECA → Sacubitril/Valsartana</strong> (evitar <strong>angioedema</strong> por bradicinina!).",
       "mnemonic": "Sacubitril/Valsartana: Neprilisina degrada BNP (sobe!) mas NÃO NT-proBNP (cai = monitorar!) | cGMP dilata AFERENTE + BRA (AT1) dilata EFERENTE | Washout pós-IECA = 36h!",
       "source": "FGV (Cardiologia / Farmacologia)"
+    },
+    {
+      "id": 1238,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "FA + HDA por Úlcera Controlada — Quando Reiniciar Anticoagulação",
+      "front": "Paciente com FA (CHA₂DS₂-VASc 4) interna por HDA grave por úlcera duodenal Forrest IIa tratada por endoscopia e está estável após 72h: qual a melhor estratégia de anticoagulação? Deve-se fazer ponte com heparina ou trocar por AAS?",
+      "back": "• <strong>Conduta recomendada:</strong> <strong>reiniciar a anticoagulação entre o 3º e o 7º dia</strong> após controle do sangramento, preferencialmente com <strong>DOAC</strong> (ex.: <strong>apixabana</strong> — menor risco de sangramento GI), <strong>SEM terapia de ponte com heparina</strong>!<br>• <strong>Por que NÃO as outras opções?</strong><br>  – <em>Ponte com HNF:</em> aumenta risco de ressangramento sem benefício (DOAC já age em poucas horas!).<br>  – <em>Reiniciar em 24h:</em> precoce demais para úlcera Forrest IIa (maior risco de ressangramento nas primeiras 48–72h).<br>  – <em>Esperar 30 dias + AAS:</em> deixa alto risco de AVC + <strong>AAS NÃO protege na FA</strong> e ainda agride a mucosa duodenal!<br>  – <em>Suspender definitivamente:</em> aumenta AVC e mortalidade (causa do sangramento foi tratada; HAS-BLED não contraindica anticoagulação!).",
+      "mnemonic": "FA + HDA controlada (Forrest IIa): Reiniciar DOAC (ex.: Apixabana) entre o 3º e o 7º dia | SEM ponte com heparina | NUNCA trocar por AAS nem suspender definitivamente!",
+      "source": "FGV (Cardiologia / Gastroenterologia)"
     }
   ],
   "fgv_tables": [
