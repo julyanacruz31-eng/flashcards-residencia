@@ -5926,6 +5926,16 @@
       "back": "• <strong>Indicação formal imediata de TRS (Mnemônico AEIOU):</strong><br>  – <strong>A — Acidose metabólica grave</strong> refratária (pH < 7,15–7,20 → paciente com <strong>pH 7,15</strong>!).<br>  – <strong>E — Eletrólitos: Hipercalemia grave</strong>/refratária (K⁺ > 6,5 ou alteração ECG → paciente com <strong>K⁺ 6,9</strong>!).<br>  – <strong>I — Intoxicações</strong> dialisáveis (lítio, metanol, etilenoglicol, salicilatos).<br>  – <strong>O — Overload (Sobrecarga volêmica</strong> refratária / congestão pulmonar → <strong>+4,5 L + congestão</strong>!).<br>  – <strong>U — Uremia sintomática</strong> (pericardite, encefalopatia ou sangramento urêmico).<br>• <strong>O que NÃO é indicação isolada de TRS imediata (STARRT-AKI / IDEAL-ICU):</strong><br>  – Creatinina > 4 mg/dL isolada;<br>  – Ureia > 150 mg/dL sem sintomas urêmicos;<br>  – Oligúria isolada por > 24h;<br>  – Apenas estágio KDIGO 3 + sepse sem complicação ameaçadora à vida!",
       "mnemonic": "Diálise de urgência = AEIOU (Acidose grave, Eletrólito/K⁺ ↑, Intoxicações, Overload/congestão, Uremia sintomática)! NÃO é por número isolado de Cr, Ur ou KDIGO 3!",
       "source": "FGV (Nefrologia / Terapia Intensiva)"
+    },
+    {
+      "id": 1247,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "Nefrotoxicidade por Polimixina B & Aminoglicosídeos — Túbulo Proximal (S3)",
+      "front": "Paciente em uso de polimixina B + amicacina evolui com IRA (Cr 0,78 → 2,40), hipomagnesemia grave (Mg 0,6) e hipocalemia (K 2,7): qual o segmento renal primariamente acometido por esses antimicrobianos e qual o mecanismo?",
+      "back": "• <strong>Segmento primariamente acometido:</strong> <strong>Túbulo proximal</strong> — especialmente o <strong>segmento S3 (porção reta)</strong> — com <strong>necrose/apoptose tubular aguda (NTA)</strong> e disfunção de reabsorção!<br>• <strong>Mecanismo:</strong> tanto <strong>aminoglicosídeos</strong> (amicacina, gentamicina) quanto <strong>polimixina B</strong> são captados pelas células do túbulo proximal via <strong>megalina/cubilina</strong>, acumulam-se nos lisossomos/mitocôndrias e causam lesão tubular direta.<br>• <strong>Clínica típica:</strong> IRA geralmente <strong>não oligúrica</strong> + perda urinária de <strong>Mg²⁺ (hipomagnesemia!)</strong> e <strong>K⁺ (hipocalemia!)</strong> (além de aminoglicosídeos também poderem induzir efeito Bartter-like).<br>• <strong>Inversões para eliminar as erradas:</strong> furosemida <em>inibe</em> NKCC2 (não ativa!); bloqueio de TRPM6 causa <em>hipo</em>magnesemia (não hiper!); ATR tipo 4 causa <em>hiper</em>calemia (paciente tem hipocalemia K 2,7!).",
+      "mnemonic": "Polimixina B + Aminoglicosídeos (Amicacina) → Captação via megalina no TÚBULO PROXIMAL (segmento S3) → NTA + Hipomagnesemia + Hipocalemia!",
+      "source": "FGV (Nefrologia / Infectologia)"
     }
   ],
   "fgv_tables": [
