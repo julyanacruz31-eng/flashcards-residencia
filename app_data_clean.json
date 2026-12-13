@@ -5906,6 +5906,16 @@
       "back": "• <strong>Conduta:</strong> <strong>iniciar Ganciclovir EV</strong> (5 mg/kg EV 12/12h por 2–3 semanas, podendo transicionar para valganciclovir VO após melhora) <strong>+ suspender temporariamente a imunossupressão biológica</strong>!<br>• <strong>Diagnóstico padrão-ouro de colite por CMV:</strong> biópsia intestinal com <strong>inclusões citomegálicas</strong> (\"olhos de coruja\") + <strong>imuno-histoquímica (IHQ) positiva</strong> (PCR sanguíneo isolado não basta!).<br>• <strong>Critérios de Truelove & Witts (RCU aguda grave):</strong> ≥ 6 evacuações sanguinolentas/dia + ≥ 1 sinal sistêmico (febre > 37,8°C, FC > 90, Hb < 10,5, VHS > 30 / PCR ↑).<br>• <strong>Por que NÃO as outras?</strong><br>  – <em>Intensificar infliximabe / trocar para vedolizumabe ou tofacitinibe:</em> agrava infecção oportunista ativa sem tratar o CMV!<br>  – <em>Colectomia imediata:</em> não há perfuração, megacólon tóxico nem hemorragia maciça refratária — tratar primeiro o CMV!",
       "mnemonic": "RCU aguda grave + Biópsia com inclusões/IHQ (+) para CMV (sem perfuração) → GANCICLOVIR EV + pausar biológico! (Não escalonar imunossupressão nem operar antes de tratar CMV!)",
       "source": "FGV (Gastroenterologia / Infectologia)"
+    },
+    {
+      "id": 1245,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "Distúrbio Ácido-Base Triplo na UTI — AG Corrigido, Winter & Alcalose Oculta",
+      "front": "Paciente em UTI séptico (lactato 6,0; albumina 2,0) usando furosemida + aspiração gástrica contínua + hiperventilando no ventilador apresenta pH 7,49, PaCO₂ 23, HCO₃⁻ 17, Na 142, Cl 110, K 3,1: como identificar os 3 distúrbios ácido-base simultâneos?",
+      "back": "• <strong>1) Alcalose Respiratória:</strong> <strong>pH 7,49</strong> (alcalemia!) + <strong>PaCO₂ 23 mmHg</strong> (hiperventilação espontânea). <em>Regra:</em> compensação fisiológica <strong>NUNCA supercompensa</strong> (e Winter para HCO₃⁻ 17 esperaria PaCO₂ 31,5–35,5!).<br>• <strong>2) Acidose Metabólica de Ânion Gap Elevado:</strong><br>  – <code>AG = Na − (Cl + HCO₃) = 142 − (110 + 17) = 15</code>.<br>  – <strong>Correção pela albumina:</strong> soma <code>+2,5</code> para cada 1 g/dL abaixo de 4,0 → <code>(4 − 2) × 2,5 = +5</code> → <strong>AG corrigido = 20 mEq/L</strong> (VR 8–12) + <strong>lactato 6,0</strong>!<br>• <strong>3) Alcalose Metabólica Oculta:</strong><br>  – Com acidose lática (ΔAG ≈ 8–10) + alcalose respiratória derrubando o HCO₃⁻, o bicarbonato deveria estar ~10–12, mas está <strong>segurado em 17 mEq/L</strong>!<br>  – <strong>Causas no enunciado:</strong> <strong>furosemida repetida</strong> + <strong>aspiração gástrica contínua</strong> (perda de HCl) + <strong>hipocalemia (K 3,1)</strong>!",
+      "mnemonic": "Distúrbio Triplo na UTI: pH 7,49 + PaCO₂ 23 (Alcalose Resp) + AG corrigido 20 + Lactato 6 (Acidose Metab AG ↑) + Furosemida/Sonda gástrica segurando HCO₃ em 17 (Alcalose Metab)!",
+      "source": "FGV (Terapia Intensiva / Nefrologia)"
     }
   ],
   "fgv_tables": [
