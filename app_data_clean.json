@@ -6016,6 +6016,16 @@
       "back": "• <strong>III par (Oculomotor):</strong> olho \"para baixo e para fora\" = <strong>estrabismo DIVERGENTE + ptose + midríase</strong> (pensar em aneurisma de comunicante posterior ou herniação uncal!).<br>  – <em>VI par (Abducente):</em> <strong>estrabismo CONVERGENTE</strong> (olho p/ dentro; muito afetado na HIC).<br>  – <em>IV par (Troclear):</em> diplopia vertical ao <strong>descer escadas / ler</strong>.<br>• <strong>VII par (Facial) — NÃO INVERTER!</strong><br>  – <strong>PERIFÉRICA (ex.: Bell):</strong> paralisa <strong>TODA a hemiface IPSILATERAL</strong> (não franze testa, não fecha o olho/lagoftalmo + desvio da boca).<br>  – <strong>CENTRAL (ex.: AVC):</strong> <strong>POUPA a testa e o fechamento ocular</strong> (inervação bilateral do andar superior) → paralisa apenas o <strong>andar inferior (boca) CONTRALATERAL</strong>!<br>• <strong>IX e X (Glossofaríngeo / Vago):</strong> <strong>elevação assimétrica do palato</strong> (úvula desvia p/ o <strong>lado SÃO</strong>), disfagia e <strong>disfonia</strong>.<br>• <strong>XII (Hipoglosso):</strong> língua desvia p/ o <strong>lado LESADO</strong> (\"aponta para a lesão\").",
       "mnemonic": "VII Periférica = Paralisa TODA a hemiface (testa + olho + boca) | VII Central = só o Canto da boca contralateral (poupa testa/olho) | III = Divergente + Ptose + Midríase | Úvula → lado SÃO; Língua → lado LESADO!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q06 — ERRO 🔴)"
+    },
+    {
+      "id": 1256,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Revisão Neuro: Paralisia de Bell vs Síndrome de Horner vs III Par vs Miastenia Gravis",
+      "front": "Como diferenciar imediatamente: (1) Paralisia de Bell, (2) Síndrome de Horner, (3) Paralisia do III par (com vs sem midríase), (4) Miastenia Gravis e (5) Pupila de Argyll Robertson?",
+      "back": "• <strong>Paralisia de Bell (VII par periférico):</strong> <strong>NÃO fecha o olho (lagoftalmo)</strong> + não franze a testa + desvio da boca (toda hemiface ipsilateral!). <em>Tto:</em> <strong>prednisona VO precoce (≤ 72h)</strong> + proteção ocular.<br>• <strong>Síndrome de Horner (via simpática):</strong> tríade <strong>MPA = Miose (pupila PEQUENA) + Ptose discreta + Anidrose</strong> (olho retinho!). <em>Causas FGV:</em> <strong>Tumor de Pancoast</strong> (ápice pulmonar), <strong>dissecção de carótida</strong>, <strong>Wallenberg</strong> (PICA).<br>• <strong>Paralisia do III par (Oculomotor):</strong> <strong>Ptose forte + olho \"para baixo e para fora\" (estrabismo divergente)</strong>.<br>  – <em>COM midríase (pupila GRANDE):</em> compressão → <strong>aneurisma de comunicante posterior</strong> ou <strong>herniação uncal</strong>!<br>  – <em>SEM midríase (pupila normal):</em> isquemia microvascular → <strong>DM / HAS</strong>.<br>• <strong>Miastenia Gravis:</strong> ptose + diplopia <strong>flutuantes (pioram ao longo do dia / esforço)</strong> + <strong>pupilas NORMAIS</strong>! Anti-AChR (+), timoma, tto: <strong>piridostigmina</strong>.<br>• <strong>Pupila de Argyll Robertson:</strong> acomoda para perto, mas <strong>NÃO reage à luz</strong> → <strong>Neurossífilis</strong>!",
+      "mnemonic": "Bell = NÃO fecha o olho (VII) | Horner = MPA (Miose + Ptose + Anidrose) | III par = Midríase + Ptose + olho p/ fora | Miastenia = ptose cansa no dia + pupila normal | Argyll Robertson = Neurossífilis!",
+      "source": "Revisão Neuro (FGV / Mackenzie)"
     }
   ],
   "fgv_tables": [
@@ -7484,6 +7494,50 @@
         ]
       ],
       "source": "FGV — HUEM/Mackenzie 2025 (Q03)"
+    },
+    {
+      "id": 2094,
+      "area": "clinica",
+      "category": "neurologia",
+      "title": "Revisão Neuro: Bell vs Horner vs III Par vs Miastenia Gravis (Olho, Pupila e Causas)",
+      "headers": [
+        "Síndrome",
+        "Pálpebra",
+        "Pupila",
+        "Motricidade / Face",
+        "Causas / Conduta de Prova"
+      ],
+      "rows": [
+        [
+          "Paralisia de Bell (VII periférico)",
+          "NÃO fecha o olho (lagoftalmo / sinal de Bell)",
+          "Normal",
+          "Paralisa TODA hemiface ipsilateral (testa + olho + boca); ± hiperacusia e paladar 2/3 ant.",
+          "Idiopática / HSV-1 → Prednisona VO ≤ 72h + proteção ocular (colírio/oclusão)"
+        ],
+        [
+          "Síndrome de Horner (Via Simpática)",
+          "Ptose discreta",
+          "MIOSE (pequena)",
+          "Olho retinho + ANIDROSE (sem suor na hemiface)",
+          "Tumor de Pancoast (ápice pulmão), Dissecção de carótida, Síndrome de Wallenberg (PICA)"
+        ],
+        [
+          "Paralisia do III Par (Oculomotor)",
+          "Ptose acentuada",
+          "MIDRÍASE (se compressão) ou Normal (se DM/HAS)",
+          "Estrabismo DIVERGENTE (olho p/ baixo e p/ fora)",
+          "Com midríase = Aneurisma comunicante posterior / herniação uncal | Sem midríase = DM/HAS"
+        ],
+        [
+          "Miastenia Gravis (Junção NM)",
+          "Ptose FLUTUANTE (piora no fim do dia / esforço)",
+          "SEMPRE NORMAL",
+          "Diplopia flutuante, disfagia/disartria, fatigabilidade",
+          "Anti-AChR (+), Timoma → Piridostigmina (+ imunossupressão / timectomia)"
+        ]
+      ],
+      "source": "Revisão Neuro (FGV / Mackenzie)"
     }
   ]
 }
