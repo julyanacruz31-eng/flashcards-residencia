@@ -7685,6 +7685,16 @@
       "back": "• <strong>Gabarito (E): Iniciar suporte nutricional ORAL ou ENTERAL por 7 a 14 dias antes da cirurgia eletiva!</strong><br>  – <em>Regra da via:</em> TGI funcionante → <strong>SEMPRE oral/enteral</strong> (NPT só se obstrução/falência intestinal!). Não adiar indefinidamente até IMC &gt; 20!<br>• <strong>Critérios ESPEN de Risco Nutricional GRAVE</strong> (basta 1 para nutrir 7–14d pré-op!):<br>  1. <strong>Perda de peso &gt; 10–15% em 6 meses</strong>.<br>  2. <strong>IMC &lt; 18,5 kg/m²</strong>.<br>  3. <strong>Albumina &lt; 3,0 g/dL</strong> (sem doença hepática/renal).<br>  4. <strong>ASG grau C</strong> (ou NRS-2002 ≥ 5).<br>• <strong>Bônus ERAS / ACERTO (FGV):</strong><br>  – <strong>Abreviação de jejum:</strong> sólidos até 6–8h; líquido claro com <strong>carboidrato (maltodextrina) até 2h antes</strong>!<br>  – <strong>Imunonutrição</strong> (arginina, ômega-3, nucleotídeos) por 5–7d em grandes cirurgias oncológicas do TGI.",
       "mnemonic": "Risco nutricional grave (Perda >10%, IMC <18,5, Alb <3,0, ASG C) = Nutrição ORAL/ENTERAL por 7–14 dias pré-op! | ERAS/ACERTO = Maltodextrina até 2h antes!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q23 — Cirurgia ✅)"
+    },
+    {
+      "id": 1281,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q24: Deiscência / Fístula Anastomótica Pós-Colectomia vs Abscesso, ISC Superficial e Íleo",
+      "front": "Paciente no 7º DPO de colectomia esquerda com febre, taquicardia, secreção purulenta na ferida, leucocitose e DEFESA INVOLUNTÁRIA DIFUSA: qual a complicação e a conduta imediata? Quando escolher drenagem percutânea, abertura de pontos ou manejo conservador?",
+      "back": "• <strong>Gabarito (C): Fístula / Deiscência Anastomótica + Reabordagem cirúrgica com lavagem e drenagem</strong> (+ ATB amplo espectro; em geral desfaz anastomose / Hartmann — nunca refazer anastomose com peritonite!).<br>  – <strong>Timing clássico:</strong> <strong>5º–7º DPO</strong> | <strong>Sinal mais precoce:</strong> <strong>taquicardia persistente</strong> | <strong>Indicação cirúrgica absoluta:</strong> <strong>peritonite difusa (defesa involuntária difusa)</strong> ou instabilidade!<br>• <strong>Diferenciais pós-op das alternativas (FGV):</strong><br>  – <strong>(E) Abscesso bloqueado / fístula contida:</strong> paciente <strong>estável, SEM peritonite difusa</strong> → <strong>drenagem percutânea guiada por imagem + ATB</strong>!<br>  – <strong>(B) ISC superficial:</strong> pele/subcutâneo, <em>sem peritonite</em> → <strong>abrir pontos + drenagem local</strong>.<br>  – <strong>(A) Íleo paralítico:</strong> distensão + RHA ↓, <em>sem febre/peritonite</em> → hidratação, corrigir K+/Mg2+, reduzir opioides.<br>  – <strong>(D) Obstrução mecânica:</strong> cólica + vômitos + RHA metálicos.",
+      "mnemonic": "5º–7º DPO + Taquicardia + Defesa difusa = Deiscência/Fístula anastomótica → REOPERAR (lavar/drenar/Hartmann)! | Coleção bloqueada + estável (sem peritonite) = Drenagem percutânea!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q24 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
