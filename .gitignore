@@ -3,6 +3,7 @@
 *.wav
 *.mp3
 !audios_sessao/audios/*.mp3
+!neuro_video/*.mp3
 *.tif
 *.tiff
 *.docx

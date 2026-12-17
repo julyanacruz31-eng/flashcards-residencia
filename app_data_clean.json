@@ -7455,6 +7455,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Deficiência de Vitamina E (Tocoferol)</strong> — lipossolúvel (ADEK) mal absorvida na <strong>esteatorreia</strong>!<br>  – <em>Por que imita B12?</em> Lesa cordão posterior + trato espinocerebelar → <strong>ataxia, Romberg (+), perda de vibração/propriocepção e hiporreflexia</strong> — porém <strong>SEM anemia megaloblástica</strong> (Hb normal ou anemia hemolítica)!<br>• <strong>Diferenciais das outras 4 vitaminas:</strong><br>  – <strong>Vitamina A:</strong> cegueira noturna (nictalopia), xeroftalmia, <strong>manchas de Bitot</strong>.<br>  – <strong>Vitamina C (Escorbuto):</strong> gengivorragia, petéquias perifoliculares, <strong>pelos em saca-rolha</strong>.<br>  – <strong>Vitamina D:</strong> raquitismo (criança) / osteomalácia (adulto — dor óssea, fraqueza proximal, PTH ↑).<br>  – <strong>Vitamina K:</strong> sangramento por deficiência dos fatores <strong>II, VII, IX e X</strong> → <strong>TAP/INR alargado</strong>!",
       "mnemonic": "Esteatorreia (ADEK) + Quadro de cordão posterior/ataxia/Romberg (+) + Hb normal = VITAMINA E! | A = olho (Bitot) | C = escorbuto (gengiva/saca-rolha) | D = osso | K = coagulação (TAP ↑)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q07 — ERRO 🔴)"
+    },
+    {
+      "id": 1258,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Revisão Neuro: 12 Pares Cranianos (Regra 2-2-4-4), Origem & Decussação",
+      "front": "Qual a regra 2-2-4-4 de origem dos 12 pares cranianos? Qual o único nervo que sai pela face posterior do tronco e cruza? O que significa decussar e por que a paralisia facial central poupa a testa?",
+      "back": "• <strong>Regra 2–2–4–4 (de cima para baixo):</strong><br>  – <strong>Cérebro (2):</strong> I (Olfatório — cheiro) e II (Óptico — visão).<br>  – <strong>Mesencéfalo (2):</strong> III (Oculomotor) e <strong>IV (Troclear — ÚNICO que sai pela face POSTERIOR do tronco e cruza!)</strong>.<br>  – <strong>Ponte (4):</strong> V (Trigêmeo), VI (Abducente), VII (Facial) e VIII (Vestibulococlear).<br>  – <strong>Bulbo (4):</strong> IX (Glossofaríngeo), X (Vago), XI (Acessório) e XII (Hipoglosso).<br>• <strong>Decussar = cruzar a linha média!</strong><br>  – <strong>Por que VII Central (AVC) poupa testa/olho?</strong> O andar superior da face recebe inervação dos <strong>2 hemisférios cerebrais</strong> (bilateral); o andar inferior (boca) só recebe fibras cruzadas do lado oposto.<br>  – <strong>Por que VII Periférica (Bell) paralisa tudo?</strong> Corta o fio final após o núcleo → paralisa <strong>toda a hemiface do mesmo lado</strong>.<br>• <strong>Desvios:</strong> Úvula (IX/X) → <strong>lado SÃO</strong> | Língua (XII) → <strong>lado LESADO</strong>!",
+      "mnemonic": "2-2-4-4: Cérebro (I-II) | Mesencéfalo (III-IV; IV sai atrás e cruza!) | Ponte (V-VIII) | Bulbo (IX-XII) | Úvula foge (lado SÃO), Língua aponta (lado LESADO)!",
+      "source": "Revisão Neuro (Vídeo-Aula Brilho)"
     }
   ],
   "brilho_tables": [

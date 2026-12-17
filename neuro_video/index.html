@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Vídeo-Aula Animada: 12 Pares Cranianos, Decussação e Síndromes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #181412;
+      --stage: #fffdf9;
+      --panel: #241e1b;
+      --ink: #2a211b;
+      --light: #f6f2eb;
+      --muted: #b5a79b;
+      --accent: #e06236;
+      --blue: #2563eb;
+      --green: #16a34a;
+      --amber: #d97706;
+      --purple: #7c3aed;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: "Figtree", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--light);
+      min-height: 100dvh;
+      padding: 14px 12px 44px;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 12px;
+    }
+    h1 { font-size: 1.2rem; font-weight: 800; }
+    .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav-links a {
+      text-decoration: none; color: var(--light); background: var(--panel);
+      border: 1px solid #3c322c; padding: 7px 12px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 700;
+    }
+
+    /* Video player frame */
+    .video-frame {
+      background: var(--stage);
+      color: var(--ink);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.45);
+      border: 2px solid #3c322c;
+    }
+    .scene-bar {
+      background: #2a211b; color: #fff; padding: 10px 16px;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 0.85rem; font-weight: 700;
+    }
+    .scene-pill {
+      background: var(--accent); color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem;
+    }
+
+    /* Animated Canvas */
+    .canvas {
+      position: relative;
+      min-height: 360px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #fffdf9 0%, #f5efe6 100%);
+    }
+    .scene {
+      display: none; width: 100%; animation: fadeUp 380ms ease;
+    }
+    .scene.active { display: block; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    svg.diagram { width: 100%; height: auto; max-height: 410px; display: block; margin: 0 auto; }
+
+    /* Subtitle bar */
+    .subtitle-bar {
+      background: #221c18;
+      color: #fffdf9;
+      padding: 14px 18px;
+      min-height: 68px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      font-size: 1rem; font-weight: 600; line-height: 1.45;
+      border-top: 1px solid #3c322c;
+    }
+
+    /* Controls */
+    .controls {
+      background: var(--panel);
+      padding: 14px 16px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .progress-row {
+      display: flex; align-items: center; gap: 10px; font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums;
+    }
+    input[type="range"] { flex: 1; accent-color: var(--accent); cursor: pointer; }
+    .btn-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .main-btns { display: flex; align-items: center; gap: 8px; }
+    .btn {
+      border: 1px solid #4b3f37; background: #332a24; color: #fff;
+      padding: 10px 16px; border-radius: 12px; font-weight: 700; font-size: 0.9rem; cursor: pointer;
+    }
+    .btn.play { background: var(--accent); border-color: var(--accent); min-width: 150px; }
+    .speed-group { display: flex; gap: 6px; }
+    .sp-btn {
+      border: 1px solid #4b3f37; background: #2c241f; color: var(--muted);
+      padding: 7px 11px; border-radius: 10px; font-weight: 700; font-size: 0.8rem; cursor: pointer;
+    }
+    .sp-btn.active { background: #fff; color: var(--ink); border-color: #fff; }
+
+    /* Chapters */
+    .chapters {
+      margin-top: 14px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 8px;
+    }
+    .chap-btn {
+      text-align: left; border: 1px solid #3c322c; background: var(--panel); color: var(--light);
+      padding: 10px 12px; border-radius: 12px; cursor: pointer; transition: all 150ms ease;
+    }
+    .chap-btn.active { border-color: var(--accent); background: #35231c; }
+    .chap-num { font-size: 0.72rem; color: var(--accent); font-weight: 800; text-transform: uppercase; }
+    .chap-t { font-size: 0.84rem; font-weight: 700; margin-top: 2px; }
+
+    /* SVG Animations */
+    @keyframes pulseNode {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseNode 2.2s ease-in-out infinite; }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .flow { stroke-dasharray: 7 5; animation: dashFlow 1.2s linear infinite; }
+
+    /* Grid for 12 pairs */
+    .pairs-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 8px;
+    }
+    .pair-card {
+      background: #fff; border: 1.5px solid #dfd6c8; border-radius: 12px; padding: 8px 10px;
+    }
+    .pair-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
+    .pair-num { font-weight: 800; font-size: 0.88rem; color: #fff; padding: 1px 7px; border-radius: 999px; }
+    .pair-orig { font-size: 0.68rem; font-weight: 700; color: #7c6f64; }
+    .pair-name { font-weight: 800; font-size: 0.86rem; color: var(--ink); }
+    .pair-fn { font-size: 0.76rem; color: #574b42; line-height: 1.3; margin-top: 2px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🎬 Vídeo-Aula Animada: 12 Pares Cranianos & Síndromes</h1>
+    <div class="nav-links">
+      <a href="../neuro_visual/">👁️ Simulador de Rosto</a>
+      <a href="../">← Flashcards</a>
+    </div>
+  </header>
+
+  <div class="video-frame">
+    <div class="scene-bar">
+      <span id="sceneTitle">1. Onde nascem os 12 pares? (Regra 2-2-4-4)</span>
+      <span class="scene-pill" id="sceneBadge">Cena 1 / 5</span>
+    </div>
+
+    <div class="canvas">
+      <!-- CENA 1: ORIGEM NO TRONCO (REGRA 2-2-4-4) -->
+      <div class="scene active" id="scene-0">
+        <svg class="diagram" viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+          <text x="380" y="28" text-anchor="middle" font-size="18" font-weight="800" fill="#2a211b">REGRA DO 2 – 2 – 4 – 4 (De cima para baixo!)</text>
+
+          <!-- Brain / Cerebrum -->
+          <rect x="60" y="48" width="220" height="62" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3" class="pulse"/>
+          <text x="170" y="75" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">CÉREBRO (2 pares)</text>
+          <text x="170" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4ed8">I (Olfatório) · II (Óptico)</text>
+          <line x1="280" y1="79" x2="355" y2="79" stroke="#2563eb" stroke-width="3" class="flow"/>
+          <rect x="358" y="54" width="350" height="50" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+          <text x="372" y="76" font-size="13.5" font-weight="800" fill="#1e3a8a">I = Cheiro  |  II = Visão</text>
+          <text x="372" y="94" font-size="12" fill="#3b82f6">Únicos que NÃO nascem no tronco encefálico!</text>
+
+          <!-- Mesencéfalo -->
+          <rect x="90" y="122" width="160" height="58" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+          <text x="170" y="147" text-anchor="middle" font-size="15" font-weight="800" fill="#4c1d95">MESENCÉFALO (2)</text>
+          <text x="170" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">III · IV</text>
+          <line x1="250" y1="151" x2="355" y2="151" stroke="#7c3aed" stroke-width="3" class="flow"/>
+          <rect x="358" y="124" width="350" height="54" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+          <text x="372" y="146" font-size="13.5" font-weight="800" fill="#4c1d95">III (Oculomotor) · IV (Troclear)</text>
+          <text x="372" y="166" font-size="12" fill="#6d28d9">★ IV = único que sai por TRÁS do tronco e cruza!</text>
+
+          <!-- Ponte -->
+          <rect x="75" y="192" width="190" height="68" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+          <text x="170" y="220" text-anchor="middle" font-size="15" font-weight="800" fill="#78350f">PONTE (4 pares)</text>
+          <text x="170" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">V · VI · VII · VIII</text>
+          <line x1="265" y1="226" x2="355" y2="226" stroke="#d97706" stroke-width="3" class="flow"/>
+          <rect x="358" y="196" width="350" height="60" rx="12" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+          <text x="372" y="218" font-size="13.5" font-weight="800" fill="#78350f">V (Trigêmeo) · VI (Abducente)</text>
+          <text x="372" y="238" font-size="13.5" font-weight="800" fill="#78350f">VII (Facial) · VIII (Vestibulococlear)</text>
+
+          <!-- Bulbo -->
+          <rect x="100" y="272" width="140" height="68" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+          <text x="170" y="300" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">BULBO (4 pares)</text>
+          <text x="170" y="322" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">IX · X · XI · XII</text>
+          <line x1="240" y1="306" x2="355" y2="306" stroke="#16a34a" stroke-width="3" class="flow"/>
+          <rect x="358" y="276" width="350" height="60" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+          <text x="372" y="298" font-size="13.5" font-weight="800" fill="#14532d">IX (Glossofaríngeo) · X (Vago)</text>
+          <text x="372" y="318" font-size="13.5" font-weight="800" fill="#14532d">XI (Acessório) · XII (Hipoglosso)</text>
+        </svg>
+      </div>
+
+      <!-- CENA 2: OS 12 PARES E FUNÇÕES -->
+      <div class="scene" id="scene-1">
+        <div class="pairs-grid">
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#2563eb">I</span><span class="pair-orig">Cérebro</span></div><div class="pair-name">Olfatório</div><div class="pair-fn">👃 Cheiro</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#2563eb">II</span><span class="pair-orig">Cérebro</span></div><div class="pair-name">Óptico</div><div class="pair-fn">👁️ Visão</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#7c3aed">III</span><span class="pair-orig">Mesencéfalo</span></div><div class="pair-name">Oculomotor</div><div class="pair-fn">⬆️⬇️⬅️ Olho + pálpebra + pupila (miose)</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#7c3aed">IV</span><span class="pair-orig">Mesencéfalo</span></div><div class="pair-name">Troclear</div><div class="pair-fn">↘️ Olhar p/ baixo e dentro (descer escada!)</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#d97706">V</span><span class="pair-orig">Ponte</span></div><div class="pair-name">Trigêmeo</div><div class="pair-fn">😬 Sensibilidade da face + mastigação</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#d97706">VI</span><span class="pair-orig">Ponte</span></div><div class="pair-name">Abducente</div><div class="pair-fn">➡️ Puxa olho p/ fora (lesão = convergente)</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#d97706">VII</span><span class="pair-orig">Ponte</span></div><div class="pair-name">Facial</div><div class="pair-fn">😊 Mímica facial + paladar 2/3 ant. língua</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#d97706">VIII</span><span class="pair-orig">Ponte</span></div><div class="pair-name">Vestibulococlear</div><div class="pair-fn">👂 Audição e equilíbrio</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#16a34a">IX</span><span class="pair-orig">Bulbo</span></div><div class="pair-name">Glossofaríngeo</div><div class="pair-fn">🗣️ Deglutição, reflexo do vômito, paladar 1/3 post.</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#16a34a">X</span><span class="pair-orig">Bulbo</span></div><div class="pair-name">Vago</div><div class="pair-fn">🎤 Voz (pregas vocais), elevação palato, parassimpático</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#16a34a">XI</span><span class="pair-orig">Bulbo</span></div><div class="pair-name">Acessório</div><div class="pair-fn">🤷 Virar pescoço (ECM) e encolher ombros (trapézio)</div></div>
+          <div class="pair-card"><div class="pair-head"><span class="pair-num" style="background:#16a34a">XII</span><span class="pair-orig">Bulbo</span></div><div class="pair-name">Hipoglosso</div><div class="pair-fn">👅 Movimentação da língua</div></div>
+        </div>
+      </div>
+
+      <!-- CENA 3: DECUSSAÇÃO — CENTRAL VS PERIFÉRICA -->
+      <div class="scene" id="scene-2">
+        <svg class="diagram" viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+          <text x="380" y="26" text-anchor="middle" font-size="17" font-weight="800" fill="#2a211b">DECUSSAR = CRUZAR! Por que VII Central poupa a testa e Bell NÃO?</text>
+
+          <!-- Left Cortex -->
+          <rect x="70" y="46" width="210" height="58" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+          <text x="175" y="72" text-anchor="middle" font-size="14" font-weight="800" fill="#991b1b">Cérebro ESQUERDO (AVC ❌)</text>
+          <text x="175" y="92" text-anchor="middle" font-size="12" fill="#b91c1c">Lesão CENTRAL aqui!</text>
+
+          <!-- Right Cortex -->
+          <rect x="480" y="46" width="210" height="58" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+          <text x="585" y="72" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Cérebro DIREITO (SÃO ✅)</text>
+          <text x="585" y="92" text-anchor="middle" font-size="12" fill="#15803d">Salva a TESTA e o OLHO!</text>
+
+          <!-- Midline -->
+          <line x1="380" y1="44" x2="380" y2="275" stroke="#9ca3af" stroke-dasharray="5 5"/>
+          <text x="380" y="138" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6b7280">LINHA MÉDIA (DECUSSAÇÃO)</text>
+
+          <!-- Nucleus of VII on Right (Ponte) -->
+          <rect x="470" y="164" width="220" height="72" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+          <text x="580" y="186" text-anchor="middle" font-size="13.5" font-weight="800" fill="#78350f">Núcleo do VII na PONTE (Direita)</text>
+          <text x="580" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Parte SUPERIOR (testa/olho): 2 fios!</text>
+          <text x="580" y="224" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">Parte INFERIOR (boca): SÓ 1 fio (cruzado)!</text>
+
+          <!-- Wires from Left Cortex (broken/dashed red) -->
+          <path d="M175 104 C175 145, 420 145, 480 198" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 5"/>
+          <path d="M220 104 C250 165, 410 175, 480 220" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="6 5"/>
+
+          <!-- Backup wire from Right Cortex (solid green!) -->
+          <path d="M585 104 L585 164" fill="none" stroke="#16a34a" stroke-width="4" class="flow"/>
+
+          <!-- Peripheral Nerve Exit (Bell cuts here!) -->
+          <line x1="580" y1="236" x2="580" y2="295" stroke="#d97706" stroke-width="6"/>
+          <circle cx="580" cy="268" r="14" fill="#dc2626"/>
+          <text x="580" y="273" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">✂</text>
+          <text x="695" y="264" text-anchor="middle" font-size="12.5" font-weight="800" fill="#991b1b">BELL (Periférica)</text>
+          <text x="695" y="280" text-anchor="middle" font-size="11.5" fill="#b91c1c">Corta o fio FINAL!</text>
+
+          <!-- Result boxes -->
+          <rect x="40" y="286" width="315" height="62" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <text x="54" y="308" font-size="13.5" font-weight="800" fill="#1e3a8a">AVC (CENTRAL): POUPA testa e olho!</text>
+          <text x="54" y="328" font-size="12" fill="#1d4ed8">Só a BOCA cai (do lado OPOSTO ao AVC).</text>
+
+          <rect x="395" y="286" width="335" height="62" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+          <text x="409" y="308" font-size="13.5" font-weight="800" fill="#991b1b">BELL (PERIFÉRICA): Paralisa TUDO!</text>
+          <text x="409" y="328" font-size="12" fill="#b91c1c">Testa lisa + NÃO fecha o olho + boca torta (MESMO lado).</text>
+        </svg>
+      </div>
+
+      <!-- CENA 4: PTOSE & PUPILA (HORNER vs III PAR vs MIASTENIA) -->
+      <div class="scene" id="scene-3">
+        <svg class="diagram" viewBox="0 0 760 350" xmlns="http://www.w3.org/2000/svg">
+          <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#2a211b">PÁLPEBRA CAÍDA (PTOSE)? OLHE PARA A PUPILA!</text>
+
+          <!-- Card 1: Horner -->
+          <rect x="20" y="50" width="225" height="280" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+          <text x="132" y="78" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">SÍNDROME DE HORNER</text>
+          <text x="132" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">Via Simpática (MPA)</text>
+          <!-- Eye Horner -->
+          <ellipse cx="132" cy="145" rx="44" ry="24" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+          <circle cx="132" cy="145" r="15" fill="#5c4028"/>
+          <circle cx="132" cy="145" r="4.5" fill="#111"/>
+          <rect x="86" y="119" width="92" height="20" rx="6" fill="#eabfa0" stroke="#9e7457"/>
+          <text x="132" y="195" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">• Pupila PEQUENA (Miose)</text>
+          <text x="132" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">• Ptose discreta</text>
+          <text x="132" y="237" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">• Sem suor (Anidrose)</text>
+          <text x="132" y="268" text-anchor="middle" font-size="11.5" fill="#3b82f6">Causas: Pancoast (pulmão),</text>
+          <text x="132" y="284" text-anchor="middle" font-size="11.5" fill="#3b82f6">Dissecção carótida, Wallenberg</text>
+
+          <!-- Card 2: III Par -->
+          <rect x="267" y="50" width="225" height="280" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+          <text x="380" y="78" text-anchor="middle" font-size="15" font-weight="800" fill="#991b1b">PARALISIA DO III PAR</text>
+          <text x="380" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">Oculomotor (Compressão)</text>
+          <!-- Eye III -->
+          <ellipse cx="380" cy="145" rx="44" ry="24" fill="#fff" stroke="#991b1b" stroke-width="2"/>
+          <circle cx="362" cy="152" r="15" fill="#5c4028"/>
+          <circle cx="362" cy="152" r="11" fill="#111"/>
+          <rect x="334" y="119" width="92" height="12" rx="6" fill="#eabfa0" stroke="#9e7457"/>
+          <text x="380" y="195" text-anchor="middle" font-size="13" font-weight="800" fill="#991b1b">• Pupila GRANDE (Midríase)</text>
+          <text x="380" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">• Ptose FORTE</text>
+          <text x="380" y="237" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">• Olho p/ BAIXO e FORA</text>
+          <text x="380" y="268" text-anchor="middle" font-size="11.5" fill="#b91c1c">Com midríase = Aneurisma!</text>
+          <text x="380" y="284" text-anchor="middle" font-size="11.5" fill="#b91c1c">Sem midríase = DM / HAS</text>
+
+          <!-- Card 3: Miastenia -->
+          <rect x="515" y="50" width="225" height="280" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+          <text x="627" y="78" text-anchor="middle" font-size="15" font-weight="800" fill="#78350f">MIASTENIA GRAVIS</text>
+          <text x="627" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">Junção Neuromuscular</text>
+          <!-- Eye Miastenia -->
+          <ellipse cx="627" cy="145" rx="44" ry="24" fill="#fff" stroke="#78350f" stroke-width="2"/>
+          <circle cx="627" cy="145" r="15" fill="#5c4028"/>
+          <circle cx="627" cy="145" r="7" fill="#111"/>
+          <rect x="581" y="119" width="92" height="26" rx="6" fill="#eabfa0" stroke="#9e7457"/>
+          <text x="627" y="195" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">• Pupila SEMPRE NORMAL</text>
+          <text x="627" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#78350f">• Ptose FLUTUANTE</text>
+          <text x="627" y="237" text-anchor="middle" font-size="13" font-weight="700" fill="#78350f">• Piora no fim do dia!</text>
+          <text x="627" y="268" text-anchor="middle" font-size="11.5" fill="#b45309">Anti-AChR (+), Timoma</text>
+          <text x="627" y="284" text-anchor="middle" font-size="11.5" fill="#b45309">Tto: Piridostigmina</text>
+        </svg>
+      </div>
+
+      <!-- CENA 5: ÚVULA (IX/X) vs LÍNGUA (XII) -->
+      <div class="scene" id="scene-4">
+        <svg class="diagram" viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+          <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="800" fill="#2a211b">REGRA DOS DESVIOS (Lesão no lado DIREITO = esquerda da tela)</text>
+
+          <!-- Uvula box -->
+          <rect x="40" y="54" width="320" height="260" rx="18" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+          <text x="200" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#14532d">IX / X PAR — ÚVULA</text>
+          <!-- Open mouth / palate -->
+          <ellipse cx="200" cy="168" rx="84" ry="54" fill="#fca5a5" stroke="#991b1b" stroke-width="2.5"/>
+          <path d="M126 156 Q160 170 202 158 Q232 130 274 156" fill="none" stroke="#991b1b" stroke-width="4"/>
+          <!-- Uvula curving RIGHT (patient's LEFT = healthy side!) -->
+          <path d="M202 158 Q216 178 228 182" fill="none" stroke="#991b1b" stroke-width="9" stroke-linecap="round"/>
+          <text x="200" y="254" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Úvula FOGE da lesão → LADO SÃO!</text>
+          <text x="200" y="276" text-anchor="middle" font-size="12" fill="#15803d">O lado saudável puxa o palato para cima e p/ o lado bom.</text>
+          <text x="200" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Sintomas: disfagia + disfonia (rouquidão)</text>
+
+          <!-- Tongue box -->
+          <rect x="400" y="54" width="320" height="260" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+          <text x="560" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">XII PAR — LÍNGUA</text>
+          <!-- Open mouth / tongue pointing LEFT (patient's RIGHT = lesioned side!) -->
+          <ellipse cx="560" cy="168" rx="84" ry="54" fill="#7f1d1d" stroke="#450a0a" stroke-width="2.5"/>
+          <path d="M560 156 C535 162, 512 182, 502 204 C526 208, 558 198, 578 176 Z" fill="#f87171" stroke="#b91c1c" stroke-width="2.5"/>
+          <text x="560" y="254" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f">Língua APONTA para a lesão → LADO DOENTE!</text>
+          <text x="560" y="276" text-anchor="middle" font-size="12" fill="#b45309">O músculo bom empurra a língua para o lado fraco.</text>
+          <text x="560" y="296" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">Nervo Hipoglosso (nasce no Bulbo)</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="subtitle-bar" id="subtitleBar">Aperte ▶ Assistir Vídeo-Aula para começar a explicação narrada com animações!</div>
+
+    <div class="controls">
+      <div class="progress-row">
+        <span id="curTime">0:00</span>
+        <input type="range" id="seekBar" min="0" max="243.34" step="0.1" value="0">
+        <span id="totTime">4:03</span>
+      </div>
+      <div class="btn-row">
+        <div class="main-btns">
+          <button class="btn play" id="playBtn" onclick="togglePlay()">▶ Assistir Vídeo-Aula</button>
+          <button class="btn" onclick="skip(-10)">⏪ -10s</button>
+          <button class="btn" onclick="skip(10)">+10s ⏩</button>
+        </div>
+        <div class="speed-group">
+          <button class="sp-btn" onclick="setSpeed(1.0, this)">1.0x</button>
+          <button class="sp-btn active" onclick="setSpeed(1.25, this)">1.25x</button>
+          <button class="sp-btn" onclick="setSpeed(1.5, this)">1.5x</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapters" id="chapters"></div>
+</div>
+
+<audio id="audio" preload="auto" src="aula_neuro.mp3"></audio>
+
+<script>
+const SCENES = [{"id": "origem", "title": "1. Onde nascem os 12 pares? (Regra 2-2-4-4)", "start": 0.0, "end": 49.212}, {"id": "funcoes", "title": "2. Função de cada um dos 12 pares", "start": 49.128, "end": 98.441}, {"id": "decussacao", "title": "3. O que é decussar? Facial Central vs Periférica!", "start": 98.352, "end": 157.052}, {"id": "olhos", "title": "4. Ptose & Pupila: Horner vs III Par vs Miastenia", "start": 156.96, "end": 204.748}, {"id": "uvula_lingua", "title": "5. Desvio da Úvula (IX/X) vs Língua (XII)", "start": 204.648, "end": 243.436}];
+const CUES = [{"start": 0.1, "end": 3.875, "text": "Vamos descomplicar os 12 pares de nervos cranianos do zero!", "sceneIdx": 0}, {"start": 3.825, "end": 6.763, "text": "Primeiro, de onde eles saem no sistema nervoso?", "sceneIdx": 0}, {"start": 6.763, "end": 11.512, "text": "Decora a regra mágica do 2, 2, 4, 4, de cima para baixo!", "sceneIdx": 0}, {"start": 11.512, "end": 16.863, "text": "Os 2 primeiros saem direto do CÉREBRO: par 1, olfatório, e par 2, óptico!", "sceneIdx": 0}, {"start": 16.863, "end": 27.775, "text": "Os 2 seguintes saem do MESENCÉFALO: par 3, oculomotor, e par 4, troclear — detalhe de prova: o par 4 é o único que sai pela parte de trás do tronco e cruza!", "sceneIdx": 0}, {"start": 27.775, "end": 35.388, "text": "Os 4 seguintes saem da PONTE: par 5 trigêmeo, par 6 abducente, par 7 facial e par 8 vestibulococlear!", "sceneIdx": 0}, {"start": 35.388, "end": 42.688, "text": "E os 4 últimos saem do BULBO: par 9 glossofaríngeo, par 10 vago, par 11 acessório e par 12 hipoglosso!", "sceneIdx": 0}, {"start": 42.688, "end": 49.062, "text": "Repete mentalmente: 2 no cérebro, 2 no mesencéfalo, 4 na ponte e 4 no bulbo!", "sceneIdx": 0}, {"start": 49.228, "end": 51.94, "text": "Agora, a função de cada um em uma frase!", "sceneIdx": 1}, {"start": 51.891, "end": 53.903, "text": "Par 1, olfatório: cheiro.", "sceneIdx": 1}, {"start": 53.903, "end": 55.915, "text": "Par 2, óptico: visão.", "sceneIdx": 1}, {"start": 55.915, "end": 68.253, "text": "Pares 3, 4 e 6 mexem o olho: o 3 faz quase tudo, levanta a pálpebra e fecha a pupila; o 4 ajuda a olhar para baixo e para dentro, como descer escada; e o 6 puxa o olho para fora!", "sceneIdx": 1}, {"start": 68.253, "end": 73.241, "text": "Par 5, trigêmeo: sensibilidade do rosto inteiro e músculos da mastigação.", "sceneIdx": 1}, {"start": 73.241, "end": 81.178, "text": "Par 7, facial: mímica do rosto — franzir testa, fechar olho e sorrir — além do paladar nos dois terços anteriores da língua!", "sceneIdx": 1}, {"start": 81.178, "end": 84.49, "text": "Par 8, vestibulococlear: audição e equilíbrio.", "sceneIdx": 1}, {"start": 84.49, "end": 90.528, "text": "Pares 9 e 10, glossofaríngeo e vago: engolir, elevar o palato mole e falar — voz!", "sceneIdx": 1}, {"start": 90.528, "end": 94.541, "text": "Par 11, acessório: virar o pescoço e encolher os ombros.", "sceneIdx": 1}, {"start": 94.541, "end": 98.291, "text": "E par 12, hipoglosso: movimentar a língua!", "sceneIdx": 1}, {"start": 98.452, "end": 106.027, "text": "Agora o segredo que mais cai em prova: o que significa DECUSSAR, e qual a diferença entre paralisia facial CENTRAL e PERIFÉRICA?", "sceneIdx": 2}, {"start": 105.977, "end": 110.264, "text": "Decussar significa simplesmente CRUZAR a linha média para o outro lado!", "sceneIdx": 2}, {"start": 110.264, "end": 114.914, "text": "Olha o desenho dos fios saindo do cérebro para o nervo facial, o sétimo par!", "sceneIdx": 2}, {"start": 114.914, "end": 118.864, "text": "O neurônio que sai do cérebro vai até o núcleo do facial na ponte.", "sceneIdx": 2}, {"start": 118.864, "end": 124.939, "text": "Para a TESTA e o OLHO, o fio vem dos DOIS lados do cérebro — ou seja, tem plano B se um lado falhar!", "sceneIdx": 2}, {"start": 124.939, "end": 128.989, "text": "Já para a BOCA, o fio cruza e vem SÓ do lado OPOSTO do cérebro!", "sceneIdx": 2}, {"start": 128.989, "end": 135.002, "text": "Por isso, num AVC no cérebro — paralisia facial CENTRAL — o outro hemisfério salva a testa e o olho!", "sceneIdx": 2}, {"start": 135.002, "end": 141.064, "text": "O paciente franze a testa e fecha os dois olhos normalmente, entortando só a boca do lado oposto!", "sceneIdx": 2}, {"start": 141.064, "end": 148.227, "text": "Já na Paralisia de Bell — paralisia facial PERIFÉRICA — o problema é DEPOIS do núcleo, no fio final que vai para o rosto!", "sceneIdx": 2}, {"start": 148.227, "end": 156.902, "text": "Como cortou o fio final inteiro, paralisa TODA a metade do rosto do MESMO lado: testa lisa, NÃO consegue fechar o olho e boca torta!", "sceneIdx": 2}, {"start": 157.06, "end": 164.272, "text": "Agora olha os três quadros em que a pálpebra realmente CAI, a ptose — e como separar os três só olhando para a PUPILA!", "sceneIdx": 3}, {"start": 164.223, "end": 173.435, "text": "Na Síndrome de Horner, o problema é na via SIMPÁTICA — que nasce no cérebro, desce pela medula, passa pelo ápice do pulmão e sobe pela carótida até o olho!", "sceneIdx": 3}, {"start": 173.435, "end": 180.885, "text": "Sem simpático, a pupila fica PEQUENA — miose — a pálpebra cai um pouquinho e aquele lado do rosto para de suar — anidrose!", "sceneIdx": 3}, {"start": 180.885, "end": 185.435, "text": "Lembra do tumor de Pancoast no ápice do pulmão e da dissecção de carótida!", "sceneIdx": 3}, {"start": 185.435, "end": 197.873, "text": "Na paralisia do TERCEIRO PAR, o oculomotor, a pálpebra cai FORTE, o olho vira para baixo e para fora — estrabismo divergente — e a pupila fica GRANDE, em midríase, se houver compressão por aneurisma!", "sceneIdx": 3}, {"start": 197.873, "end": 204.598, "text": "E na Miastenia Gravis, a ptose PIORA ao longo do dia com o cansaço e as pupilas são SEMPRE NORMAIS!", "sceneIdx": 3}, {"start": 204.748, "end": 208.823, "text": "Para fechar com chave de ouro, dois desvios que vivem caindo juntos!", "sceneIdx": 4}, {"start": 208.773, "end": 217.511, "text": "Quando o nono ou o décimo par falha de um lado, o lado bom puxa o palato para cima — então a ÚVULA desvia para o lado SÃO, o lado saudável!", "sceneIdx": 4}, {"start": 217.511, "end": 226.623, "text": "Já quando o décimo segundo par, o hipoglosso, falha de um lado, o músculo bom empurra a língua para o outro lado — então a LÍNGUA desvia para o lado LESADO!", "sceneIdx": 4}, {"start": 226.623, "end": 233.748, "text": "Guarda a frase final: úvula foge da lesão — vai para o lado são; língua aponta para a lesão — vai para o lado doente!", "sceneIdx": 4}, {"start": 233.748, "end": 234.498, "text": "Pronto!", "sceneIdx": 4}, {"start": 234.498, "end": 243.286, "text": "Agora você já domina os 12 pares, a regra 2, 2, 4, 4, central versus periférica e todas as síndromes do olho!", "sceneIdx": 4}];
+const audio = document.getElementById("audio");
+const seekBar = document.getElementById("seekBar");
+const playBtn = document.getElementById("playBtn");
+const subtitleBar = document.getElementById("subtitleBar");
+const sceneTitle = document.getElementById("sceneTitle");
+const sceneBadge = document.getElementById("sceneBadge");
+const curTimeEl = document.getElementById("curTime");
+const totTimeEl = document.getElementById("totTime");
+
+audio.playbackRate = 1.25;
+let activeScene = 0;
+
+function fmt(s) {
+  if (!isFinite(s)) return "0:00";
+  const m = Math.floor(s / 60);
+  const sec = Math.floor(s % 60);
+  return m + ":" + String(sec).padStart(2, "0");
+}
+
+// Render chapter cards
+const chapWrap = document.getElementById("chapters");
+SCENES.forEach((sc, i) => {
+  const b = document.createElement("button");
+  b.className = "chap-btn" + (i === 0 ? " active" : "");
+  b.innerHTML = `<div class="chap-num">Cena ${i+1} · ${fmt(sc.start)}</div><div class="chap-t">${sc.title.replace(/^\d+\.\s*/, '')}</div>`;
+  b.onclick = () => {
+    audio.currentTime = sc.start + 0.05;
+    showScene(i);
+    audio.play().catch(() => {});
+  };
+  chapWrap.appendChild(b);
+});
+
+function showScene(idx) {
+  activeScene = idx;
+  document.querySelectorAll(".scene").forEach((s, i) => s.classList.toggle("active", i === idx));
+  document.querySelectorAll(".chap-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
+  sceneTitle.textContent = SCENES[idx].title;
+  sceneBadge.textContent = `Cena ${idx + 1} / ${SCENES.length}`;
+}
+
+audio.addEventListener("loadedmetadata", () => {
+  if (isFinite(audio.duration) && audio.duration > 0) {
+    seekBar.max = audio.duration;
+    totTimeEl.textContent = fmt(audio.duration);
+  }
+});
+
+audio.addEventListener("play", () => { playBtn.textContent = "⏸ Pausar Aula"; });
+audio.addEventListener("pause", () => { playBtn.textContent = "▶ Continuar Aula"; });
+audio.addEventListener("ended", () => { playBtn.textContent = "↻ Assistir de Novo"; });
+
+audio.addEventListener("timeupdate", () => {
+  const t = audio.currentTime;
+  seekBar.value = t;
+  curTimeEl.textContent = fmt(t);
+
+  // Sync scene
+  for (let i = SCENES.length - 1; i >= 0; i--) {
+    if (t >= SCENES[i].start - 0.05) {
+      if (activeScene !== i) showScene(i);
+      break;
+    }
+  }
+
+  // Sync subtitle
+  const cue = CUES.find(c => t >= c.start - 0.1 && t <= c.end + 0.25);
+  if (cue) subtitleBar.textContent = cue.text;
+});
+
+seekBar.addEventListener("input", () => {
+  audio.currentTime = Number(seekBar.value);
+});
+
+window.togglePlay = function() {
+  if (audio.paused) audio.play().catch(() => {});
+  else audio.pause();
+};
+window.skip = function(sec) {
+  audio.currentTime = Math.max(0, Math.min(audio.duration || 999, audio.currentTime + sec));
+};
+window.setSpeed = function(rate, btn) {
+  audio.playbackRate = rate;
+  document.querySelectorAll(".sp-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+};
+</script>
+</body>
+</html>
