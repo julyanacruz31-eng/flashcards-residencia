@@ -7655,6 +7655,16 @@
       "back": "• <strong>Gabarito (D): Prosseguir com a cirurgia SEM exames adicionais!</strong> (Sem condição cardíaca ativa + capacidade funcional <strong>≥ 4 METs</strong> → NÃO indicar teste ergométrico nem eco de rotina!).<br>• <strong>6 Critérios do Índice de Lee (RCRI):</strong> (1) cirurgia de alto risco (intraperitoneal/intratorácica/vascular suprainguinal), (2) DAC, (3) IC, (4) AVC/AIT prévio, (5) <strong>DM em uso de INSULINA</strong> (<em>metformina não pontua!</em>), (6) <strong>Cr &gt; 2,0 mg/dL</strong>.<br>• <strong>Quando pedir teste funcional?</strong> Apenas se risco cardíaco elevado <strong>E</strong> capacidade funcional <strong>&lt; 4 METs</strong> (e se mudar conduta!).<br>• <strong>Medicações no pré-op (FGV):</strong><br>  – <strong>Betabloqueador / Estatina:</strong> <strong>MANTER!</strong><br>  – <strong>Metformina:</strong> suspender no dia (ou 24–48h antes se contraste/risco IRA → acidose lática).<br>  – <strong>iSGLT2 (dapa/empagliflozina):</strong> suspender <strong>3–4 dias antes</strong> (cetoacidose euglicêmica!).<br>  – <strong>IECA / BRA (losartana):</strong> suspender na manhã da cirurgia (hipotensão na indução).",
       "mnemonic": "Sem cardiopatia ativa + ≥ 4 METs = OPERA sem teste/eco! | Lee: DM só pontua com INSULINA! | Pré-op: iSGLT2 para 3–4d (cetoacidose euglicêmica), BB/Estatina MANTÉM!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q21 — Cirurgia ✅)"
+    },
+    {
+      "id": 1278,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "Revisão: Tratamento da Anemia Sideroblástica (Vitamina B6 vs Retirar Agressor vs Quelante de Ferro)",
+      "front": "Como se trata a Anemia Sideroblástica conforme a causa (Isoniazida, Hereditária, Álcool, Chumbo, SMD)? E quando está indicado usar QUELANTE DE FERRO?",
+      "back": "• <strong>1) Tratar a CAUSA:</strong><br>  – <strong>Isoniazida / Deficiência de B6 / Hereditária ligada ao X:</strong> <strong>Vitamina B6 (piridoxina)</strong>!<br>  – <strong>Álcool:</strong> suspender álcool.<br>  – <strong>Chumbo (Saturnismo):</strong> afastar exposição + quelante de chumbo (EDTA/succímero) se grave.<br>  – <strong>Síndrome Mielodisplásica (SMD):</strong> geralmente não responde à B6 → suporte transfusional, EPO ou <strong>luspatercept</strong>.<br>• <strong>2) Tratar a SOBRECARGA DE FERRO (hemocromatose secundária):</strong><br>  – <strong>NUNCA dar ferro!</strong><br>  – Quando <strong>ferritina &gt; 1.000 ng/mL</strong> (ou múltiplas transfusões) → <strong>SIM, usar QUELANTE DE FERRO</strong> (<strong>Deferasirox VO</strong> ou Deferoxamina) para proteger fígado, coração e pâncreas! (Se anemia leve, pode fazer flebotomia).",
+      "mnemonic": "Sideroblástica: B6 (Isoniazida/hereditária) | Retira Álcool/Chumbo | Ferritina >1.000 → QUELANTE DE FERRO (Deferasirox/Deferoxamina)!",
+      "source": "FGV — Revisão de Dúvidas (Sideroblástica)"
     }
   ],
   "brilho_tables": [
