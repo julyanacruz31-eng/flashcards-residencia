@@ -7745,6 +7745,16 @@
       "back": "• <strong>Gabarito (D): Esofagectomia com linfadenectomia regional!</strong> (Estadiamento local T/N = <strong>ecoendoscopia</strong>; localmente avançado costuma fazer QRT neoadjuvante + esofagectomia).<br>• <strong>Adenocarcinoma vs CEC de Esôfago (FGV):</strong><br>  – <strong>Adenocarcinoma:</strong> <strong>terço DISTAL</strong> | FR = <strong>DRGE → Esôfago de Barrett</strong> (metaplasia intestinal com <strong>células caliciformes</strong>) + obesidade.<br>  – <strong>CEC (Epidermoide):</strong> <strong>terço MÉDIO/superior</strong> | FR = <strong>tabagismo + etilismo</strong>, acalasia crônica, estenose cáustica.<br>• <strong>Diferencial da Letra B — Miotomia de Heller (+ fundoplicatura parcial):</strong> tratamento cirúrgico da <strong>ACALASIA</strong> (esôfago em <em>bico de pássaro</em>; manometria = aperistalse + relaxamento incompleto do EEI; disfagia lenta para sólidos e líquidos!).",
       "mnemonic": "Barrett (células caliciformes) → Adenocarcinoma 1/3 DISTAL → Esofagectomia + Linfadenectomia! | Tabaco/Álcool → CEC 1/3 MÉDIO | Miotomia de Heller = ACALASIA!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q28 — Cirurgia ✅)"
+    },
+    {
+      "id": 1287,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q29: HDA Varicosa no Cirrótico (Ligadura Elástica, Terlipressina, Ceftriaxona, Cianoacrilato & TIPS)",
+      "front": "Cirrótico com hematêmese volumosa, instabilidade hemodinâmica e sangramento ativo de varizes esofágicas na EDA: qual a conduta endoscópica, a meta de Hb, as 2 drogas obrigatórias na chegada ao PS, o manejo de varizes de fundo gástrico e o que fazer se refratário? Por que NÃO dar propranolol na fase aguda?",
+      "back": "• <strong>Gabarito (E): Ligadura Elástica Endoscópica das varizes!</strong> (EDA em até 12h).<br>• <strong>Combo Completo da HDA Varicosa Aguda (FGV):</strong><br>  1. <strong>Transfusão RESTRITIVA:</strong> meta de <strong>Hb 7–8 g/dL</strong> (excesso de volume ↑ pressão portal e causa ressangramento!).<br>  2. <strong>2 drogas obrigatórias JÁ NA CHEGADA (antes da EDA):</strong> <strong>Terlipressina ou Octreotide</strong> (vasoconstritor esplâncnico 2–5d) + <strong>Ceftriaxona EV</strong> (ATB profilático 5–7d → reduz PBE e mortalidade!).<br>  3. <strong>Varizes de FUNDO GÁSTRICO:</strong> injeção de <strong>CIANOACRILATO</strong>!<br>  4. <strong>Sangramento refratário:</strong> ponte com <strong>Balão de Sengstaken-Blakemore</strong> (máx 24h, IOT prévia!) → <strong>TIPS</strong>.<br>  5. <strong>Propranolol / Carvedilol (Letra A):</strong> <strong>PROIBIDO na fase aguda com choque!</strong> Só entra na <strong>profilaxia</strong> (primária ou secundária após estabilizar!).",
+      "mnemonic": "HDA Varicosa: Hb 7–8 + Terlipressina/Octreotide + Ceftriaxona + Ligadura Elástica (Esôfago) / Cianoacrilato (Fundo Gástrico)! | Refratário = Balão → TIPS | Propranolol = SÓ profilaxia!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q29 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
