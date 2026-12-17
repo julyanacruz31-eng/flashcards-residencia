@@ -7625,6 +7625,16 @@
       "back": "• <strong>Gabarito (B) — Anemia Ferropriva:</strong> <strong>Reticulócitos ↓</strong> | <strong>Ferro sérico ↓</strong> | <strong>Ferritina ↓</strong> | <strong>TIBC ↑</strong> (<em>único que sobe!</em>) | <strong>IST ↓</strong> | (+ <strong>RDW ↑</strong> e possível trombocitose reativa!). <em>(Idoso + ferropriva = colonoscopia para investigar Ca colorretal!)</em>.<br>• <strong>As outras 3 microcíticas (FGV):</strong><br>  – <strong>Anemia de Doença Crônica (hepcidina prende o ferro):</strong> Ferro ↓ | <strong>Ferritina normal/↑</strong> | <strong>TIBC ↓</strong> | IST normal/↓ | Retic ↓.<br>  – <strong>Talassemia (defeito na globina):</strong> cinética do ferro <strong>NORMAL/↑</strong> | VCM muito ↓ | <strong>RDW NORMAL</strong> | <strong>Índice de Mentzer (VCM/Hm) &lt; 13</strong>!<br>  – <strong>Anemia Sideroblástica (sideroblastos em anel):</strong> <strong>Ferro ↑</strong> | <strong>Ferritina ↑</strong> | <strong>IST ↑</strong> | TIBC ↓.",
       "mnemonic": "Ferropriva = tudo ↓ exceto TIBC ↑ (e RDW ↑)! | Doença Crônica = Ferritina ↑ e TIBC ↓! | Talassemia = Ferro normal + RDW normal + Mentzer <13! | Sideroblástica = Ferro/Ferritina/IST ↑!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q20 ✅)"
+    },
+    {
+      "id": 1275,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "Revisão: Tratamento da Esclerose Sistêmica Órgão por Órgão (Limitada vs Difusa)",
+      "front": "Como se trata a Esclerose Sistêmica (Limitada e Difusa) órgão por órgão: 1) Raynaud/úlceras digitais, 2) Esofagopatia/DRGE, 3) Hipertensão Arterial Pulmonar (HAP), 4) Doença Pulmonar Intersticial (DPI), 5) Crise Renal — e qual remédio deve ser EVITADO em dose alta?",
+      "back": "• <strong>Regra de ouro:</strong> tratamento é <strong>ÓRGÃO-ESPECÍFICO</strong> (não há cura única)! <strong>EVITAR corticoide em dose alta (&gt; 15 mg/dia)</strong> porque pode desencadear <strong>Crise Renal Esclerodérmica</strong>!<br>• <strong>Forma Limitada (CREST) — sintomas tratados:</strong><br>  1. <strong>Raynaud / úlceras digitais:</strong> proteção ao frio + cessar tabagismo + <strong>1ª escolha = BCC (Nifedipino / Anlodipino)</strong>! 2ª linha/úlceras = <strong>Sildenafila</strong>, Iloprosta EV, <strong>Bosentana</strong>.<br>  2. <strong>Esofagopatia (DRGE/disfagia):</strong> <strong>IBP</strong> (dose plena/dobrada) + medidas antirrefluxo.<br>  3. <strong>Hipertensão Arterial Pulmonar (HAP):</strong> rastreio anual (Eco + DLCO) → tto com vasodilatadores pulmonares (<strong>Sildenafila/Tadalafila + Bosentana/Ambrisentana</strong>).<br>  4. <strong>Pele / Artrite:</strong> Metotrexato ou Micofenolato.<br>• <strong>Forma Difusa — grandes complicações:</strong><br>  5. <strong>Fibrose Pulmonar (DPI):</strong> <strong>Micofenolato de Mofetila (MMF — 1ª escolha!)</strong> ou Ciclofosfamida (+ Nintedanibe se progressiva).<br>  6. <strong>Crise Renal Esclerodérmica:</strong> <strong>IECA (Captopril) IMEDIATAMENTE</strong> (mesmo com Cr subindo!).",
+      "mnemonic": "Raynaud = Nifedipino | Esôfago = IBP | HAP = Sildenafila + Bosentana | DPI = Micofenolato | Crise Renal = IECA | EVITAR corticoide dose alta!",
+      "source": "FGV — Revisão de Dúvidas (Pós-Q19)"
     }
   ],
   "brilho_tables": [
