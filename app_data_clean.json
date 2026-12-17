@@ -7445,6 +7445,16 @@
       "back": "• <strong>Paralisia de Bell (VII par periférico):</strong> <strong>NÃO fecha o olho (lagoftalmo)</strong> + não franze a testa + desvio da boca (toda hemiface ipsilateral!). <em>Tto:</em> <strong>prednisona VO precoce (≤ 72h)</strong> + proteção ocular.<br>• <strong>Síndrome de Horner (via simpática):</strong> tríade <strong>MPA = Miose (pupila PEQUENA) + Ptose discreta + Anidrose</strong> (olho retinho!). <em>Causas FGV:</em> <strong>Tumor de Pancoast</strong> (ápice pulmonar), <strong>dissecção de carótida</strong>, <strong>Wallenberg</strong> (PICA).<br>• <strong>Paralisia do III par (Oculomotor):</strong> <strong>Ptose forte + olho \"para baixo e para fora\" (estrabismo divergente)</strong>.<br>  – <em>COM midríase (pupila GRANDE):</em> compressão → <strong>aneurisma de comunicante posterior</strong> ou <strong>herniação uncal</strong>!<br>  – <em>SEM midríase (pupila normal):</em> isquemia microvascular → <strong>DM / HAS</strong>.<br>• <strong>Miastenia Gravis:</strong> ptose + diplopia <strong>flutuantes (pioram ao longo do dia / esforço)</strong> + <strong>pupilas NORMAIS</strong>! Anti-AChR (+), timoma, tto: <strong>piridostigmina</strong>.<br>• <strong>Pupila de Argyll Robertson:</strong> acomoda para perto, mas <strong>NÃO reage à luz</strong> → <strong>Neurossífilis</strong>!",
       "mnemonic": "Bell = NÃO fecha o olho (VII) | Horner = MPA (Miose + Ptose + Anidrose) | III par = Midríase + Ptose + olho p/ fora | Miastenia = ptose cansa no dia + pupila normal | Argyll Robertson = Neurossífilis!",
       "source": "Revisão Neuro (FGV / Mackenzie)"
+    },
+    {
+      "id": 1257,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Mackenzie Q07 [ERRO]: Deficiência de Vitamina E (vs A, C, D e K)",
+      "front": "Mulher com esteatorreia crônica evolui com parestesias, redução da sensibilidade vibratória e propriocepção, marcha atáxica (Romberg +) e hiporreflexia, com hemoglobina normal: qual vitamina está deficiente? Qual o quadro típico das vitaminas A, C, D e K?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Deficiência de Vitamina E (Tocoferol)</strong> — lipossolúvel (ADEK) mal absorvida na <strong>esteatorreia</strong>!<br>  – <em>Por que imita B12?</em> Lesa cordão posterior + trato espinocerebelar → <strong>ataxia, Romberg (+), perda de vibração/propriocepção e hiporreflexia</strong> — porém <strong>SEM anemia megaloblástica</strong> (Hb normal ou anemia hemolítica)!<br>• <strong>Diferenciais das outras 4 vitaminas:</strong><br>  – <strong>Vitamina A:</strong> cegueira noturna (nictalopia), xeroftalmia, <strong>manchas de Bitot</strong>.<br>  – <strong>Vitamina C (Escorbuto):</strong> gengivorragia, petéquias perifoliculares, <strong>pelos em saca-rolha</strong>.<br>  – <strong>Vitamina D:</strong> raquitismo (criança) / osteomalácia (adulto — dor óssea, fraqueza proximal, PTH ↑).<br>  – <strong>Vitamina K:</strong> sangramento por deficiência dos fatores <strong>II, VII, IX e X</strong> → <strong>TAP/INR alargado</strong>!",
+      "mnemonic": "Esteatorreia (ADEK) + Quadro de cordão posterior/ataxia/Romberg (+) + Hb normal = VITAMINA E! | A = olho (Bitot) | C = escorbuto (gengiva/saca-rolha) | D = osso | K = coagulação (TAP ↑)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q07 — ERRO 🔴)"
     }
   ],
   "brilho_tables": [
