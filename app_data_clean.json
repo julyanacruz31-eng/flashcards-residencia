@@ -7715,6 +7715,16 @@
       "back": "• <strong>1) ISC Superficial vs Deiscência/Fístula Anastomótica:</strong><br>  – Na deiscência o pus/conteúdo intestinal vaza pela ferida por ser o caminho de menor resistência (e o trajeto para a pele = <strong>fístula</strong>!).<br>  – <strong>Como diferenciar na hora:</strong> <strong>EXAME DO ABDOME!</strong> ISC superficial = <strong>abdome mole, SEM peritonite</strong>; Deiscência = <strong>defesa involuntária difusa (peritonite) + taquicardia/febre!</strong><br>• <strong>2) Cronologia Pós-Op (Os 5 Ws):</strong><br>  – <strong>24–48h (1º–2º DPO) — Wind:</strong> <strong>Atelectasia</strong>! <em>(Exceção grave &lt;24h: infecção necrotizante por S. pyogenes / Clostridium!)</em>.<br>  – <strong>3º–5º DPO — Water:</strong> <strong>ITU</strong> (sonda vesical) + <strong>Pneumonia pós-op</strong> + flebite/cateter.<br>  – <strong>5º–7º DPO — Wound / Walking / Anastomose:</strong> <strong>ISC</strong> + <strong>Deiscência/Fístula anastomótica</strong> + <strong>TVP/TEP</strong>!<br>  – <strong>&gt; 7º DPO — Wonder Drugs / Tardias:</strong> febre por drogas, <strong>abscesso intra-abdominal</strong>, <em>C. difficile</em>.<br>• <strong>3) Classificação de ISC:</strong> Superficial (pele/subcutâneo) | Profunda (fáscia/músculo) | Órgão/Cavidade (abscesso/peritonite).",
       "mnemonic": "24–48h = Atelectasia (Wind) | 3–5d = ITU / PNM (Water) | 5–7d = ISC + Deiscência + TEP (separa pela clínica!) | >7d = Abscesso / Drogas / C. diff!",
       "source": "FGV — Revisão de Dúvidas (Pós-Q24/Q25)"
+    },
+    {
+      "id": 1284,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q26: Sepse Pós-Operatória (Pacote de 1 Hora, Sepsis-3, Choque Séptico e Controle de Foco)",
+      "front": "Idoso no 4º DPO de gastrectomia com febre 39°C, PA 85x60, taquipneia, confusão mental, extremidades frias e oligúria: qual o diagnóstico e os 5 passos do Pacote de 1 Hora da Sepse (Surviving Sepsis)? E o que define Choque Séptico no Sepsis-3?",
+      "back": "• <strong>Gabarito (E): Sepse pós-operatória → Coleta de culturas + ATB amplo espectro + Reposição volêmica precoce!</strong><br>• <strong>Pacote de 1 Hora (Surviving Sepsis Campaign):</strong><br>  1. <strong>Lactato sérico</strong> (repetir se &gt; 2 mmol/L).<br>  2. <strong>Hemoculturas</strong> antes do ATB (<em>sem atrasar o ATB!</em>).<br>  3. <strong>Antibiótico EV de amplo espectro</strong> na 1ª hora.<br>  4. <strong>Cristaloide 30 mL/kg</strong> (preferir balanceado/RL) nas primeiras 3h se hipotensão ou lactato ≥ 4.<br>  5. <strong>Noradrenalina (1ª escolha)</strong> se hipotensão refratária a volume → meta <strong>PAM ≥ 65 mmHg</strong>!<br>  6. <strong>Controle do foco!</strong> (ex.: deiscência/abscesso pós-op).<br>• <strong>Sepsis-3:</strong> Sepse = infecção + <strong>ΔSOFA ≥ 2</strong> | <strong>Choque Séptico</strong> = necessidade de vasopressor para PAM ≥ 65 <strong>+ lactato &gt; 2</strong> apesar de reposição volêmica! | <strong>qSOFA</strong> = FR ≥ 22, Glasgow &lt; 15, PAS ≤ 100.",
+      "mnemonic": "Pacote 1h Sepse: Lactato + Culturas + ATB 1ªh + Cristaloide 30 mL/kg + Noradrenalina (PAM ≥ 65) + Controle do foco!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q26 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
