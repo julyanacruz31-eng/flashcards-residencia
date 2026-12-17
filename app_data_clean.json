@@ -7725,6 +7725,16 @@
       "back": "• <strong>Gabarito (E): Sepse pós-operatória → Coleta de culturas + ATB amplo espectro + Reposição volêmica precoce!</strong><br>• <strong>Pacote de 1 Hora (Surviving Sepsis Campaign):</strong><br>  1. <strong>Lactato sérico</strong> (repetir se &gt; 2 mmol/L).<br>  2. <strong>Hemoculturas</strong> antes do ATB (<em>sem atrasar o ATB!</em>).<br>  3. <strong>Antibiótico EV de amplo espectro</strong> na 1ª hora.<br>  4. <strong>Cristaloide 30 mL/kg</strong> (preferir balanceado/RL) nas primeiras 3h se hipotensão ou lactato ≥ 4.<br>  5. <strong>Noradrenalina (1ª escolha)</strong> se hipotensão refratária a volume → meta <strong>PAM ≥ 65 mmHg</strong>!<br>  6. <strong>Controle do foco!</strong> (ex.: deiscência/abscesso pós-op).<br>• <strong>Sepsis-3:</strong> Sepse = infecção + <strong>ΔSOFA ≥ 2</strong> | <strong>Choque Séptico</strong> = necessidade de vasopressor para PAM ≥ 65 <strong>+ lactato &gt; 2</strong> apesar de reposição volêmica! | <strong>qSOFA</strong> = FR ≥ 22, Glasgow &lt; 15, PAS ≤ 100.",
       "mnemonic": "Pacote 1h Sepse: Lactato + Culturas + ATB 1ªh + Cristaloide 30 mL/kg + Noradrenalina (PAM ≥ 65) + Controle do foco!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q26 — Cirurgia ✅)"
+    },
+    {
+      "id": 1285,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q27: Síndrome de Boerhaave (Tríade de Mackler) vs Síndrome de Mallory-Weiss",
+      "front": "Mulher 60a após vômitos repetidos evolui com dor torácica súbita, febre, taquicardia, enfisema subcutâneo cervical e extravasamento de contraste do esôfago distal para o mediastino: qual o diagnóstico, qual contraste usar na imagem e qual a conduta? Como diferenciar de Mallory-Weiss?",
+      "back": "• <strong>Gabarito (A): Síndrome de Boerhaave (ruptura transmural espontânea do esôfago) → Estabilização + ATB amplo espectro + Abordagem/drenagem cirúrgica precoce!</strong><br>  – <strong>Local clássico:</strong> parede <strong>póstero-lateral esquerda do esôfago distal</strong>.<br>  – <strong>Tríade de Mackler:</strong> vômitos repetidos + dor torácica súbita + <strong>enfisema subcutâneo cervical</strong> (+ <strong>Sinal de Hamman</strong> = crepitação sincrônica com o batimento cardíaco!).<br>  – <strong>Imagem (pegadinha FGV):</strong> usar <strong>CONTRASTE HIDROSSOLÚVEL</strong> (<em>NUNCA bário</em> → mediastinite química!).<br>• <strong>Diferencial clássico — Síndrome de Mallory-Weiss:</strong> também pós-vômitos repetidos, mas é <strong>laceração SUPERFICIAL da mucosa</strong> → dá <strong>hematêmese</strong> (geralmente autolimitada), <strong>SEM enfisema subcutâneo e SEM pneumomediastino!</strong>",
+      "mnemonic": "Boerhaave = Vômitos + Dor torácica + Enfisema subcutâneo (Tríade de Mackler) → Contraste HIDROSSOLÚVEL + ATB + Cirurgia precoce! | Mallory-Weiss = Só mucosa → Hematêmese!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q27 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
