@@ -5946,6 +5946,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Tempestade Tireoidiana (Crise Tireotóxica)</strong> desencadeada por sobrecarga de iodo (contraste → efeito Jod-Basedow).<br>• <strong>Esquema inicial completo (4 pilares):</strong><br>  1. <strong>Propiltiouracil (PTU):</strong> bloqueia síntese hormonal <strong>E inibe conversão periférica T4 → T3</strong> (por isso é preferido ao metimazol na tempestade!).<br>  2. <strong>Propranolol:</strong> bloqueia efeitos adrenérgicos (FC/tremor) + reduz conversão T4 → T3.<br>  3. <strong>Hidrocortisona:</strong> inibe conversão T4 → T3 + trata insuficiência adrenal relativa.<br>  4. <strong>Iodeto (Lugol / KI) APÓS 1 HORA do PTU:</strong> bloqueia a <strong>liberação</strong> de hormônios pré-formados (efeito Wolff-Chaikoff).<br>• <strong>Por que esperar 1 hora após o PTU?</strong> Dar iodeto <strong>antes</strong> de bloquear a síntese fornece substrato para a tireoide fabricar ainda mais hormônio e <strong>agrava a tempestade</strong>!<br>• <strong>Plasmaférese:</strong> apenas resgate em casos refratários ou contraindicação às tionamidas.",
       "mnemonic": "Tempestade Tireoidiana = PTU + Propranolol + Hidrocortisona + Iodeto 1h DEPOIS! (Iodeto antes do PTU = gasolina no fogo!)",
       "source": "FGV (Endocrinologia / Emergência)"
+    },
+    {
+      "id": 1249,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "Mackenzie Q01: Sarcoidose Pulmonar — Lúpus Pérnio & Granuloma Não Caseoso",
+      "front": "Mulher de 34 anos, afebril, com tosse seca, lúpus pérnio em asa nasal, linfadenopatia hilar/mediastinal, nódulos perilinfáticos em lobos superiores, distúrbio restritivo leve, BAAR/GeneXpert/GMS negativos e granulomas epitelioides não caseosos: qual o diagnóstico e por que excluir TB, histoplasmose e PAN?",
+      "back": "• <strong>Diagnóstico:</strong> <strong>Sarcoidose pulmonar</strong>!<br>• <strong>Pilares diagnósticos (exige excluir infecções granulomatosas!):</strong><br>  – <strong>Pele:</strong> <strong>lúpus pérnio</strong> (placa infiltrada violácea em nariz/bochechas — lesão cutânea mais específica da sarcoidose!).<br>  – <strong>TC de tórax:</strong> linfadenopatia hilar/mediastinal bilateral + <strong>nódulos perilinfáticos</strong> em lobos superiores.<br>  – <strong>Biópsia (EBUS-TBNA):</strong> <strong>granulomas epitelioides NÃO caseosos</strong> (sem necrose) + pesquisa negativa para micobactérias e fungos.<br>• <strong>Diferenciais descartados:</strong><br>  – <em>Tuberculose:</em> granuloma <strong>caseoso</strong> + BAAR/GeneXpert (+).<br>  – <em>Histoplasmose:</em> fungo → prata-metenamina de Grocott (<strong>GMS</strong>) (+).<br>  – <em>Poliarterite nodosa (PAN):</em> vasculite de médio calibre que <strong>POUPA os pulmões</strong>!",
+      "mnemonic": "Lúpus pérnio + Nódulos perilinfáticos (lobos superiores) + Granuloma NÃO caseoso + BAAR/GMS (−) = SARCOIDOSE! (Lembrete: PAN poupa pulmão!)",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q01)"
     }
   ],
   "fgv_tables": [
