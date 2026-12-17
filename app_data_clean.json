@@ -6006,6 +6006,16 @@
       "back": "• <strong>Ginecomastia dolorosa na ICFEr:</strong> <strong>Antagonista do receptor de aldosterona (Espironolactona)</strong> — efeito antiandrogênico + <strong>hipercalemia</strong>! Conduta: trocar por <strong>Eplerenona</strong> (seletiva, sem ginecomastia).<br>• <strong>BRA (Losartana/Valsartana):</strong> hipercalemia, teratogenicidade (gestação), contraindicação na estenose bilateral de artéria renal — <em>NÃO causa tosse/angioedema</em>.<br>• <strong>Betabloqueador:</strong> bradicardia, BAV, broncoespasmo (não seletivos), mascara sintomas de hipoglicemia (exceto sudorese).<br>• <strong>Inibidor de SGLT2 (Dapa/Empagliflozina):</strong> <strong>infecções genitais fúngicas (candidíase/balanopostite)</strong>, ITU, <strong>cetoacidose diabética euglicêmica</strong>.<br>• <strong>BCC tipo L:</strong> <em>Anlodipino</em> → <strong>edema maleolar</strong> (não responde a diurético; melhora com IECA/BRA); <em>Verapamil/Diltiazem</em> → constipação, BAV e <strong>contraindicados na ICFEr</strong>!",
       "mnemonic": "Espironolactona = ginecomastia + K ↑ (trocar por Eplerenona!) | iSGLT2 = candidíase + CAD euglicêmica | Anlodipino = edema maleolar | Verapamil = constipação + proibido na ICFEr!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q05)"
+    },
+    {
+      "id": 1255,
+      "area": "clinica",
+      "category": "neurologia",
+      "topic": "Mackenzie Q06 [ERRO]: Nervos Cranianos — III, IV, VI, VII (Central vs Periférica), IX/X e XII",
+      "front": "Como diferenciar clinicamente lesão de: (1) III vs IV vs VI pares; (2) VII par CENTRAL vs PERIFÉRICA; (3) IX/X pares vs XII par?",
+      "back": "• <strong>III par (Oculomotor):</strong> olho \"para baixo e para fora\" = <strong>estrabismo DIVERGENTE + ptose + midríase</strong> (pensar em aneurisma de comunicante posterior ou herniação uncal!).<br>  – <em>VI par (Abducente):</em> <strong>estrabismo CONVERGENTE</strong> (olho p/ dentro; muito afetado na HIC).<br>  – <em>IV par (Troclear):</em> diplopia vertical ao <strong>descer escadas / ler</strong>.<br>• <strong>VII par (Facial) — NÃO INVERTER!</strong><br>  – <strong>PERIFÉRICA (ex.: Bell):</strong> paralisa <strong>TODA a hemiface IPSILATERAL</strong> (não franze testa, não fecha o olho/lagoftalmo + desvio da boca).<br>  – <strong>CENTRAL (ex.: AVC):</strong> <strong>POUPA a testa e o fechamento ocular</strong> (inervação bilateral do andar superior) → paralisa apenas o <strong>andar inferior (boca) CONTRALATERAL</strong>!<br>• <strong>IX e X (Glossofaríngeo / Vago):</strong> <strong>elevação assimétrica do palato</strong> (úvula desvia p/ o <strong>lado SÃO</strong>), disfagia e <strong>disfonia</strong>.<br>• <strong>XII (Hipoglosso):</strong> língua desvia p/ o <strong>lado LESADO</strong> (\"aponta para a lesão\").",
+      "mnemonic": "VII Periférica = Paralisa TODA a hemiface (testa + olho + boca) | VII Central = só o Canto da boca contralateral (poupa testa/olho) | III = Divergente + Ptose + Midríase | Úvula → lado SÃO; Língua → lado LESADO!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q06 — ERRO 🔴)"
     }
   ],
   "fgv_tables": [
