@@ -1482,11 +1482,14 @@ html_content = """<!DOCTYPE html>
 
     function formatScheduleNotice(cardId, quality, s) {
       if (quality === 0) {
-        return 'Card #' + cardId + ' marcado como Errei — volta em 5 min (e reaparece amanhã).';
+        return 'Card #' + cardId + ' marcado como Errei — volta em 5 min.';
+      }
+      if (quality === 1) {
+        return 'Card #' + cardId + ' marcado como Difícil — volta em 30 min.';
       }
       var days = Math.max(1, s.interval || getDaysUntilDue(s));
       var dateStr = formatShortDate(s.due);
-      return 'Card #' + cardId + ' agendado para daqui a ' + days + (days === 1 ? ' dia' : ' dias') + (dateStr ? ' (' + dateStr + ')' : '') + ' — não aparece antes disso.';
+      return 'Card #' + cardId + ' agendado para daqui a ' + days + (days === 1 ? ' dia' : ' dias') + (dateStr ? ' (' + dateStr + ')' : '') + '.';
     }
 
     function getSRSCounts(cards) {
@@ -1527,32 +1530,20 @@ html_content = """<!DOCTYPE html>
     }
 
     function computeNextIntervalDays(s, quality) {
-      if (quality === 0) return 0;
-      if (quality === 1) return 1;
-      if (quality === 2) {
-        var raw = 1;
-        if (s.reps === 0) raw = 1;
-        else if (s.reps === 1) raw = 3;
-        else if (s.reps === 2) raw = 6;
-        else if (s.reps === 3) raw = 12;
-        else raw = Math.min(20, Math.round((s.interval || 12) * 1.6));
-        return clampIntervalToExam(raw);
-      }
-      if (quality === 3) {
-        var rawEasy = 3;
-        if (s.reps === 0) rawEasy = 3;
-        else if (s.reps === 1) rawEasy = 7;
-        else rawEasy = Math.min(22, Math.max(7, Math.round((s.interval || 6) * 1.8)));
-        return clampIntervalToExam(rawEasy);
-      }
+      // Modo Reta Final (prova domingo): nenhum card passa de 2 dias!
+      if (quality === 0) return 0; // 5 min
+      if (quality === 1) return 0; // 30 min
+      if (quality === 2) return 1; // 1 dia (amanhã)
+      if (quality === 3) return 2; // 2 dias (véspera da prova)
       return 1;
     }
 
     function previewNextInterval(cardId, quality) {
-      var s = getCardSRS(cardId);
       if (quality === 0) return '5 min';
-      var iv = computeNextIntervalDays(s, quality);
-      return iv + (iv === 1 ? ' dia' : ' dias');
+      if (quality === 1) return '30 min';
+      if (quality === 2) return '1 dia';
+      if (quality === 3) return '2 dias';
+      return '1 dia';
     }
 
     function getBaseFilteredFlashcards() {
@@ -2106,15 +2097,6 @@ html_content = """<!DOCTYPE html>
         '</div>' +
         (lastRatedSnapshot ? '<div class="flex justify-end"><button type="button" onclick="undoLastRating()" class="text-btn">Desfazer última avaliação</button></div>' : '') +
 
-        '<!-- Rascunho (recordação ativa) -->' +
-        '<div class="space-y-2 pt-3">' +
-          '<div class="flex items-center justify-between">' +
-            '<label for="fcScratchpad" class="font-display text-xs text-muted">Rascunho: escreva o que lembra antes de virar</label>' +
-            '<button type="button" onclick="clearFCDraft(' + current.id + ')" class="font-display text-xs text-ink underline hover:text-accent px-1 py-1">Limpar</button>' +
-          '</div>' +
-          '<textarea id="fcScratchpad" rows="3" oninput="saveFCDraft(' + current.id + ', this.value)" placeholder="O que você lembra?" class="w-full border-2 border-ink bg-paper3 px-3 py-2 text-base text-ink placeholder:text-muted resize-y leading-relaxed">' + escapeText(fcDraftAnswers[current.id] || '') + '</textarea>' +
-        '</div>' +
-
       '</div>';
 
       section.innerHTML = html;
@@ -2204,23 +2186,23 @@ html_content = """<!DOCTYPE html>
         flashcardScores.review++;
       } else if (quality === 1) {
         s.reps = Math.max(1, s.reps || 0);
-        s.interval = computeNextIntervalDays(s, 1);
+        s.interval = 0;
         s.ease = Math.max(1.3, (s.ease || 2.5) - 0.15);
-        s.due = getStartOfDay(s.interval);
+        s.due = now + 30 * 60 * 1000; // Volta em 30 min na mesma sessão
         s.state = 'learning';
         flashcardScores.review++;
       } else if (quality === 2) {
-        s.interval = computeNextIntervalDays(s, 2);
+        s.interval = 1;
         s.reps = (s.reps || 0) + 1;
-        s.due = getStartOfDay(s.interval);
-        s.state = (s.interval >= 6) ? 'mastered' : 'review';
+        s.due = getStartOfDay(1);
+        s.state = 'review';
         flashcardScores.correct++;
       } else if (quality === 3) {
-        s.interval = computeNextIntervalDays(s, 3);
+        s.interval = 2;
         s.reps = (s.reps || 0) + 2;
         s.ease = Math.min(3.0, (s.ease || 2.5) + 0.1);
-        s.due = getStartOfDay(s.interval);
-        s.state = (s.interval >= 6) ? 'mastered' : 'review';
+        s.due = getStartOfDay(2);
+        s.state = 'mastered';
         flashcardScores.correct++;
       }
 
@@ -2497,21 +2479,21 @@ html_content = """<!DOCTYPE html>
         s.state = 'learning';
       } else if (quality === 1) {
         s.reps = Math.max(1, s.reps || 0);
-        s.interval = computeNextIntervalDays(s, 1);
+        s.interval = 0;
         s.ease = Math.max(1.3, (s.ease || 2.5) - 0.15);
-        s.due = getStartOfDay(s.interval);
+        s.due = now + 30 * 60 * 1000;
         s.state = 'learning';
       } else if (quality === 2) {
-        s.interval = computeNextIntervalDays(s, 2);
+        s.interval = 1;
         s.reps = (s.reps || 0) + 1;
-        s.due = getStartOfDay(s.interval);
-        s.state = (s.interval >= 6) ? 'mastered' : 'review';
+        s.due = getStartOfDay(1);
+        s.state = 'review';
       } else if (quality === 3) {
-        s.interval = computeNextIntervalDays(s, 3);
+        s.interval = 2;
         s.reps = (s.reps || 0) + 2;
         s.ease = Math.min(3.0, (s.ease || 2.5) + 0.1);
-        s.due = getStartOfDay(s.interval);
-        s.state = (s.interval >= 6) ? 'mastered' : 'review';
+        s.due = getStartOfDay(2);
+        s.state = 'mastered';
       }
       if (wasNew) srsStats.newToday = (srsStats.newToday || 0) + 1;
       srsData[cardId] = s;
@@ -2718,13 +2700,6 @@ html_content = """<!DOCTYPE html>
               '<div class="font-display text-xs text-muted pt-2">Avalie abaixo para marcar a próxima revisão.</div>' +
             '</div>' +
           '</div>' +
-        '</div>' +
-        '<div class="glass-card p-3 space-y-1.5">' +
-          '<div class="flex items-center justify-between">' +
-            '<label for="fcScratchpad" class="font-display text-xs font-bold text-ink">Meu Rascunho <span class="font-normal text-muted">(para raciocinar e conferir depois)</span></label>' +
-            '<button type="button" onclick="clearFCDraft(' + current.id + ')" class="font-display text-xs text-muted hover:text-ink px-2 py-0.5">Limpar</button>' +
-          '</div>' +
-          '<textarea id="fcScratchpad" rows="2" oninput="saveFCDraft(' + current.id + ', this.value)" placeholder="Escreva aqui o que você lembra antes de virar o card..." class="w-full rounded-lg border border-rule bg-paper2 px-3 py-2 text-sm text-ink placeholder:text-muted focus:outline-none focus:border-ink focus:bg-paper3 resize-y leading-relaxed">' + escapeText(fcDraftAnswers[current.id] || '') + '</textarea>' +
         '</div>' +
         '<div class="flex items-stretch gap-2">' +
           '<button type="button" onclick="prevFGVCard(' + q.length + ')" class="w-12 h-11 bg-paper3 hover:bg-paper2 text-ink border-2 border-ink transition-colors" aria-label="Card anterior"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>' +
