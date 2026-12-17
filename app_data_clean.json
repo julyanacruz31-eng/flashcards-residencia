@@ -5956,6 +5956,16 @@
       "back": "• <strong>Diagnóstico:</strong> <strong>Sarcoidose pulmonar</strong>!<br>• <strong>Pilares diagnósticos (exige excluir infecções granulomatosas!):</strong><br>  – <strong>Pele:</strong> <strong>lúpus pérnio</strong> (placa infiltrada violácea em nariz/bochechas — lesão cutânea mais específica da sarcoidose!).<br>  – <strong>TC de tórax:</strong> linfadenopatia hilar/mediastinal bilateral + <strong>nódulos perilinfáticos</strong> em lobos superiores.<br>  – <strong>Biópsia (EBUS-TBNA):</strong> <strong>granulomas epitelioides NÃO caseosos</strong> (sem necrose) + pesquisa negativa para micobactérias e fungos.<br>• <strong>Diferenciais descartados:</strong><br>  – <em>Tuberculose:</em> granuloma <strong>caseoso</strong> + BAAR/GeneXpert (+).<br>  – <em>Histoplasmose:</em> fungo → prata-metenamina de Grocott (<strong>GMS</strong>) (+).<br>  – <em>Poliarterite nodosa (PAN):</em> vasculite de médio calibre que <strong>POUPA os pulmões</strong>!",
       "mnemonic": "Lúpus pérnio + Nódulos perilinfáticos (lobos superiores) + Granuloma NÃO caseoso + BAAR/GMS (−) = SARCOIDOSE! (Lembrete: PAN poupa pulmão!)",
       "source": "FGV — HUEM/Mackenzie 2025 (Q01)"
+    },
+    {
+      "id": 1250,
+      "area": "clinica",
+      "category": "clinica_geral",
+      "topic": "Mackenzie Q01 (Diferenciais): TB vs Histoplasmose Disseminada vs PAN vs Ca Pulmão",
+      "front": "Como a FGV diferencia na prática clínica e laboratorial as 4 doenças que foram distratores da Q01 (Tuberculose pulmonar, Histoplasmose disseminada, Poliarterite nodosa e Carcinoma broncogênico)?",
+      "back": "• <strong>Tuberculose pulmonar:</strong> tosse ≥ 3 sem + febre vespertina + sudorese noturna + emagrecimento; cavitação em lobos superiores; <strong>granuloma caseoso</strong> + BAAR / GeneXpert (+).<br>• <strong>Histoplasmose disseminada:</strong> cavernas/morcegos/aves + <strong>imunossuprimido (HIV CD4 < 100)</strong> → febre, hepatoesplenomegalia, pancitopenia, lesões mucocutâneas, <strong>DHL/ferritina muito ↑</strong>, insuficiência adrenal; prata de Grocott (<strong>GMS +</strong>); trata grave com <strong>Anfotericina B lipossomal</strong> (leve: itraconazol).<br>• <strong>Poliarterite Nodosa (PAN):</strong> médio calibre, <strong>ANCA (−)</strong>, ligada à <strong>Hepatite B</strong>, <strong>POUPA pulmão e glomérulos</strong>! Clínica: mononeurite múltipla, <strong>dor testicular</strong>, angina mesentérica, livedo, HAS + microaneurismas renais (\"colar de contas\").<br>• <strong>Carcinoma broncogênico:</strong> <em>Adenocarcinoma</em> (periférico, não tabagista/mulher); <em>Escamoso</em> (central, cavita, <strong>hipercalcemia por PTHrP</strong> com PTH baixo); <em>Pequenas células</em> (central, <strong>SIADH</strong>, Cushing ectópico, Lambert-Eaton).",
+      "mnemonic": "TB = caseoso + BAAR/TRM (+) | Histoplasmose = HIV/morcego + pancitopenia/DHL ↑ + GMS (+) | PAN = Hep B + ANCA (−) + POUPA PULMÃO + dor testicular/mononeurite | Ca Pulmão = Escamoso (PTHrP/cavita) vs Pequenas células (SIADH/ACTH)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q01 Diferenciais)"
     }
   ],
   "fgv_tables": [
