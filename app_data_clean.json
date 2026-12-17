@@ -7675,6 +7675,16 @@
       "back": "• <strong>Gabarito (C): Avaliar fragilidade como fator de risco INDEPENDENTE e fazer pré-habilitação</strong> (suporte nutricional + fisioterapia/fortalecimento + revisão de polifarmácia)!<br>  – Fragilidade aumenta delirium, complicações e mortalidade mesmo sem cardiopatia, mas <strong>NÃO contraindica automaticamente</strong> cirurgia eletiva — e idade isolada <em>não</em> indica teste ergométrico/eco de rotina!<br>• <strong>5 Critérios de Fragilidade de Fried</strong> (≥ 3 = Frágil; 1–2 = Pré-frágil):<br>  1. <strong>Perda de peso não intencional</strong> (&gt; 4,5 kg ou ≥ 5%/ano).<br>  2. <strong>Exaustão / fadiga</strong>.<br>  3. <strong>Fraqueza muscular</strong> (força de preensão palmar ↓).<br>  4. <strong>Lentidão da marcha</strong>.<br>  5. <strong>Baixo nível de atividade física</strong>.<br>• <strong>Bônus IMC no idoso:</strong> <strong>&lt; 22 = baixo peso</strong> | 22–27 = eutrófico | &gt; 27 = sobrepeso!",
       "mnemonic": "Idoso frágil no pré-op = Risco INDEPENDENTE → PRÉ-HABILITAÇÃO (nutrição + fisio)! | Fried (≥3): Peso ↓ + Fadiga + Força ↓ + Marcha lenta + Pouca atividade | IMC idoso <22 = baixo peso!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q22 — Cirurgia ✅)"
+    },
+    {
+      "id": 1280,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q23: Terapia Nutricional Pré-Operatória (Critérios ESPEN 7–14 dias & Protocolo ERAS/ACERTO)",
+      "front": "Paciente oncológico para colectomia eletiva com perda de 12% do peso em 3 meses, IMC 18 e albumina 2,8 (sem obstrução): qual a conduta nutricional pré-op? Quais os 4 critérios ESPEN de risco nutricional grave e os pontos-chave do ERAS/ACERTO?",
+      "back": "• <strong>Gabarito (E): Iniciar suporte nutricional ORAL ou ENTERAL por 7 a 14 dias antes da cirurgia eletiva!</strong><br>  – <em>Regra da via:</em> TGI funcionante → <strong>SEMPRE oral/enteral</strong> (NPT só se obstrução/falência intestinal!). Não adiar indefinidamente até IMC &gt; 20!<br>• <strong>Critérios ESPEN de Risco Nutricional GRAVE</strong> (basta 1 para nutrir 7–14d pré-op!):<br>  1. <strong>Perda de peso &gt; 10–15% em 6 meses</strong>.<br>  2. <strong>IMC &lt; 18,5 kg/m²</strong>.<br>  3. <strong>Albumina &lt; 3,0 g/dL</strong> (sem doença hepática/renal).<br>  4. <strong>ASG grau C</strong> (ou NRS-2002 ≥ 5).<br>• <strong>Bônus ERAS / ACERTO (FGV):</strong><br>  – <strong>Abreviação de jejum:</strong> sólidos até 6–8h; líquido claro com <strong>carboidrato (maltodextrina) até 2h antes</strong>!<br>  – <strong>Imunonutrição</strong> (arginina, ômega-3, nucleotídeos) por 5–7d em grandes cirurgias oncológicas do TGI.",
+      "mnemonic": "Risco nutricional grave (Perda >10%, IMC <18,5, Alb <3,0, ASG C) = Nutrição ORAL/ENTERAL por 7–14 dias pré-op! | ERAS/ACERTO = Maltodextrina até 2h antes!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q23 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
