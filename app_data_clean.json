@@ -7705,6 +7705,16 @@
       "back": "• <strong>Gabarito (C): Tromboembolismo Pulmonar (TEP) + Iniciar anticoagulação empírica com heparina!</strong><br>  – Alta probabilidade clínica (Wells &gt; 4) → <strong>anticoagula NA HORA</strong> (sem esperar angioTC, salvo contraindicação!). Se <strong>choque/instabilidade (TEP maciço)</strong> → <strong>trombólise</strong>!<br>• <strong>Diferenciais pós-op das alternativas (FGV):</strong><br>  – <strong>(B) Atelectasia:</strong> <strong>primeiras 24–48h</strong> pós-op, febre baixa + hipoxemia leve → fisioterapia respiratória + deambulação.<br>  – <strong>(A) Pneumonia pós-op:</strong> 3º–5º DPO, febre + secreção purulenta + infiltrado novo → ATB empírico.<br>  – <strong>(D) Embolia gasosa venosa:</strong> durante acesso venoso central / laparoscopia (sopro em <em>roda de moinho</em>) → <strong>Manobra de Durant: Decúbito Lateral ESQUERDO + Trendelenburg</strong> (prende o ar no AD!) + O₂ 100%.<br>  – <strong>(E) IAM perioperatório:</strong> dor em aperto + ECG/troponina alterados.",
       "mnemonic": "6º DPO pélvica + obesa + dispneia súbita + SpO₂ 84% = TEP → Heparina imediata! | 24–48h = Atelectasia! | Embolia gasosa = Manobra de Durant (DLE + Trendelenburg)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q25 — Cirurgia ✅)"
+    },
+    {
+      "id": 1283,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Revisão: Cronologia das Complicações Pós-Operatórias (5 Ws) + ISC Superficial vs Deiscência/Fístula",
+      "front": "1) Por que sai pus pela ferida na deiscência anastomótica e como diferenciá-la de ISC superficial? 2) Qual a cronologia completa da febre/complicações pós-operatórias (5 Ws: 24–48h, 3º–5º DPO, 5º–7º DPO e >7º DPO)? 3) Quais os 3 tipos de ISC?",
+      "back": "• <strong>1) ISC Superficial vs Deiscência/Fístula Anastomótica:</strong><br>  – Na deiscência o pus/conteúdo intestinal vaza pela ferida por ser o caminho de menor resistência (e o trajeto para a pele = <strong>fístula</strong>!).<br>  – <strong>Como diferenciar na hora:</strong> <strong>EXAME DO ABDOME!</strong> ISC superficial = <strong>abdome mole, SEM peritonite</strong>; Deiscência = <strong>defesa involuntária difusa (peritonite) + taquicardia/febre!</strong><br>• <strong>2) Cronologia Pós-Op (Os 5 Ws):</strong><br>  – <strong>24–48h (1º–2º DPO) — Wind:</strong> <strong>Atelectasia</strong>! <em>(Exceção grave &lt;24h: infecção necrotizante por S. pyogenes / Clostridium!)</em>.<br>  – <strong>3º–5º DPO — Water:</strong> <strong>ITU</strong> (sonda vesical) + <strong>Pneumonia pós-op</strong> + flebite/cateter.<br>  – <strong>5º–7º DPO — Wound / Walking / Anastomose:</strong> <strong>ISC</strong> + <strong>Deiscência/Fístula anastomótica</strong> + <strong>TVP/TEP</strong>!<br>  – <strong>&gt; 7º DPO — Wonder Drugs / Tardias:</strong> febre por drogas, <strong>abscesso intra-abdominal</strong>, <em>C. difficile</em>.<br>• <strong>3) Classificação de ISC:</strong> Superficial (pele/subcutâneo) | Profunda (fáscia/músculo) | Órgão/Cavidade (abscesso/peritonite).",
+      "mnemonic": "24–48h = Atelectasia (Wind) | 3–5d = ITU / PNM (Water) | 5–7d = ISC + Deiscência + TEP (separa pela clínica!) | >7d = Abscesso / Drogas / C. diff!",
+      "source": "FGV — Revisão de Dúvidas (Pós-Q24/Q25)"
     }
   ],
   "brilho_tables": [
