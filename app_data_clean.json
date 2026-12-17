@@ -7665,6 +7665,16 @@
       "back": "• <strong>1) Tratar a CAUSA:</strong><br>  – <strong>Isoniazida / Deficiência de B6 / Hereditária ligada ao X:</strong> <strong>Vitamina B6 (piridoxina)</strong>!<br>  – <strong>Álcool:</strong> suspender álcool.<br>  – <strong>Chumbo (Saturnismo):</strong> afastar exposição + quelante de chumbo (EDTA/succímero) se grave.<br>  – <strong>Síndrome Mielodisplásica (SMD):</strong> geralmente não responde à B6 → suporte transfusional, EPO ou <strong>luspatercept</strong>.<br>• <strong>2) Tratar a SOBRECARGA DE FERRO (hemocromatose secundária):</strong><br>  – <strong>NUNCA dar ferro!</strong><br>  – Quando <strong>ferritina &gt; 1.000 ng/mL</strong> (ou múltiplas transfusões) → <strong>SIM, usar QUELANTE DE FERRO</strong> (<strong>Deferasirox VO</strong> ou Deferoxamina) para proteger fígado, coração e pâncreas! (Se anemia leve, pode fazer flebotomia).",
       "mnemonic": "Sideroblástica: B6 (Isoniazida/hereditária) | Retira Álcool/Chumbo | Ferritina >1.000 → QUELANTE DE FERRO (Deferasirox/Deferoxamina)!",
       "source": "FGV — Revisão de Dúvidas (Sideroblástica)"
+    },
+    {
+      "id": 1279,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q22: Fragilidade no Pré-Operatório do Idoso (Critérios de Fried & Pré-Habilitação)",
+      "front": "Idosa 78a indicada para colecistectomia eletiva com fadiga aos mínimos esforços, 2 quedas em 6 meses, perda de 5 kg/ano e IMC 20 (sem cardiopatia ativa): qual a conduta no pré-op? Quais os 5 critérios de Fried e o ponto de corte de baixo peso no IMC do idoso?",
+      "back": "• <strong>Gabarito (C): Avaliar fragilidade como fator de risco INDEPENDENTE e fazer pré-habilitação</strong> (suporte nutricional + fisioterapia/fortalecimento + revisão de polifarmácia)!<br>  – Fragilidade aumenta delirium, complicações e mortalidade mesmo sem cardiopatia, mas <strong>NÃO contraindica automaticamente</strong> cirurgia eletiva — e idade isolada <em>não</em> indica teste ergométrico/eco de rotina!<br>• <strong>5 Critérios de Fragilidade de Fried</strong> (≥ 3 = Frágil; 1–2 = Pré-frágil):<br>  1. <strong>Perda de peso não intencional</strong> (&gt; 4,5 kg ou ≥ 5%/ano).<br>  2. <strong>Exaustão / fadiga</strong>.<br>  3. <strong>Fraqueza muscular</strong> (força de preensão palmar ↓).<br>  4. <strong>Lentidão da marcha</strong>.<br>  5. <strong>Baixo nível de atividade física</strong>.<br>• <strong>Bônus IMC no idoso:</strong> <strong>&lt; 22 = baixo peso</strong> | 22–27 = eutrófico | &gt; 27 = sobrepeso!",
+      "mnemonic": "Idoso frágil no pré-op = Risco INDEPENDENTE → PRÉ-HABILITAÇÃO (nutrição + fisio)! | Fried (≥3): Peso ↓ + Fadiga + Força ↓ + Marcha lenta + Pouca atividade | IMC idoso <22 = baixo peso!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q22 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
