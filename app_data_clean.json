@@ -7735,6 +7735,16 @@
       "back": "• <strong>Gabarito (A): Síndrome de Boerhaave (ruptura transmural espontânea do esôfago) → Estabilização + ATB amplo espectro + Abordagem/drenagem cirúrgica precoce!</strong><br>  – <strong>Local clássico:</strong> parede <strong>póstero-lateral esquerda do esôfago distal</strong>.<br>  – <strong>Tríade de Mackler:</strong> vômitos repetidos + dor torácica súbita + <strong>enfisema subcutâneo cervical</strong> (+ <strong>Sinal de Hamman</strong> = crepitação sincrônica com o batimento cardíaco!).<br>  – <strong>Imagem (pegadinha FGV):</strong> usar <strong>CONTRASTE HIDROSSOLÚVEL</strong> (<em>NUNCA bário</em> → mediastinite química!).<br>• <strong>Diferencial clássico — Síndrome de Mallory-Weiss:</strong> também pós-vômitos repetidos, mas é <strong>laceração SUPERFICIAL da mucosa</strong> → dá <strong>hematêmese</strong> (geralmente autolimitada), <strong>SEM enfisema subcutâneo e SEM pneumomediastino!</strong>",
       "mnemonic": "Boerhaave = Vômitos + Dor torácica + Enfisema subcutâneo (Tríade de Mackler) → Contraste HIDROSSOLÚVEL + ATB + Cirurgia precoce! | Mallory-Weiss = Só mucosa → Hematêmese!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q27 — Cirurgia ✅)"
+    },
+    {
+      "id": 1286,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q28: Adenocarcinoma de Esôfago Distal (Barrett) vs CEC & Miotomia de Heller (Acalasia)",
+      "front": "Homem 58a com Esôfago de Barrett evolui com disfagia progressiva para sólidos e adenocarcinoma estenosante no terço distal: qual a conduta cirúrgica curativa? Diferencie Adenocarcinoma vs CEC de esôfago e quando se indica Miotomia de Heller!",
+      "back": "• <strong>Gabarito (D): Esofagectomia com linfadenectomia regional!</strong> (Estadiamento local T/N = <strong>ecoendoscopia</strong>; localmente avançado costuma fazer QRT neoadjuvante + esofagectomia).<br>• <strong>Adenocarcinoma vs CEC de Esôfago (FGV):</strong><br>  – <strong>Adenocarcinoma:</strong> <strong>terço DISTAL</strong> | FR = <strong>DRGE → Esôfago de Barrett</strong> (metaplasia intestinal com <strong>células caliciformes</strong>) + obesidade.<br>  – <strong>CEC (Epidermoide):</strong> <strong>terço MÉDIO/superior</strong> | FR = <strong>tabagismo + etilismo</strong>, acalasia crônica, estenose cáustica.<br>• <strong>Diferencial da Letra B — Miotomia de Heller (+ fundoplicatura parcial):</strong> tratamento cirúrgico da <strong>ACALASIA</strong> (esôfago em <em>bico de pássaro</em>; manometria = aperistalse + relaxamento incompleto do EEI; disfagia lenta para sólidos e líquidos!).",
+      "mnemonic": "Barrett (células caliciformes) → Adenocarcinoma 1/3 DISTAL → Esofagectomia + Linfadenectomia! | Tabaco/Álcool → CEC 1/3 MÉDIO | Miotomia de Heller = ACALASIA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q28 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
