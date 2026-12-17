@@ -5996,6 +5996,16 @@
       "back": "• <strong>4 distúrbios (3 HIPER + 1 HIPO):</strong> <strong>Hipercalemia</strong> + <strong>Hiperfosfatemia</strong> + <strong>Hiperuricemia</strong> + <strong>HIPOcalcemia</strong> (fósforo quela o cálcio!).<br>• <strong>Por que dá IRA?</strong> Deposição tubular combinada de cristais de <strong>ácido úrico</strong> (hiperuricemia) e de <strong>fosfato de cálcio</strong> (hiperfosfatemia)!<br>• <strong>Por que NÃO alcalinizar a urina?</strong> Urina alcalina aumenta a precipitação de <strong>fosfato de cálcio</strong> nos túbulos renais e piora a hipocalcemia! A base da prevenção é <strong>hidratação venosa vigorosa</strong>.<br>• <strong>Alopurinol vs Rasburicase:</strong><br>  – <em>Alopurinol:</em> inibe xantina oxidase → bloqueia formação de <strong>novo</strong> ácido úrico (prevenção).<br>  – <em>Rasburicase:</em> urato oxidase recombinante → converte ácido úrico <strong>já formado</strong> em alantoína solúvel (risco alto / SLT instalada). <strong>Contraindicada na deficiência de G6PD!</strong><br>• <strong>Tumores campeões de SLT:</strong> <strong>Linfoma de Burkitt</strong> e <strong>Leucemia Linfoblástica Aguda (LLA)</strong>!",
       "mnemonic": "SLT = 3 HIPER (K, P, Ác. Úrico) + 1 HIPO (Ca) | IRA = Ác. Úrico + Fosfato | NÃO alcalinizar urina! | Rasburicase = destrói ác. úrico (contraindicada em G6PD!) | Campeões = Burkitt e LLA!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q04 — ERRO 🔴)"
+    },
+    {
+      "id": 1254,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Mackenzie Q05: Efeitos Adversos das 5 Classes Cardiovasculares (Espironolactona → Eplerenona)",
+      "front": "Homem com ICFEr (FEVE 35%) inicia nova droga e evolui com ginecomastia dolorosa bilateral: qual a classe responsável e como substituir? Qual o efeito adverso marcador de BRA, Betabloqueador, iSGLT2 e BCC tipo L?",
+      "back": "• <strong>Ginecomastia dolorosa na ICFEr:</strong> <strong>Antagonista do receptor de aldosterona (Espironolactona)</strong> — efeito antiandrogênico + <strong>hipercalemia</strong>! Conduta: trocar por <strong>Eplerenona</strong> (seletiva, sem ginecomastia).<br>• <strong>BRA (Losartana/Valsartana):</strong> hipercalemia, teratogenicidade (gestação), contraindicação na estenose bilateral de artéria renal — <em>NÃO causa tosse/angioedema</em>.<br>• <strong>Betabloqueador:</strong> bradicardia, BAV, broncoespasmo (não seletivos), mascara sintomas de hipoglicemia (exceto sudorese).<br>• <strong>Inibidor de SGLT2 (Dapa/Empagliflozina):</strong> <strong>infecções genitais fúngicas (candidíase/balanopostite)</strong>, ITU, <strong>cetoacidose diabética euglicêmica</strong>.<br>• <strong>BCC tipo L:</strong> <em>Anlodipino</em> → <strong>edema maleolar</strong> (não responde a diurético; melhora com IECA/BRA); <em>Verapamil/Diltiazem</em> → constipação, BAV e <strong>contraindicados na ICFEr</strong>!",
+      "mnemonic": "Espironolactona = ginecomastia + K ↑ (trocar por Eplerenona!) | iSGLT2 = candidíase + CAD euglicêmica | Anlodipino = edema maleolar | Verapamil = constipação + proibido na ICFEr!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q05)"
     }
   ],
   "fgv_tables": [
