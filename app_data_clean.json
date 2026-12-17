@@ -7695,6 +7695,16 @@
       "back": "• <strong>Gabarito (C): Fístula / Deiscência Anastomótica + Reabordagem cirúrgica com lavagem e drenagem</strong> (+ ATB amplo espectro; em geral desfaz anastomose / Hartmann — nunca refazer anastomose com peritonite!).<br>  – <strong>Timing clássico:</strong> <strong>5º–7º DPO</strong> | <strong>Sinal mais precoce:</strong> <strong>taquicardia persistente</strong> | <strong>Indicação cirúrgica absoluta:</strong> <strong>peritonite difusa (defesa involuntária difusa)</strong> ou instabilidade!<br>• <strong>Diferenciais pós-op das alternativas (FGV):</strong><br>  – <strong>(E) Abscesso bloqueado / fístula contida:</strong> paciente <strong>estável, SEM peritonite difusa</strong> → <strong>drenagem percutânea guiada por imagem + ATB</strong>!<br>  – <strong>(B) ISC superficial:</strong> pele/subcutâneo, <em>sem peritonite</em> → <strong>abrir pontos + drenagem local</strong>.<br>  – <strong>(A) Íleo paralítico:</strong> distensão + RHA ↓, <em>sem febre/peritonite</em> → hidratação, corrigir K+/Mg2+, reduzir opioides.<br>  – <strong>(D) Obstrução mecânica:</strong> cólica + vômitos + RHA metálicos.",
       "mnemonic": "5º–7º DPO + Taquicardia + Defesa difusa = Deiscência/Fístula anastomótica → REOPERAR (lavar/drenar/Hartmann)! | Coleção bloqueada + estável (sem peritonite) = Drenagem percutânea!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q24 — Cirurgia ✅)"
+    },
+    {
+      "id": 1282,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q25: TEP Pós-Operatório + Diferenciais de Dispneia Pós-Op (Atelectasia & Embolia Gasosa / Durant)",
+      "front": "Mulher obesa no 6º DPO de histerectomia abdominal com dispneia súbita, taquicardia, dor pleurítica e SpO₂ 84%: qual o diagnóstico e a conduta inicial? E qual o carimbo de Atelectasia, Pneumonia e Embolia Gasosa (Manobra de Durant)?",
+      "back": "• <strong>Gabarito (C): Tromboembolismo Pulmonar (TEP) + Iniciar anticoagulação empírica com heparina!</strong><br>  – Alta probabilidade clínica (Wells &gt; 4) → <strong>anticoagula NA HORA</strong> (sem esperar angioTC, salvo contraindicação!). Se <strong>choque/instabilidade (TEP maciço)</strong> → <strong>trombólise</strong>!<br>• <strong>Diferenciais pós-op das alternativas (FGV):</strong><br>  – <strong>(B) Atelectasia:</strong> <strong>primeiras 24–48h</strong> pós-op, febre baixa + hipoxemia leve → fisioterapia respiratória + deambulação.<br>  – <strong>(A) Pneumonia pós-op:</strong> 3º–5º DPO, febre + secreção purulenta + infiltrado novo → ATB empírico.<br>  – <strong>(D) Embolia gasosa venosa:</strong> durante acesso venoso central / laparoscopia (sopro em <em>roda de moinho</em>) → <strong>Manobra de Durant: Decúbito Lateral ESQUERDO + Trendelenburg</strong> (prende o ar no AD!) + O₂ 100%.<br>  – <strong>(E) IAM perioperatório:</strong> dor em aperto + ECG/troponina alterados.",
+      "mnemonic": "6º DPO pélvica + obesa + dispneia súbita + SpO₂ 84% = TEP → Heparina imediata! | 24–48h = Atelectasia! | Embolia gasosa = Manobra de Durant (DLE + Trendelenburg)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q25 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
