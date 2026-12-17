@@ -7615,6 +7615,16 @@
       "back": "• <strong>Gabarito (D): Esclerose Sistêmica Cutânea Limitada (antiga CREST)!</strong><br>  – <strong>CREST:</strong> <strong>C</strong>alcinose + <strong>R</strong>aynaud + <strong>E</strong>sofagopatia (pirose/disfagia) + e<strong>S</strong>clerodactilia + <strong>T</strong>elangiectasias.<br>  – <strong>Anticorpo:</strong> <strong>Anti-centrômero</strong> | <strong>Pele:</strong> distal a cotovelos/joelhos + face | <strong>Risco principal:</strong> <strong>Hipertensão Arterial Pulmonar (HAP)</strong>.<br>  – <em>(vs. Forma Difusa = <strong>Anti-Scl-70</strong> → fibrose pulmonar intersticial + crise renal esclerodérmica → IECA!)</em>.<br>• <strong>Diferencial bônus — (C) Polimiosite vs Dermatomiosite:</strong><br>  – <strong>Polimiosite:</strong> fraqueza muscular <strong>proximal simétrica</strong> + <strong>CPK ↑↑</strong> + <strong>anti-Jo-1</strong> (síndrome antissintetase: DPI + mãos de mecânico).<br>  – <strong>Dermatomiosite:</strong> igual + <strong>heliótropo</strong> (pálpebras) + <strong>pápulas de Gottron</strong> (dorso dos dedos) → <strong>rastrear neoplasia oculta!</strong>",
       "mnemonic": "CREST = Esclerose Limitada = Anti-centrômero = risco de HAP! | Polimiosite = fraqueza proximal + CPK ↑↑ + anti-Jo-1 | Dermatomiosite = Heliótropo + Gottron (rastrear Ca!)",
       "source": "FGV — HUEM/Mackenzie 2025 (Q19 ✅)"
+    },
+    {
+      "id": 1274,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "Mackenzie Q20: Cinética do Ferro — As 4 Anemias Microcíticas (Ferropriva, Doença Crônica, Talassemia, Sideroblástica)",
+      "front": "Qual o padrão completo da cinética do ferro na Anemia Ferropriva (reticulócitos, ferro sérico, ferritina, TIBC e IST)? E como diferenciá-la na hora de Doença Crônica, Talassemia e Sideroblástica?",
+      "back": "• <strong>Gabarito (B) — Anemia Ferropriva:</strong> <strong>Reticulócitos ↓</strong> | <strong>Ferro sérico ↓</strong> | <strong>Ferritina ↓</strong> | <strong>TIBC ↑</strong> (<em>único que sobe!</em>) | <strong>IST ↓</strong> | (+ <strong>RDW ↑</strong> e possível trombocitose reativa!). <em>(Idoso + ferropriva = colonoscopia para investigar Ca colorretal!)</em>.<br>• <strong>As outras 3 microcíticas (FGV):</strong><br>  – <strong>Anemia de Doença Crônica (hepcidina prende o ferro):</strong> Ferro ↓ | <strong>Ferritina normal/↑</strong> | <strong>TIBC ↓</strong> | IST normal/↓ | Retic ↓.<br>  – <strong>Talassemia (defeito na globina):</strong> cinética do ferro <strong>NORMAL/↑</strong> | VCM muito ↓ | <strong>RDW NORMAL</strong> | <strong>Índice de Mentzer (VCM/Hm) &lt; 13</strong>!<br>  – <strong>Anemia Sideroblástica (sideroblastos em anel):</strong> <strong>Ferro ↑</strong> | <strong>Ferritina ↑</strong> | <strong>IST ↑</strong> | TIBC ↓.",
+      "mnemonic": "Ferropriva = tudo ↓ exceto TIBC ↑ (e RDW ↑)! | Doença Crônica = Ferritina ↑ e TIBC ↓! | Talassemia = Ferro normal + RDW normal + Mentzer <13! | Sideroblástica = Ferro/Ferritina/IST ↑!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q20 ✅)"
     }
   ],
   "brilho_tables": [
