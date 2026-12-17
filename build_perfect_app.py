@@ -499,6 +499,9 @@ html_content = """<!DOCTYPE html>
         <button type="button" onclick="switchTab('fgv')" id="tabBtn-fgv" class="main-tab-btn inactive">
           <span>FGV</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-fgv">0</span>
         </button>
+        <button type="button" onclick="switchTab('brilho')" id="tabBtn-brilho" class="main-tab-btn inactive">
+          <span>Brilho</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-brilho">0</span>
+        </button>
       </nav>
 
       <!-- Ações -->
@@ -614,8 +617,8 @@ html_content = """<!DOCTYPE html>
     <section id="view-fgv" class="tab-view hidden space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-3 pb-2 border-b border-rule">
         <div>
-          <h2 class="text-lg text-ink">Banca FGV</h2>
-          <p class="text-sm text-muted">Flashcards e tabelas baseados em questões prévias da FGV.</p>
+          <h2 class="text-lg text-ink" id="fgvSectionTitle">Banca FGV</h2>
+          <p class="text-sm text-muted" id="fgvSectionSubtitle">Flashcards e tabelas baseados em questões prévias da FGV.</p>
         </div>
         <div class="flex items-center gap-1.5" id="fgvSubTabs">
           <button type="button" onclick="setFGVSubTab('cards')" id="fgvSubBtn-cards" class="filter-pill active">Cards FGV (0)</button>
@@ -918,6 +921,8 @@ html_content = """<!DOCTYPE html>
     if (!appState.geral) appState.geral = appState.mackenzie || [];
     if (!appState.fgv_flashcards) appState.fgv_flashcards = [];
     if (!appState.fgv_tables) appState.fgv_tables = [];
+    if (!appState.brilho_flashcards) appState.brilho_flashcards = [];
+    if (!appState.brilho_tables) appState.brilho_tables = [];
 
     var activeTab = 'tabelas';
     var activeArea = 'todas';
@@ -1268,10 +1273,12 @@ html_content = """<!DOCTYPE html>
       var bFc = document.getElementById('badgeCount-flashcards');
       var bMack = document.getElementById('badgeCount-geral');
       var bFgv = document.getElementById('badgeCount-fgv');
+      var bBrilho = document.getElementById('badgeCount-brilho');
       if (bTab) bTab.innerText = appState.tables ? appState.tables.length : 0;
       if (bFc) bFc.innerText = appState.flashcards ? appState.flashcards.length : 0;
       if (bMack) bMack.innerText = appState.geral ? appState.geral.length : 0;
       if (bFgv) bFgv.innerText = (appState.fgv_flashcards ? appState.fgv_flashcards.length : 0) + (appState.fgv_tables ? appState.fgv_tables.length : 0);
+      if (bBrilho) bBrilho.innerText = (appState.brilho_flashcards ? appState.brilho_flashcards.length : 0) + (appState.brilho_tables ? appState.brilho_tables.length : 0);
     }
 
     // ==========================================
@@ -1291,18 +1298,26 @@ html_content = """<!DOCTYPE html>
     }
 
     function switchTab(tabId) {
+      var prevTab = activeTab;
       activeTab = tabId;
       lastRatedSnapshot = null;
+      if ((tabId === 'fgv' || tabId === 'brilho') && prevTab !== tabId) {
+        fgvCardIndex = 0;
+        fgvFlipped = false;
+        fgvShowHint = false;
+        fgvPinnedId = null;
+      }
 
       // Esconde todas as abas
-      var tabs = ['tabelas', 'flashcards', 'geral', 'fgv'];
+      var tabs = ['tabelas', 'flashcards', 'geral', 'fgv', 'brilho'];
       for (var i = 0; i < tabs.length; i++) {
         var t = tabs[i];
         var view = document.getElementById('view-' + t);
         var btn = document.getElementById('tabBtn-' + t);
         if (view) {
-          view.style.display = (t === tabId) ? 'block' : 'none';
-          if (t === tabId) view.classList.remove('hidden');
+          var showView = (t === tabId) || (t === 'fgv' && tabId === 'brilho');
+          view.style.display = showView ? 'block' : 'none';
+          if (showView) view.classList.remove('hidden');
           else view.classList.add('hidden');
         }
         if (btn) {
@@ -1354,7 +1369,7 @@ html_content = """<!DOCTYPE html>
       if (activeTab === 'tabelas') renderTables();
       else if (activeTab === 'flashcards') renderFlashcards();
       else if (activeTab === 'geral') renderGeral();
-      else if (activeTab === 'fgv') renderFGV();
+      else if (activeTab === 'fgv' || activeTab === 'brilho') renderFGV();
     }
 
     // ==========================================
@@ -2401,8 +2416,16 @@ html_content = """<!DOCTYPE html>
       renderFGV();
     }
 
+    function getActiveDeckCards() {
+      return (activeTab === 'brilho' ? appState.brilho_flashcards : appState.fgv_flashcards) || [];
+    }
+
+    function getActiveDeckTables() {
+      return (activeTab === 'brilho' ? appState.brilho_tables : appState.fgv_tables) || [];
+    }
+
     function getBaseFGVCards() {
-      return (appState.fgv_flashcards || []).filter(function(fc) {
+      return getActiveDeckCards().filter(function(fc) {
         if (activeArea === 'todas') return true;
         if (activeArea === 'clinica') return isClinicalSpecialty(fc.area);
         return fc.area === activeArea;
@@ -2520,36 +2543,47 @@ html_content = """<!DOCTYPE html>
     }
 
     function playFGVTableAudio(id) {
-      var list = appState.fgv_tables || [];
+      var list = getActiveDeckTables();
       var item = list.find(function(t) { return t.id === id; });
-      if (item && item.audioText) playItemAudio(item.name || 'Tabela FGV', item.audioText);
+      if (item && item.audioText) playItemAudio(item.name || item.title || 'Tabela', item.audioText);
     }
 
     function renderFGV() {
       var container = document.getElementById('fgvContent');
       var btnCards = document.getElementById('fgvSubBtn-cards');
       var btnTables = document.getElementById('fgvSubBtn-tables');
+      var secTitle = document.getElementById('fgvSectionTitle');
+      var secSub = document.getElementById('fgvSectionSubtitle');
       if (!container) return;
 
-      var allCards = appState.fgv_flashcards || [];
-      var allTables = appState.fgv_tables || [];
+      var isBrilho = (activeTab === 'brilho');
+      var deckLabel = isBrilho ? 'Brilho' : 'FGV';
+      if (secTitle) secTitle.innerText = isBrilho ? 'Brilho ✨' : 'Banca FGV';
+      if (secSub) secSub.innerText = isBrilho
+        ? 'Reta final — Mackenzie 2025 & ENARE FGV (baralho exclusivo separado da aba FGV).'
+        : 'Flashcards e tabelas baseados em questões prévias da FGV.';
+
+      var allCards = getActiveDeckCards();
+      var allTables = getActiveDeckTables();
       if (btnCards) {
-        btnCards.innerText = 'Cards FGV (' + allCards.length + ')';
+        btnCards.innerText = 'Cards ' + deckLabel + ' (' + allCards.length + ')';
         btnCards.className = 'filter-pill ' + (fgvSubTab === 'cards' ? 'active' : 'inactive');
       }
       if (btnTables) {
-        btnTables.innerText = 'Tabelas FGV (' + allTables.length + ')';
+        btnTables.innerText = 'Tabelas ' + deckLabel + ' (' + allTables.length + ')';
         btnTables.className = 'filter-pill ' + (fgvSubTab === 'tables' ? 'active' : 'inactive');
       }
 
       if (fgvSubTab === 'tables') {
         var filteredTables = allTables.filter(function(item) {
-          return activeArea === 'todas' || item.area === activeArea;
+          if (activeArea === 'todas') return true;
+          if (activeArea === 'clinica') return isClinicalSpecialty(item.area);
+          return item.area === activeArea;
         });
         if (filteredTables.length === 0) {
           container.innerHTML = '<div class="glass-card p-6 space-y-2">' +
-            '<h3 class="text-base text-ink">Nenhuma tabela da FGV ainda</h3>' +
-            '<p class="text-sm text-muted">Envie as questões prévias da FGV no chat para preencher esta seção com tabelas e fluxogramas da banca.</p>' +
+            '<h3 class="text-base text-ink">Nenhuma tabela em ' + deckLabel + ' ainda</h3>' +
+            '<p class="text-sm text-muted">As tabelas desta aba aparecerão aqui.</p>' +
           '</div>';
           return;
         }
@@ -2559,28 +2593,43 @@ html_content = """<!DOCTYPE html>
           var audioBtn = item.audioText
             ? '<button type="button" onclick="playFGVTableAudio(' + item.id + ')" class="h-9 px-3 border-2 border-ink bg-paper3 text-ink hover:bg-ink hover:text-paper text-xs font-medium flex items-center gap-2 transition-colors shrink-0"><span>Ouvir 1.7x</span></button>'
             : '';
-          tHtml += '<article class="glass-card">' +
-            '<div class="flex items-start justify-between gap-3 p-4 border-b-2 border-ink">' +
-              '<div class="min-w-0 space-y-1">' +
-                '<div class="flex items-center gap-2 flex-wrap">' +
-                  '<span class="tag">' + getAreaLabel(item.area) + '</span>' +
-                  (item.cat ? '<span class="font-display text-xs text-muted">' + getCatLabel(item.cat) + '</span>' : '') +
-                  (item.year ? '<span class="tag tag--new">' + escapeText(item.year) + '</span>' : '') +
-                '</div>' +
-                '<h3 class="text-base text-ink leading-snug">' + escapeText(item.name) + '</h3>' +
-              '</div>' +
-              audioBtn +
-            '</div>' +
-            '<div class="grid grid-cols-1 md:grid-cols-2 text-sm">' +
+          var titleStr = item.name || item.title || 'Tabela';
+          var bodyHtml = '';
+          if (item.headers && item.rows) {
+            var ths = item.headers.map(function(h) { return '<th class="text-left p-2.5 font-bold text-ink border-b border-rule bg-paper2">' + escapeText(h) + '</th>'; }).join('');
+            var trs = item.rows.map(function(row) {
+              var tds = row.map(function(cell, ci) {
+                return '<td class="p-2.5 align-top border-b border-rule ' + (ci === 0 ? 'font-bold text-ink' : 'text-ink2') + '">' + escapeText(cell) + '</td>';
+              }).join('');
+              return '<tr>' + tds + '</tr>';
+            }).join('');
+            bodyHtml = '<div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm border-collapse"><thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody></table></div>';
+          } else {
+            bodyHtml = '<div class="grid grid-cols-1 md:grid-cols-2 text-sm">' +
               '<div class="p-4 md:border-r border-rule">' +
-                '<div class="font-display text-xs text-muted mb-2">' + escapeText(item.col1Title || 'Como a FGV cobra') + '</div>' +
+                '<div class="font-display text-xs text-muted mb-2">' + escapeText(item.col1Title || 'Como a banca cobra') + '</div>' +
                 '<p class="text-ink leading-relaxed whitespace-pre-line">' + tidyBullets(item.col1) + '</p>' +
               '</div>' +
               '<div class="p-4 border-t md:border-t-0 border-rule">' +
                 '<div class="font-display text-xs text-muted mb-2">' + escapeText(item.col2Title || 'Diagnóstico e conduta') + '</div>' +
                 '<p class="text-ink leading-relaxed whitespace-pre-line">' + tidyBullets(item.col2) + '</p>' +
               '</div>' +
+            '</div>';
+          }
+          tHtml += '<article class="glass-card">' +
+            '<div class="flex items-start justify-between gap-3 p-4 border-b-2 border-ink">' +
+              '<div class="min-w-0 space-y-1">' +
+                '<div class="flex items-center gap-2 flex-wrap">' +
+                  '<span class="tag">' + getAreaLabel(item.area) + '</span>' +
+                  (item.cat ? '<span class="font-display text-xs text-muted">' + getCatLabel(item.cat) + '</span>' : '') +
+                  (item.source ? '<span class="font-display text-xs text-muted">' + escapeText(item.source) + '</span>' : '') +
+                  (item.year ? '<span class="tag tag--new">' + escapeText(item.year) + '</span>' : '') +
+                '</div>' +
+                '<h3 class="text-base text-ink leading-snug">' + escapeText(titleStr) + '</h3>' +
+              '</div>' +
+              audioBtn +
             '</div>' +
+            bodyHtml +
           '</article>';
         }
         container.innerHTML = tHtml;
