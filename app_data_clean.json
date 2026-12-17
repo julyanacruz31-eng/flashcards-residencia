@@ -5976,6 +5976,16 @@
       "back": "• <strong>Nefropatia por IgA (Berger):</strong> depósitos mesangiais de IgA na IF.<br>  – <strong>Hematúria microscópica dismórfica</strong> (acantócitos / origem glomerular) é característica.<br>  – <strong>Hematúria macroscópica SIN-FARÍNGICA:</strong> ocorre <strong>durante ou 1–3 dias após IVAS</strong>/gastroenterite!<br>  – <strong>Síndrome nefrótica é RARA (< 10%)</strong> — NÃO é apresentação frequente!<br>  – <strong>Complemento (C3/C4): NORMAL!</strong><br>• <strong>Diferenciais que a FGV adora trocar:</strong><br>  – <strong>GNPE:</strong> intervalo de <strong>1–2 sem pós-faringite</strong> ou <strong>2–4 sem pós-impetigo</strong> + <strong>C3 BAIXO</strong> (normaliza em até 8 sem) + ASLO/anti-DNAse B (+).<br>  – <strong>Vasculite por IgA (Henoch-Schönlein):</strong> irmã sistêmica (C3 normal) → tétrade: <strong>púrpura palpável em MMII/nádegas (plaquetas normais!) + artralgia + dor abdominal (intussuscepção) + nefrite</strong>.<br>  – <strong>Síndrome de Alport:</strong> hematúria glomerular + <strong>surdez neurossensorial</strong> + alterações oculares (colágeno tipo IV).",
       "mnemonic": "IgA (Berger) = Hematúria dismórfica + SIN-FARÍNGICA (1–3d) + C3 NORMAL + Nefrótica RARA | GNPE = 1–4 sem depois + C3 BAIXO | Henoch-Schönlein = IgA + púrpura/artrite/dor abdominal!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q02)"
+    },
+    {
+      "id": 1252,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "Mackenzie Q03 [ERRO]: Semiologia Cardíaca — EAo vs IAo vs CMHO",
+      "front": "Na semiologia cardíaca, quais são o sopro, as manobras, a bulha acessória (B3 ou B4), os epônimos e o pulso característicos de: (1) Estenose Aórtica, (2) Insuficiência Aórtica e (3) Cardiomiopatia Hipertrófica?",
+      "back": "• <strong>Estenose Aórtica (EAo):</strong> sopro <strong>sistólico em diamante</strong> (crescendo-decrescendo) no foco aórtico → irradia para <strong>fúrcula e carótidas</strong>; <strong>fenômeno de Gallavardin</strong> (irradia ao ápice imitando IM); <strong>B4</strong> (VE rígido/hipertrofiado); pulso <strong><em>parvus et tardus</em></strong> (baixa amplitude e subida lenta).<br>• <strong>Insuficiência Aórtica (IAo):</strong> sopro <strong>diastólico aspirativo</strong> no <strong>foco aórtico acessório</strong>, sentado + inclinado p/ frente + <strong>expiração forçada</strong>; <strong>aumenta no <em>handgrip</em></strong> (↑ pós-carga); <strong>B3</strong> (VE dilatado); <strong>sopro de Austin Flint</strong> (imita estenose mitral); pulso em <strong>martelo d'água (Corrigan)</strong>.<br>• <strong>Cardiomiopatia Hipertrófica (CMHO):</strong> sopro <strong>sistólico em BEEI</strong>; <strong>AUMENTA na Valsalva e ortostatismo</strong> (↓ pré-carga → ↑ obstrução) e <strong>DIMINUI no agachamento</strong> (↑ pré-carga); <strong>B4</strong>; pulso <strong><em>bisferiens</em></strong> (2 picos sistólicos).<br>• <em>Extras FGV:</em> <strong>IM</strong> = holossistólico p/ axila + ↑ handgrip + B3 | <strong>EM</strong> = ruflar diastólico (Pachon) + estalido de abertura + B1 hiperfonética!",
+      "mnemonic": "EAo = diamante + carótidas + Gallavardin + B4 + parvus et tardus | IAo = diastólico aspirativo + handgrip ↑ + B3 + Austin Flint + Corrigan | CMHO = BEEI + Valsalva/em pé ↑ + agacha ↓ + B4 + bisferiens!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q03 — ERRO 🔴)"
     }
   ],
   "fgv_tables": [
@@ -7393,6 +7403,57 @@
         ]
       ],
       "source": "FGV / Revisão Infectologia"
+    },
+    {
+      "id": 2093,
+      "area": "clinica",
+      "category": "cardiologia",
+      "title": "Mackenzie Q03: Mapa Completo de Semiologia Cardíaca (Sopros, Manobras, Bulhas e Pulsos)",
+      "headers": [
+        "Condição",
+        "Sopro & Irradiação",
+        "Manobras",
+        "Bulha / Epônimo",
+        "Pulso"
+      ],
+      "rows": [
+        [
+          "Estenose Aórtica (EAo)",
+          "Sistólico em diamante (foco Ao → fúrcula/carótidas)",
+          "Diminui na Valsalva e no handgrip",
+          "B4 (VE rígido) | Fenômeno de Gallavardin",
+          "Parvus et tardus (fraco e lento)"
+        ],
+        [
+          "Insuficiência Aórtica (IAo)",
+          "Diastólico aspirativo (foco Ao acessório)",
+          "Aumenta sentado inclinado p/ frente + expiração forçada + handgrip",
+          "B3 (VE dilatado) | Sopro de Austin Flint (imita EM)",
+          "Martelo d'água (Corrigan) / Bisferiens"
+        ],
+        [
+          "Cardiomiopatia Hipertrófica (CMHO)",
+          "Sistólico em BEEI (não irradia p/ carótidas)",
+          "AUMENTA na Valsalva e em pé | DIMINUI no agachamento",
+          "B4 (VE hipertrófico)",
+          "Bisferiens (2 picos sistólicos)"
+        ],
+        [
+          "Insuficiência Mitral (IM)",
+          "Holossistólico no foco mitral → axila",
+          "Aumenta no handgrip e no agachamento",
+          "B3 (sobrecarga de volume) | B1 hipofonética",
+          "Célere / normal"
+        ],
+        [
+          "Estenose Mitral (EM)",
+          "Ruflar diastólico no foco mitral",
+          "Melhor em decúbito lateral esquerdo (Pachon) + exercício",
+          "Estalido de abertura + B1 hiperfonética",
+          "Normal / baixa amplitude se grave"
+        ]
+      ],
+      "source": "FGV — HUEM/Mackenzie 2025 (Q03)"
     }
   ]
 }
