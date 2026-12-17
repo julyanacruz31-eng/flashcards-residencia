@@ -7585,6 +7585,16 @@
       "back": "• <strong>Gabarito (A): I apenas!</strong><br>  – <strong>Item I (V):</strong> <strong>Serosite</strong> (pleurite/derrame pleural ou pericardite/derrame pericárdico) é critério clássico!<br>  – <strong>Item II (F):</strong> LES dá <strong>CITOPENIAS</strong> (NÃO trombocitose!): <strong>leucopenia &lt; 4.000</strong>, <strong>plaquetopenia &lt; 100.000</strong> e <strong>anemia hemolítica autoimune (Coombs +)</strong>.<br>  – <strong>Item III (F):</strong> <strong>Proteinúria &gt; 0,5 g/24h</strong> É critério renal clássico (4 pts; biópsia classe III/IV = <strong>10 pts</strong>!).<br>• <strong>Resumo EULAR/ACR 2019:</strong><br>  – <strong>Entrada obrigatória:</strong> <strong>FAN ≥ 1:80</strong> + somar <strong>≥ 10 pontos</strong> (com ≥ 1 critério clínico).<br>  – <strong>Lab imuno:</strong> <strong>C3 e C4 BAIXOS</strong>, anti-dsDNA, anti-Sm, antifosfolípides.<br>  – <strong>Tratamento base:</strong> <strong>Hidroxicloroquina para TODOS</strong> + fotoproteção!",
       "mnemonic": "LES = FAN ≥1:80 + ≥10 pts | Hematológico = CITOPENIAS (Leuco <4k, Plaq <100k, Hemólise) | Renal = Proteinúria >0,5g/24h | Base = Hidroxicloroquina p/ TODOS!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q16 ✅)"
+    },
+    {
+      "id": 1271,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "Mackenzie Q17: Adenocarcinoma de Cabeça de Pâncreas (Tabagismo, Courvoisier, CA 19-9 e Whipple)",
+      "front": "Homem 64a com icterícia colestática indolor + perda de peso + tumor na cabeça do pâncreas: qual o principal fator de risco modificável? E quais os 5 carimbos de prova (Courvoisier-Terrier, Trousseau, marcador, estadiamento e cirurgia) — além do tumor ligado à colelitíase?",
+      "back": "• <strong>Gabarito (C): Tabagismo!</strong> (Principal fator de risco modificável — dobra o risco!). Outros FR: pancreatite crônica, DM de início recente no idoso, obesidade, BRCA2.<br>• <strong>5 carimbos do Adenocarcinoma de Cabeça de Pâncreas:</strong><br>  1. <strong>Clínica:</strong> icterícia colestática <strong>indolor e progressiva</strong> + perda ponderal.<br>  2. <strong>Sinal de Courvoisier-Terrier:</strong> vesícula palpável e <strong>indolor</strong> no paciente ictérico.<br>  3. <strong>Sinal de Trousseau:</strong> tromboflebite migratória paraneoplásica.<br>  4. <strong>Marcador:</strong> <strong>CA 19-9</strong> (seguimento/prognóstico, não rastreio).<br>  5. <strong>Estadiamento &amp; Cirurgia:</strong> <strong>TC trifásica (protocolo pâncreas)</strong> → se ressecável, <strong>Cirurgia de Whipple</strong> (duodenopancreatectomia cefálica).<br>• <strong>Pegadinha da letra B (Colelitíase):</strong> fator de risco para <strong>Câncer de VESÍCULA biliar</strong> (cálculo &gt; 3 cm / vesícula em porcelana) e pancreatite aguda, <em>não</em> Ca de pâncreas!",
+      "mnemonic": "Ca Pâncreas = Tabagismo + Icterícia indolor + Courvoisier-Terrier + Trousseau + CA 19-9 + Whipple! | Colelitíase = Ca de VESÍCULA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q17 ✅)"
     }
   ],
   "brilho_tables": [
