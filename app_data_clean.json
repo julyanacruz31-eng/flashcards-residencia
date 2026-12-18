@@ -8185,6 +8185,16 @@
       "back": "• <strong>Gabarito (D): Indução medicamentosa com MISOPROSTOL até expulsão fetal!</strong><br>• <strong>Regra do Corte das 12 Semanas (FEBRASGO/MS):</strong><br>  – <strong>≤ 12 semanas:</strong> <strong>AMIU</strong> é o método instrumental de escolha (ou Misoprostol / expectante se estável e sem infecção).<br>  – <strong>&gt; 12 semanas (Q66 = 17 sem!):</strong> feto já tem ossos formados → <strong>NUNCA AMIU nem curetagem direta com colo fechado</strong> (alto risco de perfuração uterina e lesão cervical!) → <strong>Misoprostol até expulsão fetal</strong> (curetagem só DEPOIS se houver restos placentários!).<br>• <strong>Bônus Rh negativo:</strong> se mãe Rh (−) com Coombs indireto (−) → <strong>Imunoglobulina anti-D</strong> em até 72h!",
       "mnemonic": "Abortamento: ≤ 12 sem = AMIU | > 12 sem = MISOPROSTOL até expulsão fetal (curetagem só depois se restos!) | Rh negativo = Anti-D!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q66 — GO ✅)"
+    },
+    {
+      "id": 1331,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q67: Seguimento de Sífilis na Gestação (VDRL Mensal, Queda de 2 Diluições & FTA-ABS)",
+      "front": "Gestante tratada para sífilis evolui com VDRL de 1:64 → 1:16 (3m) → 1:8 (6m) e FTA-ABS ainda positivo: qual a interpretação? O que define resposta adequada vs retratamento, qual a frequência do VDRL na gestante e o intervalo máximo entre doses de Penicilina Benzatina na gestação?",
+      "back": "• <strong>Gabarito (E): Resposta ADEQUADA ao tratamento!</strong> (Queda de 3 diluições: 1:64 → 1:32 → 1:16 → 1:8!).<br>• <strong>Regras de Ouro do PCDT-IST MS:</strong><br>  – <strong>Controle de cura:</strong> SEMPRE <strong>VDRL</strong> (não treponêmico)! <strong>FTA-ABS</strong> é <strong>cicatriz sorológica</strong> (fica positivo p/ sempre!).<br>  – <strong>Resposta adequada:</strong> queda de <strong>≥ 2 diluições (4x)</strong> em 3–6m (recente) ou 12m (tardia) — <em>NÃO precisa zerar!</em><br>  – <strong>Retratar se:</strong> <strong>aumento ≥ 2 diluições</strong> (ex.: 1:4 → 1:16), retorno de sintomas ou ausência de queda no prazo.<br>  – <strong>Gestante:</strong> <strong>VDRL MENSAL</strong> | Tratamento adequado = <strong>Penicilina Benzatina</strong> iniciada <strong>≥ 30 dias antes do parto</strong> | Intervalo máximo entre doses na gestante = <strong>9 dias</strong> (passou de 9d → reinicia do zero!).",
+      "mnemonic": "Sífilis cura = VDRL cai ≥ 2 diluições (NÃO precisa zerar; FTA-ABS = cicatriz eterna!) | Gestante = VDRL MENSAL + Penicilina ≥ 30d antes do parto (intervalo máx 9 dias)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q67 — GO ✅)"
     }
   ],
   "brilho_tables": [
