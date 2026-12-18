@@ -8215,6 +8215,16 @@
       "back": "• <strong>Gabarito (E): Iniciar INSULINA!</strong> (1ª escolha farmacológica — não atravessa placenta!).<br>• <strong>Diagnóstico DMG (TOTG 75g entre 24–28s — basta 1 valor!):</strong><br>  – <strong>Jejum ≥ 92</strong> | <strong>1h ≥ 180</strong> | <strong>2h ≥ 153</strong>! <em>(Jejum ≥ 126 ou 2h ≥ 200 = Overt Diabetes!)</em>.<br>• <strong>Metas Glicêmicas Domiciliares:</strong><br>  – <strong>Jejum &lt; 95</strong> | <strong>1h pós-prandial &lt; 140</strong> | <strong>2h pós-prandial &lt; 120</strong>!<br>• <strong>Indicação de Insulina:</strong> falha após 1–2 sem de dieta/exercício (<strong>≥ 30% das medidas acima da meta</strong>) OU <strong>circunferência abdominal fetal ≥ P75</strong> no USG.<br>• <strong>Pós-parto:</strong> repetir TOTG 75g com <strong>6 semanas pós-parto</strong>.",
       "mnemonic": "DMG Diagnóstico (TOTG): 92 – 180 – 153! | DMG Metas: <95 – <140 – <120! | Falhou dieta (≥30% fora) ou CA fetal ≥P75 = INSULINA!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q69 — GO ✅)"
+    },
+    {
+      "id": 1334,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q70: Mola Hidatiforme (Hipertireoidismo por hCG, AMIU, Seguimento β-hCG & Critérios de NTG)",
+      "front": "Jovem com sangramento vaginal, útero aumentado, USG em 'tempestade de neve' e sintomas de hipertireoidismo: qual o mecanismo fisiopatológico? Qual o tratamento, o seguimento pós-molar obrigatório (e método contraceptivo!) e os critérios de Neoplasia Trofoblástica Gestacional (NTG)?",
+      "back": "• <strong>Gabarito (B): Níveis elevados de hCG!</strong> (A <strong>subunidade α do hCG é idêntica à do TSH</strong> → estimula o receptor de TSH → <strong>hipertireoidismo</strong>, hiperêmese, pré-eclâmpsia &lt; 20 sem e <strong>cistos tecaluteínicos</strong> [NÃO operar!]).<br>• <strong>Mola Completa vs Parcial:</strong> Completa = 46,XX (paterno), <em>sem feto</em>, 'tempestade de neve', maior risco de NTG (~15–20%) | Parcial = triploide (69,XXY), <em>com feto</em>.<br>• <strong>Tratamento:</strong> <strong>Vácuo-aspiração / AMIU</strong> (<em>evitar misoprostol</em> → risco de embolização!) + Anti-D se Rh (−).<br>• <strong>Seguimento pós-molar:</strong> <strong>β-hCG SEMANAL</strong> até 3 negativos seguidos → <strong>MENSAL por 6 meses</strong> + <strong>ACO</strong> (<em>evitar DIU até negativar!</em>).<br>• <strong>Critérios de NTG (quimioterapia — Metotrexato):</strong> <strong>Platô ≥ 3 semanas</strong> (4 medidas) | <strong>Subida ≥ 10% em ≥ 2 semanas</strong> (3 medidas) | <strong>Positivo &gt; 6 meses</strong> | Coriocarcinoma / metástase (pulmão!).",
+      "mnemonic": "Mola = hCG ↑↑ (subunidade α = TSH → Hipertireoidismo!) → Vácuo/AMIU (sem miso!) → β-hCG semanal até 3 neg + ACO! | NTG = Platô 3 sem (4x) ou Subida 2 sem (3x) → Metotrexato!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q70 — GO ✅)"
     }
   ],
   "brilho_tables": [
