@@ -8155,6 +8155,16 @@
       "back": "• <strong>Gabarito (B): Obliquidade de Litzmann (Assinclitismo POSTERIOR) → sutura sagital próxima ao PÚBIS + parietal POSTERIOR como ponto apresentador!</strong><br>• <strong>Macete infalível:</strong><br>  – <strong>Sinclitismo:</strong> sutura sagital <strong>equidistante</strong> (no meio).<br>  – <strong>Assinclitismo POSTERIOR (Litzmann):</strong> sutura no <strong>P</strong>úbis → parietal <strong>P</strong>osterior! (<em>P = P!</em>).<br>  – <strong>Assinclitismo ANTERIOR (Naegele):</strong> sutura no <strong>Sacro</strong> → parietal <strong>Anterior</strong>.<br>• <strong>As 3 Deflexões Cefálicas (FGV):</strong><br>  – <strong>Grau I (Bregma):</strong> ponto = bregma (vaginal possível).<br>  – <strong>Grau II (Fronte — PIOR!):</strong> ponto = glabela/naso; diâmetro occipitomentoniano (13,5 cm) → <strong>CESARIANA!</strong><br>  – <strong>Grau III (Face):</strong> ponto = <strong>mento</strong> (mento-anterior = vaginal; <strong>mento-posterior persistente = CESARIANA!</strong>).",
       "mnemonic": "Púbis = Parietal Posterior = LITZMANN! | Sacro = Parietal Anterior = NAEGELE! | Deflexão II (Fronte) = Cesárea obrigatória! | Face mento-posterior = Cesárea!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q63 — GO ✅)"
+    },
+    {
+      "id": 1328,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q64: Antibioticoprofilaxia na Cesariana (Cefazolina ANTES da Incisão) vs Profilaxia de EGB/GBS",
+      "front": "Cesariana eletiva com bolsa íntegra, fora de TP e cultura de EGB negativa: precisa de antibioticoprofilaxia cirúrgica? Qual droga e em qual momento (antes da incisão ou após clampeamento do cordão)? E quais as 4 indicações de profilaxia intraparto para EGB (Penicilina Cristalina)?",
+      "back": "• <strong>Gabarito (C): SIM — Cefazolina EV até 60 minutos ANTES da incisão cutânea!</strong><br>  – <strong>TODA cesariana</strong> (mesmo eletiva, bolsa íntegra e EGB negativo!) recebe <strong>Cefazolina EV</strong> (2g se &lt;120kg; 3g se ≥120kg) <strong>ANTES da incisão</strong> (<em>NÃO esperar clampear o cordão!</em> Reduz endometrite e ISC!).<br>  – <em>Bônus:</em> cesariana após trabalho de parto ou bolsa rota → associar <strong>Azitromicina 500 mg EV</strong>.<br>• <strong>Profilaxia para EGB (<em>S. agalactiae</em> — Penicilina Cristalina EV):</strong><br>  – <strong>Dispensa</strong> em cesariana eletiva com bolsa íntegra fora de TP (mesmo se EGB +!).<br>  – <strong>Indicada em:</strong> (1) cultura + (colhida entre <strong>36–37s6d</strong>); (2) <strong>bacteriúria por EGB</strong> na gestação atual; (3) <strong>filho anterior</strong> com doença invasiva por EGB; (4) cultura desconhecida + <strong>TPP &lt; 37s</strong>, <strong>bolsa rota ≥ 18h</strong> ou <strong>febre ≥ 38°C</strong>.",
+      "mnemonic": "TODA cesárea = Cefazolina EV até 60 min ANTES da incisão (nunca após cordão!) | EGB (Penicilina Cristalina) = Cultura + (36–37s6d), Bacteriúria EGB, Filho anterior, ou Desconhecida + <37s / BR ≥18h / Febre ≥38°C!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q64 — GO ✅)"
     }
   ],
   "brilho_tables": [
