@@ -8235,6 +8235,16 @@
       "back": "• <strong>Fórmula de Ouro:</strong> <strong>Conjugata Obstétrica = Conjugata Diagonal − 1,5 cm!</strong> (<em>SUBTRAI 1,5 cm, não 2,5!</em>).<br>• <strong>As 3 Conjugatas do Estreito Superior (todas até o promontório sacral):</strong><br>  1. <strong>Conjugata Anatômica:</strong> borda <strong>superior</strong> do púbis → promontório (~<strong>11 cm</strong>).<br>  2. <strong>Conjugata Obstétrica:</strong> face <strong>posterior (interna)</strong> do púbis → promontório (~<strong>10,5 cm</strong>) — <em>MENOR diâmetro real por onde o bebê passa!</em> (Se &lt; 10 cm = estreitamento pélvico!).<br>  3. <strong>Conjugata Diagonal:</strong> borda <strong>inferior</strong> do púbis → promontório (~<strong>12 cm</strong>) — <em>ÚNICA medida no toque vaginal!</em><br>• <strong>Estreito Médio:</strong> menor diâmetro = <strong>biespinha ciática</strong> (~10–10,5 cm) → espinhas isquiáticas = <strong>Plano 0 de De Lee</strong>!<br>• <strong>Estreito Inferior:</strong> <strong>Conjugata Exitus</strong> = 9,5 cm → sobe para <strong>11 cm</strong> pela <strong>retropulsão do cóccix</strong>!",
       "mnemonic": "Mede no toque = DIAGONAL (~12 cm) | SUBTRAI 1,5 cm = OBSTÉTRICA (~10,5 cm — espaço real!) | Estreito Médio = Espinhas isquiáticas (Plano 0 de De Lee) | Estreito Inferior = Retropulsão do cóccix (9,5 → 11 cm)!",
       "source": "FGV — Revisão de Dúvidas (Bacia Obstétrica / Conjugatas)"
+    },
+    {
+      "id": 1336,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q71: Contracepção com Indutores Enzimáticos (Efavirenz, Rifampicina, Anticonvulsivantes) → DIU de LNG!",
+      "front": "Mulher HIV+ estável (CD4 560, CV indetectável) usando EFAVIRENZ, com sangramento menstrual abundante e desejo de LARC sem interação: qual o melhor método? Quais métodos PERDEM eficácia e quais NÃO perdem com indutores enzimáticos (Efavirenz, Rifampicina, Carbamazepina, Fenitoína)?",
+      "back": "• <strong>Gabarito (B): DIU de Levonorgestrel (SIU-LNG)!</strong> (Ação <strong>local</strong> no endométrio → zero perda de eficácia com indutores, LARC, reduz sangramento menstrual e seguro em HIV+ estável!).<br>• <strong>Indutores enzimáticos CYP450:</strong> <strong>Efavirenz, Rifampicina, Fenitoína, Carbamazepina, Fenobarbital, Topiramato</strong>.<br>  – <strong>PERDEM eficácia:</strong> ACO (combinado), pílula só de progestagênio (POP) e <strong>implante de etonogestrel</strong>!<br>  – <strong>NÃO perdem eficácia:</strong> <strong>DIU de Levonorgestrel</strong> (reduz sangramento!), <strong>DIU de Cobre</strong> (<em>aumenta sangramento!</em>) e <strong>AMP-D IM trimestral</strong> (medroxiprogesterona — não é LARC).",
+      "mnemonic": "Indutores CYP450 (Efavirenz, Rifampicina, Carbamazepina, Fenitoína) derrubam ACO, POP e Implante! | Seguros = DIU LNG (melhora sangramento!), DIU Cobre e AMP-D IM!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q71 — GO ✅)"
     }
   ],
   "brilho_tables": [
