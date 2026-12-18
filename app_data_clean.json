@@ -8175,6 +8175,16 @@
       "back": "• <strong>Gabarito (E): Posição genupeitoral (ou Trendelenburg) + Elevar manualmente a apresentação fetal + Cesariana imediata!</strong><br>  – <em>Manter a mão na vagina elevando a cabeça até a extração fetal!</em> (Pode encher a bexiga com 500 mL de SF se houver demora).<br>• <strong>PROIBIDO:</strong> <strong>NUNCA tentar reintroduzir o cordão</strong> (vasoespasmo!) | Não dar ocitocina | Só parto vaginal/fórcipe se dilatação total + apresentação baixa iminente.<br>• <strong>Nomes:</strong> <strong>Prolapso</strong> = bolsa <strong>ROTA</strong> | <strong>Procúbito</strong> = bolsa <strong>ÍNTEGRA</strong>.<br>• <strong>Diferencial pós-amniorrexe:</strong> bradicardia súbita + <strong>sangramento vaginal indolor</strong> (sangue fetal!) = <strong>Rotura de Vasa Prévia</strong> → cesariana imediata!",
       "mnemonic": "Prolapso de cordão (bolsa rota) = Genupeitoral + Mão elevando cabeça + Cesárea imediata! | NUNCA empurrar cordão de volta! | Pós-amniorrexe + sangue + bradicardia = Vasa Prévia!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q65 — GO ✅)"
+    },
+    {
+      "id": 1330,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q66: Esvaziamento Uterino no Abortamento (Corte das 12 Semanas: Misoprostol vs AMIU)",
+      "front": "Gestante de 17 semanas estável com abortamento retido (colo fechado, sem BCF): qual a conduta de escolha (AMIU, curetagem direta ou Misoprostol até expulsão)? Qual a regra do corte de 12 semanas e o cuidado obrigatório se mãe Rh negativo?",
+      "back": "• <strong>Gabarito (D): Indução medicamentosa com MISOPROSTOL até expulsão fetal!</strong><br>• <strong>Regra do Corte das 12 Semanas (FEBRASGO/MS):</strong><br>  – <strong>≤ 12 semanas:</strong> <strong>AMIU</strong> é o método instrumental de escolha (ou Misoprostol / expectante se estável e sem infecção).<br>  – <strong>&gt; 12 semanas (Q66 = 17 sem!):</strong> feto já tem ossos formados → <strong>NUNCA AMIU nem curetagem direta com colo fechado</strong> (alto risco de perfuração uterina e lesão cervical!) → <strong>Misoprostol até expulsão fetal</strong> (curetagem só DEPOIS se houver restos placentários!).<br>• <strong>Bônus Rh negativo:</strong> se mãe Rh (−) com Coombs indireto (−) → <strong>Imunoglobulina anti-D</strong> em até 72h!",
+      "mnemonic": "Abortamento: ≤ 12 sem = AMIU | > 12 sem = MISOPROSTOL até expulsão fetal (curetagem só depois se restos!) | Rh negativo = Anti-D!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q66 — GO ✅)"
     }
   ],
   "brilho_tables": [
