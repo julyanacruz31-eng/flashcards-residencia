@@ -8275,6 +8275,16 @@
       "back": "• <strong>Gabarito (C): Estruturas celulares móveis flageladas (<em>Trichomonas vaginalis</em>)!</strong><br>• <strong>Comparativo dos 3 Corrimentos (FGV):</strong><br>  1. <strong>Tricomoníase (Q74 — ÚNICA IST!):</strong> corrimento amarelo-esverdeado <strong>bolhoso</strong> + <strong>colo em morango</strong> (Schiller 'pele de onça') + <strong>pH &gt; 4,5</strong> + <strong>flagelados móveis</strong> → <strong>Metronidazol VO + TRATAR PARCEIRO!</strong><br>  2. <strong>Vaginose Bacteriana (Letra A — NÃO é IST):</strong> <strong>Amsel (≥3/4)</strong> = corrimento fino acinzentado + <strong>pH &gt; 4,5</strong> + <strong>Whiff (+)</strong> (odor peixe) + <strong>Clue cells</strong> → Metronidazol 7d (<em>não trata parceiro!</em>).<br>  3. <strong>Candidíase (Letra B — NÃO é IST):</strong> prurido intenso + corrimento em nata de leite + <strong>pH NORMAL (&lt; 4,5!)</strong> + <strong>hifas/brotamentos</strong> → Miconazol tópico ou Fluconazol VO (<em>gestante = SÓ tópico!</em>).",
       "mnemonic": "Tricomoníase = Bolhoso + Colo morango + Flagelado móvel + pH >4,5 + TRATA PARCEIRO! | Vaginose = Clue cells + Whiff + pH >4,5 | Cândida = Hifas + pH <4,5!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q74 — GO ✅)"
+    },
+    {
+      "id": 1340,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q75: Amenorreia Primária — Rokitansky vs Morris vs Turner vs Asherman",
+      "front": "Adolescente de 17 anos com amenorreia primária, mamas e pelos pubianos NORMAIS, útero ausente e ovários normais na USG: qual o diagnóstico e o que investigar? Diferencie em 5 segundos de Síndrome de Morris, Turner e Asherman!",
+      "back": "• <strong>Gabarito (A): Síndrome de Mayer-Rokitansky-Küster-Hauser (MRKH — agenesia mülleriana)!</strong><br>  – <strong>Rokitansky:</strong> cariótipo <strong>46,XX</strong> + <strong>ovários normais</strong> + mamas e <strong>pelos NORMAIS</strong> + útero ausente / vagina curta → <strong>investigar malformações RENAIS e esqueléticas!</strong><br>• <strong>O Duelo Clássico — Síndrome de Morris (Insensibilidade Completa aos Androgênios):</strong><br>  – Cariótipo <strong>46,XY</strong> + gônadas = <strong>testículos</strong> + mamas normais + útero ausente + <strong>PELOS PUBIANOS/AXILARES AUSENTES ou escassos!</strong> → gonadectomia <strong>após a puberdade</strong>.<br>• <strong>Outros diferenciais das alternativas:</strong><br>  – <strong>(B) Turner (45,X0):</strong> <strong>SEM mamas</strong> (FSH ↑↑, ovários em fita), baixa estatura, pescoço alado, coarctação de aorta.<br>  – <strong>(E) Asherman:</strong> amenorreia <strong>SECUNDÁRIA</strong> por <strong>sinéquias intrauterinas</strong> pós-curetagem → histeroscopia.<br>  – <strong>(C/D) Hiperprolactinemia / IOP:</strong> útero presente.",
+      "mnemonic": "Útero ausente + Mamas normais: Pelos NORMAIS + 46,XX = ROKITANSKY (ver rins!) | SEM pelos + 46,XY = MORRIS! | SEM mamas + 45,X0 = TURNER! | Pós-curetagem = ASHERMAN!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q75 — GO ✅)"
     }
   ],
   "brilho_tables": [
