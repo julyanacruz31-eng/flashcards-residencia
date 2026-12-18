@@ -7785,6 +7785,16 @@
       "back": "• <strong>Causa mais comum no delgado:</strong> <strong>Bridas / aderências</strong> (2º = hérnias) | <em>(No cólon: 1º = câncer colorretal, 2º = volvo!)</em>.<br>• <strong>Gabarito (D): Tratamento conservador inicial (24–48h)</strong> = jejum + hidratação EV + correção de eletrólitos (K⁺) + <strong>SNG aberta</strong> + observação seriada (~70–80% resolvem!). <em>Bônus: Gastrografina (contraste hidrossolúvel) tem valor diagnóstico e terapêutico!</em><br>• <strong>Indicações de CIRURGIA IMEDIATA (sinais de estrangulamento/isquemia):</strong> <strong>peritonite</strong> (defesa/DB+), <strong>febre</strong>, taquicardia persistente, <strong>leucocitose</strong>, <strong>acidose metabólica / lactato ↑</strong>, <strong>alça fechada</strong>, hérnia estrangulada ou <strong>falha do conservador após 48–72h</strong>!",
       "mnemonic": "Delgado + cirurgia prévia + SEM peritonite = BRIDAS → Conservador 24–48h (Jejum + Hidratação + SNG + Gastrografina)! | Peritonite / Febre / Lactato ↑ / Alça fechada = CIRURGIA IMEDIATA!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q32 — Cirurgia ✅)"
+    },
+    {
+      "id": 1291,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q33: Volvo de Sigmoide ('Grão de Café') vs Volvo de Ceco & Síndrome de Ogilvie",
+      "front": "Idosa com constipação crônica + distensão abdominal + RX com sinal do 'grão de café' em sigmoide SEM peritonite: qual a conduta inicial e a conduta definitiva depois? Como diferenciar a conduta no Volvo de Ceco e na Síndrome de Ogilvie?",
+      "back": "• <strong>Gabarito (E): Colonoscopia / Retossigmoidoscopia descompressiva + passagem de sonda retal!</strong><br>  – <strong>Volvo de Sigmoide SEM peritonite/isquemia:</strong> descompressão endoscópica + sonda retal → depois, <strong>sigmoidectomia eletiva na mesma internação</strong> (alta recorrência!).<br>  – <strong>Volvo de Sigmoide COM peritonite/necrose/instabilidade:</strong> <strong>cirurgia de urgência (Hartmann)</strong>!<br>• <strong>2 Diferenciais Clássicos FGV:</strong><br>  – <strong>Volvo de Ceco:</strong> <strong>NÃO</strong> faz endoscopia descompressiva → <strong>CIRURGIA DIRETA</strong> (hemicolectomia direita!).<br>  – <strong>Síndrome de Ogilvie (pseudo-obstrução colônica aguda):</strong> acamado/UTI, sem obstrução mecânica (risco de perfuração se ceco &gt; 10–12 cm) → suporte + corrigir eletrólitos + <strong>NEOSTIGMINA EV</strong> (monitor cardíaco + atropina à beira-leito por bradicardia!).",
+      "mnemonic": "Volvo Sigmoide sem peritonite = Colonoscopia descompressiva + sonda retal (depois sigmoidectomia eletiva)! | Com peritonite = Hartmann | Volvo Ceco = Cirurgia direta! | Ogilvie = Neostigmina!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q33 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
