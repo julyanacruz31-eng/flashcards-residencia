@@ -8225,6 +8225,16 @@
       "back": "• <strong>Gabarito (B): Níveis elevados de hCG!</strong> (A <strong>subunidade α do hCG é idêntica à do TSH</strong> → estimula o receptor de TSH → <strong>hipertireoidismo</strong>, hiperêmese, pré-eclâmpsia &lt; 20 sem e <strong>cistos tecaluteínicos</strong> [NÃO operar!]).<br>• <strong>Mola Completa vs Parcial:</strong> Completa = 46,XX (paterno), <em>sem feto</em>, 'tempestade de neve', maior risco de NTG (~15–20%) | Parcial = triploide (69,XXY), <em>com feto</em>.<br>• <strong>Tratamento:</strong> <strong>Vácuo-aspiração / AMIU</strong> (<em>evitar misoprostol</em> → risco de embolização!) + Anti-D se Rh (−).<br>• <strong>Seguimento pós-molar:</strong> <strong>β-hCG SEMANAL</strong> até 3 negativos seguidos → <strong>MENSAL por 6 meses</strong> + <strong>ACO</strong> (<em>evitar DIU até negativar!</em>).<br>• <strong>Critérios de NTG (quimioterapia — Metotrexato):</strong> <strong>Platô ≥ 3 semanas</strong> (4 medidas) | <strong>Subida ≥ 10% em ≥ 2 semanas</strong> (3 medidas) | <strong>Positivo &gt; 6 meses</strong> | Coriocarcinoma / metástase (pulmão!).",
       "mnemonic": "Mola = hCG ↑↑ (subunidade α = TSH → Hipertireoidismo!) → Vácuo/AMIU (sem miso!) → β-hCG semanal até 3 neg + ACO! | NTG = Platô 3 sem (4x) ou Subida 2 sem (3x) → Metotrexato!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q70 — GO ✅)"
+    },
+    {
+      "id": 1335,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Revisão: As 3 Conjugatas do Estreito Superior (Diagonal − 1,5 cm = Obstétrica) + Estreito Médio e Inferior",
+      "front": "Qual conjugata medimos clinicamente no toque vaginal? Como calcular a Conjugata Obstétrica (soma ou subtrai, e quantos cm)? Quais as medidas das 3 conjugatas do estreito superior e os pontos-chave do estreito médio e inferior?",
+      "back": "• <strong>Fórmula de Ouro:</strong> <strong>Conjugata Obstétrica = Conjugata Diagonal − 1,5 cm!</strong> (<em>SUBTRAI 1,5 cm, não 2,5!</em>).<br>• <strong>As 3 Conjugatas do Estreito Superior (todas até o promontório sacral):</strong><br>  1. <strong>Conjugata Anatômica:</strong> borda <strong>superior</strong> do púbis → promontório (~<strong>11 cm</strong>).<br>  2. <strong>Conjugata Obstétrica:</strong> face <strong>posterior (interna)</strong> do púbis → promontório (~<strong>10,5 cm</strong>) — <em>MENOR diâmetro real por onde o bebê passa!</em> (Se &lt; 10 cm = estreitamento pélvico!).<br>  3. <strong>Conjugata Diagonal:</strong> borda <strong>inferior</strong> do púbis → promontório (~<strong>12 cm</strong>) — <em>ÚNICA medida no toque vaginal!</em><br>• <strong>Estreito Médio:</strong> menor diâmetro = <strong>biespinha ciática</strong> (~10–10,5 cm) → espinhas isquiáticas = <strong>Plano 0 de De Lee</strong>!<br>• <strong>Estreito Inferior:</strong> <strong>Conjugata Exitus</strong> = 9,5 cm → sobe para <strong>11 cm</strong> pela <strong>retropulsão do cóccix</strong>!",
+      "mnemonic": "Mede no toque = DIAGONAL (~12 cm) | SUBTRAI 1,5 cm = OBSTÉTRICA (~10,5 cm — espaço real!) | Estreito Médio = Espinhas isquiáticas (Plano 0 de De Lee) | Estreito Inferior = Retropulsão do cóccix (9,5 → 11 cm)!",
+      "source": "FGV — Revisão de Dúvidas (Bacia Obstétrica / Conjugatas)"
     }
   ],
   "brilho_tables": [
