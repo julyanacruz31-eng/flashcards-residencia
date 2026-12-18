@@ -8335,6 +8335,206 @@
       "back": "• <strong>Gabarito (B): Mastectomia bilateral redutora de risco!</strong> (Reduz risco de Ca de mama em <strong>~90–95%</strong>!).<br>• <strong>Por que NÃO as outras (FGV — níveis de prevenção!):</strong><br>  – <strong>(A/E) RM anual (≥ 25a) e Mamografia anual (≥ 30a):</strong> são rastreamento = <strong>prevenção SECUNDÁRIA</strong> (<em>não primária!</em>).<br>  – <strong>(D) Salpingo-ooforectomia bilateral redutora de risco:</strong> indicada após prole (<strong>BRCA1: 35–40a | BRCA2: 40–45a</strong>) — principal prevenção contra <strong>Ca de ovário/tuba</strong>.<br>  – <strong>(C) Tamoxifeno:</strong> eficácia limitada no BRCA1 (tumores geralmente <strong>triplo-negativos / RE−</strong>!).",
       "mnemonic": "BRCA1 — Prevenção PRIMÁRIA mama = Mastectomia bilateral redutora de risco (~90–95%)! | Rastreio (RM ≥25a / MMG ≥30a) = SECUNDÁRIA! | Ovário = Salpingo-ooforectomia (BRCA1 35–40a / BRCA2 40–45a)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q80 — GO ✅)"
+    },
+    {
+      "id": 1346,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q81: Política Nacional de Vigilância em Saúde (PNVS 2018) — As 4 Vigilâncias",
+      "front": "Quais são as 4 grandes ações/componentes da Política Nacional de Vigilância em Saúde (PNVS, 2018) no Brasil? O que compete à Vigilância Sanitária (ANVISA) vs Epidemiológica vs Ambiental vs Saúde do Trabalhador?",
+      "back": "• <strong>Gabarito (B): Vigilância Epidemiológica + Vigilância Ambiental + Vigilância em Saúde do Trabalhador + Vigilância Sanitária!</strong> (Resolução CNS nº 588/2018).<br>• <strong>Resumo de cada uma:</strong><br>  1. <strong>Epidemiológica:</strong> doenças/agravos, surtos, notificação compulsória, investigação.<br>  2. <strong>Sanitária (ANVISA):</strong> bens, produtos, medicamentos, alimentos, serviços de saúde.<br>  3. <strong>Ambiental:</strong> água, solo, ar, vetores, poluentes.<br>  4. <strong>Saúde do Trabalhador (CEREST):</strong> acidentes/doenças ocupacionais.",
+      "mnemonic": "PNVS = E – S – A – T: Epidemiológica, Sanitária, Ambiental e do Trabalhador!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q81 — Preventiva ✅)"
+    },
+    {
+      "id": 1347,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q82: Rastreamento do Câncer de Colo do Útero no Brasil (INCA — Citologia Oncótica 25–64 anos)",
+      "front": "Qual a faixa etária e periodicidade clássica do rastreamento do câncer de colo do útero por CITOLOGIA no Brasil (INCA/MS)? Quando encerrar aos 64 anos e qual a diferença para o novo rastreamento por DNA-HPV?",
+      "back": "• <strong>Gabarito (C): Início aos 25 anos, e a cada 3 anos após 2 exames anuais normais consecutivos!</strong> (Mulheres que já tiveram atividade sexual).<br>• <strong>Encerramento aos 64 anos:</strong> se tiver pelo menos <strong>2 exames negativos consecutivos nos últimos 5 anos</strong>.<br>• <strong>Pegadinhas eliminadas:</strong> (A) não começa aos 21 anos nem sem vida sexual; (B) não é anual p/ sempre; (D) rastreamento é para <strong>ASSINTOMÁTICAS</strong> (sintomática = investigação diagnóstica!); (E) não encerra aos 50 anos.<br>• <strong>Comparativo novo DNA-HPV:</strong> 25–64a, negativo = a cada <strong>5 anos</strong> | 16/18 = Colposcopia direta | Não 16/18 = Citologia reflexa.",
+      "mnemonic": "Citologia colo (INCA): 25 a 64 anos | 2 anuais normais → a cada 3 anos! | DNA-HPV negativo → a cada 5 anos! | Rastreamento = ASSINTOMÁTICAS!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q82 — Preventiva ✅)"
+    },
+    {
+      "id": 1348,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q83: Avaliação Funcional do Idoso (AIVD / Lawton vs ABVD / Katz vs MEEM)",
+      "front": "Idoso de 75 anos com perda de memória e dificuldade nas atividades diárias: qual escala/abordagem avalia a CAPACIDADE FUNCIONAL? Diferencie AIVD (Lawton), ABVD (Katz) e MEEM!",
+      "back": "• <strong>Gabarito (C): Avaliar a capacidade funcional através das Atividades Instrumentais da Vida Diária (AIVD)!</strong><br>• <strong>Escalas clássicas da Geriatria (FGV):</strong><br>  – <strong>AIVD (Escala de Lawton):</strong> tarefas mais complexas/autonomia na comunidade (dinheiro, remédios, compras, transporte, telefone) → <strong>perdem-se PRIMEIRO!</strong><br>  – <strong>ABVD (Escala de Katz):</strong> autocuidado básico (banho, vestir, vaso sanitário, transferência, continência, alimentação) → perdem-se mais tarde!<br>  – <strong>MEEM (Miniexame do Estado Mental — Letra B):</strong> avalia <strong>COGNIÇÃO</strong> (rastreio cognitivo), <em>não</em> capacidade funcional!",
+      "mnemonic": "Capacidade FUNCIONAL = AIVD (Lawton — dinheiro/remédios, perde 1º!) e ABVD (Katz — banho/comer)! | MEEM = COGNIÇÃO!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q83 — Preventiva ✅)"
+    },
+    {
+      "id": 1349,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q84: Rastreamento de Osteoporose (DXA ≥ 65a Mulheres / ≥ 70a Homens & Cortes de T-Score)",
+      "front": "Quando indicar rastreamento de osteoporose com densitometria óssea (DXA) em mulheres pós-menopáusicas (e homens)? Quais os cortes oficiais de T-score (normal, osteopenia, osteoporose) e a droga de 1ª escolha?",
+      "back": "• <strong>Gabarito (D): A partir dos 65 anos, ou antes se houver fatores de risco!</strong><br>  – <strong>Mulheres:</strong> <strong>≥ 65 anos</strong> (ou pós-menopausa &lt; 65a com fatores de risco: baixo peso, tabagismo, corticoide crônico, fratura prévia, HF de quadril).<br>  – <strong>Homens:</strong> <strong>≥ 70 anos</strong> (ou antes se fatores de risco).<br>• <strong>Critérios OMS (T-score na DXA):</strong><br>  – <strong>Normal:</strong> ≥ −1,0 | <strong>Osteopenia:</strong> −1,0 a −2,4 | <strong>Osteoporose:</strong> <strong>≤ −2,5</strong>! (Fratura por fragilidade = osteoporose grave independente do T-score!).<br>• <strong>1ª escolha:</strong> <strong>Bisfosfonatos</strong> (alendronato VO em jejum c/ água + não deitar por 30 min) + Cálcio e Vitamina D!",
+      "mnemonic": "DXA: Mulher ≥ 65a | Homem ≥ 70a (ou antes se FR!) | T-score ≤ −2,5 = Osteoporose → Bisfosfonato + Ca + Vit D!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q84 — Preventiva ✅)"
+    },
+    {
+      "id": 1350,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q85 [ERRO]: Regionalização e Hierarquização do SUS (Complexidade Crescente & Integralidade)",
+      "front": "Qual o objetivo principal da REGIONALIZAÇÃO do SUS (Decreto 7.508/2011)? Diferencie Regionalização/Hierarquização de Descentralização e Participação Social!",
+      "back": "• <strong>Gabarito (B): Organizar a atenção à saúde por complexidade crescente, garantindo INTEGRALIDADE!</strong><br>• <strong>Por que NÃO as outras (pegadinhas de diretriz organizativa!):</strong><br>  – <strong>(A) Descentralização:</strong> redistribuir poder/recursos para estados e municípios (<em>direção única em cada esfera</em> — NÃO 'centralizar'!).<br>  – <strong>(C) Concentrar alta complexidade só nas capitais:</strong> OPOSTO da regionalização (a ideia é formar <strong>Regiões de Saúde</strong> descentralizadas pelo interior!).<br>  – <strong>(D) Participação social (Conselhos de Saúde):</strong> é <strong>Controle Social</strong> (Lei 8.142/90), não regionalização.<br>  – <strong>(E) Privatização:</strong> oposto do caráter público do SUS.<br>• <strong>Decreto 7.508/2011 — Região de Saúde (mínimo obrigatório):</strong> APS + Urgência/Emergência + Atenção Psicossocial + Atenção Ambulatorial Especializada/Hospitalar + Vigilância em Saúde!",
+      "mnemonic": "Regionalização/Hierarquização = Organizar por COMPLEXIDADE CRESCENTE em Regiões de Saúde → garante INTEGRALIDADE! | Descentralização = município/estado | Controle Social = Conselhos!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q85 — Preventiva — ERRO 🔴)"
+    },
+    {
+      "id": 1351,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q86: Conselhos de Saúde vs Conferências de Saúde (Lei 8.142/1990 — Paridade 50/25/25)",
+      "front": "Quais as características dos Conselhos de Saúde segundo a Lei 8.142/90? Como se divide a composição paritária (50/25/25) e qual a diferença entre Conselho de Saúde e Conferência de Saúde?",
+      "back": "• <strong>Gabarito (C): Caráter permanente e deliberativo, com composição paritária!</strong><br>• <strong>Composição Paritária:</strong> <strong>50% representantes dos USUÁRIOS</strong> | <strong>25% trabalhadores de saúde</strong> | <strong>25% gestores e prestadores</strong>!<br>• <strong>Conselho vs Conferência (Lei 8.142/90 — FGV AMA!):</strong><br>  – <strong>Conselho de Saúde:</strong> <strong>PERMANENTE</strong> (reuniões mensais) + <strong>deliberativo</strong> (fiscaliza execução, aprova planos/relatórios de gestão) + existe nas <strong>3 esferas</strong> (federal, estadual, municipal).<br>  – <strong>Conferência de Saúde:</strong> reúne-se a cada <strong>4 anos</strong> (propõe diretrizes da política de saúde).",
+      "mnemonic": "Conselho = PERMANENTE + Deliberativo + Paritário (50% Usuários / 25% Trabalhadores / 25% Gestores) nas 3 esferas! | Conferência = a cada 4 ANOS!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q86 — Preventiva ✅)"
+    },
+    {
+      "id": 1352,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q87: Rastreamento de Câncer de Mama (40 anos — Atualização MS 2025/SBM/FEBRASGO vs INCA Clássico)",
+      "front": "Mulher de 40 anos com história familiar em tia materna (parente de 2º grau — risco habitual): qual o rastreamento segundo o enunciado da atualização do MS (e SBM/FEBRASGO) vs a recomendação clássica antiga do INCA? E quem é considerado alto risco?",
+      "back": "• <strong>Gabarito (D): Iniciar mamografia anual a partir dos 40 anos!</strong> (O próprio enunciado avisa que o MS atualizou as diretrizes diante do aumento de casos em mulheres mais jovens — alinhando-se a SBM/FEBRASGO!).<br>• <strong>Atenção nas provas (compare as 2 referências!):</strong><br>  – <strong>Nova diretriz MS (2025) / SBM / FEBRASGO:</strong> rastreamento a partir dos <strong>40 anos</strong> (SBM/FEBRASGO = anual dos 40 aos 74a!).<br>  – <strong>INCA clássico antigo:</strong> mamografia <strong>bienal de 50 a 69 anos</strong> (se a questão NÃO citar mudança de 2025!).<br>• <strong>Alto risco (não é o caso de tia materna = 2º grau!):</strong> mutação BRCA1/2, parente de <strong>1º grau</strong> (mãe/irmã/filha) &lt; 50a ou bilateral, radioterapia torácica jovem → <strong>RM + MMG precoces</strong>!",
+      "mnemonic": "Tia materna = 2º grau (NÃO é alto risco → sem RM/BRCA!) | MS 2025 / SBM / FEBRASGO = MMG ≥ 40 anos! | INCA antigo = Bienal 50–69a!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q87 — Preventiva ✅)"
+    },
+    {
+      "id": 1353,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q88: Pré-Natal no SUS — PHPN & Rede Cegonha (Mínimo de 6 Consultas & Exames Obrigatórios)",
+      "front": "Segundo o PHPN e a Rede Cegonha, qual o número mínimo de consultas de pré-natal (e distribuição por trimestre), além dos exames obrigatórios na abertura do pré-natal?",
+      "back": "• <strong>Gabarito (C): Mínimo de 6 consultas + exames laboratoriais básicos + testagem de ISTs!</strong><br>• <strong>Distribuição clássica (MS):</strong> <strong>1 no 1º trimestre | 2 no 2º trimestre | 3 no 3º trimestre</strong> (+ 1 consulta no puerpério!).<br>  – <em>Periodicidade:</em> mensal até 28s | quinzenal 28–36s | semanal 36s até o parto.<br>• <strong>Exames obrigatórios na 1ª consulta (TS+HIV+S+H+T+U+G):</strong> Tipagem ABO/Rh (+ Coombs indireto se Rh−), Hemograma, Glicemia jejum, EAS/Urocultura, <strong>HIV, Sífilis (TR/VDRL), Hepatite B (HBsAg)</strong>, Toxoplasmose (IgG/IgM), Hepatite C (atualizado!).<br>• <em>Obs.: OMS sugere 8 contatos, mas PHPN/MS cobra <strong>mínimo de 6 consultas!</strong></em>",
+      "mnemonic": "PHPN/MS = MÍNIMO 6 CONSULTAS (1 no 1º tri + 2 no 2º + 3 no 3º)! | + Puerpério + Exames básicos + ISTs (HIV, Sífilis, Hep B/C)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q88 — Preventiva ✅)"
+    },
+    {
+      "id": 1354,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q89: Tratamento Inicial do DM2 (Metformina vs Quando Associar iSGLT2 / GLP-1)",
+      "front": "Homem 54a, IMC 30, DM2 recente (HbA1c 8,1%), SEM comorbidades: qual o fármaco de 1ª escolha? Quando entrar direto com iSGLT2 ou agonista de GLP-1?",
+      "back": "• <strong>Gabarito (B): METFORMINA</strong> (associada a mudança de estilo de vida)!<br>• <strong>Quando escolher outra classe logo de início (SBD/ADA — FGV):</strong><br>  – <strong>iSGLT2 (dapa/empagliflozina):</strong> se <strong>Insuficiência Cardíaca (IC)</strong> ou <strong>Doença Renal Crônica (DRC / albuminúria)</strong> — proteção cardiorrenal independente da HbA1c!<br>  – <strong>Agonista de GLP-1 (semaglutida/liraglutida):</strong> se <strong>doença aterosclerótica estabelecida</strong> ou necessidade importante de <strong>perda de peso</strong>.<br>  – <strong>Insulina:</strong> se sintomas catabólicos francos, perda ponderal intensa, <strong>HbA1c ≥ 10%</strong> ou glicemia ≥ 300 mg/dL!<br>• <em>Cuidado:</em> Metformina contraindicada se <strong>TFG &lt; 30 mL/min</strong> (risco de acidose lática!).",
+      "mnemonic": "DM2 sem comorbidades + HbA1c <10% = METFORMINA! | IC ou DRC = iSGLT2! | DAC/Peso = GLP-1! | Catabolismo ou HbA1c ≥10% = INSULINA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q89 — Preventiva ✅)"
+    },
+    {
+      "id": 1355,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q90: Anti-Hipertensivo de Escolha em DM2 + DRC (IECA/BRA — Nefroproteção)",
+      "front": "Mulher 60a com HAS (148x92) + DM2 + TFG 58 mL/min: qual a melhor classe anti-hipertensiva? Qual o mecanismo de nefroproteção, a queda tolerada de creatinina e o que é PROIBIDO associar?",
+      "back": "• <strong>Gabarito (C): Inibidores da ECA (IECA)</strong> (ou BRA se tosse seca/angioedema!).<br>• <strong>Por que protege o rim?</strong> Vasodilata a <strong>arteríola EFERENTE</strong> → reduz pressão intraglomerular → <strong>reduz albuminúria e retarda progressão da DRC</strong>!<br>• <strong>Cuidados de prova:</strong><br>  – Queda leve e inicial da TFG / subida de creatinina <strong>≤ 30%</strong> é <strong>ESPERADA</strong> (não suspender!). Suspender se Cr subir &gt; 30% ou hipercalemia refratária.<br>  – <strong>PROIBIDO:</strong> associar <strong>IECA + BRA</strong> juntos (duplo bloqueio → ↑ IRA e hipercalemia sem benefício!).<br>  – <em>Também contraindicados na gestação (teratogênicos)!</em>",
+      "mnemonic": "HAS + DM2 + DRC (TFG 58 / albuminúria) = IECA (ou BRA)! | Vasodilata EFERENTE | Cr sobe ≤ 30% = normal | NUNCA IECA + BRA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q90 — Preventiva ✅)"
+    },
+    {
+      "id": 1356,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q91: Retinopatia Diabética (Não Proliferativa vs Proliferativa — Prevenção e Conduta)",
+      "front": "Mulher com DM2 há 12 anos, HbA1c 7,8%, PA 136x84 e retinopatia diabética não proliferativa: qual a estratégia mais eficaz para retardar a progressão? Diferencie Retinopatia Não Proliferativa vs Proliferativa!",
+      "back": "• <strong>Gabarito (B): Intensificar o controle glicêmico e pressórico!</strong> (Única medida preventiva mais eficaz para frear complicações microvasculares — UKPDS/DCCT!).<br>• <strong>Retinopatia Diabética (FGV):</strong><br>  – <strong>Não Proliferativa (RDNP):</strong> microaneurismas (achado mais precoce!), hemorragias em chama de vela, exsudatos duros/algodonosos → controle estrito de <strong>HbA1c (&lt; 7%) + PA</strong>.<br>  – <strong>Proliferativa (RDP):</strong> <strong>NEOVASCULARIZAÇÃO</strong> (pelo VEGF!) → risco de hemorragia vítrea / descolamento tracional → <strong>anti-VEGF intravítreo / fotocoagulação a laser</strong>!<br>• <em>Rastreio de fundo de olho:</em> DM2 = <strong>ao diagnóstico</strong> (anual) | DM1 = <strong>5 anos após diagnóstico</strong> (anual).",
+      "mnemonic": "RDNP = Microaneurismas + Controle glicêmico/pressórico! | RDP = Neovascularização (VEGF) → Anti-VEGF / Laser! | Rastreio: DM2 ao dx | DM1 em 5 anos!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q91 — Preventiva ✅)"
+    },
+    {
+      "id": 1357,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q92 [ERRO]: Atributos da APS (Barbara Starfield) — Longitudinalidade vs Coordenação do Cuidado",
+      "front": "UBS inicia acompanhamento de adolescente com asma leve persistente, revisa o tratamento do PS e agenda seguimento periódico: qual atributo essencial da APS predomina (gabarito oficial)? Diferencie os 4 Essenciais e os 3 Derivados de Barbara Starfield!",
+      "back": "• <strong>Gabarito oficial (C): LONGITUDINALIDADE!</strong> (Enunciado enfatiza: <strong>'inicia acompanhamento ... agendando seguimento periódico'</strong> → vínculo contínuo da equipe com o paciente ao longo do tempo!).<br>• <strong>Os 4 Atributos ESSENCIAIS (Starfield — FGV AMA!):</strong><br>  1. <strong>Acesso de Primeiro Contato:</strong> ser a porta de entrada preferencial.<br>  2. <strong>Longitudinalidade (Q92):</strong> acompanhamento/vínculo <strong>contínuo ao longo do tempo</strong>, independente da doença.<br>  3. <strong>Integralidade:</strong> oferta completa de promoção, prevenção, cura e reabilitação (biopsicossocial).<br>  4. <strong>Coordenação do Cuidado:</strong> integrar/orquestrar o cuidado e informações entre diferentes níveis/serviços (referência/contrarreferência).<br>• <strong>Os 3 Atributos DERIVADOS:</strong> Orientação familiar | Orientação comunitária | Competência cultural!",
+      "mnemonic": "Starfield — 4 Essenciais (ALIC): Acesso | Longitudinalidade (ao longo do tempo!) | Integralidade | Coordenação (integra níveis) || 3 Derivados: Família, Comunidade, Cultura!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q92 — Preventiva — ERRO 🔴)"
+    },
+    {
+      "id": 1358,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q93: Câncer de Próstata — Prevenção Primária vs Rastreamento (Decisão Compartilhada)",
+      "front": "Homem negro de 55 anos, sobrepeso, dieta rica em gorduras saturadas, sem HF de Ca de próstata: qual a medida de PREVENÇÃO PRIMÁRIA mais robusta? Por que NÃO PSA/toque, licopeno ou finasterida?",
+      "back": "• <strong>Gabarito (D): Intervenção no estilo de vida!</strong> (Atividade física, ↓ gorduras saturadas, dieta rica em verduras/frutas/grãos integrais, não fumar e evitar álcool!).<br>• <strong>Por que NÃO as outras:</strong><br>  – <strong>(A) PSA / toque retal:</strong> são rastreamento = <strong>prevenção SECUNDÁRIA</strong>! <em>(MS/INCA: NÃO recomenda rastreamento populacional de rotina — decisão compartilhada após explicar riscos/benefícios!).</em><br>  – <strong>(B) Licopeno / suplementos:</strong> sem evidência conclusiva de prevenção.<br>  – <strong>(C) Finasterida:</strong> não recomendada de rotina (reduz tumores de baixo grau, mas gera controvérsia sobre alto grau e efeitos adversos).<br>  – <strong>(E) Abstenção total de laticínios:</strong> sem recomendação.",
+      "mnemonic": "Prevenção PRIMÁRIA Ca próstata = Estilo de vida saudável! | PSA + toque = SECUNDÁRIA (decisão compartilhada — MS não faz rastreio populacional de rotina)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q93 — Preventiva ✅)"
+    },
+    {
+      "id": 1359,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q94: Objetivo Primordial do Tratamento da Hipertensão Arterial Sistêmica",
+      "front": "Homem 55a, DM2 + dislipidemia + tabagista + PA 160x100: qual o PRINCIPAL objetivo do tratamento da hipertensão arterial (além do valor numérico da PA)?",
+      "back": "• <strong>Gabarito (D): Prevenir complicações cardiovasculares!</strong> (O foco final do tratamento anti-hipertensivo NÃO é apenas baixar um número ou tirar sintomas, mas reduzir <strong>morbimortalidade cardiovascular</strong>: IAM, AVC, IC, doença renal e óbito!).<br>• <strong>Por que D engloba E:</strong> prevenir eventos cardiovasculares engloba e é o objetivo maior (além de ser muito mais abrangente que só 'reduzir risco de DRC' ou 'controlar sintomas', já que HAS costuma ser assintomática!).",
+      "mnemonic": "Objetivo PRINCIPAL de tratar HAS = PREVENIR COMPLICAÇÕES CARDIOVASCULARES (morbimortalidade: IAM, AVC, IC, DRC)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q94 — Preventiva ✅)"
+    },
+    {
+      "id": 1360,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q95: Os 5 Principais Delineamentos Epidemiológicos (Coorte, Caso-Controle, Transversal, Ecológico & Ensaio Clínico)",
+      "front": "Pesquisadores comparam expostos vs não expostos a agrotóxicos e os acompanham por 10 anos medindo casos novos de linfoma: qual o estudo e sua principal medida? Compare os 5 delineamentos clássicos (Transversal, Caso-Controle, Coorte, Ecológico e Ensaio Clínico)!",
+      "back": "• <strong>Gabarito (C): COORTE → permite estimar INCIDÊNCIA e RISCO RELATIVO (RR)!</strong> (Parte da <strong>exposição</strong> → acompanha no tempo até o <strong>desfecho</strong>!).<br>• <strong>Os outros 4 delineamentos (FGV):</strong><br>  – <strong>Transversal (Letra A):</strong> 'fotografia' no tempo → mede <strong>PREVALÊNCIA</strong> (<em>NÃO</em> estabelece causalidade/temporalidade!).<br>  – <strong>Caso-Controle (Letra B):</strong> parte do <strong>desfecho</strong> → mede <strong>ODDS RATIO (OR)</strong>; ótimo para <strong>doenças raras</strong>!<br>  – <strong>Ecológico (Letra D):</strong> unidade = <strong>população/agregado</strong> → risco de <strong>falácia ecológica</strong>!<br>  – <strong>Ensaio Clínico Randomizado (Letra E):</strong> intervenção + randomização (melhor evidência de causalidade — <em>mas não controla 'completamente' todos os vieses/confundidores!</em>).",
+      "mnemonic": "Coorte = Exposição → Tempo → Desfecho (INCIDÊNCIA + RR) | Caso-controle = Doença rara (OR) | Transversal = Foto (Prevalência) | Ecológico = População (Falácia ecológica)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q95 — Preventiva ✅)"
+    },
+    {
+      "id": 1361,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q96: Diferença entre UNACON e CACON no Tratamento Oncológico do SUS",
+      "front": "Qual a diferença oficial entre UNACON (Unidade de Assistência de Alta Complexidade em Oncologia) e CACON (Centro de Assistência de Alta Complexidade em Oncologia) no SUS?",
+      "back": "• <strong>Gabarito (E):</strong><br>  – <strong>UNACON (Unidade):</strong> assistência de alta complexidade com equipe multidisciplinar para os <strong>cânceres MAIS PREVALENTES</strong> no país (não precisa tratar todos!).<br>  – <strong>CACON (Centro):</strong> assistência integral e completa (cirurgia, quimioterapia E radioterapia!) para <strong>TODOS os tipos de câncer</strong>!<br>• <em>Macete:</em> <strong>C</strong>ACON = <strong>C</strong>ompleto (TODOS os cânceres) | <strong>U</strong>NACON = os mais comuns/prevalentes!",
+      "mnemonic": "UNACON = Cânceres mais prevalentes | CACON = Centro COMPLETO → TODOS os tipos de câncer (cirurgia + quimio + radio)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q96 — Preventiva ✅)"
+    },
+    {
+      "id": 1362,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q97: Farmacovigilância na Atenção Primária (Evento Adverso a Medicamento & Vigilância Sanitária)",
+      "front": "Equipe da APS identifica aumento expressivo de quedas em idosos após troca de benzodiazepínicos na rede municipal: qual a ação prioritária? (E por que não suspender abruptamente em todos?)",
+      "back": "• <strong>Gabarito (C): Realizar investigação de farmacovigilância e acionar a Vigilância Sanitária local!</strong> (Notificação no sistema <strong>VigiMed / ANVISA</strong>!).<br>• <strong>Por que NÃO suspender abruptamente (Letra B)?</strong> Risco grave de <strong>síndrome de abstinência a benzodiazepínicos</strong> (ansiedade, insônia rebote, <strong>convulsões!</strong>) → desmame deve ser <strong>gradual</strong> e individualizado!<br>• <strong>Por que não CIATox (Letra A)?</strong> CIATox é orientação emergencial em <strong>intoxicações agudas/acidentes</strong>, não investigação de lote/farmacovigilância populacional.",
+      "mnemonic": "Aumento de evento adverso pós-troca de remédio = FARMACOVIGILÂNCIA + Vigilância Sanitária (VigiMed/ANVISA)! | Benzodiazepínico: NUNCA suspender abrupto (convulsão)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q97 — Preventiva ✅)"
+    },
+    {
+      "id": 1363,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q98: Vacina HPV no PNI — Resgate (15–19a = Dose Única) vs Imunossuprimidos (9–45a = 3 Doses)",
+      "front": "Adolescente de 16 anos imunocompetente não vacinada + paciente transplantado renal de 35 anos não vacinado: qual o esquema de vacina HPV no PNI para cada um?",
+      "back": "• <strong>Gabarito (B): Adolescente de 16 anos = DOSE ÚNICA (estratégia de resgate) | Transplantado renal de 35 anos = 3 DOSES (0, 2 e 6 meses)!</strong><br>• <strong>Resumo definitivo HPV no PNI (caiu 2x na mesma prova — Q44 e Q98!):</strong><br>  – <strong>Rotina 9–14 anos (meninos e meninas):</strong> <strong>Dose única</strong>.<br>  – <strong>Resgate 15–19 anos (imunocompetentes):</strong> <strong>Dose única</strong>!<br>  – <strong>Imunossuprimidos 9–45 anos (HIV, transplantados, oncológicos):</strong> <strong>3 doses (0, 2 e 6 meses)</strong>!<br>  – <strong>Violência sexual:</strong> 9–14a = 2 doses | 15–45a = 3 doses | <strong>PrEP (15–45a) &amp; PRR:</strong> 3 doses.",
+      "mnemonic": "HPV PNI: 9–14a rotina OU 15–19a resgate = DOSE ÚNICA! | Imunossuprimido 9–45a (transplante/HIV/onco) = 3 DOSES (0, 2 e 6m)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q98 — Preventiva ✅)"
+    },
+    {
+      "id": 1364,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q99: Ganho de Peso Recomendado na Gestação por IMC Pré-Gestacional (IOM / MS)",
+      "front": "Qual o ganho de peso total recomendado na gestação para mulher com IMC pré-gestacional entre 25 e 30 kg/m² (sobrepeso)? Cite os 4 valores da tabela completa (Baixo peso, Eutrófica, Sobrepeso e Obesidade)!",
+      "back": "• <strong>Gabarito (C): 7,0 a 11,5 kg!</strong> (IMC 25–29,9 = <strong>Sobrepeso</strong>!).<br>• <strong>Tabela Completa (IOM / Ministério da Saúde — FGV AMA!):</strong><br>  – <strong>Baixo peso (&lt; 18,5):</strong> <strong>12,5 a 18,0 kg</strong>.<br>  – <strong>Eutrófica (18,5–24,9):</strong> <strong>11,5 a 16,0 kg</strong>.<br>  – <strong>Sobrepeso (25–29,9 — Q99):</strong> <strong>7,0 a 11,5 kg</strong>.<br>  – <strong>Obesidade (≥ 30):</strong> <strong>5,0 a 9,0 kg</strong>.<br>• <em>Obs.:</em> no 1º trimestre espera-se ganho de apenas ~0,5 a 2,0 kg (nunca dieta para emagrecer na gestação!).",
+      "mnemonic": "Ganho peso gestação: Baixo (<18,5) = 12,5–18 | Normal = 11,5–16 | Sobrepeso (25–30) = 7–11,5 | Obesa (≥30) = 5–9!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q99 — Preventiva ✅)"
+    },
+    {
+      "id": 1365,
+      "area": "preventiva",
+      "category": "preventiva",
+      "topic": "Mackenzie Q100: Faringoamigdalite Estreptocócica (Penicilina Benzatina DU IM, Critérios de Centor & Alergia)",
+      "front": "Mulher de 25 anos com faringoamigdalite estreptocócica confirmada, sem alergias: qual o tratamento de 1ª escolha? Qual alternativa usar em alergia à penicilina, qual o prazo para prevenir Febre Reumática e quais os 4 critérios de Centor?",
+      "back": "• <strong>Gabarito (C): PENICILINA BENZATINA, dose única IM!</strong> (<em>Alternativa VO:</em> Amoxicilina por 10 dias!).<br>• <strong>Por que tratar (até o 9º dia de sintomas)?</strong> Principalmente para <strong>PREVENIR FEBRE REUMÁTICA</strong> (<em>não previne GNPE!</em>) e reduzir abscesso periamigdaliano.<br>• <strong>Se alergia à penicilina:</strong> Macrolídeo (ex.: Azitromicina 5d ou Claritromicina) ou Clindamicina.<br>• <strong>4 Critérios de Centor (+ idade):</strong> (1) <strong>Febre</strong> (&gt;38°C); (2) <strong>Exsudato tonsilar</strong>; (3) <strong>Linfonodomegalia cervical anterior dolorosa</strong>; (4) <strong>AUSÊNCIA de tosse</strong>! (<em>+1 se 3–14a | 0 se 15–44a | −1 se ≥45a</em>).",
+      "mnemonic": "Faringite estrepto = Penicilina Benzatina DU IM (ou Amoxi 10d) → previne FEBRE REUMÁTICA (até 9º dia)! | Centor: Febre + Exsudato + Linfonodo anterior + SEM tosse!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q100 — Preventiva ✅)"
     }
   ],
   "brilho_tables": [
