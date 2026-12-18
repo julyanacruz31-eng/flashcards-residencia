@@ -7845,6 +7845,16 @@
       "back": "• <strong>1) SCA Primária (problema DENTRO do abdome/pelve):</strong><br>  – <strong>Trauma abdominal grave / hemoperitônio</strong> (especialmente pós-controle de danos com compressas!).<br>  – <strong>Pancreatite aguda grave</strong> (edema retroperitoneal + ascite + íleo).<br>  – <strong>Ruptura de aneurisma de aorta abdominal (AAA)</strong> (hematoma retroperitoneal).<br>  – <strong>Peritonite difusa / ascite tensa</strong>.<br>  – <strong>Distensão intestinal maciça</strong> (obstrução / Síndrome de Ogilvie).<br>• <strong>2) SCA Secundária (problema FORA do abdome — vilão: excesso de volume!):</strong><br>  – <strong>Grande queimado</strong> (ressuscitação volêmica maciça + escara rígida!).<br>  – <strong>Sepse / choque séptico</strong> com <strong>balanço hídrico muito positivo</strong> (edema visceral!).<br>• <strong>3) Redução da complacência da parede:</strong> fechamento abdominal sob tensão (por isso usar <strong>abdome aberto</strong> no controle de danos!), queimadura circunferencial de tronco e obesidade mórbida.",
       "mnemonic": "SCA Primária = Trauma/Hemoperitônio, Pancreatite grave, AAA roto, Ascite tensa, Ogilvie! | SCA Secundária = Grande Queimado + Sepse com excesso de cristaloide!",
       "source": "FGV — Revisão de Dúvidas (Causas de HIA/SCA)"
+    },
+    {
+      "id": 1297,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q35: Deficiência de Vitamina B12 Pós-Bariátrica (Sleeve) vs Ácido Fólico & Tiamina (Wernicke)",
+      "front": "Paciente 2 anos após Sleeve gástrico com anemia macrocítica + glossite + parestesias e dificuldade de marcha: qual a deficiência e por quê? Como diferenciar B12 vs Ácido Fólico — e qual a deficiência clássica dos vômitos pós-bariátrica?",
+      "back": "• <strong>Gabarito (D): Deficiência de Vitamina B12!</strong><br>  – <strong>Mecanismo no Sleeve:</strong> ressecção gástrica → ↓ células parietais → ↓ <strong>fator intrínseco</strong> e HCl → má absorção de B12 no íleo terminal (estoque hepático dura 2–4 anos!).<br>• <strong>Vitamina B12 vs Ácido Fólico (FGV):</strong><br>  – Ambos dão <strong>anemia megaloblástica</strong> (VCM ↑ + neutrófilos hipersegmentados) + <strong>homocisteína ↑</strong>.<br>  – <strong>SÓ A B12</strong> dá <strong>sintomas neurológicos</strong> (cordão posterior: parestesias/ataxia) e eleva o <strong>Ácido Metilmalônico</strong>! <em>(Folato isolado mascara anemia e agrava o quadro neurológico!)</em>.<br>• <strong>Outras deficiências pós-bariátrica (FGV):</strong><br>  – <strong>Vômitos recorrentes + confusão + ataxia + oftalmoplegia:</strong> <strong>Tiamina (B1) → Wernicke</strong> (repor Tiamina EV <strong>ANTES da glicose!</strong>).<br>  – <strong>Ferro / Cálcio / Vit D:</strong> clássicas do <strong>Bypass em Y-de-Roux</strong> (pula o duodeno!).",
+      "mnemonic": "Pós-Sleeve + Macrocítica + Glossite + Neuro = B12 (↑ Metilmalônico)! | Folato = SEM neuro! | Vômitos pós-bariátrica + confusão/ataxia/oftalmoplegia = Tiamina (B1) ANTES da glicose!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q35 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
