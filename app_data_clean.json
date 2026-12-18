@@ -7985,6 +7985,16 @@
       "back": "• <strong>Gabarito (E): INICIAR TRATAMENTO PREVENTIVO PARA TUBERCULOSE (TPT / ILTB)!</strong><br>• <strong>Regra ATUAL do MS (pegadinha mortal!):</strong><br>  – Corte ÚNICO para contato de TB pulmonar (criança ou adulto) = <strong>PT ≥ 5 mm, INDEPENDENTEMENTE DA VACINAÇÃO COM BCG!</strong> <em>(A regra antiga de ≥ 10 mm se BCG &lt; 2 anos CAIU!)</em>.<br>  – <strong>PT ≥ 5 mm</strong> (assintomático + RX normal) → <strong>Trata ILTB/TPT!</strong><br>  – <strong>PT &lt; 5 mm</strong> → <strong>Repete PT em 8 semanas</strong> (conversão = aumento ≥ 10 mm).<br>• <strong>Esquemas de TPT (ILTB) no Brasil:</strong><br>  – <strong>&lt; 2 anos (como Q47) / &lt; 10 anos:</strong> preferir <strong>4R (Rifampicina 4 meses)</strong>!<br>  – <strong>≥ 2 anos:</strong> <strong>3HP</strong> (Isoniazida + Rifapentina 1x/sem por 3 meses = 12 doses) ou 4R.<br>  – <em>Alternativa:</em> 6H ou 9H (Isoniazida 6–9 meses).<br>• <strong>Bônus RN de mãe bacilífera (QP primária):</strong> <strong>NÃO faz BCG ao nascer</strong> → trata 3 meses → faz PT: se ≥ 5 mm completa TPT (sem BCG); se &lt; 5 mm suspende e aplica BCG!",
       "mnemonic": "Contato de TB (assintomático + RX normal): PT ≥ 5 mm (INDEPENDENTE DA BCG!) = TRATA ILTB! | Só repete PT em 8 sem se < 5 mm! | < 2 anos = 4R (Rifampicina 4m)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q47 — Pediatria — ERRO 🔴)"
+    },
+    {
+      "id": 1311,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q48: Coqueluche (Azitromicina 5 Dias, Linfocitose, Estenose Pilórica & dTpa na Gestante)",
+      "front": "Lactente de 2 meses com coqueluche confirmada: qual o antibiótico de 1ª escolha e por quantos dias? Qual o achado clássico no hemograma, por que evitar eritromicina em lactentes jovens, qual o isolamento e como prevenir no RN?",
+      "back": "• <strong>Gabarito (B): Azitromicina por 5 DIAS!</strong> (1ª escolha para tratamento E quimioprofilaxia — atenção: <strong>5 dias</strong>, não 3!).<br>• <strong>4 Carimbos da Coqueluche (<em>Bordetella pertussis</em> — FGV):</strong><br>  1. <strong>Hemograma clássico:</strong> <strong>LEUCOCITOSE EXTREMA + LINFOCITOSE</strong> (bactéria que dá linfocitose!).<br>  2. <strong>Lactentes &lt; 3 meses:</strong> podem abrir com <strong>apneia e cianose</strong> (sem guincho!) → internação obrigatória!<br>  3. <strong>Por que evitar Eritromicina em lactentes jovens?</strong> Risco aumentado de <strong>Estenose Hipertrófica de Piloro (EHP)</strong>! <em>(SMX-TMP contraindicado em &lt; 2 meses por kernicterus!)</em>.<br>  4. <strong>Isolamento &amp; Prevenção:</strong> <strong>Gotículas</strong> até completar 5 dias de ATB | Proteção do RN = <strong>dTpa na gestante a partir da 20ª semana</strong> em TODA gestação!",
+      "mnemonic": "Coqueluche = Azitromicina por 5 DIAS! | Hemograma = Leucocitose + LINFOCITOSE! | Eritromicina em RN/lactente = Estenose Hipertrófica de Piloro! | Isolamento = Gotículas!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q48 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
