@@ -8165,6 +8165,16 @@
       "back": "• <strong>Gabarito (C): SIM — Cefazolina EV até 60 minutos ANTES da incisão cutânea!</strong><br>  – <strong>TODA cesariana</strong> (mesmo eletiva, bolsa íntegra e EGB negativo!) recebe <strong>Cefazolina EV</strong> (2g se &lt;120kg; 3g se ≥120kg) <strong>ANTES da incisão</strong> (<em>NÃO esperar clampear o cordão!</em> Reduz endometrite e ISC!).<br>  – <em>Bônus:</em> cesariana após trabalho de parto ou bolsa rota → associar <strong>Azitromicina 500 mg EV</strong>.<br>• <strong>Profilaxia para EGB (<em>S. agalactiae</em> — Penicilina Cristalina EV):</strong><br>  – <strong>Dispensa</strong> em cesariana eletiva com bolsa íntegra fora de TP (mesmo se EGB +!).<br>  – <strong>Indicada em:</strong> (1) cultura + (colhida entre <strong>36–37s6d</strong>); (2) <strong>bacteriúria por EGB</strong> na gestação atual; (3) <strong>filho anterior</strong> com doença invasiva por EGB; (4) cultura desconhecida + <strong>TPP &lt; 37s</strong>, <strong>bolsa rota ≥ 18h</strong> ou <strong>febre ≥ 38°C</strong>.",
       "mnemonic": "TODA cesárea = Cefazolina EV até 60 min ANTES da incisão (nunca após cordão!) | EGB (Penicilina Cristalina) = Cultura + (36–37s6d), Bacteriúria EGB, Filho anterior, ou Desconhecida + <37s / BR ≥18h / Febre ≥38°C!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q64 — GO ✅)"
+    },
+    {
+      "id": 1329,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q65: Prolapso de Cordão Umbilical (Genupeitoral + Elevação Manual + Cesariana Imediata!)",
+      "front": "Logo após amniorrexe, feto faz bradicardia sustentada (70 bpm) e ao toque palpa-se cordão pulsátil à frente da apresentação cefálica alta: qual a conduta imediata? Qual a diferença entre Prolapso e Procúbito, o que é PROIBIDO fazer e qual o diferencial se vier com sangramento vaginal?",
+      "back": "• <strong>Gabarito (E): Posição genupeitoral (ou Trendelenburg) + Elevar manualmente a apresentação fetal + Cesariana imediata!</strong><br>  – <em>Manter a mão na vagina elevando a cabeça até a extração fetal!</em> (Pode encher a bexiga com 500 mL de SF se houver demora).<br>• <strong>PROIBIDO:</strong> <strong>NUNCA tentar reintroduzir o cordão</strong> (vasoespasmo!) | Não dar ocitocina | Só parto vaginal/fórcipe se dilatação total + apresentação baixa iminente.<br>• <strong>Nomes:</strong> <strong>Prolapso</strong> = bolsa <strong>ROTA</strong> | <strong>Procúbito</strong> = bolsa <strong>ÍNTEGRA</strong>.<br>• <strong>Diferencial pós-amniorrexe:</strong> bradicardia súbita + <strong>sangramento vaginal indolor</strong> (sangue fetal!) = <strong>Rotura de Vasa Prévia</strong> → cesariana imediata!",
+      "mnemonic": "Prolapso de cordão (bolsa rota) = Genupeitoral + Mão elevando cabeça + Cesárea imediata! | NUNCA empurrar cordão de volta! | Pós-amniorrexe + sangue + bradicardia = Vasa Prévia!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q65 — GO ✅)"
     }
   ],
   "brilho_tables": [
