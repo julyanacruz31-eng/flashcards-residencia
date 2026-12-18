@@ -7885,6 +7885,16 @@
       "back": "• <strong>Gabarito (D): Correção cirúrgica eletiva COM TELA!</strong><br>  – <strong>Adulto:</strong> não fecha espontaneamente e tem risco de encarceramento/estrangulamento → cirurgia eletiva! <strong>Tela recomendada em defeitos &gt; 1 cm</strong> (aqui 4 cm + obeso = tela obrigatória para reduzir recidiva!).<br>  – <strong>Cirrótico com ascite tensa:</strong> controlar a ascite <strong>ANTES</strong> de operar eletivamente (urgência apenas se encarcerar/estrangular/romper).<br>• <strong>Na Criança (Pediatria/Cirurgia):</strong> <strong>OBSERVAÇÃO</strong> até <strong>4–5 anos</strong> (maioria fecha espontaneamente!). Operar se persistir &gt; 4–5 anos, defeito &gt; 2 cm sem regressão ou encarceramento.<br>• <strong>Bônus Inguinais:</strong> Indireta = lateral aos vasos epigástricos inferiores (mais comum) | Direta = medial (Hasselbach) | <strong>Femoral</strong> = abaixo do ligamento inguinal (<strong>MAIOR risco de estrangulamento!</strong>).",
       "mnemonic": "Hérnia umbilical: Adulto (>1 cm) = Cirurgia eletiva COM TELA! | Criança = Observa até 4–5 anos! | Cirrótico = Controla ascite antes! | Femoral = Maior risco de estrangulamento!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q38 — Cirurgia ✅)"
+    },
+    {
+      "id": 1301,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q39: Colangite Aguda Grave (Tríade de Charcot, Pêntade de Reynolds & CPRE Urgente)",
+      "front": "Mulher 48a com febre alta + icterícia + dor em HCD + PA 85x50 + confusão mental: qual o diagnóstico, o nome da síndrome e os 3 pilares imediatos da conduta? Qual o momento certo da colecistectomia?",
+      "back": "• <strong>Diagnóstico: Colangite Aguda Grave (Tóquio Grau III) — Pêntade de Reynolds!</strong><br>  – <strong>Tríade de Charcot:</strong> febre + icterícia + dor em HCD.<br>  – <strong>Pêntade de Reynolds:</strong> Charcot + <strong>hipotensão/choque</strong> + <strong>alteração do sensório</strong>!<br>• <strong>Gabarito (E) — 3 Pilares Imediatos:</strong><br>  1. <strong>Reanimação hemodinâmica</strong> (cristaloide ± vasopressor).<br>  2. <strong>Antibiótico EV amplo espectro</strong> (Gram-negativos + anaeróbios: ex. Ceftriaxona + Metronidazol ou Pip-Tazo).<br>  3. <strong>Descompressão biliar URGENTE — 1ª escolha: CPRE!</strong> (2ª opção se falha: drenagem percutânea trans-hepática).<br>• <strong>Colecistectomia:</strong> <em>NÃO</em> no auge da sepse — fazer <strong>eletivamente após resolução da colangite</strong>!",
+      "mnemonic": "Charcot (Febre + Icterícia + Dor HCD) + Hipotensão + Confusão = Pêntade de Reynolds (Colangite Grave) → Volume + ATB EV + CPRE urgente!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q39 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
