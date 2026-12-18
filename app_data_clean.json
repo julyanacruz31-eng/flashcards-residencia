@@ -7835,6 +7835,16 @@
       "back": "• <strong>Regra de ouro:</strong> o <strong>RX simples NÃO basta!</strong> É <strong>OBRIGATÓRIO fazer TC de abdome com contraste</strong> (ou enema com contraste hidrossolúvel) antes de fechar Ogilvie e antes de aplicar Neostigmina!<br>  – <strong>Por quê?</strong> Um tumor de cólon esquerdo pode simular Ogilvie no RX! A <strong>TC confirma</strong> dilatação difusa do cólon <strong>SEM ponto de transição abrupto, SEM massa/tumor e SEM volvo</strong> (dar neostigmina com obstrução mecânica pode perfurar o cólon!).<br>  – <strong>Papel do RX:</strong> triagem inicial + medir/acompanhar o <strong>diâmetro do ceco</strong> (alerta se &gt; 10–12 cm!).<br>• <strong>RX de Abdome — Delgado vs Cólon:</strong><br>  – <strong>Delgado:</strong> central + pregas coniventes que atravessam toda a alça (<strong>empilhamento de moedas</strong>).<br>  – <strong>Cólon:</strong> periférico ('em moldura') + <strong>haustrações</strong> (não cruzam toda a largura).",
       "mnemonic": "Ogilvie: RX mede o ceco, mas TC é OBRIGATÓRIA para descartar tumor/ponto de transição antes da Neostigmina! | Empilhamento de moedas = Delgado | Haustrações = Cólon!",
       "source": "FGV — Revisão de Dúvidas (Ogilvie — Imagem)"
+    },
+    {
+      "id": 1296,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Revisão: Principais Causas de Hipertensão Intra-Abdominal (HIA) e Síndrome Compartimental Abdominal (SCA)",
+      "front": "Quais as principais causas de Hipertensão Intra-Abdominal / Síndrome Compartimental Abdominal (SCA) Primária vs Secundária — e os fatores ligados à parede abdominal?",
+      "back": "• <strong>1) SCA Primária (problema DENTRO do abdome/pelve):</strong><br>  – <strong>Trauma abdominal grave / hemoperitônio</strong> (especialmente pós-controle de danos com compressas!).<br>  – <strong>Pancreatite aguda grave</strong> (edema retroperitoneal + ascite + íleo).<br>  – <strong>Ruptura de aneurisma de aorta abdominal (AAA)</strong> (hematoma retroperitoneal).<br>  – <strong>Peritonite difusa / ascite tensa</strong>.<br>  – <strong>Distensão intestinal maciça</strong> (obstrução / Síndrome de Ogilvie).<br>• <strong>2) SCA Secundária (problema FORA do abdome — vilão: excesso de volume!):</strong><br>  – <strong>Grande queimado</strong> (ressuscitação volêmica maciça + escara rígida!).<br>  – <strong>Sepse / choque séptico</strong> com <strong>balanço hídrico muito positivo</strong> (edema visceral!).<br>• <strong>3) Redução da complacência da parede:</strong> fechamento abdominal sob tensão (por isso usar <strong>abdome aberto</strong> no controle de danos!), queimadura circunferencial de tronco e obesidade mórbida.",
+      "mnemonic": "SCA Primária = Trauma/Hemoperitônio, Pancreatite grave, AAA roto, Ascite tensa, Ogilvie! | SCA Secundária = Grande Queimado + Sepse com excesso de cristaloide!",
+      "source": "FGV — Revisão de Dúvidas (Causas de HIA/SCA)"
     }
   ],
   "brilho_tables": [
