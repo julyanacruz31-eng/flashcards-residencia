@@ -7875,6 +7875,16 @@
       "back": "• <strong>Gabarito (E): Ressecção com margem de 2 cm + Biópsia de Linfonodo Sentinela (BLS)!</strong><br>• <strong>Tabela de Margens por Breslow (principal fator prognóstico!):</strong><br>  – <strong>In situ:</strong> <strong>0,5 cm</strong> (5 mm).<br>  – <strong>≤ 1,0 mm:</strong> <strong>1 cm</strong>.<br>  – <strong>1,01–2,0 mm (Q37 = 1,8 mm):</strong> <strong>1–2 cm</strong>.<br>  – <strong>&gt; 2,0 mm:</strong> <strong>2 cm</strong> (<em>nunca 3 cm!</em>).<br>• <strong>Indicação de Linfonodo Sentinela (com linfonodo clinicamente negativo):</strong> <strong>Breslow &gt; 1,0 mm</strong> (ou 0,8–1,0 mm, ou &lt; 0,8 mm com ulceração!).<br>• <strong>Bônus FGV:</strong> 1º passo na lesão suspeita (ABCDE) = <strong>biópsia EXCISIONAL</strong> (margem 1–2 mm) para medir Breslow! | Subtipo plantar/palmar/subungueal = <strong>Lentiginoso Acral</strong> (não ligado ao sol; mais comum em negros/asiáticos).",
       "mnemonic": "Melanoma Margens: In situ 0,5 | ≤1mm: 1cm | 1–2mm: 1–2cm | >2mm: 2cm! | Sentinela: Breslow > 1 mm (ou ≥ 0,8 mm / ulcerado)! | Plantar = Lentiginoso Acral!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q37 — Cirurgia ✅)"
+    },
+    {
+      "id": 1300,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q38: Hérnia Umbilical em Adulto (Cirurgia Eletiva com Tela) vs Criança & Cirrótico",
+      "front": "Homem 52a, obeso, com hérnia umbilical de 4 cm redutível e assintomática: qual a conduta cirúrgica e quando usar tela? Como muda a conduta na CRIANÇA e no CIRRÓTICO com ascite tensa?",
+      "back": "• <strong>Gabarito (D): Correção cirúrgica eletiva COM TELA!</strong><br>  – <strong>Adulto:</strong> não fecha espontaneamente e tem risco de encarceramento/estrangulamento → cirurgia eletiva! <strong>Tela recomendada em defeitos &gt; 1 cm</strong> (aqui 4 cm + obeso = tela obrigatória para reduzir recidiva!).<br>  – <strong>Cirrótico com ascite tensa:</strong> controlar a ascite <strong>ANTES</strong> de operar eletivamente (urgência apenas se encarcerar/estrangular/romper).<br>• <strong>Na Criança (Pediatria/Cirurgia):</strong> <strong>OBSERVAÇÃO</strong> até <strong>4–5 anos</strong> (maioria fecha espontaneamente!). Operar se persistir &gt; 4–5 anos, defeito &gt; 2 cm sem regressão ou encarceramento.<br>• <strong>Bônus Inguinais:</strong> Indireta = lateral aos vasos epigástricos inferiores (mais comum) | Direta = medial (Hasselbach) | <strong>Femoral</strong> = abaixo do ligamento inguinal (<strong>MAIOR risco de estrangulamento!</strong>).",
+      "mnemonic": "Hérnia umbilical: Adulto (>1 cm) = Cirurgia eletiva COM TELA! | Criança = Observa até 4–5 anos! | Cirrótico = Controla ascite antes! | Femoral = Maior risco de estrangulamento!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q38 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
