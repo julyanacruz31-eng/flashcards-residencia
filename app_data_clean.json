@@ -8205,6 +8205,16 @@
       "back": "• <strong>Gabarito (A): Aleitamento materno CONTRAINDICADO → Fórmula láctea (+ Cabergolina para inibir lactação; NUNCA amamentação cruzada!).</strong><br>• <strong>Contraindicações ABSOLUTAS (MS):</strong><br>  – <strong>Maternas:</strong> <strong>HIV</strong> (mesmo CV indetectável!), <strong>HTLV-1 e HTLV-2</strong>, drogas incompatíveis (<strong>quimioterápicos, radiofármacos, Lítio, Amiodarona</strong>).<br>  – <strong>Do bebê:</strong> <strong>Galactosemia clássica</strong> (e Leucinose; <em>fenilcetonúria = permite aleitamento parcial controlado!</em>).<br>  – <em>Temporárias:</em> herpes ativa na mama (evitar só a mama com lesão), varicela materna 5d antes a 2d após o parto.<br>• <strong>PEGADINHAS que NÃO contraindicam:</strong> <strong>Hepatite B</strong> (vacina + HBIG 12h e amamenta!), <strong>Hepatite C</strong> (salvo mamilo sangrando), <strong>TB bacilífera</strong> (amamenta de máscara!), <strong>Sífilis e Mastite!</strong>",
       "mnemonic": "PROÍBE amamentar: HIV, HTLV-1/2, Galactosemia, Quimio/Lítio (e NUNCA amamentação cruzada!) | LIBERA: Hep B (vacina+HBIG), Hep C, TB (com máscara), Sífilis e Mastite!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q68 — GO ✅)"
+    },
+    {
+      "id": 1333,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q69: Diabetes Mellitus Gestacional (Diagnóstico 92/180/153, Metas <95/<140/<120 & Insulina!)",
+      "front": "Gestante com DMG (TOTG 1h = 185) já em dieta apresenta jejum 102–108 e 2h pós-prandial 135–148: qual a conduta? Quais os 3 cortes diagnósticos do TOTG 75g, as 3 metas glicêmicas domiciliares e quando indicar insulina (inclusive pelo USG)?",
+      "back": "• <strong>Gabarito (E): Iniciar INSULINA!</strong> (1ª escolha farmacológica — não atravessa placenta!).<br>• <strong>Diagnóstico DMG (TOTG 75g entre 24–28s — basta 1 valor!):</strong><br>  – <strong>Jejum ≥ 92</strong> | <strong>1h ≥ 180</strong> | <strong>2h ≥ 153</strong>! <em>(Jejum ≥ 126 ou 2h ≥ 200 = Overt Diabetes!)</em>.<br>• <strong>Metas Glicêmicas Domiciliares:</strong><br>  – <strong>Jejum &lt; 95</strong> | <strong>1h pós-prandial &lt; 140</strong> | <strong>2h pós-prandial &lt; 120</strong>!<br>• <strong>Indicação de Insulina:</strong> falha após 1–2 sem de dieta/exercício (<strong>≥ 30% das medidas acima da meta</strong>) OU <strong>circunferência abdominal fetal ≥ P75</strong> no USG.<br>• <strong>Pós-parto:</strong> repetir TOTG 75g com <strong>6 semanas pós-parto</strong>.",
+      "mnemonic": "DMG Diagnóstico (TOTG): 92 – 180 – 153! | DMG Metas: <95 – <140 – <120! | Falhou dieta (≥30% fora) ou CA fetal ≥P75 = INSULINA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q69 — GO ✅)"
     }
   ],
   "brilho_tables": [
