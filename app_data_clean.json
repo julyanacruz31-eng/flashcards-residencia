@@ -7915,6 +7915,16 @@
       "back": "• <strong>Gabarito (E): Divertículo de Meckel!</strong><br>  – <strong>Fisiopatologia:</strong> remanescente do <strong>ducto onfalomesentérico</strong> com <strong>mucosa gástrica ectópica</strong> → secreta ácido → ulcera íleo vizinho → <strong>sangramento INDOLOR</strong>!<br>  – <strong>Regra dos 2:</strong> 2% da população | 2 pés (~60 cm) da válvula ileocecal | 2 polegadas | 2 tecidos ectópicos (gástrico/pancreático) | &lt; 2 anos!<br>  – <strong>Exame de escolha:</strong> <strong>Cintilografia com Tc-99m (Scan de Meckel)</strong> → <strong>Tto:</strong> ressecção cirúrgica.<br>• <strong>Diferenciais das alternativas (FGV):</strong><br>  – <strong>(C) Intussuscepção:</strong> cólica <strong>INTENSA paroxística</strong> + fezes em <em>geleia de morango</em> + <strong>sinal do alvo</strong> no USG → enema redutor.<br>  – <strong>(B) Volvo (má rotação):</strong> <strong>vômitos biliosos</strong> + abdome agudo grave.<br>  – <strong>(D) APLV (proctocolite):</strong> lactente &lt; 6 meses com <strong>raias de sangue e muco</strong>.<br>  – <strong>(A) Intolerância à lactose:</strong> diarreia osmótica ácida (assadura), <em>SEM sangramento</em>.",
       "mnemonic": "Sangramento retal INDOLOR < 2 anos = Meckel (mucosa gástrica ectópica → Cintilo Tc-99m → Cirurgia)! | Dor intensa + geleia de morango = Intussuscepção! | Vômito bilioso = Volvo!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q41 — Pediatria ✅)"
+    },
+    {
+      "id": 1304,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q42: Doença Celíaca (Dieta Sem Glúten, Anti-tTG + IgA Total, Biópsia & Dermatite Herpetiforme)",
+      "front": "Pré-escolar com Doença Celíaca confirmada: qual o tratamento definitivo? Qual o exame sorológico inicial obrigatório (e por que dosar IgA total junto?), o achado na biópsia duodenal, a lesão de pele patognomônica e a neoplasia tardia associada?",
+      "back": "• <strong>Gabarito (A): Dieta isenta de glúten por toda a vida!</strong> (Excluir <strong>trigo, centeio e cevada</strong>; atenção à contaminação cruzada da aveia).<br>• <strong>Sorologia inicial (comendo glúten!):</strong> <strong>Anti-tTG IgA + IgA sérica total</strong> (se deficiência de IgA → pedir <strong>anti-gliadina deaminada IgG / anti-tTG IgG</strong>!).<br>• <strong>Biópsia duodenal (Marsh):</strong> <strong>atrofia de vilosidades + hiperplasia de criptas + ↑ linfócitos intraepiteliais</strong>. <em>(Criança pode dispensar biópsia se anti-tTG IgA ≥ 10x LSN + anti-endomísio IgA + em 2ª amostra!)</em>.<br>• <strong>Genética/Associações:</strong> <strong>HLA-DQ2 / DQ8</strong>; associada a DM1, Hashimoto, Down e Turner.<br>• <strong>Pele patognomônica:</strong> <strong>Dermatite Herpetiforme</strong> (vesículas muito pruriginosas em cotovelos/joelhos/nádegas → dieta sem glúten + <strong>Dapsona</strong>).<br>• <strong>Neoplasia tardia:</strong> <strong>Linfoma de células T (EATL)</strong>.",
+      "mnemonic": "Celíaca = Dieta sem glúten p/ sempre | Pede Anti-tTG IgA + IgA total! | Biópsia = Atrofia vilosidades + Hiperplasia criptas | Pele = Dermatite Herpetiforme (Dapsona) | Câncer = Linfoma T!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q42 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
