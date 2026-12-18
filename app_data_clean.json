@@ -8285,6 +8285,16 @@
       "back": "• <strong>Gabarito (A): Síndrome de Mayer-Rokitansky-Küster-Hauser (MRKH — agenesia mülleriana)!</strong><br>  – <strong>Rokitansky:</strong> cariótipo <strong>46,XX</strong> + <strong>ovários normais</strong> + mamas e <strong>pelos NORMAIS</strong> + útero ausente / vagina curta → <strong>investigar malformações RENAIS e esqueléticas!</strong><br>• <strong>O Duelo Clássico — Síndrome de Morris (Insensibilidade Completa aos Androgênios):</strong><br>  – Cariótipo <strong>46,XY</strong> + gônadas = <strong>testículos</strong> + mamas normais + útero ausente + <strong>PELOS PUBIANOS/AXILARES AUSENTES ou escassos!</strong> → gonadectomia <strong>após a puberdade</strong>.<br>• <strong>Outros diferenciais das alternativas:</strong><br>  – <strong>(B) Turner (45,X0):</strong> <strong>SEM mamas</strong> (FSH ↑↑, ovários em fita), baixa estatura, pescoço alado, coarctação de aorta.<br>  – <strong>(E) Asherman:</strong> amenorreia <strong>SECUNDÁRIA</strong> por <strong>sinéquias intrauterinas</strong> pós-curetagem → histeroscopia.<br>  – <strong>(C/D) Hiperprolactinemia / IOP:</strong> útero presente.",
       "mnemonic": "Útero ausente + Mamas normais: Pelos NORMAIS + 46,XX = ROKITANSKY (ver rins!) | SEM pelos + 46,XY = MORRIS! | SEM mamas + 45,X0 = TURNER! | Pós-curetagem = ASHERMAN!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q75 — GO ✅)"
+    },
+    {
+      "id": 1341,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q76: Síndrome de Fitz-Hugh-Curtis ('Cordas de Violino') & Tratamento Oficial da DIP (MS)",
+      "front": "Mulher jovem com dor em HCD irradiada p/ ombro direito + corrimento purulento + dor à mobilização do colo + USG de vesícula normal: qual o diagnóstico, os principais agentes, o achado laparoscópico clássico e o esquema ambulatorial completo da DIP no Brasil?",
+      "back": "• <strong>Gabarito (C): Síndrome de Fitz-Hugh-Curtis (peri-hepatite secundária à DIP)!</strong><br>  – <strong>Agentes principais:</strong> <em>Chlamydia trachomatis</em> e <em>Neisseria gonorrhoeae</em>.<br>  – <strong>Achado clássico na laparoscopia:</strong> aderências em <strong>'cordas de violino'</strong> entre cápsula de Glisson e peritônio parietal!<br>• <strong>Tratamento Ambulatorial da DIP (PCDT-IST MS):</strong><br>  – <strong>Ceftriaxona 500 mg IM (dose única)</strong> + <strong>Doxiciclina 100 mg VO 12/12h por 14 dias</strong> + <strong>Metronidazol 500 mg VO 12/12h por 14 dias</strong> + <strong>tratar parceiro!</strong><br>• <strong>Internação na DIP:</strong> gestante, abscesso tubo-ovariano, peritonite, intolerância VO, estado geral comprometido ou falha em 72h.",
+      "mnemonic": "Dor HCD + USG vesícula normal + Dor à mobilização do colo = Fitz-Hugh-Curtis ('cordas de violino')! | DIP ambulatorial = Ceftriaxona 500 IM + Doxi 14d + Metro 14d!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q76 — GO ✅)"
     }
   ],
   "brilho_tables": [
