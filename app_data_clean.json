@@ -8325,6 +8325,16 @@
       "back": "• <strong>Gabarito (C): Histeroscopia com biópsia de endométrio!</strong> (Padrão-ouro! <em>NÃO tratar empiricamente com ACO nem fazer histerectomia antes de biopsiar!</em>).<br>• <strong>Quando biopsiar no SUA:</strong> <strong>≥ 45 anos</strong> OU <strong>&lt; 45 anos com fatores de risco</strong> (obesidade, DM, HAS, SOP/anovulação, nuliparidade, tamoxifeno).<br>• <strong>Cortes no sangramento PÓS-MENOPAUSA (USG TV):</strong><br>  – <strong>SEM TH:</strong> <strong>&gt; 4 mm</strong> → biopsiar! (≤ 4 mm = alto VPN, observa).<br>  – <strong>COM TH:</strong> <strong>&gt; 8 mm</strong> → biopsiar!<br>• <strong>Hiperplasia endometrial:</strong> <strong>SEM atipia</strong> = progestagênio (SIU-LNG) | <strong>COM atipia</strong> = <strong>Histerectomia total</strong> (alto risco de Ca!).",
       "mnemonic": "SUA ≥ 45a (ou obesidade/DM/SOP/tamoxifeno) = Histeroscopia + Biópsia! | Pós-menopausa: > 4 mm (sem TH) / > 8 mm (com TH) = Biopsia! | Hiperplasia c/ atipia = Histerectomia!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q79 — GO ✅)"
+    },
+    {
+      "id": 1345,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q80: Mutação BRCA1 — Prevenção Primária (Mastectomia Redutora de Risco) vs Secundária (Rastreamento)",
+      "front": "Mulher de 24 anos com mutação patogênica BRCA1: qual a estratégia de PREVENÇÃO PRIMÁRIA mais eficaz contra o câncer de mama? Diferencie das outras alternativas (RM/MMG, Salpingo-ooforectomia e Tamoxifeno)!",
+      "back": "• <strong>Gabarito (B): Mastectomia bilateral redutora de risco!</strong> (Reduz risco de Ca de mama em <strong>~90–95%</strong>!).<br>• <strong>Por que NÃO as outras (FGV — níveis de prevenção!):</strong><br>  – <strong>(A/E) RM anual (≥ 25a) e Mamografia anual (≥ 30a):</strong> são rastreamento = <strong>prevenção SECUNDÁRIA</strong> (<em>não primária!</em>).<br>  – <strong>(D) Salpingo-ooforectomia bilateral redutora de risco:</strong> indicada após prole (<strong>BRCA1: 35–40a | BRCA2: 40–45a</strong>) — principal prevenção contra <strong>Ca de ovário/tuba</strong>.<br>  – <strong>(C) Tamoxifeno:</strong> eficácia limitada no BRCA1 (tumores geralmente <strong>triplo-negativos / RE−</strong>!).",
+      "mnemonic": "BRCA1 — Prevenção PRIMÁRIA mama = Mastectomia bilateral redutora de risco (~90–95%)! | Rastreio (RM ≥25a / MMG ≥30a) = SECUNDÁRIA! | Ovário = Salpingo-ooforectomia (BRCA1 35–40a / BRCA2 40–45a)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q80 — GO ✅)"
     }
   ],
   "brilho_tables": [
