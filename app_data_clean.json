@@ -7895,6 +7895,16 @@
       "back": "• <strong>Diagnóstico: Colangite Aguda Grave (Tóquio Grau III) — Pêntade de Reynolds!</strong><br>  – <strong>Tríade de Charcot:</strong> febre + icterícia + dor em HCD.<br>  – <strong>Pêntade de Reynolds:</strong> Charcot + <strong>hipotensão/choque</strong> + <strong>alteração do sensório</strong>!<br>• <strong>Gabarito (E) — 3 Pilares Imediatos:</strong><br>  1. <strong>Reanimação hemodinâmica</strong> (cristaloide ± vasopressor).<br>  2. <strong>Antibiótico EV amplo espectro</strong> (Gram-negativos + anaeróbios: ex. Ceftriaxona + Metronidazol ou Pip-Tazo).<br>  3. <strong>Descompressão biliar URGENTE — 1ª escolha: CPRE!</strong> (2ª opção se falha: drenagem percutânea trans-hepática).<br>• <strong>Colecistectomia:</strong> <em>NÃO</em> no auge da sepse — fazer <strong>eletivamente após resolução da colangite</strong>!",
       "mnemonic": "Charcot (Febre + Icterícia + Dor HCD) + Hipotensão + Confusão = Pêntade de Reynolds (Colangite Grave) → Volume + ATB EV + CPRE urgente!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q39 — Cirurgia ✅)"
+    },
+    {
+      "id": 1302,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q40: Feocromocitoma — Preparo com Bloqueio Alfa ANTES de Beta, Metanefrinas & NEM-2",
+      "front": "Mulher 42a com crises de cefaleia + palpitações + sudorese intensa, PA 180x110, catecolaminas elevadas e massa de 4 cm em adrenal: qual o preparo pré-op obrigatório antes da adrenalectomia e por que NUNCA iniciar betabloqueador primeiro? E na NEM-2, o que operar primeiro?",
+      "back": "• <strong>Gabarito (C): Adrenalectomia APÓS preparo com bloqueio ALFA-adrenérgico (10–14 dias)!</strong><br>  – <strong>1º passo:</strong> <strong>Bloqueio ALFA</strong> (Doxazosina / Prazosina / Fenoxibenzamina) + <strong>expansão volêmica + sal</strong>.<br>  – <strong>2º passo (só depois do alfa, se taquicardia):</strong> Betabloqueador.<br>  – <strong>Por que NUNCA beta antes de alfa?</strong> Bloqueia β2 vasodilatador → deixa estímulo <strong>α1 vasoconstritor sem oposição</strong> → <strong>crise hipertensiva maligna!</strong><br>• <strong>Dx mais sensível:</strong> <strong>Metanefrinas fracionadas</strong> (plasmáticas ou urinárias 24h) → depois TC/RM.<br>• <strong>Associações genéticas:</strong> <strong>NEM-2A/2B</strong> (Ca medular de tireoide + Feo → <strong>operar o Feocromocitoma SEMPRE ANTES da tireoide!</strong>), Von Hippel-Lindau e NF1.",
+      "mnemonic": "Feocromocitoma = Cefaleia + Palpitações + Sudorese → Metanefrinas → Preparo: ALFA PRIMEIRO (+ volume/sal), BETA SÓ DEPOIS! | NEM-2 = Opera Feo ANTES da tireoide!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q40 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
