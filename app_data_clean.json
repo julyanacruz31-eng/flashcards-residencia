@@ -7775,6 +7775,16 @@
       "back": "• <strong>Gabarito (B): Gastrectomia SUBTOTAL distal + Linfadenectomia D2!</strong><br>  – <strong>Subtotal vs Total:</strong> Terço distal/<strong>antro</strong> = <strong>Subtotal distal + D2</strong> | Terço proximal/fundo/cárdia ou <strong>linite plástica (Borrmann IV)</strong> = <strong>Gastrectomia Total + D2</strong>! (Linfadenectomia D2 = ≥ 15–16 linfonodos!).<br>• <strong>Critérios de Mucosectomia Endoscópica (Letra E):</strong> SOMENTE Ca gástrico precoce <strong>T1a (restrito à mucosa)</strong> + <strong>bem diferenciado</strong> + <strong>≤ 2 cm</strong> + <strong>NÃO ulcerado</strong> + sem invasão linfovascular.<br>• <strong>Classificação de Lauren (FGV):</strong><br>  – <strong>Intestinal:</strong> idoso, <em>H. pylori</em>, glândulas, disseminação <strong>hematogênica</strong> (fígado), melhor prognóstico.<br>  – <strong>Difuso:</strong> <strong>células em anel de sinete</strong>, mutação <strong>CDH1 (E-caderina)</strong>, linite plástica, disseminação <strong>linfática/peritoneal</strong> (Krukenberg/Blumer), pior prognóstico.",
       "mnemonic": "Antro = Gastrectomia SUBTOTAL + D2 | Proximal/Linite = TOTAL + D2 | Mucosectomia = T1a + ≤2cm + bem diferenciado + NÃO ulcerado! | Difuso = Anel de sinete + E-caderina (CDH1)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q31 — Cirurgia ✅)"
+    },
+    {
+      "id": 1290,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q32: Obstrução de Delgado por Bridas (Manejo Conservador vs Sinais de Estrangulamento)",
+      "front": "Paciente com laparotomia prévia chega com obstrução de intestino delgado (níveis hidroaéreos, vômitos biliosos, distensão) SEM sinais peritoneais: qual a causa mais provável e a conduta inicial? Quais são os sinais de alarme que indicam cirurgia imediata?",
+      "back": "• <strong>Causa mais comum no delgado:</strong> <strong>Bridas / aderências</strong> (2º = hérnias) | <em>(No cólon: 1º = câncer colorretal, 2º = volvo!)</em>.<br>• <strong>Gabarito (D): Tratamento conservador inicial (24–48h)</strong> = jejum + hidratação EV + correção de eletrólitos (K⁺) + <strong>SNG aberta</strong> + observação seriada (~70–80% resolvem!). <em>Bônus: Gastrografina (contraste hidrossolúvel) tem valor diagnóstico e terapêutico!</em><br>• <strong>Indicações de CIRURGIA IMEDIATA (sinais de estrangulamento/isquemia):</strong> <strong>peritonite</strong> (defesa/DB+), <strong>febre</strong>, taquicardia persistente, <strong>leucocitose</strong>, <strong>acidose metabólica / lactato ↑</strong>, <strong>alça fechada</strong>, hérnia estrangulada ou <strong>falha do conservador após 48–72h</strong>!",
+      "mnemonic": "Delgado + cirurgia prévia + SEM peritonite = BRIDAS → Conservador 24–48h (Jejum + Hidratação + SNG + Gastrografina)! | Peritonite / Febre / Lactato ↑ / Alça fechada = CIRURGIA IMEDIATA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q32 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
