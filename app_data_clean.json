@@ -8065,6 +8065,16 @@
       "back": "• <strong>Gabarito (B): Na Melanose Pustulosa, as vesicopústulas estão presentes DESDE O NASCIMENTO!</strong><br>• <strong>Melanose Pustulosa Transitória Neonatal:</strong><br>  – <strong>Início:</strong> <strong>ao nascimento</strong> | <strong>Fototipo:</strong> mais comum em pele negra (fototipos altos).<br>  – <strong>Local:</strong> <strong>PODE acometer palmas e plantas!</strong><br>  – <strong>Evolução:</strong> vesicopústulas <em>sem halo eritematoso</em> que <strong>rompem fácil</strong> → colarete descamativo + <strong>mácula hipercrômica</strong>.<br>  – <strong>Citologia:</strong> <strong>NEUTRÓFILOS</strong> (estéril!).<br>• <strong>Eritema Tóxico Neonatal:</strong><br>  – <strong>Início:</strong> <strong>2º–4º dia de vida</strong> | <strong>Local:</strong> <strong>POUPA palmas e plantas!</strong><br>  – <strong>Aspecto:</strong> pápulas/pústulas <strong>COM halo eritematoso</strong>.<br>  – <strong>Citologia:</strong> <strong>EOSINÓFILOS</strong> (estéril!).<br>• <strong>Conduta em ambas:</strong> benignas e autolimitadas — <strong>nenhum tratamento!</strong>",
       "mnemonic": "Melanose Pustulosa = AO NASCER + Pega palma/planta + Mancha escura + Neutrófilo! | Eritema Tóxico = 2º–4º dia + Poupa palma/planta + Halo vermelho + Eosinófilo!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q55 — Pediatria ✅)"
+    },
+    {
+      "id": 1319,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q56: Síndrome Mão-Pé-Boca (Coxsackie A16) + Varicela, Zoster, Sarampo & Eritema Multiforme",
+      "front": "Lactente 18m com febre + vesículas em boca, mãos e pés (palmas/plantas): qual o diagnóstico, agente etiológico e complicação ungueal tardia? E qual o carimbo FGV de Varicela, Herpes Zoster, Sarampo e Eritema Multiforme?",
+      "back": "• <strong>Gabarito (D): Síndrome Mão-Pé-Boca!</strong><br>  – <strong>Agente:</strong> Enterovírus — clássico <strong>Coxsackievírus A16</strong> (<em>Enterovírus 71</em> = formas neurológicas graves!). Pode acometer nádegas/região perianal; tto = suporte; tardio = <strong>onicomadese</strong> (queda benigna das unhas).<br>• <strong>Diferenciais das alternativas (FGV):</strong><br>  – <strong>(B) Varicela:</strong> pruriginosa, centrípeta, <strong>polimorfismo regional</strong> (vesículas + pústulas + crostas juntas!) — <em>evitar AAS (Reye!)</em>.<br>  – <strong>(A) Herpes Zoster:</strong> vesículas agrupadas em <strong>1 dermátomo unilateral</strong> (não cruza linha média).<br>  – <strong>(C) Sarampo:</strong> febre alta + 3 Cs (coriza, conjuntivite, tosse) + <strong>Manchas de Koplik</strong> + exantema craniocaudal → <strong>Vitamina A!</strong><br>  – <strong>(E) Eritema Multiforme:</strong> <strong>lesões em ALVO</strong> (gatilho nº 1 = <strong>HSV</strong>!).",
+      "mnemonic": "Mão-Pé-Boca = Coxsackie A16 (+ onicomadese) | Varicela = Polimorfismo regional | Sarampo = Koplik + 3 Cs + Vitamina A | Eritema Multiforme = Lesão em ALVO (HSV)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q56 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
