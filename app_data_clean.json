@@ -8005,6 +8005,16 @@
       "back": "• <strong>Gabarito (A): 50 pontos → Diagnóstico MUITO PROVÁVEL → Iniciar tratamento para TB ativa!</strong><br>• <strong>Os 5 Critérios do Escore do MS (Tabela Atualizada — independe da BCG!):</strong><br>  1. <strong>Clínica:</strong> febre/tosse ≥ 2 semanas = <strong>+15</strong> (<em>melhora c/ ATB = −10</em>).<br>  2. <strong>RX de tórax:</strong> <strong>adenomegalia hilar</strong> / miliar / infiltrado ≥ 2 sem = <strong>+15</strong> (<em>&lt;2 sem = +5; normal = −5</em>).<br>  3. <strong>Contato com adulto com TB (&lt; 2 anos):</strong> próximo = <strong>+10</strong>.<br>  4. <strong>Prova Tuberculínica (PT):</strong> <strong>5–9 mm = +5</strong> (Q49 = 9 mm!) | <strong>≥ 10 mm = +10</strong> | &lt; 5 mm = 0.<br>  5. <strong>Estado nutricional:</strong> <strong>desnutrição grave</strong> = <strong>+5</strong>.<br>  – <em>Soma Q49:</em> 15 + 15 + 10 + 5 + 5 = <strong>50 pontos!</strong><br>• <strong>Interpretação:</strong> <strong>≥ 40 pts</strong> = Muito provável (<strong>tratar!</strong>) | <strong>30–35 pts</strong> = Possível (tratar a critério clínico) | <strong>≤ 25 pts</strong> = Pouco provável (investigar).<br>• <strong>Esquema TB ativa &lt; 10 anos:</strong> <strong>2 RHZ + 4 RH</strong> (<strong>SEM Etambutol</strong> em &lt; 10 anos por risco de neurite óptica!).",
       "mnemonic": "Escore TB Infantil MS: Clínica ≥2s (+15) + RX hilar (+15) + Contato (+10) + PT [5–9mm=+5 | ≥10mm=+10] + Desnutrição (+5)! | ≥40 = Trata (2 RHZ + 4 RH, SEM Etambutol <10a!)",
       "source": "FGV — HUEM/Mackenzie 2025 (Q49 — Pediatria — ERRO 🔴)"
+    },
+    {
+      "id": 1313,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q50: PAC Infantil — Escadinha de Taquipneia (60 – 50 – 40) & Conduta Ambulatorial vs Internação",
+      "front": "Quais os cortes oficiais da OMS para taquipneia em crianças (< 2m, 2–11m e 1–4 anos)? Qual o antibiótico de 1ª escolha ambulatorial e os principais critérios de internação (inclusive em < 2 meses)?",
+      "back": "• <strong>Gabarito (A): ≥ 60 irpm nos menores de 2 meses!</strong><br>• <strong>Escadinha 60 – 50 – 40 (OMS / AIDPI — contar 1 min inteiro, sem febre!):</strong><br>  – <strong>&lt; 2 meses:</strong> <strong>≥ 60 irpm</strong>.<br>  – <strong>2 a 11 meses:</strong> <strong>≥ 50 irpm</strong>.<br>  – <strong>1 a 4 anos:</strong> <strong>≥ 40 irpm</strong>.<br>• <strong>Conduta PAC Infantil (FGV):</strong><br>  – <strong>Ambulatorial (≥ 2 meses, sem gravidade):</strong> diagnóstico <strong>clínico</strong> (sem RX de rotina!) → <strong>Amoxicilina VO</strong> (agente nº 1 = <em>S. pneumoniae</em>).<br>  – <strong>Internação obrigatória:</strong> <strong>&lt; 2 meses SEMPRE interna</strong> (Ampicilina + Gentamicina!), <strong>SpO₂ &lt; 92%</strong>, sinais gerais de perigo, esforço respiratório importante, falha ambulatorial ou derrame pleural.",
+      "mnemonic": "Taquipneia OMS: <2m ≥ 60 | 2–11m ≥ 50 | 1–4a ≥ 40! | Ambulatorial = Amoxicilina VO | < 2 meses SEMPRE interna (Ampi + Genta)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q50 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
