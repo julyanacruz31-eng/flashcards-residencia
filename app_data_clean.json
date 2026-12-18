@@ -8535,6 +8535,16 @@
       "back": "• <strong>Gabarito (C): PENICILINA BENZATINA, dose única IM!</strong> (<em>Alternativa VO:</em> Amoxicilina por 10 dias!).<br>• <strong>Por que tratar (até o 9º dia de sintomas)?</strong> Principalmente para <strong>PREVENIR FEBRE REUMÁTICA</strong> (<em>não previne GNPE!</em>) e reduzir abscesso periamigdaliano.<br>• <strong>Se alergia à penicilina:</strong> Macrolídeo (ex.: Azitromicina 5d ou Claritromicina) ou Clindamicina.<br>• <strong>4 Critérios de Centor (+ idade):</strong> (1) <strong>Febre</strong> (&gt;38°C); (2) <strong>Exsudato tonsilar</strong>; (3) <strong>Linfonodomegalia cervical anterior dolorosa</strong>; (4) <strong>AUSÊNCIA de tosse</strong>! (<em>+1 se 3–14a | 0 se 15–44a | −1 se ≥45a</em>).",
       "mnemonic": "Faringite estrepto = Penicilina Benzatina DU IM (ou Amoxi 10d) → previne FEBRE REUMÁTICA (até 9º dia)! | Centor: Febre + Exsudato + Linfonodo anterior + SEM tosse!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q100 — Preventiva ✅)"
+    },
+    {
+      "id": 1366,
+      "area": "clinica",
+      "category": "cardiologia",
+      "topic": "ENARE 24/25 Q01: FA Valvar (Estenose Mitral Moderada/Grave ou Prótese Mecânica) → VARFARINA!",
+      "front": "Mulher de 42 anos com antecedente de febre reumática, AVC prévio, sopro diastólico em foco mitral, estenose mitral moderada e FA paroxística: qual o anticoagulante de escolha (DOAC ou Varfarina) e a meta de INR? Quais são as 2 ÚNICAS condições que definem FA valvar?",
+      "back": "• <strong>Gabarito (D): VARFARINA (com ajuste pelo INR)!</strong> (Meta de INR na estenose mitral = <strong>2,0–3,0</strong>!).<br>• <strong>As 2 ÚNICAS condições de 'FA Valvar' (PROIBIDO DOAC — rivaroxabana/apixabana/dabigatrana/edoxabana!):</strong><br>  1. <strong>Estenose mitral moderada a grave</strong> (como Q01!).<br>  2. <strong>Prótese valvar mecânica</strong> (meta INR 2,5–3,5 se mitral!).<br>• <strong>Por que NÃO as outras?</strong> (A/C) DOACs são contraindicados na EM moderada/grave | (B) AAS é inadequado na FA | (E) Metoprolol controla FC, não previne embolia!",
+      "mnemonic": "FA Valvar (PROÍBE DOAC → SÓ VARFARINA!): 1) Estenose Mitral mod/grave | 2) Prótese mecânica!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q01 ✅)"
     }
   ],
   "brilho_tables": [
