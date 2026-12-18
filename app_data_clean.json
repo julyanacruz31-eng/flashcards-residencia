@@ -8055,6 +8055,16 @@
       "back": "• <strong>Gabarito (D): Estenose Hipertrófica do Piloro (EHP)!</strong> (3–6 semanas; associação com macrolídeo/eritromicina!).<br>  – <strong>Distúrbio clássico:</strong> <strong>ALCALOSE METABÓLICA HIPOCLORÊMICA e HIPOCALÊMICA</strong> (+ acidúria paradoxal!).<br>  – <strong>Exame diagnóstico:</strong> <strong>USG abdominal</strong> (espessura ≥ 3–4 mm, comprimento ≥ 15–16 mm).<br>  – <strong>Conduta (PEGADINHA!):</strong> <strong>NÃO é emergência cirúrgica!</strong> <strong>1º</strong> corrigir desidratação, alcalose, Cl⁻ e K⁺ → <strong>2º</strong> <strong>Piloromiotomia de Fredet-Ramstedt</strong>!<br>• <strong>Diferencial clássico — (C) HAC perdedora de sal (21-hidroxilase):</strong> também vomita no 1º mês, mas lab é o <strong>OPOSTO</strong> → <strong>ACIDOSE metabólica + HIPERcalemia + HIPOnotremia + hipoglicemia</strong> (+ virilização na menina!).",
       "mnemonic": "EHP = Vômito NÃO bilioso + Fome + Oliva + ALCALOSE ↓Cl ↓K → 1º Compensa, 2º Ramstedt! | HAC = ACIDOSE ↑K ↓Na + hipoglicemia!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q54 — Pediatria ✅)"
+    },
+    {
+      "id": 1318,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q55: Melanose Pustulosa Transitória Neonatal vs Eritema Tóxico Neonatal",
+      "front": "Compare Melanose Pustulosa Transitória Neonatal vs Eritema Tóxico Neonatal quanto a: 1) Início, 2) Palmas e Plantas, 3) Aspecto/Evolução, 4) Fototipo e 5) Célula predominante no esfregaço!",
+      "back": "• <strong>Gabarito (B): Na Melanose Pustulosa, as vesicopústulas estão presentes DESDE O NASCIMENTO!</strong><br>• <strong>Melanose Pustulosa Transitória Neonatal:</strong><br>  – <strong>Início:</strong> <strong>ao nascimento</strong> | <strong>Fototipo:</strong> mais comum em pele negra (fototipos altos).<br>  – <strong>Local:</strong> <strong>PODE acometer palmas e plantas!</strong><br>  – <strong>Evolução:</strong> vesicopústulas <em>sem halo eritematoso</em> que <strong>rompem fácil</strong> → colarete descamativo + <strong>mácula hipercrômica</strong>.<br>  – <strong>Citologia:</strong> <strong>NEUTRÓFILOS</strong> (estéril!).<br>• <strong>Eritema Tóxico Neonatal:</strong><br>  – <strong>Início:</strong> <strong>2º–4º dia de vida</strong> | <strong>Local:</strong> <strong>POUPA palmas e plantas!</strong><br>  – <strong>Aspecto:</strong> pápulas/pústulas <strong>COM halo eritematoso</strong>.<br>  – <strong>Citologia:</strong> <strong>EOSINÓFILOS</strong> (estéril!).<br>• <strong>Conduta em ambas:</strong> benignas e autolimitadas — <strong>nenhum tratamento!</strong>",
+      "mnemonic": "Melanose Pustulosa = AO NASCER + Pega palma/planta + Mancha escura + Neutrófilo! | Eritema Tóxico = 2º–4º dia + Poupa palma/planta + Halo vermelho + Eosinófilo!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q55 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
