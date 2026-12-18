@@ -7905,6 +7905,16 @@
       "back": "• <strong>Gabarito (C): Adrenalectomia APÓS preparo com bloqueio ALFA-adrenérgico (10–14 dias)!</strong><br>  – <strong>1º passo:</strong> <strong>Bloqueio ALFA</strong> (Doxazosina / Prazosina / Fenoxibenzamina) + <strong>expansão volêmica + sal</strong>.<br>  – <strong>2º passo (só depois do alfa, se taquicardia):</strong> Betabloqueador.<br>  – <strong>Por que NUNCA beta antes de alfa?</strong> Bloqueia β2 vasodilatador → deixa estímulo <strong>α1 vasoconstritor sem oposição</strong> → <strong>crise hipertensiva maligna!</strong><br>• <strong>Dx mais sensível:</strong> <strong>Metanefrinas fracionadas</strong> (plasmáticas ou urinárias 24h) → depois TC/RM.<br>• <strong>Associações genéticas:</strong> <strong>NEM-2A/2B</strong> (Ca medular de tireoide + Feo → <strong>operar o Feocromocitoma SEMPRE ANTES da tireoide!</strong>), Von Hippel-Lindau e NF1.",
       "mnemonic": "Feocromocitoma = Cefaleia + Palpitações + Sudorese → Metanefrinas → Preparo: ALFA PRIMEIRO (+ volume/sal), BETA SÓ DEPOIS! | NEM-2 = Opera Feo ANTES da tireoide!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q40 — Cirurgia ✅)"
+    },
+    {
+      "id": 1303,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q41: Divertículo de Meckel (Regra dos 2 + Tc-99m) vs Intussuscepção, Volvo e APLV",
+      "front": "Lactente de 18 meses em bom estado geral com sangramento intestinal vivo, INDOLOR e intermitente + anemia ferropriva: qual o diagnóstico, fisiopatologia, exame de escolha e tratamento? Diferencie de Intussuscepção, Volvo, APLV e Intolerância à Lactose!",
+      "back": "• <strong>Gabarito (E): Divertículo de Meckel!</strong><br>  – <strong>Fisiopatologia:</strong> remanescente do <strong>ducto onfalomesentérico</strong> com <strong>mucosa gástrica ectópica</strong> → secreta ácido → ulcera íleo vizinho → <strong>sangramento INDOLOR</strong>!<br>  – <strong>Regra dos 2:</strong> 2% da população | 2 pés (~60 cm) da válvula ileocecal | 2 polegadas | 2 tecidos ectópicos (gástrico/pancreático) | &lt; 2 anos!<br>  – <strong>Exame de escolha:</strong> <strong>Cintilografia com Tc-99m (Scan de Meckel)</strong> → <strong>Tto:</strong> ressecção cirúrgica.<br>• <strong>Diferenciais das alternativas (FGV):</strong><br>  – <strong>(C) Intussuscepção:</strong> cólica <strong>INTENSA paroxística</strong> + fezes em <em>geleia de morango</em> + <strong>sinal do alvo</strong> no USG → enema redutor.<br>  – <strong>(B) Volvo (má rotação):</strong> <strong>vômitos biliosos</strong> + abdome agudo grave.<br>  – <strong>(D) APLV (proctocolite):</strong> lactente &lt; 6 meses com <strong>raias de sangue e muco</strong>.<br>  – <strong>(A) Intolerância à lactose:</strong> diarreia osmótica ácida (assadura), <em>SEM sangramento</em>.",
+      "mnemonic": "Sangramento retal INDOLOR < 2 anos = Meckel (mucosa gástrica ectópica → Cintilo Tc-99m → Cirurgia)! | Dor intensa + geleia de morango = Intussuscepção! | Vômito bilioso = Volvo!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q41 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
