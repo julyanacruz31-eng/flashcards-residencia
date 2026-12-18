@@ -7765,6 +7765,16 @@
       "back": "• <strong>Gabarito (A): Ressecção cirúrgica do gastrinoma após localização tumoral adequada!</strong><br>  – <strong>Por que operar (e não só IBP)?</strong> <strong>~60% dos gastrinomas são MALIGNOS!</strong> IBP em altas doses controla o ácido/sintomas, mas em gastrinoma esporádico localizado sem metástases à distância, só a <strong>ressecção cirúrgica</strong> é curativa!<br>  – <strong>Localização pré-op:</strong> TC/RM + <strong>Ecoendoscopia</strong> + <strong>PET-CT com Gálio-68 DOTATATE</strong> (ou cintilografia com octreotide — receptores de somatostatina!).<br>  – <strong>Local anatômico clássico (80–90%):</strong> <strong>Triângulo do Gastrinoma (Triângulo de Passaro)</strong> — junção cístico/colédoco + 2ª/3ª porção duodenal + colo/corpo do pâncreas.<br>  – <em>(Nunca fazer pancreatectomia total profilática, radioterapia ou colectomia!)</em>.",
       "mnemonic": "Gastrinoma (~60% maligno!) → IBP controla ácido, mas CURA = Ressecção Cirúrgica! | Localiza com PET Ga-68 DOTATATE no Triângulo de Passaro!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q30 — Cirurgia ✅)"
+    },
+    {
+      "id": 1289,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q31: Câncer Gástrico (Gastrectomia Subtotal D2 vs Total vs Mucosectomia & Classificação de Lauren)",
+      "front": "Mulher 63a com adenocarcinoma vegetante/infiltrativo em ANTRO gástrico sem metástases: Gastrectomia Subtotal ou Total? Qual linfadenectomia? Quais os critérios para Mucosectomia Endoscópica e a diferença entre Lauren Intestinal e Difuso?",
+      "back": "• <strong>Gabarito (B): Gastrectomia SUBTOTAL distal + Linfadenectomia D2!</strong><br>  – <strong>Subtotal vs Total:</strong> Terço distal/<strong>antro</strong> = <strong>Subtotal distal + D2</strong> | Terço proximal/fundo/cárdia ou <strong>linite plástica (Borrmann IV)</strong> = <strong>Gastrectomia Total + D2</strong>! (Linfadenectomia D2 = ≥ 15–16 linfonodos!).<br>• <strong>Critérios de Mucosectomia Endoscópica (Letra E):</strong> SOMENTE Ca gástrico precoce <strong>T1a (restrito à mucosa)</strong> + <strong>bem diferenciado</strong> + <strong>≤ 2 cm</strong> + <strong>NÃO ulcerado</strong> + sem invasão linfovascular.<br>• <strong>Classificação de Lauren (FGV):</strong><br>  – <strong>Intestinal:</strong> idoso, <em>H. pylori</em>, glândulas, disseminação <strong>hematogênica</strong> (fígado), melhor prognóstico.<br>  – <strong>Difuso:</strong> <strong>células em anel de sinete</strong>, mutação <strong>CDH1 (E-caderina)</strong>, linite plástica, disseminação <strong>linfática/peritoneal</strong> (Krukenberg/Blumer), pior prognóstico.",
+      "mnemonic": "Antro = Gastrectomia SUBTOTAL + D2 | Proximal/Linite = TOTAL + D2 | Mucosectomia = T1a + ≤2cm + bem diferenciado + NÃO ulcerado! | Difuso = Anel de sinete + E-caderina (CDH1)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q31 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
