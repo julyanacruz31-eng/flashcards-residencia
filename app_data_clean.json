@@ -7805,6 +7805,16 @@
       "back": "• <strong>Gabarito (B): Apendicectomia laparoscópica imediata com cuidados para baixa pressão intra-abdominal!</strong><br>  – <strong>Epidemiologia/Clínica:</strong> emergência cirúrgica não obstétrica mais comum na gravidez; útero desloca o apêndice <strong>para cima (flanco/HCD)</strong>.<br>  – <strong>Sequência de imagem (sem radiação):</strong> 1º = <strong>USG</strong> → se inconclusiva, 2º = <strong>RM sem contraste</strong>!<br>  – <strong>Conduta:</strong> operar <strong>imediatamente em qualquer trimestre</strong> (perfuração ↑ muito a perda fetal!).<br>  – <strong>3 cuidados da laparoscopia na gestante:</strong> (1) <strong>pneumoperitônio de baixa pressão (10–12 mmHg)</strong>; (2) <strong>decúbito lateral ESQUERDO leve</strong> (descomprimir VCI!); (3) <strong>técnica aberta (Hasson)</strong> com portal acima do fundo uterino.",
       "mnemonic": "Apendicite na gestante: 1º USG → 2º RM | Opera IMEDIATO em qualquer trimestre | Laparoscopia segura: pressão 10–12 mmHg + DLE + Hasson!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q34 — Cirurgia ✅)"
+    },
+    {
+      "id": 1293,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Revisão: Síndrome de Ogilvie + Neostigmina (Mecanismo, Por que dá Bradicardia e os 3 Degraus do Tratamento)",
+      "front": "1) O que é a Síndrome de Ogilvie e por que o ceco > 10–12 cm preocupa? 2) O que é a NEOSTIGMINA, por que ela destrava o cólon e por que causa bradicardia? 3) Quais os 3 degraus do tratamento do Ogilvie?",
+      "back": "• <strong>1) Síndrome de Ogilvie (pseudo-obstrução colônica aguda):</strong> dilatação maciça do cólon <strong>SEM obstrução mecânica</strong> em paciente internado/UTI/pós-op (cesárea, quadril, opioides, ↓K⁺/Mg²⁺) por desequilíbrio autonômico (falha parassimpática). <strong>Ceco &gt; 10–12 cm</strong> = alto risco de isquemia/perfuração (<em>Lei de Laplace</em>)!<br>• <strong>2) Neostigmina EV:</strong> <strong>inibidor da acetilcolinesterase</strong> (parassimpatomimético) → impede a degradação da <strong>acetilcolina</strong> → ↑ acetilcolina <strong>liga o parassimpático</strong> → cólon volta a contrair e desincha em minutos!<br>  – <strong>Por que dá bradicardia?</strong> Porque ↑ acetilcolina também estimula o <strong>nervo vago (M2) no coração</strong>! → <strong>Obrigatório:</strong> excluir obstrução mecânica/perfuração antes + <strong>monitorização cardíaca + ATROPINA pronta à beira-leito</strong>! (CI: bradicardia, BAV, broncoespasmo/asma grave).<br>• <strong>3) Os 3 Degraus do Tratamento (SEM peritonite):</strong><br>  1. <strong>Suporte 24–48h</strong> (ceco &lt; 12 cm): jejum, corrigir K⁺/Mg²⁺, suspender opioides/anticolinérgicos, SNG/sonda retal.<br>  2. <strong>Neostigmina EV</strong> (se falha em 24–48h ou ceco &gt; 12 cm).<br>  3. <strong>Colonoscopia descompressiva</strong> (se falha/CI à neostigmina).<br>  – <em>(Se peritonite / isquemia / perfuração → <strong>Cirurgia de urgência!</strong>)</em>",
+      "mnemonic": "Ogilvie = Cólon desligado (sem obstrução) | Neostigmina = Inibe acetilcolinesterase → ↑ Acetilcolina → Contrai cólon + Bradicardia vagal (Atropina pronta!) | 3 degraus: Suporte → Neostigmina → Colonoscopia!",
+      "source": "FGV — Revisão de Dúvidas (Pós-Q33 — Ogilvie)"
     }
   ],
   "brilho_tables": [
