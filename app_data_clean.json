@@ -7965,6 +7965,16 @@
       "back": "• <strong>Gabarito (D): Completar o esquema com 1 dose</strong> (2ª dose com intervalo mínimo de <strong>30 dias</strong>!).<br>• <strong>Regras da Vacina Influenza no PNI:</strong><br>  – <strong>Início:</strong> a partir de <strong>6 meses</strong>.<br>  – <strong>Primovacinação (6 meses a &lt; 9 anos — 1ª vez):</strong> <strong>2 DOSES com intervalo mínimo de 30 dias</strong>! Nos anos seguintes (e em ≥ 9 anos): <strong>1 dose anual</strong>.<br>  – <strong>Volume clássico no SUS (Butantan):</strong> &lt; 3 anos = <strong>0,25 mL</strong> | ≥ 3 anos = <strong>0,5 mL</strong>.<br>  – <strong>Alergia a ovo:</strong> <strong>NÃO contraindica</strong> a vacina Influenza!",
       "mnemonic": "Influenza 1ª vez (< 9 anos) = 2 DOSES (intervalo 30 dias)! | Depois / ≥ 9 anos = 1 dose anual! | Alergia a ovo NÃO contraindica!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q45 — Pediatria ✅)"
+    },
+    {
+      "id": 1309,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q46: Atualizações Quentes do PNI 2024/2025 (Meningo ACWY 12m, Fim da VOP/Gotinha & HPV)",
+      "front": "Lactente com Meningo C aos 3 e 5 meses: qual o reforço aos 12 meses pela atualização do PNI de julho/2025? E quais são as outras 2 grandes atualizações do PNI 2024/2025 (Poliomielite e HPV)?",
+      "back": "• <strong>Gabarito (B): Reforço com MENINGOCÓCICA ACWY aos 12 meses!</strong><br>• <strong>As 3 Grandes Atualizações do PNI 2024–2025 (FGV AMA!):</strong><br>  1. <strong>Meningocócica (jul/2025):</strong> 3m (Meningo C) + 5m (Meningo C) + <strong>12m = REFORÇO MENINGO ACWY!</strong> (substituiu Meningo C aos 12m!) + 11–14 anos = Meningo ACWY.<br>  2. <strong>Poliomielite (nov/2024):</strong> <strong>FIM da gotinha (VOP)!</strong> Esquema <strong>100% VIP (IM)</strong>: 2m, 4m, 6m + <strong>1 único reforço de VIP aos 15 meses</strong> (<em>acabou o reforço de 4 anos!</em>).<br>  3. <strong>HPV (2024):</strong> <strong>DOSE ÚNICA</strong> de 9 a 14 anos (meninos e meninas).",
+      "mnemonic": "PNI 2024/2025: Meningo 12m = ACWY! | Pólio = 100% VIP (2, 4, 6 e 15m — fim da gotinha e dos 4 anos!) | HPV = Dose única (9–14a)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q46 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
