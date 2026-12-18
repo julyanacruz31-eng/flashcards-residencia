@@ -7825,6 +7825,16 @@
       "back": "• <strong>1) Pneumoperitônio na Laparoscopia:</strong><br>  – <strong>Adulto normal:</strong> <strong>12–15 mmHg</strong>.<br>  – <strong>Gestante:</strong> <strong>10–12 mmHg</strong> (evitar compressão da VCI, hipoperfusão uterina/placentária e hipercapnia fetal!).<br>• <strong>2) PIA Normal (medida pela sonda vesical):</strong> <strong>5–7 mmHg</strong>.<br>• <strong>3) Hipertensão Intra-Abdominal (HIA):</strong> <strong>PIA sustentada ≥ 12 mmHg</strong>!<br>  – Grau I: 12–15 | Grau II: 16–20 | Grau III: 21–25 | Grau IV: &gt; 25 mmHg.<br>• <strong>4) Síndrome Compartimental Abdominal (SCA):</strong><br>  – <strong>Definição:</strong> <strong>PIA sustentada &gt; 20 mmHg + NOVA DISFUNÇÃO ORGÂNICA!</strong> (PPA = PAM − PIA; meta ≥ 60 mmHg).<br>  – <strong>3 disfunções clássicas:</strong> <strong>Oligúria/anúria</strong> (mais precoce!) + <strong>↑ Pressão de pico na VM</strong> + <strong>Hipotensão</strong> (compressão da VCI!).<br>  – <strong>Conduta (se refratária a medidas clínicas):</strong> <strong>Laparotomia descompressiva</strong> (abdome aberto — bolsa de Bogotá / terapia a vácuo)!",
       "mnemonic": "Laparoscopia: 12–15 (adulto) | 10–12 (gestante) || PIA normal: 5–7 | HIA: ≥ 12 | SCA: > 20 + NOVA disfunção orgânica (Oligúria + ↑Pico VM + Hipotensão) → Laparotomia descompressiva!",
       "source": "FGV — Revisão de Dúvidas (Pós-Q34 — PIA/SCA)"
+    },
+    {
+      "id": 1295,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Revisão: Diagnóstico por Imagem da Síndrome de Ogilvie (Por que a TC é Obrigatória + RX Delgado vs Cólon)",
+      "front": "Na Síndrome de Ogilvie, o Raio-X simples basta para descartar obstrução mecânica e liberar Neostigmina, ou precisa de Tomografia? E como diferenciar alça de Delgado vs Cólon no Raio-X?",
+      "back": "• <strong>Regra de ouro:</strong> o <strong>RX simples NÃO basta!</strong> É <strong>OBRIGATÓRIO fazer TC de abdome com contraste</strong> (ou enema com contraste hidrossolúvel) antes de fechar Ogilvie e antes de aplicar Neostigmina!<br>  – <strong>Por quê?</strong> Um tumor de cólon esquerdo pode simular Ogilvie no RX! A <strong>TC confirma</strong> dilatação difusa do cólon <strong>SEM ponto de transição abrupto, SEM massa/tumor e SEM volvo</strong> (dar neostigmina com obstrução mecânica pode perfurar o cólon!).<br>  – <strong>Papel do RX:</strong> triagem inicial + medir/acompanhar o <strong>diâmetro do ceco</strong> (alerta se &gt; 10–12 cm!).<br>• <strong>RX de Abdome — Delgado vs Cólon:</strong><br>  – <strong>Delgado:</strong> central + pregas coniventes que atravessam toda a alça (<strong>empilhamento de moedas</strong>).<br>  – <strong>Cólon:</strong> periférico ('em moldura') + <strong>haustrações</strong> (não cruzam toda a largura).",
+      "mnemonic": "Ogilvie: RX mede o ceco, mas TC é OBRIGATÓRIA para descartar tumor/ponto de transição antes da Neostigmina! | Empilhamento de moedas = Delgado | Haustrações = Cólon!",
+      "source": "FGV — Revisão de Dúvidas (Ogilvie — Imagem)"
     }
   ],
   "brilho_tables": [
