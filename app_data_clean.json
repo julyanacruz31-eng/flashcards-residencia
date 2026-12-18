@@ -7995,6 +7995,16 @@
       "back": "• <strong>Gabarito (B): Azitromicina por 5 DIAS!</strong> (1ª escolha para tratamento E quimioprofilaxia — atenção: <strong>5 dias</strong>, não 3!).<br>• <strong>4 Carimbos da Coqueluche (<em>Bordetella pertussis</em> — FGV):</strong><br>  1. <strong>Hemograma clássico:</strong> <strong>LEUCOCITOSE EXTREMA + LINFOCITOSE</strong> (bactéria que dá linfocitose!).<br>  2. <strong>Lactentes &lt; 3 meses:</strong> podem abrir com <strong>apneia e cianose</strong> (sem guincho!) → internação obrigatória!<br>  3. <strong>Por que evitar Eritromicina em lactentes jovens?</strong> Risco aumentado de <strong>Estenose Hipertrófica de Piloro (EHP)</strong>! <em>(SMX-TMP contraindicado em &lt; 2 meses por kernicterus!)</em>.<br>  4. <strong>Isolamento &amp; Prevenção:</strong> <strong>Gotículas</strong> até completar 5 dias de ATB | Proteção do RN = <strong>dTpa na gestante a partir da 20ª semana</strong> em TODA gestação!",
       "mnemonic": "Coqueluche = Azitromicina por 5 DIAS! | Hemograma = Leucocitose + LINFOCITOSE! | Eritromicina em RN/lactente = Estenose Hipertrófica de Piloro! | Isolamento = Gotículas!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q48 — Pediatria ✅)"
+    },
+    {
+      "id": 1312,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q49 [ERRO]: Escore de Pontuação de TB Pulmonar Infantil do MS (Tabela Completa & Tratamento < 10a)",
+      "front": "Lactente 10m com febre + tosse há 1 mês (sem melhora com ATB), RX com adenomegalia hilar, mãe bacilífera +++, PT = 9 mm e desnutrição grave (Z < -3): qual a pontuação exata no Escore de TB Infantil do MS, os 5 critérios com seus valores, a interpretação e o esquema terapêutico em < 10 anos?",
+      "back": "• <strong>Gabarito (A): 50 pontos → Diagnóstico MUITO PROVÁVEL → Iniciar tratamento para TB ativa!</strong><br>• <strong>Os 5 Critérios do Escore do MS (Tabela Atualizada — independe da BCG!):</strong><br>  1. <strong>Clínica:</strong> febre/tosse ≥ 2 semanas = <strong>+15</strong> (<em>melhora c/ ATB = −10</em>).<br>  2. <strong>RX de tórax:</strong> <strong>adenomegalia hilar</strong> / miliar / infiltrado ≥ 2 sem = <strong>+15</strong> (<em>&lt;2 sem = +5; normal = −5</em>).<br>  3. <strong>Contato com adulto com TB (&lt; 2 anos):</strong> próximo = <strong>+10</strong>.<br>  4. <strong>Prova Tuberculínica (PT):</strong> <strong>5–9 mm = +5</strong> (Q49 = 9 mm!) | <strong>≥ 10 mm = +10</strong> | &lt; 5 mm = 0.<br>  5. <strong>Estado nutricional:</strong> <strong>desnutrição grave</strong> = <strong>+5</strong>.<br>  – <em>Soma Q49:</em> 15 + 15 + 10 + 5 + 5 = <strong>50 pontos!</strong><br>• <strong>Interpretação:</strong> <strong>≥ 40 pts</strong> = Muito provável (<strong>tratar!</strong>) | <strong>30–35 pts</strong> = Possível (tratar a critério clínico) | <strong>≤ 25 pts</strong> = Pouco provável (investigar).<br>• <strong>Esquema TB ativa &lt; 10 anos:</strong> <strong>2 RHZ + 4 RH</strong> (<strong>SEM Etambutol</strong> em &lt; 10 anos por risco de neurite óptica!).",
+      "mnemonic": "Escore TB Infantil MS: Clínica ≥2s (+15) + RX hilar (+15) + Contato (+10) + PT [5–9mm=+5 | ≥10mm=+10] + Desnutrição (+5)! | ≥40 = Trata (2 RHZ + 4 RH, SEM Etambutol <10a!)",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q49 — Pediatria — ERRO 🔴)"
     }
   ],
   "brilho_tables": [
