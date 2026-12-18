@@ -8135,6 +8135,16 @@
       "back": "• <strong>Gabarito (C): MANTER em 4 apoios (Gaskin) + Pressão suprapúbica dirigida ao ombro anterior (Rubin I)!</strong><br>  – <em>Pegadinha:</em> Gaskin (4 apoios) JÁ amplia o diâmetro pélvico — não perder tempo virando p/ decúbito dorsal (McRoberts)!<br>• <strong>Sequência Completa (FEBRASGO):</strong><br>  – <strong>Regra 0:</strong> Chamar ajuda! <strong>PROIBIDO pressão fúndica (Kristeller)!</strong> (impacção maior + rotura uterina + lesão plexo).<br>  – <strong>1ª linha (externas):</strong> Se deitada = <strong>McRoberts + Rubin I (pressão suprapúbica)</strong> | Se em 4 apoios = <strong>manter Gaskin + pressão suprapúbica</strong>.<br>  – <strong>2ª linha (internas):</strong> <strong>Jacquemier</strong> (extração do braço posterior), <strong>Rubin II</strong>, <strong>Woods</strong> / Woods reverso. <em>(Episiotomia não resolve a distocia óssea — só dá espaço para a mão se necessário!)</em>.<br>  – <strong>3ª linha (heroicas):</strong> fratura de clavícula, sinfisiotomia, <strong>Zavanelli</strong> (reposição cefálica + cesárea).<br>• <strong>Lesão fetal clássica:</strong> <strong>Paralisia de Erb-Duchenne (C5–C6)</strong>.",
       "mnemonic": "Distocia de ombro em 4 apoios = MANTÉM 4 apoios + Pressão suprapúbica! | PROIBIDO Kristeller! | 1ª linha: McRoberts/Gaskin + Rubin I | 2ª: Jacquemier/Woods | 3ª: Zavanelli!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q61 — GO ✅)"
+    },
+    {
+      "id": 1326,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q62 [ERRO]: Depressão Pós-Parto (EPDS 17 → ISRS/Sertralina!) vs Baby Blues & Psicose Puerperal",
+      "front": "Puérpera (7 semanas pós-parto) há 1 mês com humor deprimido, culpa, insônia, dificuldade relevante para cuidar do RN e EPDS = 17 (sem psicose): qual a conduta terapêutica? Qual o ISRS de 1ª escolha na lactação e como diferenciar Baby Blues, Depressão Pós-Parto e Psicose Puerperal?",
+      "back": "• <strong>Gabarito (C): Iniciar ISRS (com possibilidade de associação à psicoterapia)!</strong><br>  – <strong>1ª escolha na lactação:</strong> <strong>SERTRALINA</strong> (mínima passagem pro leite; <em>NÃO suspender amamentação!</em>).<br>• <strong>Os 3 Transtornos do Puerpério (FGV):</strong><br>  1. <strong>Baby Blues (Disforia Puerperal):</strong> 3º–5º dia pós-parto, <strong>autolimitado em até 2 semanas</strong>, <em>sem prejuízo funcional grave</em> → apenas acolhimento e observação.<br>  2. <strong>Depressão Pós-Parto (Q62):</strong> <strong>&gt; 2 semanas</strong> + <strong>EPDS ≥ 13</strong> + <strong>prejuízo funcional</strong> (dificuldade p/ cuidar do RN). Leve = psicoterapia; <strong>Moderada/grave (EPDS 17 + prejuízo!) = ISRS (+ psicoterapia)!</strong><br>  3. <strong>Psicose Puerperal (EMERGÊNCIA):</strong> delírios, alucinações, confusão, risco de suicídio/infanticídio → <strong>internação imediata</strong> + antipsicótico + estabilizador de humor (lítio — contraindica lactação!) / ECT se refratária.",
+      "mnemonic": "Baby Blues = <2 sem (observa) | Depressão Pós-Parto (EPDS ≥13 + prejuízo funcional) = ISRS (SERTRALINA na lactação!) + psicoterapia | Psicose Puerperal = Delírios → Internação + Antipsicótico/Lítio/ECT!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q62 — GO — ERRO 🔴)"
     }
   ],
   "brilho_tables": [
