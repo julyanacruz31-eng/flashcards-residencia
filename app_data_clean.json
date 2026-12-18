@@ -8035,6 +8035,16 @@
       "back": "• <strong>Gabarito (B): Leucemia Linfoide Aguda (LLA)!</strong> (Neoplasia maligna <strong>nº 1 da infância</strong>; pico 2–5 anos).<br>  – <strong>Dx:</strong> <strong>Mielograma</strong> (≥ 20–25% de linfoblastos) + imunofenotipagem. <em>(NUNCA dar corticoide p/ dor óssea/artrite antes de descartar LLA!)</em>.<br>  – <strong>Síndrome de Lise Tumoral (FGV):</strong> <strong>↑ K⁺ | ↑ Fósforo | ↑ Ácido Úrico | ↓ Cálcio</strong> → hiper-hidratação + Alopurinol/Rasburicase.<br>• <strong>Diferenciais das alternativas:</strong><br>  – <strong>(A) Mononucleose (EBV):</strong> faringite + <strong>linfócitos atípicos</strong> (<em>sem blastos</em>).<br>  – <strong>(C) AIJ:</strong> artrite crônica + <strong>trombocitose</strong> (<em>sem blastos</em>).<br>  – <strong>(D) PTI:</strong> bom estado geral + <strong>plaquetopenia ISOLADA</strong> (sem hepatoesplenomegalia/blastos).<br>  – <strong>(E) Anemia Aplástica:</strong> pancitopenia (<strong>leucopenia</strong>), <em>sem blastos e sem visceromegalias</em>.",
       "mnemonic": "LLA (câncer nº 1 da infância) = Dor óssea + Visceromegalia + Blastos + Citopenias! | Lise Tumoral = ↑K, ↑P, ↑Ácido Úrico, ↓Ca! | PTI = Plaquetopenia ISOLADA!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q52 — Pediatria ✅)"
+    },
+    {
+      "id": 1316,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q53: Bronquiolite Viral Aguda (Diagnóstico Clínico, Suporte 'Menos é Mais' & Profilaxia VSR)",
+      "front": "Como se faz o diagnóstico da Bronquiolite Viral Aguda (BVA)? O que FAZER e o que NÃO FAZER de rotina no tratamento? E quais as 3 indicações clássicas de profilaxia passiva contra VSR (Palivizumabe) no SUS?",
+      "back": "• <strong>Gabarito (C): Diagnóstico 100% CLÍNICO (história + exame físico)!</strong> (1º episódio de sibilância em &lt; 2 anos pós-IVAS; principal agente = <strong>VSR</strong>). <em>NÃO pedir RX, hemograma, gasometria ou painel viral de rotina!</em><br>• <strong>Tratamento ('Menos é Mais'):</strong><br>  – <strong>FAZER:</strong> lavagem/aspiração nasal + hidratação + <strong>O₂ se SpO₂ &lt; 90–92%</strong>.<br>  – <strong>NÃO FAZER de rotina:</strong> corticoide, broncodilatador (salbutamol), antibiótico ou fisioterapia respiratória!<br>• <strong>Profilaxia passiva VSR (Palivizumabe no SUS):</strong> (1) Prematuros <strong>≤ 28 semanas</strong> (&lt; 1 ano); (2) <strong>&lt; 2 anos</strong> com <strong>displasia broncopulmonar</strong>; (3) <strong>&lt; 2 anos</strong> com <strong>cardiopatia congênita com repercussão hemodinâmica</strong>.",
+      "mnemonic": "BVA (VSR) = Diagnóstico CLÍNICO! | Tratamento = SÓ SUPORTE + O₂ (<90–92%) — SEM corticoide, SEM salbutamol, SEM ATB, SEM RX de rotina!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q53 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
