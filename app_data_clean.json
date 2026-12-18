@@ -8315,6 +8315,16 @@
       "back": "• <strong>Gabarito (D): EVENTO SENTINELA (Never Event)!</strong><br>• <strong>Escada de Segurança do Paciente (OMS / ANVISA):</strong><br>  1. <strong>Quase-erro (Near Miss):</strong> erro <strong>interceptado ANTES de atingir o paciente</strong>.<br>  2. <strong>Incidente sem dano:</strong> atingiu o paciente, mas <strong>sem dano</strong>.<br>  3. <strong>Evento Adverso:</strong> atingiu o paciente e <strong>causou dano</strong>.<br>  4. <strong>Evento Sentinela / Never Event (Q78):</strong> evento inesperado com <strong>óbito ou dano GRAVE e PERMANENTE</strong> (cirurgia/procedimento/lado/paciente errado, corpo estranho retido, transfusão incompatível) → exige análise imediata de causa raiz!<br>• <strong>Checklist de Cirurgia Segura (OMS — 3 momentos):</strong> (1) Antes da indução anestésica | (2) Antes da incisão cutânea (<em>Time-out</em>) | (3) Antes de o paciente sair da sala.",
       "mnemonic": "Quase-erro = Barrado ANTES | Evento Adverso = Causou dano | Evento Sentinela (Never Event) = Óbito ou dano GRAVE/PERMANENTE (cirurgia/órgão errado)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q78 — GO/Prev ✅)"
+    },
+    {
+      "id": 1344,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q79: SUA & Investigação de Câncer de Endométrio (Histeroscopia + Biópsia, Cortes Pós-Menopausa & Hiperplasia)",
+      "front": "Mulher de 49 anos, obesa (IMC 36) e DM2, com SUA há 8 meses e endométrio de 14 mm: qual a conduta inicial padrão-ouro? Quais os cortes de endométrio no sangramento pós-menopausa (sem vs com TH) e o tratamento da hiperplasia sem vs com atipia?",
+      "back": "• <strong>Gabarito (C): Histeroscopia com biópsia de endométrio!</strong> (Padrão-ouro! <em>NÃO tratar empiricamente com ACO nem fazer histerectomia antes de biopsiar!</em>).<br>• <strong>Quando biopsiar no SUA:</strong> <strong>≥ 45 anos</strong> OU <strong>&lt; 45 anos com fatores de risco</strong> (obesidade, DM, HAS, SOP/anovulação, nuliparidade, tamoxifeno).<br>• <strong>Cortes no sangramento PÓS-MENOPAUSA (USG TV):</strong><br>  – <strong>SEM TH:</strong> <strong>&gt; 4 mm</strong> → biopsiar! (≤ 4 mm = alto VPN, observa).<br>  – <strong>COM TH:</strong> <strong>&gt; 8 mm</strong> → biopsiar!<br>• <strong>Hiperplasia endometrial:</strong> <strong>SEM atipia</strong> = progestagênio (SIU-LNG) | <strong>COM atipia</strong> = <strong>Histerectomia total</strong> (alto risco de Ca!).",
+      "mnemonic": "SUA ≥ 45a (ou obesidade/DM/SOP/tamoxifeno) = Histeroscopia + Biópsia! | Pós-menopausa: > 4 mm (sem TH) / > 8 mm (com TH) = Biopsia! | Hiperplasia c/ atipia = Histerectomia!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q79 — GO ✅)"
     }
   ],
   "brilho_tables": [
