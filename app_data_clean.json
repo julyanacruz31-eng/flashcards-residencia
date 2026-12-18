@@ -8085,6 +8085,16 @@
       "back": "• <strong>Gabarito (D): Média da PAS e/ou PAD (em ≥ 3 ocasiões) ≥ Percentil 95 para SEXO, IDADE e ALTURA!</strong> (<em>NUNCA peso!</em>).<br>• <strong>Classificação (1–12 anos):</strong> Normal (&lt; P90) | PA Elevada (P90–&lt;P95) | <strong>HAS Estágio 1</strong> (≥ P95 até P95 + 12) | <strong>HAS Estágio 2</strong> (≥ P95 + 12 mmHg).<br>• <strong>A partir de 13 anos (valores fixos):</strong> Elevada = 120–129/&lt;80 | <strong>HAS Estágio 1 = ≥ 130×80</strong> | <strong>HAS Estágio 2 = ≥ 140×90</strong>.<br>• <strong>Rotina na puericultura:</strong> aferir PA anualmente a partir dos <strong>3 anos</strong> (antes só se fator de risco!).<br>• <strong>Manguito:</strong> largura = <strong>40%</strong> da circunferência do braço (manguito pequeno → PA falsamente <strong>ALTA</strong>!).",
       "mnemonic": "HAS Infantil (1–12a) = ≥ P95 para Sexo, Idade e ALTURA (nunca peso!) | Rotina a partir dos 3 anos | ≥ 13 anos = ≥ 130×80!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q57 — Pediatria ✅)"
+    },
+    {
+      "id": 1321,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q58: Teste do Coraçãozinho (Oximetria Neonatal — Critérios SBP Atualizados)",
+      "front": "RN a termo com 24h de vida apresenta Teste do Coraçãozinho com MSD 96% e MIE 95%: normal ou alterado? Quais os 3 cenários oficiais da SBP (Normal, Repetir em 1h e Ecocardiograma DIRETO sem repetir)?",
+      "back": "• <strong>Gabarito (B): Dentro dos valores da normalidade!</strong> (Não precisa repetir!).<br>• <strong>Técnica:</strong> entre <strong>24–48h de vida</strong>, medir no <strong>MSD (pré-ductal)</strong> + <strong>1 Membro Inferior (pós-ductal)</strong>.<br>• <strong>3 Cenários da SBP (Atualizado):</strong><br>  1. <strong>NORMAL:</strong> <strong>SpO₂ ≥ 95% em ambas</strong> E <strong>diferença ≤ 3%</strong> (Q58: 96% e 95%, dif 1%!) → alta de rotina.<br>  2. <strong>DUVIDOSO (Repetir em 1h):</strong> SpO₂ entre <strong>90–94%</strong> em qualquer membro OU <strong>diferença ≥ 4%</strong> (ou &gt; 3%) → repetir em 1h (se persistir alterado → Eco + cardiologista!).<br>  3. <strong>MUITO ALTERADO (ECO DIRETO — NÃO REPETE!):</strong> <strong>SpO₂ ≤ 89%</strong> em qualquer medida → avaliação cardiológica + <strong>Ecocardiograma em até 24h</strong>!<br>• <strong>Objetivo:</strong> detectar cardiopatias críticas canal-dependentes (manter canal aberto com <strong>Prostaglandina E1</strong>!).",
+      "mnemonic": "Coraçãozinho (24–48h, MSD + MI): ≥95% e dif ≤3% = NORMAL | 90–94% ou dif ≥4% = Repete em 1h | ≤89% = ECO DIRETO sem repetir!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q58 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
