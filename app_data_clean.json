@@ -7795,6 +7795,16 @@
       "back": "• <strong>Gabarito (E): Colonoscopia / Retossigmoidoscopia descompressiva + passagem de sonda retal!</strong><br>  – <strong>Volvo de Sigmoide SEM peritonite/isquemia:</strong> descompressão endoscópica + sonda retal → depois, <strong>sigmoidectomia eletiva na mesma internação</strong> (alta recorrência!).<br>  – <strong>Volvo de Sigmoide COM peritonite/necrose/instabilidade:</strong> <strong>cirurgia de urgência (Hartmann)</strong>!<br>• <strong>2 Diferenciais Clássicos FGV:</strong><br>  – <strong>Volvo de Ceco:</strong> <strong>NÃO</strong> faz endoscopia descompressiva → <strong>CIRURGIA DIRETA</strong> (hemicolectomia direita!).<br>  – <strong>Síndrome de Ogilvie (pseudo-obstrução colônica aguda):</strong> acamado/UTI, sem obstrução mecânica (risco de perfuração se ceco &gt; 10–12 cm) → suporte + corrigir eletrólitos + <strong>NEOSTIGMINA EV</strong> (monitor cardíaco + atropina à beira-leito por bradicardia!).",
       "mnemonic": "Volvo Sigmoide sem peritonite = Colonoscopia descompressiva + sonda retal (depois sigmoidectomia eletiva)! | Com peritonite = Hartmann | Volvo Ceco = Cirurgia direta! | Ogilvie = Neostigmina!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q33 — Cirurgia ✅)"
+    },
+    {
+      "id": 1292,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q34: Apendicite Aguda na Gestante (Imagem USG → RM & Apendicectomia Laparoscópica)",
+      "front": "Gestante de 28 semanas com dor migrando para hipocôndrio direito e USG com apêndice de 10 mm: qual a conduta cirúrgica, quais os 3 cuidados técnicos na laparoscopia e qual o 2º exame de imagem se a USG for inconclusiva?",
+      "back": "• <strong>Gabarito (B): Apendicectomia laparoscópica imediata com cuidados para baixa pressão intra-abdominal!</strong><br>  – <strong>Epidemiologia/Clínica:</strong> emergência cirúrgica não obstétrica mais comum na gravidez; útero desloca o apêndice <strong>para cima (flanco/HCD)</strong>.<br>  – <strong>Sequência de imagem (sem radiação):</strong> 1º = <strong>USG</strong> → se inconclusiva, 2º = <strong>RM sem contraste</strong>!<br>  – <strong>Conduta:</strong> operar <strong>imediatamente em qualquer trimestre</strong> (perfuração ↑ muito a perda fetal!).<br>  – <strong>3 cuidados da laparoscopia na gestante:</strong> (1) <strong>pneumoperitônio de baixa pressão (10–12 mmHg)</strong>; (2) <strong>decúbito lateral ESQUERDO leve</strong> (descomprimir VCI!); (3) <strong>técnica aberta (Hasson)</strong> com portal acima do fundo uterino.",
+      "mnemonic": "Apendicite na gestante: 1º USG → 2º RM | Opera IMEDIATO em qualquer trimestre | Laparoscopia segura: pressão 10–12 mmHg + DLE + Hasson!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q34 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
