@@ -7855,6 +7855,16 @@
       "back": "• <strong>Gabarito (D): Deficiência de Vitamina B12!</strong><br>  – <strong>Mecanismo no Sleeve:</strong> ressecção gástrica → ↓ células parietais → ↓ <strong>fator intrínseco</strong> e HCl → má absorção de B12 no íleo terminal (estoque hepático dura 2–4 anos!).<br>• <strong>Vitamina B12 vs Ácido Fólico (FGV):</strong><br>  – Ambos dão <strong>anemia megaloblástica</strong> (VCM ↑ + neutrófilos hipersegmentados) + <strong>homocisteína ↑</strong>.<br>  – <strong>SÓ A B12</strong> dá <strong>sintomas neurológicos</strong> (cordão posterior: parestesias/ataxia) e eleva o <strong>Ácido Metilmalônico</strong>! <em>(Folato isolado mascara anemia e agrava o quadro neurológico!)</em>.<br>• <strong>Outras deficiências pós-bariátrica (FGV):</strong><br>  – <strong>Vômitos recorrentes + confusão + ataxia + oftalmoplegia:</strong> <strong>Tiamina (B1) → Wernicke</strong> (repor Tiamina EV <strong>ANTES da glicose!</strong>).<br>  – <strong>Ferro / Cálcio / Vit D:</strong> clássicas do <strong>Bypass em Y-de-Roux</strong> (pula o duodeno!).",
       "mnemonic": "Pós-Sleeve + Macrocítica + Glossite + Neuro = B12 (↑ Metilmalônico)! | Folato = SEM neuro! | Vômitos pós-bariátrica + confusão/ataxia/oftalmoplegia = Tiamina (B1) ANTES da glicose!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q35 — Cirurgia ✅)"
+    },
+    {
+      "id": 1298,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q36: Nódulo Tireoidiano Suspeito (Fluxograma TSH → TI-RADS → PAAF → Bethesda I–VI)",
+      "front": "Mulher 42a com nódulo tireoidiano de 2,5 cm sólido, hipoecoico, microcalcificações e margens irregulares: qual a conduta inicial? Qual o papel do TSH suprimido, os cortes de PAAF no TI-RADS e a conduta em cada Bethesda (I a VI)?",
+      "back": "• <strong>Gabarito (C): PAAF guiada por USG!</strong> (Nunca operar sem PAAF prévia!).<br>• <strong>1º passo (TSH):</strong> se <strong>TSH suprimido</strong> → <strong>cintilografia</strong> (nódulo <strong>quente</strong> = <strong>NÃO faz PAAF</strong>!). Se TSH normal/alto → avaliar USG (TI-RADS).<br>• <strong>TI-RADS (cortes de PAAF):</strong><br>  – <strong>TR5 (alta suspeita: sólido + hipoecoico + microcalcificações + margens irregulares + mais alto que largo):</strong> PAAF se <strong>≥ 1,0 cm</strong>!<br>  – <strong>TR4:</strong> ≥ 1,5 cm | <strong>TR3:</strong> ≥ 2,5 cm | <strong>TR1/TR2 (cisto/espongiforme):</strong> NÃO punciona!<br>• <strong>Conduta por Bethesda:</strong> <strong>I</strong> = repetir PAAF | <strong>II</strong> = seguimento | <strong>III</strong> = repetir PAAF / teste molecular | <strong>IV (neoplasia folicular)</strong> = lobectomia / molecular (PAAF não vê invasão capsular!) | <strong>V e VI</strong> = <strong>Cirurgia</strong>!",
+      "mnemonic": "Nódulo suspeito ≥ 1 cm = PAAF guiada por USG! | TSH ↓ → Cintilo (quente NÃO punciona!) | TI-RADS: TR5 ≥1 | TR4 ≥1,5 | TR3 ≥2,5 | Bethesda IV = Lobectomia (não vê cápsula)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q36 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
