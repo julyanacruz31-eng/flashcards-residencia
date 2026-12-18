@@ -8195,6 +8195,16 @@
       "back": "• <strong>Gabarito (E): Resposta ADEQUADA ao tratamento!</strong> (Queda de 3 diluições: 1:64 → 1:32 → 1:16 → 1:8!).<br>• <strong>Regras de Ouro do PCDT-IST MS:</strong><br>  – <strong>Controle de cura:</strong> SEMPRE <strong>VDRL</strong> (não treponêmico)! <strong>FTA-ABS</strong> é <strong>cicatriz sorológica</strong> (fica positivo p/ sempre!).<br>  – <strong>Resposta adequada:</strong> queda de <strong>≥ 2 diluições (4x)</strong> em 3–6m (recente) ou 12m (tardia) — <em>NÃO precisa zerar!</em><br>  – <strong>Retratar se:</strong> <strong>aumento ≥ 2 diluições</strong> (ex.: 1:4 → 1:16), retorno de sintomas ou ausência de queda no prazo.<br>  – <strong>Gestante:</strong> <strong>VDRL MENSAL</strong> | Tratamento adequado = <strong>Penicilina Benzatina</strong> iniciada <strong>≥ 30 dias antes do parto</strong> | Intervalo máximo entre doses na gestante = <strong>9 dias</strong> (passou de 9d → reinicia do zero!).",
       "mnemonic": "Sífilis cura = VDRL cai ≥ 2 diluições (NÃO precisa zerar; FTA-ABS = cicatriz eterna!) | Gestante = VDRL MENSAL + Penicilina ≥ 30d antes do parto (intervalo máx 9 dias)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q67 — GO ✅)"
+    },
+    {
+      "id": 1332,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q68: HTLV-1 & Contraindicações Absolutas (e Pegadinhas!) ao Aleitamento Materno",
+      "front": "Gestante com sorologia positiva para HTLV-1: qual a orientação sobre o aleitamento materno? Liste todas as contraindicações ABSOLUTAS (maternas e do bebê) e as 4 pegadinhas que NÃO contraindicam a amamentação!",
+      "back": "• <strong>Gabarito (A): Aleitamento materno CONTRAINDICADO → Fórmula láctea (+ Cabergolina para inibir lactação; NUNCA amamentação cruzada!).</strong><br>• <strong>Contraindicações ABSOLUTAS (MS):</strong><br>  – <strong>Maternas:</strong> <strong>HIV</strong> (mesmo CV indetectável!), <strong>HTLV-1 e HTLV-2</strong>, drogas incompatíveis (<strong>quimioterápicos, radiofármacos, Lítio, Amiodarona</strong>).<br>  – <strong>Do bebê:</strong> <strong>Galactosemia clássica</strong> (e Leucinose; <em>fenilcetonúria = permite aleitamento parcial controlado!</em>).<br>  – <em>Temporárias:</em> herpes ativa na mama (evitar só a mama com lesão), varicela materna 5d antes a 2d após o parto.<br>• <strong>PEGADINHAS que NÃO contraindicam:</strong> <strong>Hepatite B</strong> (vacina + HBIG 12h e amamenta!), <strong>Hepatite C</strong> (salvo mamilo sangrando), <strong>TB bacilífera</strong> (amamenta de máscara!), <strong>Sífilis e Mastite!</strong>",
+      "mnemonic": "PROÍBE amamentar: HIV, HTLV-1/2, Galactosemia, Quimio/Lítio (e NUNCA amamentação cruzada!) | LIBERA: Hep B (vacina+HBIG), Hep C, TB (com máscara), Sífilis e Mastite!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q68 — GO ✅)"
     }
   ],
   "brilho_tables": [
