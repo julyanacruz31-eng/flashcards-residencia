@@ -8095,6 +8095,16 @@
       "back": "• <strong>Gabarito (B): Dentro dos valores da normalidade!</strong> (Não precisa repetir!).<br>• <strong>Técnica:</strong> entre <strong>24–48h de vida</strong>, medir no <strong>MSD (pré-ductal)</strong> + <strong>1 Membro Inferior (pós-ductal)</strong>.<br>• <strong>3 Cenários da SBP (Atualizado):</strong><br>  1. <strong>NORMAL:</strong> <strong>SpO₂ ≥ 95% em ambas</strong> E <strong>diferença ≤ 3%</strong> (Q58: 96% e 95%, dif 1%!) → alta de rotina.<br>  2. <strong>DUVIDOSO (Repetir em 1h):</strong> SpO₂ entre <strong>90–94%</strong> em qualquer membro OU <strong>diferença ≥ 4%</strong> (ou &gt; 3%) → repetir em 1h (se persistir alterado → Eco + cardiologista!).<br>  3. <strong>MUITO ALTERADO (ECO DIRETO — NÃO REPETE!):</strong> <strong>SpO₂ ≤ 89%</strong> em qualquer medida → avaliação cardiológica + <strong>Ecocardiograma em até 24h</strong>!<br>• <strong>Objetivo:</strong> detectar cardiopatias críticas canal-dependentes (manter canal aberto com <strong>Prostaglandina E1</strong>!).",
       "mnemonic": "Coraçãozinho (24–48h, MSD + MI): ≥95% e dif ≤3% = NORMAL | 90–94% ou dif ≥4% = Repete em 1h | ≤89% = ECO DIRETO sem repetir!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q58 — Pediatria ✅)"
+    },
+    {
+      "id": 1322,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q59: Classificação do IMC/Idade pelo Escore Z (< 5 anos vs 5–19 anos — Macete de 1 Degrau!)",
+      "front": "Menino de 4 anos com IMC/idade entre Z +1 e +2, e irmão de 9 anos com IMC/idade > Z +3: qual a classificação de cada um pela OMS/MS? Qual a diferença completa entre < 5 anos e 5–19 anos?",
+      "back": "• <strong>Gabarito (B): Risco de sobrepeso (4 anos) e Obesidade grave (9 anos)!</strong><br>• <strong>Macete de 1 Degrau (OMS — IMC/Idade):</strong><br>  – <strong>&lt; 5 anos (1 degrau abaixo):</strong><br>    • &gt; +1 a ≤ +2 = <strong>Risco de sobrepeso</strong> (4 anos!)<br>    • &gt; +2 a ≤ +3 = <strong>Sobrepeso</strong><br>    • &gt; +3 = <strong>Obesidade</strong> <em>(não existe 'obesidade grave' em &lt; 5a!)</em><br>  – <strong>5 a 19 anos (sobe 1 degrau):</strong><br>    • &gt; +1 a ≤ +2 = <strong>Sobrepeso</strong><br>    • &gt; +2 a ≤ +3 = <strong>Obesidade</strong><br>    • &gt; +3 = <strong>Obesidade GRAVE</strong> (9 anos!)<br>  – <strong>Para baixo (igual em ambas):</strong> &lt; −2 a ≥ −3 = <strong>Magreza</strong> | &lt; −3 = <strong>Magreza acentuada</strong>.",
+      "mnemonic": "IMC/Idade OMS: <5a (+1/+2/+3) = Risco de sobrepeso / Sobrepeso / Obesidade | 5–19a (+1/+2/+3) = Sobrepeso / Obesidade / Obesidade GRAVE!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q59 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
