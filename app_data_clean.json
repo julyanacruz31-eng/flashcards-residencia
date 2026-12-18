@@ -7755,6 +7755,16 @@
       "back": "• <strong>Gabarito (E): Ligadura Elástica Endoscópica das varizes!</strong> (EDA em até 12h).<br>• <strong>Combo Completo da HDA Varicosa Aguda (FGV):</strong><br>  1. <strong>Transfusão RESTRITIVA:</strong> meta de <strong>Hb 7–8 g/dL</strong> (excesso de volume ↑ pressão portal e causa ressangramento!).<br>  2. <strong>2 drogas obrigatórias JÁ NA CHEGADA (antes da EDA):</strong> <strong>Terlipressina ou Octreotide</strong> (vasoconstritor esplâncnico 2–5d) + <strong>Ceftriaxona EV</strong> (ATB profilático 5–7d → reduz PBE e mortalidade!).<br>  3. <strong>Varizes de FUNDO GÁSTRICO:</strong> injeção de <strong>CIANOACRILATO</strong>!<br>  4. <strong>Sangramento refratário:</strong> ponte com <strong>Balão de Sengstaken-Blakemore</strong> (máx 24h, IOT prévia!) → <strong>TIPS</strong>.<br>  5. <strong>Propranolol / Carvedilol (Letra A):</strong> <strong>PROIBIDO na fase aguda com choque!</strong> Só entra na <strong>profilaxia</strong> (primária ou secundária após estabilizar!).",
       "mnemonic": "HDA Varicosa: Hb 7–8 + Terlipressina/Octreotide + Ceftriaxona + Ligadura Elástica (Esôfago) / Cianoacrilato (Fundo Gástrico)! | Refratário = Balão → TIPS | Propranolol = SÓ profilaxia!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q29 — Cirurgia ✅)"
+    },
+    {
+      "id": 1288,
+      "area": "cirurgia",
+      "category": "cirurgia_geral",
+      "topic": "Mackenzie Q30: Gastrinoma / Zollinger-Ellison — Conduta Cirúrgica, PET Ga-68 & Triângulo de Passaro",
+      "front": "Paciente com Zollinger-Ellison confirmado (gastrina 1.500 + teste da secretina +) e nódulo na cabeça do pâncreas: por que não ficar apenas com IBP em altas doses? Qual a conduta curativa, o exame funcional padrão-ouro para localização e onde ficam 80–90% dos gastrinomas?",
+      "back": "• <strong>Gabarito (A): Ressecção cirúrgica do gastrinoma após localização tumoral adequada!</strong><br>  – <strong>Por que operar (e não só IBP)?</strong> <strong>~60% dos gastrinomas são MALIGNOS!</strong> IBP em altas doses controla o ácido/sintomas, mas em gastrinoma esporádico localizado sem metástases à distância, só a <strong>ressecção cirúrgica</strong> é curativa!<br>  – <strong>Localização pré-op:</strong> TC/RM + <strong>Ecoendoscopia</strong> + <strong>PET-CT com Gálio-68 DOTATATE</strong> (ou cintilografia com octreotide — receptores de somatostatina!).<br>  – <strong>Local anatômico clássico (80–90%):</strong> <strong>Triângulo do Gastrinoma (Triângulo de Passaro)</strong> — junção cístico/colédoco + 2ª/3ª porção duodenal + colo/corpo do pâncreas.<br>  – <em>(Nunca fazer pancreatectomia total profilática, radioterapia ou colectomia!)</em>.",
+      "mnemonic": "Gastrinoma (~60% maligno!) → IBP controla ácido, mas CURA = Ressecção Cirúrgica! | Localiza com PET Ga-68 DOTATATE no Triângulo de Passaro!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q30 — Cirurgia ✅)"
     }
   ],
   "brilho_tables": [
