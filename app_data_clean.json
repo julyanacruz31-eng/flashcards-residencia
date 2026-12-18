@@ -8075,6 +8075,16 @@
       "back": "• <strong>Gabarito (D): Síndrome Mão-Pé-Boca!</strong><br>  – <strong>Agente:</strong> Enterovírus — clássico <strong>Coxsackievírus A16</strong> (<em>Enterovírus 71</em> = formas neurológicas graves!). Pode acometer nádegas/região perianal; tto = suporte; tardio = <strong>onicomadese</strong> (queda benigna das unhas).<br>• <strong>Diferenciais das alternativas (FGV):</strong><br>  – <strong>(B) Varicela:</strong> pruriginosa, centrípeta, <strong>polimorfismo regional</strong> (vesículas + pústulas + crostas juntas!) — <em>evitar AAS (Reye!)</em>.<br>  – <strong>(A) Herpes Zoster:</strong> vesículas agrupadas em <strong>1 dermátomo unilateral</strong> (não cruza linha média).<br>  – <strong>(C) Sarampo:</strong> febre alta + 3 Cs (coriza, conjuntivite, tosse) + <strong>Manchas de Koplik</strong> + exantema craniocaudal → <strong>Vitamina A!</strong><br>  – <strong>(E) Eritema Multiforme:</strong> <strong>lesões em ALVO</strong> (gatilho nº 1 = <strong>HSV</strong>!).",
       "mnemonic": "Mão-Pé-Boca = Coxsackie A16 (+ onicomadese) | Varicela = Polimorfismo regional | Sarampo = Koplik + 3 Cs + Vitamina A | Eritema Multiforme = Lesão em ALVO (HSV)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q56 — Pediatria ✅)"
+    },
+    {
+      "id": 1320,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q57: HAS na Infância (≥ P95 para Sexo, Idade e ALTURA + Cortes ≥ 13 anos & Manguito)",
+      "front": "Como se define HAS em crianças de 1 a 13 anos (qual percentil e quais 3 parâmetros)? Quando iniciar a aferição de rotina da PA na puericultura, quais os cortes a partir dos 13 anos e a regra do manguito?",
+      "back": "• <strong>Gabarito (D): Média da PAS e/ou PAD (em ≥ 3 ocasiões) ≥ Percentil 95 para SEXO, IDADE e ALTURA!</strong> (<em>NUNCA peso!</em>).<br>• <strong>Classificação (1–12 anos):</strong> Normal (&lt; P90) | PA Elevada (P90–&lt;P95) | <strong>HAS Estágio 1</strong> (≥ P95 até P95 + 12) | <strong>HAS Estágio 2</strong> (≥ P95 + 12 mmHg).<br>• <strong>A partir de 13 anos (valores fixos):</strong> Elevada = 120–129/&lt;80 | <strong>HAS Estágio 1 = ≥ 130×80</strong> | <strong>HAS Estágio 2 = ≥ 140×90</strong>.<br>• <strong>Rotina na puericultura:</strong> aferir PA anualmente a partir dos <strong>3 anos</strong> (antes só se fator de risco!).<br>• <strong>Manguito:</strong> largura = <strong>40%</strong> da circunferência do braço (manguito pequeno → PA falsamente <strong>ALTA</strong>!).",
+      "mnemonic": "HAS Infantil (1–12a) = ≥ P95 para Sexo, Idade e ALTURA (nunca peso!) | Rotina a partir dos 3 anos | ≥ 13 anos = ≥ 130×80!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q57 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
