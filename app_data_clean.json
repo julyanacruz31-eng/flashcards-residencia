@@ -7975,6 +7975,16 @@
       "back": "• <strong>Gabarito (B): Reforço com MENINGOCÓCICA ACWY aos 12 meses!</strong><br>• <strong>As 3 Grandes Atualizações do PNI 2024–2025 (FGV AMA!):</strong><br>  1. <strong>Meningocócica (jul/2025):</strong> 3m (Meningo C) + 5m (Meningo C) + <strong>12m = REFORÇO MENINGO ACWY!</strong> (substituiu Meningo C aos 12m!) + 11–14 anos = Meningo ACWY.<br>  2. <strong>Poliomielite (nov/2024):</strong> <strong>FIM da gotinha (VOP)!</strong> Esquema <strong>100% VIP (IM)</strong>: 2m, 4m, 6m + <strong>1 único reforço de VIP aos 15 meses</strong> (<em>acabou o reforço de 4 anos!</em>).<br>  3. <strong>HPV (2024):</strong> <strong>DOSE ÚNICA</strong> de 9 a 14 anos (meninos e meninas).",
       "mnemonic": "PNI 2024/2025: Meningo 12m = ACWY! | Pólio = 100% VIP (2, 4, 6 e 15m — fim da gotinha e dos 4 anos!) | HPV = Dose única (9–14a)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q46 — Pediatria ✅)"
+    },
+    {
+      "id": 1310,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q47 [ERRO]: TB Infantil — Contato Domiciliar, Corte PT ≥ 5 mm (Independente da BCG!) & TPT/ILTB",
+      "front": "Lactente de 12 meses, contato domiciliar de mãe com TB pulmonar bacilífera, assintomático, BCG ao nascer, RX de tórax normal e Prova Tuberculínica (PT) = 7 mm: qual a conduta (tratar ILTB ou repetir PT em 8 semanas)? Qual o esquema preferencial em < 2 anos e a regra do RN?",
+      "back": "• <strong>Gabarito (E): INICIAR TRATAMENTO PREVENTIVO PARA TUBERCULOSE (TPT / ILTB)!</strong><br>• <strong>Regra ATUAL do MS (pegadinha mortal!):</strong><br>  – Corte ÚNICO para contato de TB pulmonar (criança ou adulto) = <strong>PT ≥ 5 mm, INDEPENDENTEMENTE DA VACINAÇÃO COM BCG!</strong> <em>(A regra antiga de ≥ 10 mm se BCG &lt; 2 anos CAIU!)</em>.<br>  – <strong>PT ≥ 5 mm</strong> (assintomático + RX normal) → <strong>Trata ILTB/TPT!</strong><br>  – <strong>PT &lt; 5 mm</strong> → <strong>Repete PT em 8 semanas</strong> (conversão = aumento ≥ 10 mm).<br>• <strong>Esquemas de TPT (ILTB) no Brasil:</strong><br>  – <strong>&lt; 2 anos (como Q47) / &lt; 10 anos:</strong> preferir <strong>4R (Rifampicina 4 meses)</strong>!<br>  – <strong>≥ 2 anos:</strong> <strong>3HP</strong> (Isoniazida + Rifapentina 1x/sem por 3 meses = 12 doses) ou 4R.<br>  – <em>Alternativa:</em> 6H ou 9H (Isoniazida 6–9 meses).<br>• <strong>Bônus RN de mãe bacilífera (QP primária):</strong> <strong>NÃO faz BCG ao nascer</strong> → trata 3 meses → faz PT: se ≥ 5 mm completa TPT (sem BCG); se &lt; 5 mm suspende e aplica BCG!",
+      "mnemonic": "Contato de TB (assintomático + RX normal): PT ≥ 5 mm (INDEPENDENTE DA BCG!) = TRATA ILTB! | Só repete PT em 8 sem se < 5 mm! | < 2 anos = 4R (Rifampicina 4m)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q47 — Pediatria — ERRO 🔴)"
     }
   ],
   "brilho_tables": [
