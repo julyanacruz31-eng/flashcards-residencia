@@ -8245,6 +8245,16 @@
       "back": "• <strong>Gabarito (B): DIU de Levonorgestrel (SIU-LNG)!</strong> (Ação <strong>local</strong> no endométrio → zero perda de eficácia com indutores, LARC, reduz sangramento menstrual e seguro em HIV+ estável!).<br>• <strong>Indutores enzimáticos CYP450:</strong> <strong>Efavirenz, Rifampicina, Fenitoína, Carbamazepina, Fenobarbital, Topiramato</strong>.<br>  – <strong>PERDEM eficácia:</strong> ACO (combinado), pílula só de progestagênio (POP) e <strong>implante de etonogestrel</strong>!<br>  – <strong>NÃO perdem eficácia:</strong> <strong>DIU de Levonorgestrel</strong> (reduz sangramento!), <strong>DIU de Cobre</strong> (<em>aumenta sangramento!</em>) e <strong>AMP-D IM trimestral</strong> (medroxiprogesterona — não é LARC).",
       "mnemonic": "Indutores CYP450 (Efavirenz, Rifampicina, Carbamazepina, Fenitoína) derrubam ACO, POP e Implante! | Seguros = DIU LNG (melhora sangramento!), DIU Cobre e AMP-D IM!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q71 — GO ✅)"
+    },
+    {
+      "id": 1337,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q72: Novo Rastreamento de Câncer de Colo por DNA-HPV (MS/INCA 2025 — 3 Caminhos!)",
+      "front": "Mulher de 34 anos no novo programa de rastreamento primário por DNA-HPV do MS tem resultado POSITIVO para HPV de alto risco NÃO 16/18: qual a conduta imediata? Quais são os 3 caminhos completos do fluxograma DNA-HPV (Negativo, 16/18 e Não 16/18)?",
+      "back": "• <strong>Gabarito (C): Realizar CITOLOGIA REFLEXA</strong> (na mesma amostra em meio líquido!).<br>• <strong>Os 3 Caminhos do Novo Rastreamento DNA-HPV (25–64 anos — MS/INCA):</strong><br>  1. <strong>DNA-HPV NEGATIVO:</strong> repetir DNA-HPV em <strong>5 ANOS</strong>.<br>  2. <strong>DNA-HPV POSITIVO 16 ou 18:</strong> encaminhar <strong>DIRETO PARA COLPOSCOPIA</strong>!<br>  3. <strong>DNA-HPV POSITIVO alto risco NÃO 16/18 (Q72):</strong> <strong>CITOLOGIA REFLEXA</strong>:<br>     – Citologia reflexa <strong>ALTERADA (≥ ASC-US)</strong> → <strong>COLPOSCOPIA!</strong><br>     – Citologia reflexa <strong>NORMAL</strong> → repetir DNA-HPV em <strong>1 ANO</strong> (se persistir positivo → Colposcopia!).",
+      "mnemonic": "DNA-HPV (MS/INCA): Negativo = 5 anos | 16/18 = Colposcopia DIRETA! | Não 16/18 = Citologia Reflexa (Alterada → Colpo | Normal → repete HPV em 1 ano)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q72 — GO ✅)"
     }
   ],
   "brilho_tables": [
