@@ -8125,6 +8125,16 @@
       "back": "• <strong>Gabarito (D): Escabiose (<em>Sarcoptes scabiei</em>)!</strong> (Prurido que <strong>piora à noite</strong> + <strong>contactantes domiciliares</strong>; em <strong>&lt; 2 anos</strong> acomete também palmas, plantas e couro cabeludo!).<br>• <strong>Tratamento por faixa etária (FGV):</strong><br>  – <strong>1ª escolha (≥ 2 meses, adultos e gestantes):</strong> <strong>Permetrina 5% tópica</strong> (repetir em 7 dias!).<br>  – <strong>&lt; 2 meses (e alternativa na gestante):</strong> <strong>Enxofre precipitado 5–10%</strong> tópico (3 noites).<br>  – <strong>Ivermectina VO:</strong> <strong>CONTRAINDICADA em &lt; 15 kg (ou &lt; 5 anos), gestantes e lactantes!</strong><br>  – <strong>Obrigatório:</strong> tratar <strong>TODOS os contactantes domiciliares simultaneamente</strong> (mesmo assintomáticos!).<br>• <strong>Bônus — Sarna Norueguesa (crostosa):</strong> imunossuprimidos, crostas espessas, pouco prurido → <strong>Ivermectina VO + Permetrina 5%</strong>.",
       "mnemonic": "Escabiose = Prurido noturno + Interdigital/axila/punho + Contactantes! | ≥2m/Gestante = Permetrina 5% | <2m = Enxofre | Ivermectina CI <15kg e gestante!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q60 — Pediatria ✅)"
+    },
+    {
+      "id": 1325,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q61: Distocia de Ombro em 4 Apoios (Gaskin) + Sequência Completa de Manobras (FEBRASGO)",
+      "front": "Parturiente em posição de QUATRO APOIOS (Gaskin) apresenta sinal da tartaruga (distocia de ombro): após chamar ajuda, qual a 1ª conduta (virar para McRoberts ou manter em 4 apoios)? Qual manobra é PROIBIDA, quais as de 1ª, 2ª e 3ª linha e a principal lesão fetal?",
+      "back": "• <strong>Gabarito (C): MANTER em 4 apoios (Gaskin) + Pressão suprapúbica dirigida ao ombro anterior (Rubin I)!</strong><br>  – <em>Pegadinha:</em> Gaskin (4 apoios) JÁ amplia o diâmetro pélvico — não perder tempo virando p/ decúbito dorsal (McRoberts)!<br>• <strong>Sequência Completa (FEBRASGO):</strong><br>  – <strong>Regra 0:</strong> Chamar ajuda! <strong>PROIBIDO pressão fúndica (Kristeller)!</strong> (impacção maior + rotura uterina + lesão plexo).<br>  – <strong>1ª linha (externas):</strong> Se deitada = <strong>McRoberts + Rubin I (pressão suprapúbica)</strong> | Se em 4 apoios = <strong>manter Gaskin + pressão suprapúbica</strong>.<br>  – <strong>2ª linha (internas):</strong> <strong>Jacquemier</strong> (extração do braço posterior), <strong>Rubin II</strong>, <strong>Woods</strong> / Woods reverso. <em>(Episiotomia não resolve a distocia óssea — só dá espaço para a mão se necessário!)</em>.<br>  – <strong>3ª linha (heroicas):</strong> fratura de clavícula, sinfisiotomia, <strong>Zavanelli</strong> (reposição cefálica + cesárea).<br>• <strong>Lesão fetal clássica:</strong> <strong>Paralisia de Erb-Duchenne (C5–C6)</strong>.",
+      "mnemonic": "Distocia de ombro em 4 apoios = MANTÉM 4 apoios + Pressão suprapúbica! | PROIBIDO Kristeller! | 1ª linha: McRoberts/Gaskin + Rubin I | 2ª: Jacquemier/Woods | 3ª: Zavanelli!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q61 — GO ✅)"
     }
   ],
   "brilho_tables": [
