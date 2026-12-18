@@ -7925,6 +7925,16 @@
       "back": "• <strong>Gabarito (A): Dieta isenta de glúten por toda a vida!</strong> (Excluir <strong>trigo, centeio e cevada</strong>; atenção à contaminação cruzada da aveia).<br>• <strong>Sorologia inicial (comendo glúten!):</strong> <strong>Anti-tTG IgA + IgA sérica total</strong> (se deficiência de IgA → pedir <strong>anti-gliadina deaminada IgG / anti-tTG IgG</strong>!).<br>• <strong>Biópsia duodenal (Marsh):</strong> <strong>atrofia de vilosidades + hiperplasia de criptas + ↑ linfócitos intraepiteliais</strong>. <em>(Criança pode dispensar biópsia se anti-tTG IgA ≥ 10x LSN + anti-endomísio IgA + em 2ª amostra!)</em>.<br>• <strong>Genética/Associações:</strong> <strong>HLA-DQ2 / DQ8</strong>; associada a DM1, Hashimoto, Down e Turner.<br>• <strong>Pele patognomônica:</strong> <strong>Dermatite Herpetiforme</strong> (vesículas muito pruriginosas em cotovelos/joelhos/nádegas → dieta sem glúten + <strong>Dapsona</strong>).<br>• <strong>Neoplasia tardia:</strong> <strong>Linfoma de células T (EATL)</strong>.",
       "mnemonic": "Celíaca = Dieta sem glúten p/ sempre | Pede Anti-tTG IgA + IgA total! | Biópsia = Atrofia vilosidades + Hiperplasia criptas | Pele = Dermatite Herpetiforme (Dapsona) | Câncer = Linfoma T!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q42 — Pediatria ✅)"
+    },
+    {
+      "id": 1305,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q43: GNPE Pós-Impetigo (Anti-DNAse B, C3 ↓ & Indicações de Biópsia) + 4 Diferenciais Renais",
+      "front": "Escolar 8a com hematúria ('urina escura'), edema periorbitário/MMII, oligúria e HAS, 2 semanas pós-impetigo: qual o diagnóstico, qual sorologia estreptocócica sobe pós-pele, como fica o complemento (e quando biopsiar?) e como tratar? Diferencie de Nefrótica, Vasculite por IgA e Berger!",
+      "back": "• <strong>Gabarito (B): Glomerulonefrite Aguda Pós-Estreptocócica (GNPE)!</strong><br>  – <strong>Latência:</strong> 1–2 sem pós-faringite (sobe <strong>ASLO</strong>) | 2–4 sem pós-<strong>impetigo/pele</strong> (sobe <strong>Anti-DNAse B</strong>; ASLO costuma vir normal!).<br>  – <strong>Complemento:</strong> <strong>C3 ↓</strong> (via alternativa, C4 normal) → normaliza em até <strong>8 semanas</strong>! (<strong>C3 ↓ &gt; 8 sem = indicação de biópsia renal!</strong>).<br>  – <strong>Tratamento:</strong> suporte (restrição hidrossalina + <strong>Furosemida</strong>) + Penicilina Benzatina (erradicar cepa). <em>NÃO usa corticoide!</em><br>• <strong>Diferenciais das alternativas (FGV — todos com COMPLEMENTO NORMAL!):</strong><br>  – <strong>(A) Síndrome Nefrótica (Lesão Mínima):</strong> anasarca + proteinúria maciça + albumina ↓, <em>sem HAS</em> → <strong>Prednisona</strong>.<br>  – <strong>(C) Vasculite por IgA (Henoch-Schönlein):</strong> púrpura palpável em nádegas/MMII (plaquetas normais!) + artralgia + dor abdominal.<br>  – <strong>(E) Nefropatia por IgA (Berger):</strong> hematúria <strong>sin-faríngica (1–3 dias após IVAS)</strong>.<br>  – <strong>(D) Pielonefrite:</strong> febre alta + dor lombar + piúria.",
+      "mnemonic": "GNPE pós-impetigo = Tríade nefrítica + Anti-DNAse B + C3 ↓ (normaliza em 8 sem) → Furosemida! | Berger, Henoch-Schönlein e Lesão Mínima = Complemento NORMAL!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q43 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
