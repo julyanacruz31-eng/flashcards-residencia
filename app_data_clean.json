@@ -8015,6 +8015,16 @@
       "back": "• <strong>Gabarito (A): ≥ 60 irpm nos menores de 2 meses!</strong><br>• <strong>Escadinha 60 – 50 – 40 (OMS / AIDPI — contar 1 min inteiro, sem febre!):</strong><br>  – <strong>&lt; 2 meses:</strong> <strong>≥ 60 irpm</strong>.<br>  – <strong>2 a 11 meses:</strong> <strong>≥ 50 irpm</strong>.<br>  – <strong>1 a 4 anos:</strong> <strong>≥ 40 irpm</strong>.<br>• <strong>Conduta PAC Infantil (FGV):</strong><br>  – <strong>Ambulatorial (≥ 2 meses, sem gravidade):</strong> diagnóstico <strong>clínico</strong> (sem RX de rotina!) → <strong>Amoxicilina VO</strong> (agente nº 1 = <em>S. pneumoniae</em>).<br>  – <strong>Internação obrigatória:</strong> <strong>&lt; 2 meses SEMPRE interna</strong> (Ampicilina + Gentamicina!), <strong>SpO₂ &lt; 92%</strong>, sinais gerais de perigo, esforço respiratório importante, falha ambulatorial ou derrame pleural.",
       "mnemonic": "Taquipneia OMS: <2m ≥ 60 | 2–11m ≥ 50 | 1–4a ≥ 40! | Ambulatorial = Amoxicilina VO | < 2 meses SEMPRE interna (Ampi + Genta)!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q50 — Pediatria ✅)"
+    },
+    {
+      "id": 1314,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q51: Convulsão Febril (Simples vs Complexa, Punção Lombar & Conduta)",
+      "front": "Sobre Convulsão Febril (6m–5/6 anos): em que momento da febre costuma ocorrer? Quais os 3 critérios da Convulsão Febril SIMPLES vs COMPLEXA, quais exames/remédios NÃO fazer na simples, e quando considerar punção lombar?",
+      "back": "• <strong>Gabarito (C): Ocorre em geral no início da elevação rápida da temperatura!</strong> (Comum em infecções virais como HHV-6/IVAS e pós-vacinação; sonolência pós-ictal é comum; recorrência ~30%).<br>• <strong>Convulsão Febril SIMPLES vs COMPLEXA:</strong><br>  – <strong>SIMPLES:</strong> <strong>generalizada</strong> + duração <strong>&lt; 15 min</strong> + <strong>episódio único em 24h</strong>.<br>  – <strong>COMPLEXA (basta 1):</strong> <strong>focal</strong>, <strong>≥ 15 min</strong> ou <strong>≥ 2 episódios em 24h</strong>.<br>• <strong>Conduta na Simples (FGV):</strong> <strong>NÃO</strong> pedir EEG, <strong>NÃO</strong> pedir TC/RM, <strong>NÃO</strong> fazer anticonvulsivante contínuo; <strong>antitérmico NÃO previne recorrência!</strong><br>• <strong>Punção Lombar:</strong> obrigatória se sinais de meningite; considerar em <strong>6–12 meses</strong> com vacinação incompleta (<em>Hib</em>/Pneumo) ou uso prévio de antibiótico!",
+      "mnemonic": "Convulsão Febril Simples = Generalizada + <15 min + 1x/24h → SEM EEG, SEM TC, SEM profilaxia (antitérmico NÃO previne!) | Ocorre na subida rápida da febre!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q51 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
