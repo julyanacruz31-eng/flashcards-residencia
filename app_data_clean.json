@@ -8145,6 +8145,16 @@
       "back": "• <strong>Gabarito (C): Iniciar ISRS (com possibilidade de associação à psicoterapia)!</strong><br>  – <strong>1ª escolha na lactação:</strong> <strong>SERTRALINA</strong> (mínima passagem pro leite; <em>NÃO suspender amamentação!</em>).<br>• <strong>Os 3 Transtornos do Puerpério (FGV):</strong><br>  1. <strong>Baby Blues (Disforia Puerperal):</strong> 3º–5º dia pós-parto, <strong>autolimitado em até 2 semanas</strong>, <em>sem prejuízo funcional grave</em> → apenas acolhimento e observação.<br>  2. <strong>Depressão Pós-Parto (Q62):</strong> <strong>&gt; 2 semanas</strong> + <strong>EPDS ≥ 13</strong> + <strong>prejuízo funcional</strong> (dificuldade p/ cuidar do RN). Leve = psicoterapia; <strong>Moderada/grave (EPDS 17 + prejuízo!) = ISRS (+ psicoterapia)!</strong><br>  3. <strong>Psicose Puerperal (EMERGÊNCIA):</strong> delírios, alucinações, confusão, risco de suicídio/infanticídio → <strong>internação imediata</strong> + antipsicótico + estabilizador de humor (lítio — contraindica lactação!) / ECT se refratária.",
       "mnemonic": "Baby Blues = <2 sem (observa) | Depressão Pós-Parto (EPDS ≥13 + prejuízo funcional) = ISRS (SERTRALINA na lactação!) + psicoterapia | Psicose Puerperal = Delírios → Internação + Antipsicótico/Lítio/ECT!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q62 — GO — ERRO 🔴)"
+    },
+    {
+      "id": 1327,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "Mackenzie Q63: Assinclitismo (Litzmann vs Naegele) + As 3 Deflexões Cefálicas (Bregma, Fronte, Face)",
+      "front": "Na insinuação da cabeça fetal com sutura sagital deslocada em direção ao PÚBIS: qual o epônimo (Litzmann ou Naegele) e qual parietal se apresenta? E quais são as 3 deflexões cefálicas (qual indica cesariana obrigatória)?",
+      "back": "• <strong>Gabarito (B): Obliquidade de Litzmann (Assinclitismo POSTERIOR) → sutura sagital próxima ao PÚBIS + parietal POSTERIOR como ponto apresentador!</strong><br>• <strong>Macete infalível:</strong><br>  – <strong>Sinclitismo:</strong> sutura sagital <strong>equidistante</strong> (no meio).<br>  – <strong>Assinclitismo POSTERIOR (Litzmann):</strong> sutura no <strong>P</strong>úbis → parietal <strong>P</strong>osterior! (<em>P = P!</em>).<br>  – <strong>Assinclitismo ANTERIOR (Naegele):</strong> sutura no <strong>Sacro</strong> → parietal <strong>Anterior</strong>.<br>• <strong>As 3 Deflexões Cefálicas (FGV):</strong><br>  – <strong>Grau I (Bregma):</strong> ponto = bregma (vaginal possível).<br>  – <strong>Grau II (Fronte — PIOR!):</strong> ponto = glabela/naso; diâmetro occipitomentoniano (13,5 cm) → <strong>CESARIANA!</strong><br>  – <strong>Grau III (Face):</strong> ponto = <strong>mento</strong> (mento-anterior = vaginal; <strong>mento-posterior persistente = CESARIANA!</strong>).",
+      "mnemonic": "Púbis = Parietal Posterior = LITZMANN! | Sacro = Parietal Anterior = NAEGELE! | Deflexão II (Fronte) = Cesárea obrigatória! | Face mento-posterior = Cesárea!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q63 — GO ✅)"
     }
   ],
   "brilho_tables": [
