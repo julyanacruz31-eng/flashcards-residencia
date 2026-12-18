@@ -8295,6 +8295,16 @@
       "back": "• <strong>Gabarito (C): Síndrome de Fitz-Hugh-Curtis (peri-hepatite secundária à DIP)!</strong><br>  – <strong>Agentes principais:</strong> <em>Chlamydia trachomatis</em> e <em>Neisseria gonorrhoeae</em>.<br>  – <strong>Achado clássico na laparoscopia:</strong> aderências em <strong>'cordas de violino'</strong> entre cápsula de Glisson e peritônio parietal!<br>• <strong>Tratamento Ambulatorial da DIP (PCDT-IST MS):</strong><br>  – <strong>Ceftriaxona 500 mg IM (dose única)</strong> + <strong>Doxiciclina 100 mg VO 12/12h por 14 dias</strong> + <strong>Metronidazol 500 mg VO 12/12h por 14 dias</strong> + <strong>tratar parceiro!</strong><br>• <strong>Internação na DIP:</strong> gestante, abscesso tubo-ovariano, peritonite, intolerância VO, estado geral comprometido ou falha em 72h.",
       "mnemonic": "Dor HCD + USG vesícula normal + Dor à mobilização do colo = Fitz-Hugh-Curtis ('cordas de violino')! | DIP ambulatorial = Ceftriaxona 500 IM + Doxi 14d + Metro 14d!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q76 — GO ✅)"
+    },
+    {
+      "id": 1342,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "Mackenzie Q77: Atendimento à Violência Sexual (PEP 72h, Combo ISTs, Contracepção 5d, SINAN 24h & ECA)",
+      "front": "Adolescente de 15 anos chega 12h após violência sexual com penetração vaginal: qual a conduta imediata? Liste o prazo e esquema de PEP HIV, o combo das 4 ISTs não virais, Hepatite B/HPV, anticoncepção de emergência e as obrigações legais (SINAN e ECA)!",
+      "back": "• <strong>Gabarito (C): Profilaxia pós-exposição para ISTs (HIV, Hep B, sífilis...) + Anticoncepção de emergência + Apoio psicológico!</strong> (<em>NUNCA esperar BO, IML ou resultado de sorologias!</em>).<br>• <strong>Combo Completo (MS):</strong><br>  1. <strong>PEP HIV (até 72h):</strong> <strong>TDF + 3TC + Dolutegravir</strong> por <strong>28 dias</strong>.<br>  2. <strong>ISTs não virais (dose única):</strong> <strong>Penicilina Benzatina 2,4M IM</strong> (sífilis) + <strong>Ceftriaxona 500 mg IM</strong> (gonococo) + <strong>Azitromicina 1g VO</strong> (clamídia) + <strong>Metronidazol 2g VO</strong> (tricomoníase).<br>  3. <strong>Imunoprofilaxia:</strong> <strong>Vacina Hep B + IGHAHB</strong> (até 14d, se não vacinada) + <strong>Vacina HPV</strong> (se não vacinada).<br>  4. <strong>Anticoncepção de emergência (até 5 dias / 120h):</strong> <strong>Levonorgestrel 1,5 mg VO dose única</strong> (ou DIU de cobre).<br>  5. <strong>Legal/Vigilância:</strong> <strong>SINAN imediato (até 24h)</strong> + <strong>Conselho Tutelar</strong> obrigatório (menor de 18 anos — ECA!).",
+      "mnemonic": "Violência Sexual (SEM esperar BO/exames!): PEP HIV ≤72h (TDF+3TC+DTG 28d) + Peni/Ceftria/Azitro/Metro + Hep B/IG + Levonorgestrel ≤5d + SINAN 24h + Conselho Tutelar (<18a)!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q77 — GO ✅)"
     }
   ],
   "brilho_tables": [
