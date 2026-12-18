@@ -8025,6 +8025,16 @@
       "back": "• <strong>Gabarito (C): Ocorre em geral no início da elevação rápida da temperatura!</strong> (Comum em infecções virais como HHV-6/IVAS e pós-vacinação; sonolência pós-ictal é comum; recorrência ~30%).<br>• <strong>Convulsão Febril SIMPLES vs COMPLEXA:</strong><br>  – <strong>SIMPLES:</strong> <strong>generalizada</strong> + duração <strong>&lt; 15 min</strong> + <strong>episódio único em 24h</strong>.<br>  – <strong>COMPLEXA (basta 1):</strong> <strong>focal</strong>, <strong>≥ 15 min</strong> ou <strong>≥ 2 episódios em 24h</strong>.<br>• <strong>Conduta na Simples (FGV):</strong> <strong>NÃO</strong> pedir EEG, <strong>NÃO</strong> pedir TC/RM, <strong>NÃO</strong> fazer anticonvulsivante contínuo; <strong>antitérmico NÃO previne recorrência!</strong><br>• <strong>Punção Lombar:</strong> obrigatória se sinais de meningite; considerar em <strong>6–12 meses</strong> com vacinação incompleta (<em>Hib</em>/Pneumo) ou uso prévio de antibiótico!",
       "mnemonic": "Convulsão Febril Simples = Generalizada + <15 min + 1x/24h → SEM EEG, SEM TC, SEM profilaxia (antitérmico NÃO previne!) | Ocorre na subida rápida da febre!",
       "source": "FGV — HUEM/Mackenzie 2025 (Q51 — Pediatria ✅)"
+    },
+    {
+      "id": 1315,
+      "area": "pediatria",
+      "category": "pediatria",
+      "topic": "Mackenzie Q52: Leucemia Linfoide Aguda (LLA) na Criança + Síndrome de Lise Tumoral & Diferenciais",
+      "front": "Pré-escolar 3a com dor óssea em MMII + febre + palidez + petéquias + hepatoesplenomegalia + linfonodomegalias + 50k leucócitos com BLASTOS e plaquetopenia: qual o diagnóstico, como confirmar e quais as 4 alterações da Síndrome de Lise Tumoral? Diferencie de Mononucleose, AIJ, PTI e Anemia Aplástica!",
+      "back": "• <strong>Gabarito (B): Leucemia Linfoide Aguda (LLA)!</strong> (Neoplasia maligna <strong>nº 1 da infância</strong>; pico 2–5 anos).<br>  – <strong>Dx:</strong> <strong>Mielograma</strong> (≥ 20–25% de linfoblastos) + imunofenotipagem. <em>(NUNCA dar corticoide p/ dor óssea/artrite antes de descartar LLA!)</em>.<br>  – <strong>Síndrome de Lise Tumoral (FGV):</strong> <strong>↑ K⁺ | ↑ Fósforo | ↑ Ácido Úrico | ↓ Cálcio</strong> → hiper-hidratação + Alopurinol/Rasburicase.<br>• <strong>Diferenciais das alternativas:</strong><br>  – <strong>(A) Mononucleose (EBV):</strong> faringite + <strong>linfócitos atípicos</strong> (<em>sem blastos</em>).<br>  – <strong>(C) AIJ:</strong> artrite crônica + <strong>trombocitose</strong> (<em>sem blastos</em>).<br>  – <strong>(D) PTI:</strong> bom estado geral + <strong>plaquetopenia ISOLADA</strong> (sem hepatoesplenomegalia/blastos).<br>  – <strong>(E) Anemia Aplástica:</strong> pancitopenia (<strong>leucopenia</strong>), <em>sem blastos e sem visceromegalias</em>.",
+      "mnemonic": "LLA (câncer nº 1 da infância) = Dor óssea + Visceromegalia + Blastos + Citopenias! | Lise Tumoral = ↑K, ↑P, ↑Ácido Úrico, ↓Ca! | PTI = Plaquetopenia ISOLADA!",
+      "source": "FGV — HUEM/Mackenzie 2025 (Q52 — Pediatria ✅)"
     }
   ],
   "brilho_tables": [
