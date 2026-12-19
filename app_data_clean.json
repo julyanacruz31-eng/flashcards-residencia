@@ -9235,6 +9235,106 @@
       "back": "• <strong>Gabarito (A): Síndrome dos Ovários Policísticos (SOP)!</strong><br>• <strong>Critérios de Rotterdam (basta 2 de 3, excluindo outras causas!):</strong><br>  1. <strong>Oligo/anovulação</strong> (ciclos &gt; 35 dias ou &lt; 8/ano — aqui <strong>50–60 dias + amenorreia!</strong>).<br>  2. <strong>Hiperandrogenismo clínico</strong> (acne, hirsutismo, alopecia androgenética) <strong>ou laboratorial</strong> (testosterona total/livre ↑).<br>  3. <strong>Ovários policísticos ao USG</strong> (≥ 20 folículos/ovário ou volume ≥ 10 mL).<br>• <strong>Achado clássico extra:</strong> <strong>acantose nigricans</strong> (escurecimento aveludado em pescoço/axilas) = marcador de <strong>resistência insulínica</strong>!<br>• <strong>Diagnósticos de exclusão antes de fechar SOP (cai demais!):</strong> TSH (hipotireoidismo), prolactina (hiperprolactinemia), <strong>17-OH-progesterona</strong> (HAC forma não clássica — deficiência de 21-hidroxilase!), beta-hCG e cortisol (Cushing)!",
       "mnemonic": "SOP (Rotterdam 2/3): Oligo/anovulação + Hiperandrogenismo (acne/hirsutismo) + USG! | Acantose = resistência insulínica! | Excluir TSH, PRL, 17-OH-P!",
       "source": "FGV — ENARE 2024/2025 Tipo 2 (Q70 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1436,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "🔴 ERRO (Aprofundado) ENARE 24/25 Q71: Sangramento Pós-Menopausa + Imagem Focal → Pólipo Endometrial!",
+      "front": "Mulher de 63 anos (DM + HAS, menopausa há 10 anos) com sangramento vaginal há 3 meses. USG-TV: endométrio de 3 mm com IMAGEM ECOGÊNICA FOCAL de 5 mm ocupando a interface entre os folhetos endometriais. Qual a causa mais provável e por que A–E caem?",
+      "back": "• <strong>Gabarito (B): Pólipo endometrial!</strong><br>• <strong>Por que fecha PÓLIPO e NÃO hiperplasia nem câncer?</strong><br>  1. <strong>Espessura endometrial de 3 mm</strong> (normal na pós-menopausa sem TH = <strong>≤ 4–5 mm!</strong>) — portanto <strong>não</strong> há espessamento difuso típico de hiperplasia/CA!<br>  2. A descrição ecográfica é o retrato falado de <strong>pólipo endometrial</strong>: <strong>'imagem ecogênica focal ocupando a interface entre os folhetos endometriais'</strong> (no Doppler costuma mostrar <strong>vaso único nutridor — pedículo vascular!</strong>)!<br>• <strong>Conduta na prática:</strong> sangramento pós-menopausa com <strong>lesão focal</strong> → <strong>histeroscopia diagnóstica/cirúrgica</strong> (padrão-ouro para visualizar e ressecar o pólipo — mesmo com eco = 3 mm!).<br>• <strong>Por que as outras alternativas caem?</strong><br>  - <strong>(A) Adenomiose:</strong> é patologia estrogênio-dependente da <em>menacme</em> (regride na menopausa!), dá útero globoso aumentado e dismenorreia.<br>  - <strong>(C) Miomatose uterina:</strong> nódulo no <em>miométrio</em> (geralmente hipoecoico/heterogêneo) — regride após menopausa e não é imagem ecogênica focal intracavitária.<br>  - <strong>(D) Hiperplasia endometrial e (E) Adenocarcinoma de endométrio:</strong> são os grandes diagnósticos diferenciais em mulher diabética/hipertensa pós-menopausa, MAS costumam cursar com <strong>espessamento endometrial (&gt; 4–5 mm)</strong> e <em>não</em> com endométrio fino de 3 mm + imagem focal ecogênica clássica de pólipo!<br>• <strong>Lembrete de prova:</strong> causa #1 de sangramento pós-menopausa = <strong>atrofia endometrial (~60%)</strong>; 2ª = <strong>pólipo / TH</strong>; câncer = ~10% (mas é sempre o que devemos excluir!).",
+      "mnemonic": "Sangramento pós-menopausa: Endométrio ≤ 4 mm (sem lesão focal) = ATROFIA! | Imagem ecogênica focal + vaso nutridor = PÓLIPO → Histeroscopia!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q71 🔴 APROFUNDADO)"
+    },
+    {
+      "id": 1437,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "🔴 ERRO (Aprofundado) ENARE 24/25 Q72: Teratoma Cístico Maduro (Dermoide) — Clínica, USG e A–E!",
+      "front": "Mulher de 25 anos com massa anexial móvel/indolor de 7 cm. USG-TV: nódulo de aspecto misto, com áreas hiperecogênicas difusas e sombra acústica posterior. Qual o tumor, o risco clássico e por que B–E caem?",
+      "back": "• <strong>Gabarito (A): Esse tipo de tumor ovariano é BILATERAL em 10% (10–15%) dos casos! (Teratoma Cístico Maduro / Cisto Dermoide!)</strong><br>• <strong>Assinatura clássica no USG:</strong> mulher jovem (<strong>20–30 anos</strong> — é o <strong>tumor germinativo mais comum!</strong>) + massa anexial mista com <strong>áreas hiperecogênicas</strong> (gordura/sebo/cabelo) + <strong>sombra acústica posterior</strong> (calcificação/dente/osso — <strong>nódulo de Rokitansky!</strong>).<br>• <strong>Principal complicação aguda:</strong> <strong>TORÇÃO OVARIANA</strong> (pelo peso/gordura da massa, especialmente quando ≥ 5 cm!)!<br>• <strong>Tratamento de eleição em mulher jovem (25 anos!):</strong> <strong>cistectomia / ooforoplastia laparoscópica</strong> preservando o parênquima ovariano (e SEMPRE inspecionar o ovário contralateral por causa da <strong>bilateralidade em 10%!</strong>).<br>• <strong>Por que B, C, D e E estão ERRADAS?</strong><br>  - <strong>(B) 'CA-125 elevado':</strong> FALSO! CA-125 é marcador de tumores <strong>epiteliais serosos</strong> (não germinativo benigno!).<br>  - <strong>(C) 'chance de malignidade alta':</strong> FALSO! É <strong>BENIGNO</strong> (transformação maligna ocorre em &lt; 1–2%, geralmente para CEC em idosas!).<br>  - <strong>(D) 'cistoadenocarcinoma seroso':</strong> FALSO! O teratoma é tumor de <strong>células germinativas</strong> (deriva dos 3 folhetos embrionários: ecto, meso e endoderma!), não epitelial seroso!<br>  - <strong>(E) 'histerectomia + ooforectomia bilateral':</strong> ABSURDO em mulher de 25 anos com tumor benigno! Faz-se cirurgia <strong>conservadora</strong> (cistectomia)!",
+      "mnemonic": "Teratoma Cístico Maduro (Dermoide) = Jovem + Gordura/Dente/Cabelo (sombra acústica!) + BENIGNO + BILATERAL em 10% + Risco de TORÇÃO → Cistectomia!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q72 🔴 APROFUNDADO)"
+    },
+    {
+      "id": 1438,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "🔴 ERRO (Aprofundado) ENARE 24/25 Q73: Polidrâmnio (MBV > 8 cm) vs Oligodrâmnio (MBV < 2 cm)!",
+      "front": "Gestante realiza USG obstétrica com maior bolsão vertical (MBV) do líquido amniótico = 12 cm. Qual condição está associada (A–E) e como lembrar os cortes de ILA e MBV?",
+      "back": "• <strong>Gabarito (B): Displasia tanatofórica no feto!</strong><br>• <strong>Primeiro passo (classificar o líquido!):</strong><br>  - <strong>Maior Bolsão Vertical (MBV) normal:</strong> <strong>2 a 8 cm</strong>.<br>  - <strong>MBV &lt; 2 cm</strong> (ou ILA &lt; 5 cm) = <strong>OLIGODRÂMNIO</strong>!<br>  - <strong>MBV &gt; 8 cm</strong> (ou ILA &gt; 24–25 cm) = <strong>POLIDRÂMNIO!</strong> (Aqui <strong>MBV = 12 cm</strong> = polidrâmnio importante!)<br>• <strong>Por que B dá POLIDRÂMNIO?</strong> Na <strong>displasia tanatofórica</strong> (displasia esquelética letal — fêmur curto encurvado em 'telefone' + tórax estreito/hipoplásico!), o feto tem <strong>hipoplasia pulmonar + macrocefalia/dificuldade de deglutição</strong> → <strong>acumula líquido amniótico = POLIDRÂMNIO</strong>!<br>• <strong>Outras causas clássicas de POLIDRÂMNIO:</strong> <strong>diabetes mellitus materno</strong> (principal causa identificada!), atresia de esôfago/duodeno ('dupla bolha'!), anencefalia (não deglute!), hidropisia fetal/aloimunização, STFF (feto receptor!).<br>• <strong>Por que A, C, D e E caem?</strong> <strong>TODAS AS 4 são causas clássicas de OLIGODRÂMNIO (MBV &lt; 2 cm)!</strong><br>  - (A) Insuficiência uteroplacentária → hipoperfusão renal fetal → oligodrâmnio!<br>  - (C) Agenesia renal bilateral fetal (síndrome de Potter!) → feto não produz urina → anidrâmnio!<br>  - (D) Restrição de crescimento fetal (RCIU) → redistribuição/hipoperfusão renal → oligodrâmnio!<br>  - (E) Pós-datismo → envelhecimento placentário → oligodrâmnio!",
+      "mnemonic": "MBV: <2 = Oligo | 2–8 = Normal | >8 (12 cm!) = POLIDRÂMNIO! | A/C/D/E = TODAS reduzem líquido (Oligo)! Só B (displasia tanatofórica) = POLIDRÂMNIO!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q73 🔴 APROFUNDADO)"
+    },
+    {
+      "id": 1439,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "ENARE 24/25 Q74: Manejo da Menopausa Precoce em Paciente com Histórico de Câncer de Mama!",
+      "front": "Mulher de 38 anos com câncer de mama há 18 meses (QT neoadjuvante + mastectomia), amenorreia há 12 meses, fogachos intensos e ressecamento vaginal. Diagnóstico e conduta (A–E)?",
+      "back": "• <strong>Gabarito (B): Menopausa precoce; início de ESCITALOPRAM e HIDRATANTES vaginais!</strong><br>• <strong>Por que?</strong><br>  - Amenorreia ≥ 12 meses aos <strong>38 anos</strong> (&lt; 40 anos!) induzida por quimioterapia = <strong>insuficiência ovariana prematura / menopausa precoce</strong>!<br>  - <strong>História pessoal de CÂNCER DE MAMA</strong> = <strong>CONTRAINDICAÇÃO ABSOLUTA à Terapia Hormonal (TH) sistêmica com estrogênio!</strong><br>  - <strong>Tratamento de 1ª linha para fogachos:</strong> <strong>não hormonais</strong> — <strong>ISRS/IRSN</strong> (ex.: <strong>escitalopram, venlafaxina, desvenlafaxina, paroxetina</strong> — atenção: se usar <em>tamoxifeno</em>, evitar paroxetina/fluoxetina pois inibem CYP2D6 e reduzem a eficácia do tamoxifeno!), gabapentina ou fezolinetante.<br>  - <strong>Tratamento de 1ª linha para ressecamento/atrofia vaginal:</strong> <strong>hidratantes e lubrificantes vaginais não hormonais</strong>!<br>• <strong>Por que A, C, D e E caem?</strong> A/C/E prescrevem <strong>estrogênio</strong> (proibido pós-CA de mama — nem estriol vaginal é 1ª linha sem aval oncológico!); D erra no diagnóstico ao chamar 12 meses de amenorreia pós-QT de 'cessação temporária'.",
+      "mnemonic": "CA de mama + Menopausa precoce (<40a) = PROIBIDO estrogênio! | Fogachos → Escitalopram / Venlafaxina | Ressecamento → Hidratante/lubrificante vaginal!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q74 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1440,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q75: Sinais de Alarme da Dengue (Grupo C do Ministério da Saúde)!",
+      "front": "Gestante de 20 semanas com dengue foi internada por sinal de alarme. Qual das alternativas (A–E) é um VERDADEIRO sinal de alarme da dengue segundo o Ministério da Saúde?",
+      "back": "• <strong>Gabarito (C): Hipotensão postural e/ou lipotimia!</strong><br>• <strong>TODOS os Sinais de Alarme da Dengue (Grupo C — internação + hidratação IV imediata!):</strong><br>  1. <strong>Dor abdominal intensa</strong> (referida ou à palpação) e contínua (não 'moderada' — B!).<br>  2. <strong>Vômitos persistentes</strong> (não 'esporádicos' — A!).<br>  3. Acúmulo de líquidos (ascite, derrame pleural, pericárdico).<br>  4. <strong>Hipotensão postural e/ou lipotimia</strong> (gabarito C!).<br>  5. <strong>Hepatomegalia &gt; 2 cm</strong> abaixo do rebordo costal (não 'esplenomegalia 1 cm' — E!).<br>  6. Sangramento de mucosa.<br>  7. Letargia e/ou irritabilidade.<br>  8. <strong>AUMENTO progressivo do hematócrito</strong> (hemoconcentração! — letra D diz <em>diminuição</em>!).<br>• <strong>Lembrete de gestante:</strong> toda gestante com dengue já exige vigilância rigorosa (no mínimo Grupo B se sem sinal de alarme, Grupo C se com sinal de alarme!).",
+      "mnemonic": "Dengue — Sinais de Alarme (Grupo C): Dor intensa | Vômitos persistentes | Hipotensão postural/lipotimia | Hepato > 2 cm | ↑ Hematócrito!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q75 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1441,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q76: Abortamento Incompleto (&lt; 12 sem) com Sangramento Vivo Intenso!",
+      "front": "Gestante de 38 anos (IG 9s3d) com cólicas intensas, sangramento vivo volumoso, colo entreaberto com saída de material ovular e USG com grande quantidade de restos ovulares. Qual a conduta?",
+      "back": "• <strong>Gabarito (A): Esvaziamento uterino por aspiração a vácuo (AMIU) ou curetagem!</strong><br>• <strong>Diagnóstico:</strong> <strong>Abortamento INCOMPLETO</strong> (sangramento + cólica + <strong>colo aberto</strong> + saída de material ovular + <strong>restos ovulares na cavidade</strong>!).<br>• <strong>Conduta (IG &lt; 12 semanas + sangramento volumoso!):</strong> <strong>esvaziamento uterino imediato</strong> — método de <strong>1ª escolha = AMIU (aspiração manual intrauterina)</strong> por menor risco de perfuração e sinéquias (Asherman!) que a curetagem!<br>• <strong>Bônus obrigatório se mãe Rh negativo:</strong> fazer <strong>imunoglobulina anti-D</strong> (Rhogam)!<br>• <strong>Por que B–E caem?</strong> Sangramento vivo volumoso + grande quantidade de restos exige esvaziamento imediato — não dá para esperar (C/E), nem usar só ocitocina (B — ineficaz sem esvaziar, e poucos receptores em IG precoce!) ou misoprostol retal isolado (D — demora horas!).",
+      "mnemonic": "Abortamento incompleto + sangramento intenso (< 12 sem) → ESVAZIAMENTO (preferir AMIU!) | Rh− → Imunoglobulina anti-D!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q76 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1442,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q77: Rastreamento de Anemia Fetal no Parvovírus B19 (Doppler da ACM)!",
+      "front": "Gestante de 28 semanas com infecção por parvovírus B19. Qual a principal complicação fetal e qual o melhor exame não invasivo para rastreá-la (A–E)?",
+      "back": "• <strong>Gabarito (A): Realização do DOPPLER da Artéria Cerebral Média (ACM)!</strong><br>• <strong>Fisiopatologia:</strong> o <strong>parvovírus B19</strong> (eritema infeccioso / 'face esbofeteada') tem tropismo pelas <strong>células precursoras eritroides</strong> na medula/fígado fetal → <strong>aplasia eritroide transitória → ANEMIA FETAL GRAVE → ICC de alto débito → HIDROPISIA FETAL não imune</strong> (e até óbito fetal)!<br>• <strong>Como o Doppler da ACM detecta anemia fetal?</strong> Sangue anêmico é menos viscoso → circula mais rápido! Se <strong>pico de velocidade sistólica (PVS) da ACM &gt; 1,5 MoM</strong> = suspeita forte de <strong>anemia fetal moderada/grave</strong> → confirma com <strong>cordocentese</strong> e trata com <strong>transfusão intrauterina!</strong><br>• <strong>Por que B–E caem?</strong> Coombs (E) é para aloimunização <em>imune</em> (mãe Rh−); movimentação fetal/fundo uterino (B/D) são tardios/inespecíficos; células fetais livres (C) é NIPT genético!",
+      "mnemonic": "Parvovírus B19 = Anemia fetal → Hidropisia não imune! | Rastreio padrão-ouro = DOPPLER da ACM (PVS > 1,5 MoM) → Transfusão intrauterina!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q77 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1443,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q78: Síndrome HELLP — Definição Laboratorial e Critérios Diagnósticos!",
+      "front": "O que caracteriza a pré-eclâmpsia complicada com Síndrome HELLP? Revise a sigla H-EL-LP e seus valores de corte!",
+      "back": "• <strong>Gabarito (C): Hemólise, disfunção hepática e trombocitopenia!</strong><br>• <strong>Sigla HELLP (e cortes clássicos de Tennessee):</strong><br>  - <strong>H</strong> = <strong>H</strong>emolysis (anemia hemolítica microangiopática: esquizócitos, <strong>LDH ≥ 600 U/L</strong>, BT ≥ 1,2 mg/dL, haptoglobina ↓).<br>  - <strong>EL</strong> = <strong>E</strong>levated <strong>L</strong>iver enzymes (<strong>TGO/AST ≥ 70 U/L</strong> — ~2× LSN!).<br>  - <strong>LP</strong> = <strong>L</strong>ow <strong>P</strong>latelets (<strong>plaquetas &lt; 100.000/mm³</strong>!).<br>• <strong>Por que as outras caem?</strong> Convulsões maternas (A/D) = <strong>eclâmpsia</strong>! Diminuição de reflexos profundos (E) = <strong>intoxicação por sulfato de magnésio</strong>!",
+      "mnemonic": "HELLP = Hemólise (LDH≥600, esquizócitos) + Enzimas hepáticas (TGO≥70) + Plaquetas < 100 mil! | Convulsão = Eclâmpsia! | Arreflexia = MgSO4 tóxico!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q78 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1444,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q79: Complicações da Gestação Gemelar Monocoriônica (RCIU Seletiva vs STFF vs TAPS vs TRAP)!",
+      "front": "Gemelar monocoriônica/diamniótica (24 sem): feto 1 no percentil 3, feto 2 no percentil 43 (discordância de 28%), AMBOS com líquido amniótico e Doppler NORMAIS. Diferencie TODAS as 5 alternativas (A–E)!",
+      "back": "• <strong>Gabarito (D): Restrição de crescimento intrauterino SELETIVA (RCIUs)!</strong><br>• <strong>As 4 complicações clássicas da gemelaridade MONOCORIÔNICA:</strong><br>  1. <strong>(D) RCIU seletiva:</strong> um feto <strong>&lt; P10</strong> (aqui <strong>P3!</strong>) + discordância de peso <strong>≥ 25%</strong> (aqui <strong>28%!</strong>), com <strong>líquido amniótico NORMAL em ambos</strong> (não tem oligo/poli)!<br>  2. <strong>(B) STFF (Síndrome de Transfusão Feto-Fetal):</strong> o critério <strong>obrigatório</strong> é <strong>OLIGODRÂMNIO (MBV &lt; 2 cm) no doador + POLIDRÂMNIO (MBV &gt; 8 cm) no receptor!</strong> Aqui ambos têm líquido <em>normal</em>!<br>  3. <strong>(C) TAPS (Sequência Anemia-Policitemia):</strong> diferença de hemoglobina → alteração no <strong>Doppler da ACM</strong> (um feto com PVS alto/anêmico e outro com PVS baixo/policitêmico), sem oligo/polidrâmnio! Aqui a <em>ACM está normal</em>!<br>  4. <strong>(E) Sequência TRAP (perfusão arterial reversa):</strong> um feto normal ('bomba') perfunde um <strong>feto acárdico</strong> (amorfo/sem coração funcionante!).<br>  5. <strong>(A) Gemelidade imperfeita:</strong> gêmeos siameses (acontece em <em>monoamniótica</em> por divisão após 13 dias!).",
+      "mnemonic": "Monocoriônica: Líquido alterado (oligo+poli) = STFF | ACM alterada = TAPS | P<10 + Δ≥25% (LA normal + ACM normal) = RCIU seletiva | Feto acárdico = TRAP!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q79 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1445,
+      "area": "go",
+      "category": "mastologia",
+      "topic": "🔴 ERRO (Aprofundado) ENARE 24/25 Q80: Níveis de Berg (I, II e III) na Axila — Músculo Peitoral Menor!",
+      "front": "No esvaziamento axilar do câncer de mama (carcinoma lobular invasivo com linfonodo sentinela positivo), qual estrutura anatômica define os 3 níveis linfonodais axilares (de Berg)?",
+      "back": "• <strong>Gabarito (C): O músculo PEITORAL MENOR!</strong><br>• <strong>Os 3 níveis de Berg (relação anatômica com o músculo peitoral MENOR — cai TODO ano em Mastologia/Cirurgia!):</strong><br>  - <strong>Nível I (inferior / externo / lateral):</strong> <strong>lateral</strong> à borda lateral do músculo <strong>peitoral menor</strong> (onde fica a maioria dos linfonodos!).<br>  - <strong>Nível II (médio / central):</strong> <strong>posterior (atrás)</strong> ao músculo <strong>peitoral menor</strong> (inclui linfonodos interpeitorais de <em>Rotter</em>!).<br>  - <strong>Nível III (apical / superior / medial):</strong> <strong>medial</strong> à borda medial do músculo <strong>peitoral menor</strong> (até o vértice da axila / ligamento costoclavicular!).<br>• <strong>Bônus cirúrgico de prova:</strong> o esvaziamento axilar padrão no câncer de mama costuma retirar os <strong>níveis I e II</strong> (preservando os nervos <strong>toracodorsal</strong> → grande dorsal, e <strong>torácico longo</strong> → serrátil anterior / <em>escápula alada!</em>).<br>• <strong>Por que E cai (mas adora cair como pegadinha!)?</strong> O <strong>nervo intercostobraquial</strong> cruza a axila e dá sensibilidade à face medial do braço — é frequentemente sacrificado no esvaziamento (causando dormência), mas <strong>NÃO</strong> define os níveis axilares!",
+      "mnemonic": "Níveis de Berg = Músculo Peitoral MENOR! | I = Lateral | II = Atrás (posterior) | III = Medial! | Torácico longo lesado = ESCÁPULA ALADA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q80 🔴 APROFUNDADO)"
     }
   ],
   "brilho_tables": [
