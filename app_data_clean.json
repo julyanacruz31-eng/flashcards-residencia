@@ -8685,6 +8685,206 @@
       "back": "• <strong>Gabarito oficial FGV (C): RX de tórax, VHS, PCR e hemograma devem ser solicitados, mas pode ser necessário RNM de coluna torácica e lombar se medidas comportamentais e analgesia não melhorarem!</strong><br>• <strong>Atenção à pegadinha da banca!</strong><br>  - Na prática clínica e em diretrizes clássicas, idade > 50 anos + tabagismo pesado + dormência bilateral / constipação recente / dor toracolombar acendem <strong>red flags</strong> para neoplasia/metástase ou compressão medular (muitos candidatos foram na <strong>B</strong> — RNM obrigatória!).<br>  - Porém, a <strong>FGV rejeitou B, D e E</strong> por generalizações absolutas e adota a lógica escalonada da letra <strong>C</strong> (rastreamento inicial barato/rápido: <strong>RX tórax + VHS + PCR + hemograma</strong>, e RNM se refratário!).<br>• <strong>Por que D e E caem?</strong> Dizem que '<em>toda</em> dor lombar > 50 anos' exige imagem/RNM com contraste independentemente dos sinais de alarme — FALSO! Sinais de alarme (red flags) é que guiam a investigação!",
       "mnemonic": "FGV Q15: Dor lombar + fatores de risco → NÃO é 'RNM p/ todo >50 anos'! Gabarito oficial FGV = RX tórax + VHS + PCR + HMG (+ RNM se não melhorar)!",
       "source": "FGV — ENARE 2024/2025 Tipo 2 (Q15 🔴 ERRO)"
+    },
+    {
+      "id": 1381,
+      "area": "clinica",
+      "category": "hepatologia",
+      "topic": "ENARE 24/25 Q16: Hepatite C com Cirrose Child A e Falha a DAA — Retratamento MS!",
+      "front": "Homem de 50 anos com hepatite C, cirrose compensada (Child-Pugh A) e falha terapêutica prévia com antivirais de ação direta (DAAs). Qual o esquema de retratamento cobrado pelo ENARE/FGV?",
+      "back": "• <strong>Gabarito oficial (C): Sofosbuvir / pibrentasvir + glecaprevir por 12 semanas!</strong><br>• <strong>Raciocínio do PCDT do Ministério da Saúde:</strong> na falha terapêutica prévia a DAAs em paciente com cirrose compensada (Child A), busca-se esquema de resgate pangenotípico potente combinando <strong>inibidor de NS5B (sofosbuvir) + inibidor de NS3/4A (glecaprevir) + inibidor de NS5A (pibrentasvir)</strong> por 12 semanas!<br>• <strong>Lembrete de ouro:</strong> em cirrose <strong>descompensada (Child B ou C)</strong>, inibidores de protease (sufixo <em>-previr</em>, como glecaprevir!) são <strong>contraindicados</strong> — usa-se sofosbuvir + velpatasvir + ribavirina!",
+      "mnemonic": "Falha a DAA no Child A → esquema triplo com '-previr' (Sofosbuvir + Glecaprevir/Pibrentasvir)! Child B/C = PROÍBE '-previr'!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q16 ✅)"
+    },
+    {
+      "id": 1382,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "ENARE 24/25 Q17: Histopatologia da Insuficiência Renal na Leptospirose (NTI)!",
+      "front": "Na insuficiência renal aguda causada pela leptospirose, qual é a lesão histopatológica clássica descrita pelo ENARE/FGV?",
+      "back": "• <strong>Gabarito oficial (A): Nefrite tubulointersticial (NTI)!</strong><br>• <strong>Por que isso é clássico na leptospirose?</strong> A bactéria agride diretamente o interstício e os túbulos renais (principalmente o túbulo proximal), causando <strong>nefrite tubulointersticial aguda</strong> — e pode coexistir com NTA.<br>• <strong>Reflexo no laboratório (cai MUITO!):</strong> a IRA da leptospirose costuma cursar com <strong>hipocalemia ou normocalemia</strong> (e não hipercalemia como na maioria das IRAs!) e é frequentemente <strong>não oligúrica</strong>!",
+      "mnemonic": "Leptospirose no rim = Nefrite Tubulointersticial (NTI) → IRA NÃO oligúrica + K+ BAIXO/normal!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q17 ✅)"
+    },
+    {
+      "id": 1383,
+      "area": "clinica",
+      "category": "psiquiatria",
+      "topic": "ENARE 24/25 Q18: Síndrome Neuroléptica Maligna — Tratamento Específico!",
+      "front": "Paciente de 47 anos em uso de medicação para transtorno bipolar evolui com confusão mental, febre de 39,2 °C, rigidez muscular generalizada, PA 172x104, taquicardia e CPK muito elevada. Quais drogas tratam a SNM?",
+      "back": "• <strong>Gabarito (C): Dantrolene e bromocriptina!</strong><br>• <strong>Quadro clássico da SNM (antipsicóticos / bloqueio D2):</strong> febre alta + alteração mental + disautonomia + <strong>rigidez em 'cano de chumbo'</strong> + <strong>↑↑ CPK</strong> (rabdomiólise).<br>• <strong>Arsenal terapêutico (além de suspender o antipsicótico e dar suporte!):</strong><br>  - <strong>Dantrolene:</strong> relaxante muscular direto (inibe liberação de cálcio no retículo sarcoplasmático).<br>  - <strong>Bromocriptina:</strong> agonista dopaminérgico (reverte o bloqueio D2!).<br>• <strong>Diferencial com Síndrome Serotoninérgica:</strong> na serotoninérgica há <strong>clônus, hiperreflexia e tremor</strong> (não rigidez em cano de chumbo!) e o antídoto é <strong>ciproeptadina</strong>.",
+      "mnemonic": "SNM (antipsicótico) = Febre + Cano de chumbo + ↑CPK → Dantrolene + Bromocriptina!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q18 ✅)"
+    },
+    {
+      "id": 1384,
+      "area": "clinica",
+      "category": "hepatologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q19: Doença de Wilson — Clínica Hepato-Neuro-Hematológica e Tratamento!",
+      "front": "Jovem de 20 anos com hepatite, hipertensão portal, anemia hemolítica Coombs NEGATIVO, parkinsonismo, tremores, ataxia e disartria, tratado com D-penicilamina + piridoxina + zinco. Qual a doença?",
+      "back": "• <strong>Gabarito (D): Doença de Wilson (degeneração hepatolenticular)!</strong><br>• <strong>Por que NÃO sobra dúvida no enunciado?</strong><br>  1. <strong>Jovem (20 anos) com hepatite/cirrose</strong> + hipertensão portal.<br>  2. <strong>Anemia hemolítica com Coombs NEGATIVO</strong> (pelo cobre livre tóxico!).<br>  3. <strong>Disfunção de gânglios da base:</strong> síndrome rígido-acinética, tremores, ataxia, disartria e disfagia.<br>  4. <strong>Tratamento clássico:</strong> <strong>D-penicilamina</strong> (quelante de cobre!) + <strong>piridoxina (B6)</strong> + <strong>zinco</strong> (reduz absorção intestinal de cobre)!<br>• <strong>Exames diagnósticos:</strong> <strong>ceruloplasmina baixa</strong>, <strong>cobre urinário 24h alto</strong> e <strong>anéis de Kayser-Fleischer</strong> na lâmpada de fenda.<br>• <strong>Diferencial com Hemocromatose (A):</strong> acúmulo de ferro (não cobre), homem > 40 anos, pele bronzeada + DM + cirrose, tratado com flebotomia.",
+      "mnemonic": "Wilson = COBRE + Jovem + Fígado + Coombs (-) + Parkinsonismo + Kayser-Fleischer → D-penicilamina (+ B6) + Zinco!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q19 🔴 ERRO)"
+    },
+    {
+      "id": 1385,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "ENARE 24/25 Q20: Botulismo vs Guillain-Barré — Descendente vs Ascendente!",
+      "front": "Homem de 45 anos com pródromo GI seguido de visão turva, ptose, diplopia, disfagia, boca seca, retenção urinária e paralisia flácida motora DESCENDENTE simétrica, sem perda sensitiva e consciente. Diagnóstico?",
+      "back": "• <strong>Gabarito (D): Infecção por <em>Clostridium botulinum</em> (Botulismo)!</strong><br>• <strong>Diferencial CLÁSSICO de prova (cai todo ano!):</strong><br>  - <strong>Botulismo:</strong> paralisia flácida <strong>DESCENDENTE</strong> (começa nos pares cranianos: diplopia, ptose, disfagia, disartria → tronco → membros!) + <strong>bloqueio autonômico anticolinérgico</strong> (boca seca, midríase, retenção urinária, hipotensão sem taquicardia).<br>  - <strong>Guillain-Barré (B):</strong> paralisia flácida <strong>ASCENDENTE</strong> (começa nas pernas → sobe!) + arreflexia + dissociação albumino-citológica no líquor.<br>• <strong>Tratamento:</strong> suporte ventilatório (UTI) + <strong>soro antibotulínico</strong> precoce.",
+      "mnemonic": "Botulismo = 'B'oca seca + D'escendente (pares cranianos primeiro)! Guillain-Barré = A'scendente (começa nos pés)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q20 ✅)"
+    },
+    {
+      "id": 1386,
+      "area": "cirurgia",
+      "category": "ortopedia",
+      "topic": "ENARE 24/25 Q21: Fratura Diafisária de Úmero com Desvio (FGV)!",
+      "front": "Homem de 55 anos cai sobre o braço estendido e apresenta fratura diafisária do úmero com desvio, exame neurovascular normal. Qual o tratamento indicado pela FGV?",
+      "back": "• <strong>Gabarito oficial (B): Redução aberta e fixação interna (RAFI)!</strong><br>• <strong>Por quê?</strong> Diante de uma fratura diafisária de úmero <strong>desviada</strong> com deformidade visível, a banca considerou a <strong>redução aberta e fixação interna (RAFI)</strong> com placa e parafusos como a abordagem mais apropriada para restaurar o alinhamento anatômico e permitir reabilitação precoce.<br>• <strong>Nervo mais lesado na diáfise do úmero (bônus de prova!):</strong> <strong>Nervo Radial</strong> → 'mão caída' (incapacidade de estender punho/dedos)!",
+      "mnemonic": "Fratura diafisária de úmero c/ desvio (FGV) = RAFI! | Nervo em risco = RADIAL ('mão caída')!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q21 ✅)"
+    },
+    {
+      "id": 1387,
+      "area": "cirurgia",
+      "category": "gastroenterologia",
+      "topic": "ENARE 24/25 Q22: Escore BISAP (Pancreatite Aguda)!",
+      "front": "Qual dos critérios abaixo NÃO faz parte do escore BISAP para avaliação prognóstica da pancreatite aguda?",
+      "back": "• <strong>Gabarito (B): Glicemia > 200 mg/dL!</strong> (Glicemia > 200 é critério de <strong>RANSON</strong>, não de BISAP!)<br>• <strong>Mnemônico BISAP (1 ponto cada, ≥ 3 = maior mortalidade!):</strong><br>  - <strong>B</strong>: <strong>B</strong>UN (ureia nitrogenada) &gt; 25 mg/dL.<br>  - <strong>I</strong>: <strong>I</strong>mpaired mental status (alteração do estado mental).<br>  - <strong>S</strong>: <strong>S</strong>IRS (≥ 2 critérios).<br>  - <strong>A</strong>: <strong>A</strong>ge (idade) &gt; 60 anos.<br>  - <strong>P</strong>: <strong>P</strong>leural effusion (derrame pleural).",
+      "mnemonic": "BISAP = BUN>25 | Impaired mental | SIRS | Age>60 | Pleural effusion! Glicemia > 200 é RANSON!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q22 ✅)"
+    },
+    {
+      "id": 1388,
+      "area": "cirurgia",
+      "category": "cabeca_pescoco",
+      "topic": "ENARE 24/25 Q23: Carcinoma Espinocelular (CEC) de Borda Lateral de Língua!",
+      "front": "Homem de 47 anos, tabagista e etilista, com úlcera dolorosa na borda lateral da língua há 3 meses, bordas endurecidas, base infiltrada, disfagia e otalgia reflexa. Diagnóstico e conduta?",
+      "back": "• <strong>Gabarito (E): Carcinoma espinocelular (CEC); biópsia da lesão, estadiamento e tratamento cirúrgico!</strong><br>• <strong>Regra de ouro em estomatologia/CCP:</strong> toda úlcera bucal que <strong>não cicatriza em &gt; 2–3 semanas</strong> (especialmente em tabagista + etilista na borda lateral da língua!) deve ser <strong>biopsiada</strong> para descartar CEC!<br>• <strong>Sintoma clássico associado:</strong> otalgia reflexa (acometimento de ramos sensitivos / nervo glossofaríngeo ou lingual).",
+      "mnemonic": "Tabagista + etilista + úlcera na borda lateral da língua > 3 semanas + otalgia reflexa = CEC → Biópsia + estadiamento + cirurgia!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q23 ✅)"
+    },
+    {
+      "id": 1389,
+      "area": "cirurgia",
+      "category": "gastroenterologia",
+      "topic": "ENARE 24/25 Q24: Apendicite Perfurada com Peritonite e Abscesso!",
+      "front": "Homem de 26 anos com dor em FID há 3 dias, febre 38,5 °C, defesa e descompressão brusca positiva, leucocitose e TC mostrando apêndice espessado, líquido livre e abscesso periapendicular. Diagnóstico e conduta?",
+      "back": "• <strong>Gabarito (B): Apendicite perfurada com peritonite; apendicectomia aberta, drenagem do abscesso e antibioticoterapia!</strong><br>• <strong>Quando NÃO fazer tratamento conservador (ATB + drenagem percutânea)?</strong> Quando há <strong>peritonite difusa / irritação peritoneal franca</strong> e taquicardia/sepse! Aí a indicação é <strong>cirurgia de emergência</strong> + lavagem/drenagem + ATB IV!<br>• (Se fosse abscesso bloqueado sem peritonite difusa em paciente estável, poderia tentar drenagem percutânea + ATB e apendicectomia de intervalo.)",
+      "mnemonic": "Apendicite + abscesso + PERITONITE franca = Cirurgia de emergência + drenagem + ATB!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q24 ✅)"
+    },
+    {
+      "id": 1390,
+      "area": "cirurgia",
+      "category": "trauma",
+      "topic": "ENARE 24/25 Q25: Trauma Abdominal Fechado Instável com FAST Positivo!",
+      "front": "Homem de 28 anos após acidente de carro, PA 85x60, FC 130, abdômen tenso e distendido, Hb 8 e FAST com líquido livre na cavidade peritoneal. Conduta?",
+      "back": "• <strong>Gabarito (B): Transfusão de hemoderivados na relação 1:1:1 (hemácias : plasma : plaquetas) e intervenção cirúrgica IMEDIATA (laparotomia exploradora)!</strong><br>• <strong>Regra de ouro do ATLS:</strong> trauma abdominal fechado + <strong>instabilidade hemodinâmica + FAST positivo</strong> = <strong>centro cirúrgico imediato</strong>! <strong>NUNCA</strong> levar paciente instável para TC (letra E é a 'túnel da morte'!).",
+      "mnemonic": "Trauma + INSTÁVEL + FAST (+) = Transfusão 1:1:1 + LAPAROTOMIA IMEDIATA! Proibido TC!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q25 ✅)"
+    },
+    {
+      "id": 1391,
+      "area": "cirurgia",
+      "category": "trauma",
+      "topic": "ENARE 24/25 Q26: Falha do Tratamento Conservador no Trauma Esplênico!",
+      "front": "Adolescente de 16 anos em manejo conservador de laceração esplênica grau II evolui após 24 h com queda súbita da PA, taquicardia, irritação peritoneal e aumento do hemoperitônio. Conduta?",
+      "back": "• <strong>Gabarito (C): Transferi-lo para a sala de cirurgia para ESPLENECTOMIA de emergência!</strong><br>• <strong>Critério de falha do manejo não operatório (MNO) no baço:</strong> <strong>instabilidade hemodinâmica</strong> ou <strong>sinais de peritonite</strong> → indicação absoluta de cirurgia imediata!<br>• (<strong>Embolização arterial — B</strong> só vale para paciente <em>estável</em> com extravasamento ativo / <em>blush</em> na TC!)",
+      "mnemonic": "Baço em MNO que INSTABILIZOU ou fez PERITONITE → Esplenectomia de emergência! Embolização é só se ESTÁVEL!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q26 ✅)"
+    },
+    {
+      "id": 1392,
+      "area": "cirurgia",
+      "category": "trauma",
+      "topic": "ENARE 24/25 Q27: Ressuscitação Hídrica no Queimado (Parkland — FGV)!",
+      "front": "Homem de 41 anos, 70 kg, com queimadura de 2º grau em 45% da SCT. Qual a fórmula de reanimação hídrica cobrada pela FGV?",
+      "back": "• <strong>Gabarito oficial (D): 4 mL/kg/%SCT de Ringer Lactato nas primeiras 24 h — metade nas primeiras 8 h (a partir da HORA DA QUEIMADURA!) e metade nas 16 h seguintes!</strong><br>• <strong>Detalhe importante de prova (ATLS 10ª ed vs Parkland clássica):</strong><br>  - A fórmula clássica de <strong>Parkland</strong> é <strong>4 mL/kg/%SCT</strong> (½ em 8 h + ½ em 16 h).<br>  - O ATLS 10ª edição atualizou o adulto térmico para <strong>2 mL/kg/%SCT</strong> (<em>também</em> ½ em 8 h + ½ em 16 h!). Repare que a letra A falava em <em>dividir igualmente ao longo de 24 h</em> — por isso está <strong>errada</strong>!<br>• <strong>Alvo de monitorização:</strong> débito urinário ≥ <strong>0,5 mL/kg/h</strong> no adulto!",
+      "mnemonic": "Queimado (RL nas 24h) = ½ nas primeiras 8h (desde a queimadura!) + ½ nas 16h! Parkland clássica = 4 mL | ATLS 10ª = 2 mL!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q27 ✅)"
+    },
+    {
+      "id": 1393,
+      "area": "cirurgia",
+      "category": "coloproctologia",
+      "topic": "ENARE 24/25 Q28: Diverticulite Aguda — Corte de 4 cm para Drenagem Percutânea!",
+      "front": "Homem de 58 anos com febre, dor em FIE e TC mostrando diverticulite de sigmoide com abscesso pericólico de 6 cm restrito ao mesentério. Melhor conduta inicial?",
+      "back": "• <strong>Gabarito (C): Antibioticoterapia venosa + DRENAGEM PERCUTÂNEA guiada por TC/USG!</strong><br>• <strong>Regra clássica por Hinchey:</strong><br>  - <strong>Hinchey 0 / Ia</strong> (não complicada / fleimão): ATB (ambulatorial ou IV conforme clínica).<br>  - <strong>Hinchey Ib / II</strong> (abscesso pericólico / pélvico): se <strong>&lt; 4 cm</strong> = só ATB IV; se <strong>≥ 4 cm</strong> (como <strong>6 cm!</strong>) = <strong>ATB IV + drenagem percutânea</strong>!<br>  - <strong>Hinchey III / IV</strong> (peritonite purulenta / fecal): cirurgia de urgência (Hartmann em instável/IV).",
+      "mnemonic": "Diverticulite c/ abscesso: < 4 cm = só ATB IV | ≥ 4 cm = ATB IV + Drenagem percutânea!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q28 ✅)"
+    },
+    {
+      "id": 1394,
+      "area": "cirurgia",
+      "category": "gastroenterologia",
+      "topic": "ENARE 24/25 Q29: Síndrome de Dumping Precoce vs Tardia!",
+      "front": "Homem de 58 anos submetido a gastrectomia subtotal evolui com episódios pós-prandiais de sudorese, palpitações, tontura e diarreia. Qual a complicação pós-operatória?",
+      "back": "• <strong>Gabarito (C): Síndrome de Dumping!</strong><br>• <strong>Dumping precoce (15–30 min após refeição):</strong> esvaziamento gástrico rápido de conteúdo hiperosmolar → puxa líquido para o lúmen → <strong>diarreia, cólica</strong> + sintomas vasomotores (sudorese, palpitação, tontura).<br>• <strong>Dumping tardio (2–3 h após refeição):</strong> hiperinsulinemia reacional → <strong>hipoglicemia</strong>!<br>• <strong>Tratamento inicial:</strong> fracionar refeições, reduzir carboidratos simples e evitar líquidos durante as refeições.",
+      "mnemonic": "Pós-gastrectomia + sudorese/palpitação/tontura/diarreia após comer = Síndrome de Dumping!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q29 ✅)"
+    },
+    {
+      "id": 1395,
+      "area": "cirurgia",
+      "category": "hepatologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q30: Nódulos Hepáticos Benignos (HNF vs Adenoma vs Hemangioma)!",
+      "front": "Mulher de 23 anos com achado incidental de nódulo hepático sólido de 4 cm, hipercaptante na TC trifásica, bem circunscrito e com CICATRIZ CENTRAL. Diagnóstico?",
+      "back": "• <strong>Gabarito (D): Hiperplasia Nodular Focal (HNF)!</strong><br>• <strong>Os 3 nódulos hepáticos benignos mais cobrados em prova:</strong><br>  1. <strong>HNF:</strong> mulher jovem + hipervascular arterial + <strong>CICATRIZ CENTRAL</strong> (que realça na fase tardia!) + <strong>NÃO rompe / NÃO maligniza</strong> → <strong>conduta expectante</strong> (mesmo se usar ACO!).<br>  2. <strong>Adenoma hepático (A):</strong> mulher jovem + uso de <strong>anticoncepcional oral (ACO)</strong> + <strong>risco de sangramento/rotura e malignização</strong> → suspender ACO; ressecar se ≥ 5 cm ou homem!<br>  3. <strong>Hemangioma (C):</strong> mais comum; realce <strong>periférico, globular e centrípeto</strong> (enche de fora para dentro) → conservador!",
+      "mnemonic": "CICATRIZ CENTRAL no fígado = HNF (Hiperplasia Nodular Focal) → BENIGNA, não rompe! | Hemangioma = enchimento centrípeto! | Adenoma = ACO + risco de rotura!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q30 🔴 ERRO)"
+    },
+    {
+      "id": 1396,
+      "area": "cirurgia",
+      "category": "gastroenterologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q31: Síndrome de Ogilvie (Pseudo-obstrução Colônica Aguda)!",
+      "front": "Idoso de 81 anos com DPOC/ICC internado por pneumonia e acamado evolui com distensão abdominal importante, sem peritonite, RX com dilatação acentuada de ceco e cólon ascendente SEM obstrução mecânica. Diagnóstico e conduta?",
+      "back": "• <strong>Gabarito (A): Síndrome de Ogilvie e tratamento com NEOSTIGMINA!</strong><br>• <strong>O que é?</strong> <strong>Pseudo-obstrução colônica aguda</strong> — desequilíbrio autonômico (queda do parassimpático / excesso simpático) em idosos internados, acamados, pós-operatórios ou com sepse/pneumonia.<br>• <strong>Diagnóstico:</strong> dilatação acentuada principalmente do <strong>ceco e cólon direito</strong> (maior risco de perfuração se ceco &gt; 10–12 cm!) <strong>sem obstrução mecânica</strong>.<br>• <strong>Manejo em degraus:</strong> suporte inicial (jejum, SNG, corrigir K+/Mg2+, suspender opioides/anticolinérgicos) → se refratário / ceco &gt; 10–12 cm → <strong>NEOSTIGMINA IV</strong> (anticolinesterásico — lembrar de monitorizar ECG + ter <strong>atropina</strong> à beira do leito por risco de <strong>bradicardia</strong>!) → se falhar: descompressão colonoscópica!",
+      "mnemonic": "Idoso acamado + ceco dilatado + SEM obstrução mecânica = OGILVIE → NEOSTIGMINA (atropina pronta se bradicardia!)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q31 🔴 ERRO)"
+    },
+    {
+      "id": 1397,
+      "area": "cirurgia",
+      "category": "ginecologia",
+      "topic": "ENARE 24/25 Q32: Gravidez Ectópica / Tubária Rota!",
+      "front": "Mulher de 22 anos com dor pélvica súbita há 2 h, hipocorada ++/4, PA 90x40, FC 118 bpm, dor difusa mais intensa em FID com descompressão dolorosa. Diagnóstico mais provável?",
+      "back": "• <strong>Gabarito (C): Gravidez tubária rota!</strong><br>• <strong>Regra de ouro em idade fértil:</strong> toda mulher em idade reprodutiva com <strong>dor abdominal aguda + choque hemorrágico / palidez + irritação peritoneal</strong> = <strong>gravidez ectópica rota até prova em contrário</strong> (pedir beta-hCG na hora e operar!)!",
+      "mnemonic": "Mulher jovem + dor pélvica súbita + choque (PA ↓, FC ↑) = Gravidez tubária ROTA até prova em contrário!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q32 ✅)"
+    },
+    {
+      "id": 1398,
+      "area": "cirurgia",
+      "category": "gastroenterologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q33: Colangite Aguda — Classificação de Tokyo e Timing da Drenagem!",
+      "front": "Mulher de 45 anos com colelitíase apresenta tríade de Charcot (dor em HCD, icterícia ++/4, T 38 °C), PA 110x70 mmHg, BT 4,6 (BD 3,2) e USG com discreta dilatação biliar. Além de ATB IV, qual a conduta NESTE MOMENTO?",
+      "back": "• <strong>Gabarito oficial (A): Hidratação e medidas de suporte, SOMENTE!</strong><br>• <strong>Por quê? Classificação de Tokyo para Colangite Aguda (cai DEMAIS!):</strong><br>  - <strong>Grau I (Leve — como o caso!):</strong> sem disfunção orgânica e sem critérios de moderada → <strong>ATB IV + hidratação + suporte</strong>! Drenagem biliar (CPRE) fica para se <em>não houver resposta clínica</em> ao tratamento inicial (não é de <em>urgência</em> imediata!).<br>  - <strong>Grau II (Moderada):</strong> ≥ 2 critérios (leuco &gt; 12k ou &lt; 4k, febre ≥ 39 °C, idade ≥ 75 a, BT ≥ 5, hipoalbuminemia) → <strong>drenagem biliar precoce</strong>.<br>  - <strong>Grau III (Grave):</strong> qualquer <strong>disfunção orgânica</strong> (hipotensão/choque, confusão mental, Cr &gt; 2, plaquetas &lt; 100k, RNI &gt; 1,5, PaO2/FiO2 &lt; 300) → <strong>drenagem biliar de URGÊNCIA</strong> (CPRE)!<br>• Repare nos números da paciente para encaixar em Grau I: idade <strong>45 anos</strong> (&lt;75), T <strong>38 °C</strong> (&lt;39), BT <strong>4,6</strong> (&lt;5), PA <strong>110x70</strong> (estável)!",
+      "mnemonic": "Colangite Tokyo: Grau I (T<39, BT<5, estável) = ATB + hidratação/suporte! Grau II = drenagem precoce! Grau III (disfunção orgânica) = CPRE de URGÊNCIA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q33 🔴 ERRO)"
+    },
+    {
+      "id": 1399,
+      "area": "cirurgia",
+      "category": "coloproctologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q34: Trombose Hemorroidária Externa — Regra das 48–72 Horas!",
+      "front": "Mulher de 24 anos com dor anal intensa há 4 DIAS e nódulo violáceo perianal de 1 cm distal à linha denteada, muito doloroso ao toque. Qual a conduta mais apropriada?",
+      "back": "• <strong>Gabarito (A): Analgésicos tópico e oral + banho de assento (tratamento conservador)!</strong><br>• <strong>REGRA DAS 48–72 HORAS (cai demais!):</strong><br>  - <strong>&lt; 48–72 horas</strong> do início da dor → <strong>excisão do trombo</strong> com anestesia local (alívio rápido e menor recidiva — nunca só incisão!).<br>  - <strong>&gt; 72 horas (como há 4 DIAS!)</strong> → <strong>tratamento CONSERVADOR</strong> (banho de assento morno, analgesia oral/tópica, emoliente fecal, fibras/água)! O trombo já está se organizando e a dor tende a regredir!<br>• <strong>Por que NÃO C/D?</strong> Ligadura elástica e escleroterapia são para hemorroida <em>INTERNA</em> (acima da linha denteada — onde não há inervação somática!).",
+      "mnemonic": "Trombose hemorroidária EXTERNA: ≤ 72h = EXCISÃO local | > 72h (4 dias!) = CONSERVADOR (banho de assento + analgesia)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q34 🔴 ERRO)"
+    },
+    {
+      "id": 1400,
+      "area": "cirurgia",
+      "category": "dermatologia",
+      "topic": "ENARE 24/25 Q35: Melanoma Maligno (ABCDE + Linfonodo Axilar)!",
+      "front": "Homem de 64 anos, agricultor, com lesão de 1,2 cm no dorso da mão direita há 6 meses, acastanhada, bordas irregulares, áreas de ulceração e linfadenomegalia axilar palpável. Diagnóstico e conduta?",
+      "back": "• <strong>Gabarito (E): Melanoma maligno; excisão cirúrgica ampla e avaliação do linfonodo!</strong><br>• <strong>Critérios ABCDE presentes:</strong> <strong>B</strong>ordas irregulares, <strong>C</strong>or acastanhada, <strong>D</strong>iâmetro &gt; 6 mm (1,2 cm!), <strong>E</strong>volução (crescimento + ulceração) + <strong>metástase nodal suspeita</strong> (linfonodo axilar palpável!).<br>• <strong>Lembrete de conduta:</strong> diagnóstico inicial ideal = <strong>biópsia excisional</strong> (margem estreita) para medir <strong>Breslow</strong> → depois ampliação de margens conforme Breslow + pesquisa de linfonodo sentinela / esvaziamento se linfonodo positivo!",
+      "mnemonic": "ABCDE (>6mm, borda irregular, cor, evolução) + linfonodo axilar palpável = MELANOMA → Excisão ampla + avaliação nodal!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q35 ✅)"
     }
   ],
   "brilho_tables": [
