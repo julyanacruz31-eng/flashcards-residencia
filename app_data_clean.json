@@ -9135,6 +9135,106 @@
       "back": "• <strong>Gabarito (A): A notificação deverá ser feita, pois existem fatos justificando a SUSPEITA de violência!</strong><br>• <strong>Regra sagrada do ECA (Art. 13 e Art. 245!) + MS:</strong><br>  - A notificação ao <strong>Conselho Tutelar</strong> (proteção) e ao <strong>SINAN</strong> (vigilância em saúde) é <strong>OBRIGATÓRIA</strong> diante de <strong>SUSPEITA OU confirmação</strong> de maus-tratos / negligência / violência física, sexual ou <strong>PSICOLÓGICA</strong>!<br>  - <strong>NÃO</strong> exige prova cabal, <strong>NÃO</strong> exige consentimento dos pais/responsáveis, <strong>NÃO</strong> exige desejo da adolescente e <strong>NÃO</strong> espera localizar a mãe com guarda legal!<br>  - <strong>Atenção:</strong> notificação <em>não</em> é denúncia policial nem punição — é <strong>medida de proteção</strong> à criança/adolescente!<br>• <strong>Por que B, C, D e E caem?</strong> Todas inventam barreiras proibidas pelo ECA (esperar mãe legal, concordância das partes, exigir provas, depender da vontade da vítima menor de idade)!",
       "mnemonic": "ECA + SINAN: SUSPEITA de violência (física/sexual/PSICOLÓGICA/negligência) = NOTIFICAÇÃO OBRIGATÓRIA! Sem exigir prova, sem pedir permissão!",
       "source": "FGV — ENARE 2024/2025 Tipo 2 (Q60 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1426,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "ENARE 24/25 Q61: Sarcoma Botrioide (Rabdomiossarcoma Embrionário Vaginal)!",
+      "front": "Menina de 2 anos com corrimento vaginal aquoso/sanguinolento e massa gelatinosa semelhante a 'cachos de uva' no introito vaginal. Qual o diagnóstico e por que as outras caem?",
+      "back": "• <strong>Gabarito (B): Sarcoma botrioide (rabdomiossarcoma embrionário da vagina)!</strong><br>• <strong>Assinatura clássica de prova:</strong> menina pequena (geralmente <strong>&lt; 5 anos</strong>) + sangramento/corrimento vaginal + lesões polipoides gelatinosas em <strong>'CACHOS DE UVA'</strong> protruindo na vagina!<br>• <strong>Por que as outras caem?</strong><br>  - <strong>(A) Má higiene:</strong> dá vulvovaginite inespecífica (corrimento/prurido), nunca massa em cachos de uva.<br>  - <strong>(C) Corpo estranho:</strong> causa mais comum de corrimento <em>fétido/sanguinolento persistente</em> na infância, mas <em>não</em> forma massa gelatinosa em cachos de uva!<br>  - <strong>(D) Gel hormonal:</strong> causa telarca/puberdade precoce periférica.<br>  - <strong>(E) Estímulo hormonal intraútero:</strong> dura só nas <em>primeiras semanas</em> de vida (mini-puberdade neonatal — aqui ela tem <strong>2 anos!</strong>).",
+      "mnemonic": "Menina < 5 anos + corrimento sanguinolento + 'CACHOS DE UVA' na vagina = SARCOMA BOTRIOIDE (rabdomiossarcoma embrionário)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q61 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1427,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "ENARE 24/25 Q62: Torção Anexial — Clínica, Doppler e Conduta Cirúrgica!",
+      "front": "Mulher de 24 anos (DIU de cobre, DUM há 10 dias) com dor aguda constante em FID há 2 h, náuseas/vômitos, sem febre nem sangramento. USG-TV: ovário direito aumentado, comprometimento do fluxo sanguíneo anexial e líquido livre. Diagnóstico e conduta?",
+      "back": "• <strong>Gabarito (C): Torção de ovário e tuba uterina à direita!</strong><br>• <strong>Assinatura clássica:</strong> dor pélvica unilateral <strong>súbita e intensa</strong> + náuseas/vômitos + <strong>ovário aumentado e edemaciado com redução/ausência de fluxo ao Doppler</strong>! (Cuidado: fluxo arterial <em>presente</em> não exclui 100% — primeiro cai o fluxo <em>venoso</em>!)<br>• <strong>Conduta:</strong> <strong>emergência cirúrgica (videolaparoscopia)</strong> para <strong>destorção anexial</strong> (mesmo que pareça azulado/arroxeado — tenta preservar o ovário em jovens!) + ooforectomia só se necrose irreversível/neoplasia.<br>• <strong>Por que as outras caem?</strong> Gestação ectópica (A): DUM há 10 dias + preservativo + sem atraso/sangramento. Abscesso ovariano (B): daria febre/corrimento/leucocitose. Apendicite (D): dor migra de periumbilical → FID, não compromete fluxo ovariano! Pielonefrite (E): febre + dor lombar + sintomas urinários!",
+      "mnemonic": "Torção anexial = Dor súbita unilateral + Náuseas/vômitos + Ovário ↑ + ↓ Fluxo Doppler → Laparoscopia para DESTORCER!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q62 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1428,
+      "area": "go",
+      "category": "endocrinologia",
+      "topic": "ENARE 24/25 Q63: Puberdade Precoce Central vs Telarca Precoce Isolada (Corte de LH)!",
+      "front": "Menina de 6 anos com M2 e P1 há 4 meses, VC 4 cm/ano, idade óssea 6a2m e LH basal = 1,2 UI/L. Por que o gabarito é Puberdade Precoce Central (D) e NÃO telarca precoce isolada (A)?",
+      "back": "• <strong>Gabarito oficial (D): Puberdade precoce CENTRAL (GnRH-dependente)!</strong><br>• <strong>O DADO MATADOR do enunciado:</strong> <strong>LH basal = 1,2 UI/L!</strong><br>  - Em meninas pré-púberes, o LH basal é suprimido (<strong>&lt; 0,3 UI/L</strong> por quimioluminescência — ou &lt; 0,6 em alguns ensaios!).<br>  - Um <strong>LH basal de 1,2 UI/L</strong> prova que o eixo <strong>hipotálamo-hipófise-ovário (GnRH)</strong> foi <strong>ATIVADO</strong> → <strong>puberdade precoce central!</strong><br>• <strong>Diferencial com as outras alternativas:</strong><br>  - <strong>(A) Telarca precoce isolada:</strong> teria M2, IO normal e VC normal — mas <strong>LH PRÉ-PÚBERE (&lt; 0,3 UI/L)!</strong> (Pegadinha clássica de prova!)<br>  - <strong>(B) Pubarca precoce isolada:</strong> pelos pubianos (P2+), sem mamas (M1).<br>  - <strong>(C) Menarca precoce isolada:</strong> sangramento vaginal isolado.<br>  - <strong>(E) Puberdade precoce periférica:</strong> GnRH-<em>independente</em> (cisto ovariano autônomo, McCune-Albright, HAC) → estrogênio/androgênio altos com <strong>LH e FSH SUPRIMIDOS!</strong><br>• <strong>Conduta na PPC:</strong> RNM de sela túrcica (em &lt; 6 anos/meninos obrigatório descartar hamartoma/tumor SNC!) + <strong>análogo de GnRH</strong> (ex.: leuprorrelina)!",
+      "mnemonic": "Puberdade Precoce (<8a menina / <9a menino): LH ≥ 0,3–0,6 UI/L = CENTRAL (GnRH-dep → análogo GnRH!) | LH suprimido + ↑ estrogênio = PERIFÉRICA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q63 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1429,
+      "area": "go",
+      "category": "infectologia",
+      "topic": "ENARE 24/25 Q64: Úlceras Genitais — Herpes vs Sífilis vs Cancro Mole vs Donovanose!",
+      "front": "Mulher de 23 anos com pródromo de sensibilidade seguido de 5 úlceras coalescentes, < 0,5 cm, muito dolorosas em grande lábio esquerdo e micropoliadenopatia inguinal bilateral indolor. Qual o diagnóstico, o tratamento e o diferencial com as outras ISTs (A–E)?",
+      "back": "• <strong>Gabarito (A): Aciclovir 400 mg VO, 3x/dia (8/8h), por 7 a 14 dias! (1º episódio de Herpes Genital!)</strong><br>• <strong>Assinatura clássica do Herpes (HSV-2/1):</strong> pródromo (ardência/sensibilidade/formigamento) → <strong>vesículas agrupadas</strong> sobre base eritematosa → rompem formando <strong>múltiplas úlceras pequenas, coalescentes e muito DOLOROSAS</strong>!<br>• <strong>Tabela rápida das Úlceras Genitais (cada letra = 1 IST!):</strong><br>  - <strong>(E) Penicilina Benzatina 2,4 mi UI IM DU → Sífilis primária (cancro duro):</strong> úlcera <strong>ÚNICA, INDOLOR</strong>, fundo limpo, borda endurecida, linfadenopatia indolor não supurativa.<br>  - <strong>(C) Doxiciclina 100 mg VO 12/12h → Donovanose (ou LGV 21d!):</strong> úlcera <em>indolor</em>, fundo granulomatoso vermelho-vivo que sangra fácil (corpúsculos de Donovan) ou LGV (pápula indolor + bubão inguinal).<br>  - <strong>Cancro mole (<em>Haemophilus ducreyi</em>):</strong> múltiplas úlceras dolorosas, fundo sujo/purulento, borda irregular + <strong>bubão inguinal que fistuliza por orifício único</strong> → trata com <strong>Azitromicina 1 g VO DU</strong> (ou ceftriaxona 250 mg IM DU)!<br>  - <strong>(D) Prednisona:</strong> não trata úlcera herpética (e pode piorar!).",
+      "mnemonic": "Herpes = Pródromo + Vesículas + Múltiplas úlceras coalescentes DOLOROSAS → Aciclovir 400 mg 8/8h 7–14d! | Sífilis = Única INDOLOR → Benzatina 2,4 mi DU!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q64 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1430,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q65: Os 5 Sinais Clássicos de Probabilidade de Gravidez!",
+      "front": "Gestante de ~8 semanas apresenta amolecimento acentuado do ISTMO uterino ao toque bimanual. Qual o sinal (A–E) e o que define cada um dos outros 4 epônimos?",
+      "back": "• <strong>Gabarito (A): Sinal de HEGAR (amolecimento acentuado do ISTMO uterino — parece separar o corpo do colo ao toque bimanual)!</strong><br>• <strong>Todos os 5 epônimos das alternativas (DECORA — cai TODO ano!):</strong><br>  - <strong>(A) Hegar:</strong> <strong>amolecimento do ISTMO</strong> uterino (6–8 sem).<br>  - <strong>(B) Piskacek:</strong> <strong>assimetria uterina</strong> (abaulamento unilateral no local da nidação/implantação!).<br>  - <strong>(C) Osiander:</strong> percepção da <strong>pulsação da artéria vaginal</strong> no fórnice vaginal lateral!<br>  - <strong>(D) Nobile-Budin:</strong> <strong>preenchimento dos fundos de saco vaginais laterais</strong> (o útero deixa de ser piriforme e fica globoso!).<br>  - <strong>(E) Puzos:</strong> <strong>rechaço fetal intrauterino</strong> (ao toque vaginal empurra-se o feto para cima e ele 'volta' batendo no dedo — sinal de probabilidade tardio, ~14 sem!).<br>• <strong>Bônus clássico:</strong> Goodell = amolecimento do <strong>colo</strong>; Jacquemier/Chadwick = coloração violácea da vulva/vagina; Kluge = coloração violácea da vagina!",
+      "mnemonic": "Hegar = ISTMO mole | Goodell = COLO mole | Piskacek = assimetria (implantação) | Osiander = pulso art. vaginal | Nobile-Budin = fundo de saco preenchido | Puzos = rechaço fetal!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q65 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1431,
+      "area": "go",
+      "category": "obstetricia",
+      "topic": "ENARE 24/25 Q66: Síndrome de Sheehan — Fisiopatologia, Clínica e Causas!",
+      "front": "Paciente desenvolve síndrome de Sheehan após parto complicado. Qual a complicação obstétrica mais associada (A–E) e qual a manifestação clínica MAIS precoce?",
+      "back": "• <strong>Gabarito (B): Descolamento prematuro da placenta (DPP)!</strong><br>• <strong>Fisiopatologia:</strong> durante a gestação, a <strong>hipófise anterior (adeno-hipófise) hipertrofia</strong> muito (hiperplasia lactotrófica!) — ficando vulnerável à isquemia! Se ocorre uma <strong>hemorragia obstétrica grave com choque hipovolêmico</strong> (como <strong>DPP, atonia uterina, placenta prévia/acretismo</strong>!), há <strong>necrose isquêmica da adeno-hipófise</strong> → pan-hipopituitarismo!<br>• <strong>Manifestação clínica MAIS precoce (cai muito!):</strong> <strong>AGALACTIA</strong> (falta de leite / falha da lactação — déficit de <strong>PROLACTINA</strong>!) seguida de <strong>amenorreia secundária</strong> (déficit de FSH/LH), hipotireoidismo central (↓ TSH) e insuficiência adrenal secundária (↓ ACTH)!<br>• <strong>Por que A, C, D e E caem?</strong> DMG, RPMO, gemelaridade monocoriônica e RCIU não são causas diretas clássicas de choque hemorrágico agudo levando à necrose hipofisária!",
+      "mnemonic": "Sheehan = HPP/DPP grave (choque!) → necrose da adeno-hipófise → 1º sinal: AGALACTIA (↓ PRL) + Amenorreia (↓ FSH/LH) + ↓ TSH + ↓ ACTH!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q66 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1432,
+      "area": "go",
+      "category": "etica_legal",
+      "topic": "ENARE 24/25 Q67: Protocolo Completo de Atendimento à Vítima de Violência Sexual!",
+      "front": "Mulher de 18 anos vítima de violência sexual com penetração há 2 horas, agressor desconhecido sem preservativo. Qual a abordagem inicial (A–E) e os prazos das profilaxias?",
+      "back": "• <strong>Gabarito (E): Avaliação geral de saúde, orientação e proteção contra ISTs, prevenção de gravidez e coleta de materiais biológicos/vestígios para identificação do agressor!</strong><br>• <strong>Por que E é MAIS completa que D?</strong> Além de ISTs e contracepção de emergência (D — que também omite <em>avaliação geral e coleta de vestígios!</em>), a Lei nº 12.845/2013 (Lei do Minuto Seguinte) garante atendimento integral, acolhimento multidisciplinar e <strong>coleta/preservação de vestígios</strong>!<br>• <strong>Prazos das profilaxias (cai em TODA prova!):</strong><br>  - <strong>HIV (PEP):</strong> até <strong>72 horas</strong> (TDF + 3TC + DTG por 28 dias!).<br>  - <strong>Contracepção de emergência (levonorgestrel 1,5 mg DU):</strong> ideal até <strong>72 h</strong> (máximo <strong>5 dias / 120 h</strong> — DIU de cobre também até 5 dias!).<br>  - <strong>ISTs não virais (sífilis, gonorreia, clamídia, tricomoníase):</strong> Benzatina 2,4 mi IM + Ceftriaxona 500 mg IM + Azitromicina 1 g VO + Metronidazol 2 g VO!<br>  - <strong>Hepatite B:</strong> vacina + imunoglobulina (se não vacinada/status desconhecido — até 14 dias!).<br>• <strong>Por que A, B e C caem?</strong> <strong>(A)</strong> Atendimento é <em>multiprofissional</em> (não exclusivo médico!). <strong>(B/C)</strong> <strong>NUNCA</strong> condicionar nem atrasar o atendimento médico à ida prévia ao IML ou boletim de ocorrência (BO)!<br>• <strong>Notificação compulsória (SINAN):</strong> obrigatória em até <strong>24 horas</strong>!",
+      "mnemonic": "Violência sexual: NÃO exige BO/IML antes! | HIV = 72h (28d) | CE = até 5d | ISTs não virais = Benza + Cef + Azitro + Metro | Coleta de vestígios + SINAN 24h!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q67 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1433,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "ENARE 24/25 Q68: Conduta Diante de HSIL na Colpocitologia (Diretrizes INCA/MS)!",
+      "front": "Mulher de 32 anos com citologia sugestiva de lesão intraepitelial de alto grau (HSIL) e teste de HPV positivo para subtipo 16. Qual a conduta correta (A–E)?",
+      "back": "• <strong>Gabarito (C): Lesão de alto grau com infecção por HPV de alto risco oncogênico, sendo indicada COLPOSCOPIA!</strong><br>• <strong>Raciocínio das Diretrizes INCA/MS:</strong><br>  - <strong>HPV 16 e 18:</strong> são os subtipos de <strong>MAIOR risco oncogênico</strong> (responsáveis por ~70% dos cânceres de colo uterino!).<br>  - <strong>Citologia = HSIL (lesão de alto grau):</strong> conduta <strong>imediata</strong> = encaminhar para <strong>COLPOSCOPIA</strong> (não repete citologia!)!<br>  - Se na colposcopia a zona de transformação for tipo 1 ou 2 com achados maiores e concordância com HSIL → aí sim discute-se o método <strong>'Ver e Tratar' (EZT/LEEP)</strong>!<br>• <strong>Por que E cai?</strong> Propõe fazer EZT/LEEP imediata <strong>SEM colposcopia</strong> — proibido! Você precisa da colposcopia para visualizar a lesão, checar extensão/junção escamocolunar e excluir invasão!",
+      "mnemonic": "HSIL (e HPV 16/18) = COLPOSCOPIA imediata! ('Ver e tratar' é NA colposcopia — NUNCA EZT sem colposcopia!)",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q68 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1434,
+      "area": "go",
+      "category": "ginecologia",
+      "topic": "ENARE 24/25 Q69: Vaginose Bacteriana — Critérios de Amsel e Tratamento!",
+      "front": "Mulher de 33 anos com leucorreia branco-acinzentada/bolhosa de odor fétido pós-coito, pH vaginal 5,2, teste das aminas (KOH 10%) positivo e células recobertas por cocobacilos Gram-variáveis (clue cells). Qual o diagnóstico, o tratamento e o diferencial com candidíase e tricomoníase?",
+      "back": "• <strong>Gabarito (D): Metronidazol 500 mg VO, 2x/dia (12/12h), por 7 dias! (Vaginose Bacteriana!)</strong><br>• <strong>Os 4 critérios de Amsel (basta 3/4 — aqui tem OS 4!):</strong><br>  1. Corrimento homogêneo, fino, <strong>branco-acinzentado</strong>.<br>  2. <strong>pH vaginal &gt; 4,5</strong> (aqui <strong>5,2</strong>!).<br>  3. Teste das aminas (<strong><em>Whiff test</em> com KOH 10%</strong>) positivo → odor de 'peixe podre'!<br>  4. <strong><em>Clue cells</em> (células-guia)</strong> na microscopia (células epiteliais recobertas por <em>Gardnerella vaginalis</em>)!<br>• <strong>Alternativas de tratamento:</strong> metronidazol <em>gel vaginal</em> 0,75% por 5 dias ou clindamicina creme 2% por 7 dias. (Não precisa tratar parceria sexual masculina!)<br>• <strong>Diferencial rápido com as outras vulvovaginites:</strong><br>  - <strong>Candidíase (A/C — fluconazol / fenticonazol):</strong> prurido intenso + corrimento em 'leite coalhado' + <strong>pH &lt; 4,5</strong> (normal!) + pseudo-hifas!<br>  - <strong>Tricomoníase:</strong> corrimento amarelo-esverdeado bolhoso + <strong>colo em framboesa</strong> + <strong>pH &gt; 5,0</strong> + protozoário móvel → trata paciente <strong>+ parceria</strong> com metronidazol 2 g VO DU!",
+      "mnemonic": "Vaginose (Amsel 3/4): Branco-acinzentado + pH > 4,5 + Whiff (+) + Clue cells → Metronidazol 500 mg VO 12/12h 7d! (Sem tratar parceiro!)",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q69 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1435,
+      "area": "go",
+      "category": "endocrinologia",
+      "topic": "ENARE 24/25 Q70: SOP — Critérios de Rotterdam e Resistência Insulínica!",
+      "front": "Mulher de 23 anos com ciclos de 50–60 dias desde a menarca, ganho de peso (IMC 31), acne em face/dorso e escurecimento de dobras (acantose nigricans). Qual o diagnóstico (A–E) e quais os 3 critérios de Rotterdam?",
+      "back": "• <strong>Gabarito (A): Síndrome dos Ovários Policísticos (SOP)!</strong><br>• <strong>Critérios de Rotterdam (basta 2 de 3, excluindo outras causas!):</strong><br>  1. <strong>Oligo/anovulação</strong> (ciclos &gt; 35 dias ou &lt; 8/ano — aqui <strong>50–60 dias + amenorreia!</strong>).<br>  2. <strong>Hiperandrogenismo clínico</strong> (acne, hirsutismo, alopecia androgenética) <strong>ou laboratorial</strong> (testosterona total/livre ↑).<br>  3. <strong>Ovários policísticos ao USG</strong> (≥ 20 folículos/ovário ou volume ≥ 10 mL).<br>• <strong>Achado clássico extra:</strong> <strong>acantose nigricans</strong> (escurecimento aveludado em pescoço/axilas) = marcador de <strong>resistência insulínica</strong>!<br>• <strong>Diagnósticos de exclusão antes de fechar SOP (cai demais!):</strong> TSH (hipotireoidismo), prolactina (hiperprolactinemia), <strong>17-OH-progesterona</strong> (HAC forma não clássica — deficiência de 21-hidroxilase!), beta-hCG e cortisol (Cushing)!",
+      "mnemonic": "SOP (Rotterdam 2/3): Oligo/anovulação + Hiperandrogenismo (acne/hirsutismo) + USG! | Acantose = resistência insulínica! | Excluir TSH, PRL, 17-OH-P!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q70 ✅ APROFUNDADO)"
     }
   ],
   "brilho_tables": [
