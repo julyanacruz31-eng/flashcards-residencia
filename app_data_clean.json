@@ -9335,6 +9335,206 @@
       "back": "• <strong>Gabarito (C): O músculo PEITORAL MENOR!</strong><br>• <strong>Os 3 níveis de Berg (relação anatômica com o músculo peitoral MENOR — cai TODO ano em Mastologia/Cirurgia!):</strong><br>  - <strong>Nível I (inferior / externo / lateral):</strong> <strong>lateral</strong> à borda lateral do músculo <strong>peitoral menor</strong> (onde fica a maioria dos linfonodos!).<br>  - <strong>Nível II (médio / central):</strong> <strong>posterior (atrás)</strong> ao músculo <strong>peitoral menor</strong> (inclui linfonodos interpeitorais de <em>Rotter</em>!).<br>  - <strong>Nível III (apical / superior / medial):</strong> <strong>medial</strong> à borda medial do músculo <strong>peitoral menor</strong> (até o vértice da axila / ligamento costoclavicular!).<br>• <strong>Bônus cirúrgico de prova:</strong> o esvaziamento axilar padrão no câncer de mama costuma retirar os <strong>níveis I e II</strong> (preservando os nervos <strong>toracodorsal</strong> → grande dorsal, e <strong>torácico longo</strong> → serrátil anterior / <em>escápula alada!</em>).<br>• <strong>Por que E cai (mas adora cair como pegadinha!)?</strong> O <strong>nervo intercostobraquial</strong> cruza a axila e dá sensibilidade à face medial do braço — é frequentemente sacrificado no esvaziamento (causando dormência), mas <strong>NÃO</strong> define os níveis axilares!",
       "mnemonic": "Níveis de Berg = Músculo Peitoral MENOR! | I = Lateral | II = Atrás (posterior) | III = Medial! | Torácico longo lesado = ESCÁPULA ALADA!",
       "source": "FGV — ENARE 2024/2025 Tipo 2 (Q80 🔴 APROFUNDADO)"
+    },
+    {
+      "id": 1446,
+      "area": "preventiva",
+      "category": "reumatologia",
+      "topic": "ENARE 24/25 Q81: Arterite Temporal (Células Gigantes) — Diagnóstico e Conduta!",
+      "front": "Homem de 82 anos com cefaleia de início recente e espessamento da artéria temporal à palpação. Qual o papel do VHS, da PCR e da neuroimagem (A–E)?",
+      "back": "• <strong>Gabarito oficial (B): VHS &gt; 100 mm/h aumenta a chance de arterite de células gigantes (ACG)!</strong><br>• <strong>Por que B vence A (e não se espera imagem para tratar!)?</strong><br>  - A <strong>ACG (arterite temporal)</strong> é uma vasculite de grandes vasos em <strong>&gt; 50 anos</strong> (tipicamente idosos!). Achados clássicos: cefaleia temporal nova + claudicação de mandíbula + polimialgia reumática + <strong>artéria temporal espessada/dolorosa</strong> + <strong>VHS muito elevado (&gt; 50–100 mm/h)</strong>!<br>  - Na <em>medicina baseada em evidências</em> (razão de verossimilhança positiva!), um <strong>VHS &gt; 100 mm/h</strong> tem <strong>alta razão de verossimilhança (LR+)</strong> e aumenta muito a probabilidade de ACG — embora a PCR também ajude, o marcador clássico de altíssimo valor preditivo citado pela FGV é o <strong>VHS &gt; 100 mm/h</strong>.<br>  - <strong>Regra de ouro terapêutica:</strong> suspeita de ACG (especialmente se alteração visual!) = <strong>corticoide em dose alta IMEDIATO</strong> (prednisona 40–60 mg/dia; pulsoterapia se amaurose!) <strong>ANTES</strong> de esperar a biópsia da artéria temporal (risco de <strong>cegueira irreversível</strong> por neuropatia óptica isquêmica anterior!).<br>• <strong>Por que C, D e E caem?</strong> TC/RX/RNM de crânio <em>não</em> são essenciais antes de suspeitar/tratar ACG!",
+      "mnemonic": "ACG (> 50a): Cefaleia nova + Claudicação mandíbula + Temporal espessada + VHS > 100 → CORTICOIDE IMEDIATO (salva a visão!)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q81 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1447,
+      "area": "preventiva",
+      "category": "vigilancia",
+      "topic": "ENARE 24/25 Q82: Mpox — Frequência de Monitoramento Clínico (MS)!",
+      "front": "Paciente com mpox confirmada por PCR pertencente ao grupo de alto risco para formas graves. Qual a frequência de monitoramento clínico segundo o Ministério da Saúde?",
+      "back": "• <strong>Gabarito (E): Diariamente!</strong><br>• <strong>Regra do Ministério da Saúde para Mpox (em isolamento domiciliar):</strong><br>  - <strong>Alto risco para formas graves</strong> (imunossuprimidos/HIV com CD4 baixo, gestantes, crianças &lt; 8 anos, doenças cutâneas crônicas/eczema grave): monitoramento <strong>DIÁRIO</strong> (por teleatendimento ou presencial)!<br>  - <strong>Sem fatores de risco (leve/baixo risco):</strong> monitoramento a cada <strong>48 horas</strong> (2 dias)!<br>• <strong>Isolamento:</strong> até que <strong>TODAS as crostas tenham caído</strong> e haja camada intacta de pele nova por baixo (reepitelização completa)!",
+      "mnemonic": "Mpox (MS): Alto risco = Monitoramento DIÁRIO! | Baixo risco = a cada 48h! | Alta do isolamento = todas as crostas caíram!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q82 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1448,
+      "area": "preventiva",
+      "category": "epidemiologia",
+      "topic": "ENARE 24/25 Q83: Risco Relativo de Adoecimento por TB no Brasil (Manual MS 2024)!",
+      "front": "Segundo o Manual de Recomendações para o Controle da Tuberculose no Brasil (MS 2024), qual grupo populacional tem o MAIOR risco relativo de adoecimento por TB comparado à população geral?",
+      "back": "• <strong>Gabarito oficial (E): Pessoas vivendo em situação de rua (~56 vezes maior)!</strong><br>• <strong>Ranking clássico do Manual de TB do Ministério da Saúde (2ª ed. atualizada 2024 — DECORA!):</strong><br>  - <strong>Pessoas em situação de rua (E):</strong> <strong>~56×</strong> maior risco! (1º lugar!)<br>  - <strong>Pessoas privadas de liberdade — PPL (D):</strong> <strong>~28×</strong> maior risco!<br>  - <strong>Pessoas vivendo com HIV — PVHIV (C):</strong> <strong>~28×</strong> maior risco!<br>  - <strong>Indígenas (A):</strong> <strong>~3×</strong> maior risco!<br>  - *(Nota: em algumas edições mais antigas a PPL era 28×, PVHIV 28× e situação de rua 56×!)*<br>• <strong>Lembrete clínico:</strong> todas essas populações têm indicação de rastreio ativo de TB e atenção prioritária na APS / Consultório na Rua!",
+      "mnemonic": "TB Ranking MS (2024): Situação de Rua = 56× (1º!) > PPL ≈ 28× = PVHIV ≈ 28× > Indígenas ≈ 3×!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q83 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1449,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q84: Classificação de Risco do Pé Diabético (Graus 0, 1, 2 e 3 — MS/IWGDF)!",
+      "front": "Mulher de 60 anos com DM há 5 anos: sensibilidade presente, sem deformidade, sem úlceras nem cicatrizes prévias. Qual a categoria de risco e a periodicidade de reavaliação (A–E)?",
+      "back": "• <strong>Gabarito (A): Grau 0 — reavaliação ANUAL!</strong><br>• <strong>Tabela COMPLETA do Pé Diabético (MS / IWGDF):</strong><br>  - <strong>Grau 0 (muito baixo risco):</strong> sensibilidade protetora <strong>PRESERVADA</strong>, sem DAOP, sem deformidade → <strong>reavaliação ANUAL (1×/ano)!</strong><br>  - <strong>Grau 1 (baixo risco):</strong> perda da sensibilidade protetora (<strong>PSP</strong>) <strong>OU</strong> DAOP → <strong>a cada 6–12 meses</strong>.<br>  - <strong>Grau 2 (moderado risco):</strong> PSP <strong>+</strong> deformidade <strong>OU</strong> PSP + DAOP → <strong>a cada 3–6 meses</strong>.<br>  - <strong>Grau 3 (alto risco):</strong> história prévia de <strong>úlcera ou amputação</strong> (ou DRC terminal) → <strong>a cada 1–3 meses</strong>!",
+      "mnemonic": "Pé Diabético: 0 (normal) = ANUAL | 1 (PSP ou DAOP) = 6–12m | 2 (PSP + deformidade/DAOP) = 3–6m | 3 (úlcera/amputação prévia) = 1–3m!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q84 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1450,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q85: Crises Evolutivas (Previsíveis) vs Acidentais (Imprevisíveis) na Família!",
+      "front": "Família com filhas de 4, 6 e 14 anos perde a casa após demissão do marido. Qual alternativa representa uma CRISE ACIDENTAL do ciclo de vida familiar (A–E)?",
+      "back": "• <strong>Gabarito (C): Desemprego!</strong><br>• <strong>Diferença clássica em Medicina de Família e Comunidade (MFC):</strong><br>  - <strong>Crises EVOLUTIVAS (ou normativas/previsíveis):</strong> fases esperadas do desenvolvimento familiar — ex.: casamento, nascimento do 1º filho, <strong>família com filho pequeno (A)</strong>, <strong>família com criança escolar (D)</strong>, <strong>família com adolescente (E)</strong>, saída dos filhos / 'ninho vazio' / <strong>estágio tardio (B)</strong>.<br>  - <strong>Crises ACIDENTAIS (ou paranormativas/imprevisíveis):</strong> eventos inesperados que desestruturam o equilíbrio — ex.: <strong>desemprego (C)</strong>, doença grave, morte prematura, divórcio, perda financeira/despejo!",
+      "mnemonic": "Ciclo familiar: EVOLUTIVA = esperada (filho pequeno, escola, adolescência, velhice) | ACIDENTAL = inesperada (DESEMPREGO, morte, divórcio, despejo)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q85 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1451,
+      "area": "preventiva",
+      "category": "imunizacao",
+      "topic": "ENARE 24/25 Q86: Vacinação Contra Influenza em Gestantes (PNI)!",
+      "front": "Gestante na 10ª semana cuja última vacina contra influenza foi no ano anterior. Qual a conduta correta (A–E)?",
+      "back": "• <strong>Gabarito (D): A paciente deve ser REVACINADA!</strong><br>• <strong>Por quê?</strong><br>  - A vacina contra <strong>influenza é INATIVADA</strong> → <strong>segura e recomendada em QUALQUER idade gestacional</strong> (inclusive 1º trimestre — 10ª semana!) e no puerpério (até 45 dias)!<br>  - Como o vírus sofre mutações anuais (<em>drift</em> antigênico), a vacina é atualizada e aplicada <strong>ANUALMENTE</strong> — portanto a dose do ano anterior <strong>não</strong> protege mais!<br>  - <strong>Lembrete de gestante:</strong> vacinas <em>permitidas/indicadas</em> = <strong>Influenza, dTpa (≥ 20 sem), Hepatite B, Covid-19 e VSR</strong>; vacinas <em>vivas atenuadas contraindicadas</em> = tríplice viral, varicela, HPV (inativada mas evitada/adiada), febre amarela (salvo risco epidemiológico grave!).",
+      "mnemonic": "Influenza na gestante = INATIVADA + QUALQUER trimestre (até 1º!) + ANUAL (cepa muda todo ano!)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q86 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1452,
+      "area": "preventiva",
+      "category": "sus",
+      "topic": "ENARE 24/25 Q87 (ANULADA): Funções (Mendes) vs Atributos Essenciais/Derivados (Starfield) da APS!",
+      "front": "A questão perguntava as funções da APS além da resolubilidade e foi ANULADA. Revise os 3 elementos de Mendes (Funções da APS) vs os 4+3 Atributos de Barbara Starfield!",
+      "back": "• <strong>Gabarito oficial: <code>*</code> ANULADA pela FGV!</strong> (Nenhuma alternativa trazia exatamente <em>Comunicação + Responsabilização</em> juntas — a letra A colocava 'organização' no lugar de comunicação!)<br>• <strong>Memoriza os DOIS quadros clássicos que caem o tempo todo no SUS/MFC:</strong><br>  1. <strong>3 FUNÇÕES da APS (Eugênio Vilaça Mendes):</strong><br>     - <strong>Resolubilidade</strong> (resolver ~85% dos problemas!);<br>     - <strong>Comunicação</strong> (ordenar fluxos e contrafluxos na RAS — 'centro de comunicação'!);<br>     - <strong>Responsabilização</strong> (cuidado contínuo da população adscrita!).<br>  2. <strong>ATRIBUTOS da APS (Barbara Starfield):</strong><br>     - <strong>4 Essenciais:</strong> 1) Acesso de <strong>primeiro contato</strong>; 2) <strong>Longitudinalidade</strong>; 3) <strong>Integralidade</strong>; 4) <strong>Coordenação do cuidado</strong>.<br>     - <strong>3 Derivados:</strong> 1) Orientação <strong>familiar</strong>; 2) Orientação <strong>comunitária</strong>; 3) <strong>Competência cultural</strong>!",
+      "mnemonic": "3 Funções (Mendes): Reso-Comu-Respo (Resolubilidade, Comunicação, Responsabilização)! | 4 Essenciais (Starfield): 1º contato, Longitudinalidade, Integralidade, Coordenação!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q87 ⚠️ ANULADA)"
+    },
+    {
+      "id": 1453,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q88: Manejo da HAS com Meta Atingida na Atenção Primária!",
+      "front": "José, 55 anos, hipertenso há 3 anos em uso regular de medicação, PA = 130×80 mmHg, baixo risco CV. Qual a conduta correta (A–E)?",
+      "back": "• <strong>Gabarito (A): Manter a medicação e reforçar a importância de manter a mudança de estilo de vida (MEV), pois a PA está dentro da meta!</strong><br>• <strong>Raciocínio clínico:</strong> a PA está controlada (<strong>&lt; 140×90 mmHg</strong>) <em>justamente porque</em> ele está usando o remédio! Retirar a medicação (B) faria a PA subir de novo; e não existe 'tolerância' aos anti-hipertensivos exigindo troca sem motivo (C)!",
+      "mnemonic": "HAS com PA na meta (< 140×90 no baixo risco) EM USO de remédio → MANTER medicação + reforçar MEV!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q88 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1454,
+      "area": "preventiva",
+      "category": "vigilancia",
+      "topic": "ENARE 24/25 Q89: Vigilância Epidemiológica da Rubéola — Confirmação Laboratorial!",
+      "front": "Homem de 27 anos com febre, exantema, gânglios retroauriculares, conjuntivite, artralgia e tosse, sem vínculo confirmado e sem vacinação registrada. Qual o melhor método de confirmação (A–E)?",
+      "back": "• <strong>Gabarito (B): Realizar sorologia de anticorpos IgM e IgG contra rubéola!</strong><br>• <strong>Por quê?</strong> A rubéola é uma doença de <strong>eliminação/erradicação e notificação compulsória IMEDIATA</strong>! Todo caso suspeito sem vínculo direto com caso confirmado laboratorialmente <strong>DEVE ser confirmado por laboratório</strong> (sorologia pareada/IgM e IgG no soro + isolamento viral/PCR se indicado) — <em>não</em> se fecha apenas por clínica (D), porque muitas exantemáticas (sarampo, dengue, parvovírus, zika) se parecem!",
+      "mnemonic": "Suspeita de Rubéola (notificação IMEDIATA!) → Confirmação = SOROLOGIA (IgM e IgG)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q89 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1455,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q90: Critério Diagnóstico de Hipertensão Arterial Sistêmica (DBHA)!",
+      "front": "Rodrigo, 48 anos, PA atual 165×90 e 5 aferições prévias no último ano entre 147×99 e 180×100, sedentário e com história familiar. Qual fato permite o diagnóstico de HAS (A–E)?",
+      "back": "• <strong>Gabarito (D): Ter tido aferições da PA maiores que 140×90 mmHg no último ano!</strong><br>• <strong>Critério diagnóstico de HAS no consultório (DBHA):</strong> <strong>PA ≥ 140×90 mmHg em pelo menos 2 consultas diferentes</strong> (ou 1 aferição isolada ≥ 180×110 com lesão de órgão-alvo / alto risco — ou MAPA/MRPA alterado!).<br>• <strong>Por que A, B, C e E caem?</strong> Uma única aferição em pronto atendimento (A) pode ser dor/estresse agudo; sedentarismo (B), história familiar (C) e idade (E) são apenas <strong>fatores de risco</strong>, não fecham diagnóstico!",
+      "mnemonic": "Diagnóstico de HAS (consultório): ≥ 2 aferições ≥ 140×90 mmHg em ocasiões distintas! (Fator de risco ≠ diagnóstico!)",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q90 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1456,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q91: Estágios de Prochaska-DiClemente e Abordagem do Tabagismo!",
+      "front": "Mylena, 42 anos, fuma 50 cigarros/dia (Fagerström 10), 'não se vê sem o cigarro' e acaba de ser diagnosticada com CA de pulmão. Qual a abordagem correta (A–E)?",
+      "back": "• <strong>Gabarito (D): Entrevista motivacional, com o suporte comportamental e farmacoterápico necessário!</strong><br>• <strong>Estágio de mudança (Prochaska &amp; DiClemente):</strong> ela diz que 'não consegue imaginar parar' → está em <strong>PRÉ-CONTEMPLAÇÃO</strong>!<br>• <strong>O que fazer em pré-contemplação?</strong> <strong>Entrevista motivacional</strong> (acolher ambivalência, sem julgar/confrontar!) + oferecer suporte comportamental e <strong>farmacoterápico</strong> quando estiver disposta (já que Fagerström = 10 indica dependência <em>muito elevada</em> — <strong>TRN combinada, bupropiona ou vareniclina</strong>!).<br>• <strong>Por que as outras caem?</strong> (A) <strong>Vapers/cigarro eletrônico</strong> são <em>proibidos/NÃO indicados</em> para cessação! (B) Sem farmacoterapia com Fagerström 10 = erro! (C/E) Isoladas, ignoram a entrevista motivacional e a abordagem individualizada.",
+      "mnemonic": "Tabagista em pré-contemplação ('não quero parar') → Entrevista motivacional + suporte comportamental/farmacoterápico! | Vaper = PROIBIDO!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q91 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1457,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q92: Interpretação do Genograma na Medicina de Família e Comunidade!",
+      "front": "No caso de Mônica (29 anos, índice), seu sogro Mário faleceu aos 53 anos e seu marido Mário Luís também fuma e bebe demais. O que o genograma evidencia corretamente (A–E)?",
+      "back": "• <strong>Gabarito (A): Existe um padrão repetitivo de comportamento e saúde entre Mário (pai) e Mário Luís (filho)!</strong><br>• <strong>Dicas clássicas de Genograma (cai muito em MFC!):</strong><br>  - <strong>Pessoa índice (paciente-alvo):</strong> é <strong>Mônica</strong> (contorno duplo!), <em>não</em> Mário Luís (E!).<br>  - <strong>Linha em ziguezague</strong> = relação conflituosa; <strong>dupla barra</strong> = divórcio.<br>  - <strong>Padrão repetitivo transgeracional:</strong> ambos os homens (sogro falecido jovem e marido) repetem o mesmo padrão de <strong>etilismo/tabagismo e risco cardiovascular precoce</strong>!",
+      "mnemonic": "Genograma: Paciente índice = contorno DUPLO (Mônica!) | Padrão transgeracional = repetição de hábitos/doenças entre gerações (Mário → Mário Luís)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q92 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1458,
+      "area": "preventiva",
+      "category": "infectologia",
+      "topic": "🔴 ERRO (Aprofundado) ENARE 24/25 Q93: Difteria (Corynebacterium diphtheriae) — Clínica, Tratamento e A–E!",
+      "front": "Doença imunoprevenível com placas pseudomembranosas branco-acinzentadas aderentes (sangram se descoladas!), febre baixa (37,5–38,5 °C), dor de garganta discreta, prostração, 'pescoço taurino' e risco de asfixia. Qual o diagnóstico, o tratamento e por que A, C, D e E caem?",
+      "back": "• <strong>Gabarito (B): Difteria (<em>Corynebacterium diphtheriae</em> — bacilo Gram+ produtor de exotoxina)!</strong><br>• <strong>Assinatura CLÁSSICA e inconfundível da difteria:</strong><br>  1. <strong>Pseudomembrana branco-acinzentada, espessa e MUITO aderente</strong> (se tentar retirar, <strong>sangra!</strong>) — cresce em amígdalas, faringe e laringe (risco de <strong>asfixia → traqueostomia!</strong>).<br>  2. <strong>Dissociação clínico-térmica:</strong> febre <em>baixa</em> (37,5–38,5 °C) e dor de garganta <em>discreta</em>, contrastando com <strong>prostração/palidez intensas</strong>!<br>  3. <strong>'Pescoço taurino'</strong> (edema periganglionar cervical/submandibular maciço!).<br>  4. Complicações da <strong>exotoxina</strong>: <strong>miocardite</strong> (principal causa de morte!), neurite/paralisia de véu palatino, insuficiência renal.<br>• <strong>Tratamento (NOTIFICAÇÃO IMEDIATA — SINAN!):</strong><br>  - <strong>Soro Antidiftérico (SAD) IMEDIATO</strong> (neutraliza a toxina <em>livre</em> — não espera cultura!) + <strong>antibiótico</strong> (<strong>eritromicina/azitromicina</strong> ou penicilina procaína/cristalina — erradica a bactéria e corta a transmissão!).<br>  - <strong>Prevenção:</strong> vacinas <strong>Penta / DTP / dT / dTpa</strong> (reforço a cada 10 anos!).<br>• <strong>Por que as outras alternativas caem?</strong><br>  - <strong>(A) VSR:</strong> bronquiolite em lactentes, sem pseudomembrana nem pescoço taurino.<br>  - <strong>(C) Faringoamigdalite estreptocócica:</strong> <strong>febre ALTA</strong> + <strong>dor de garganta INTENSA</strong> + exsudato purulento facilmente removível (não é pseudomembrana aderente nem dá pescoço taurino!).<br>  - <strong>(D) Sífilis e (E) Sarampo:</strong> nenhuma das duas dá pseudomembrana faríngea aderente com pescoço taurino e asfixia!",
+      "mnemonic": "Difteria = Pseudomembrana cinza ADERENTE + Febre baixa/dor leve + PESCOÇO TAURINO → SAD imediato + Eritromicina/Penicilina! | Notificação IMEDIATA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q93 🔴 APROFUNDADO)"
+    },
+    {
+      "id": 1459,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q94: Plano Terapêutico Singular (PTS) e Prevenção de Sobrecarga do Cuidador!",
+      "front": "Idosa de 92 anos com Alzheimer há 16 anos, acamada, estável, sem lesões por pressão, bem cuidada pela filha de 68 anos (também idosa!). Qual o foco do PTS na APS (A–E)?",
+      "back": "• <strong>Gabarito (A): Dar suporte à cuidadora, acompanhá-la regularmente para avaliação de sobrecarga no cuidado e manter o acompanhamento de Vanda pela equipe da APS!</strong><br>• <strong>Por quê?</strong> A paciente está <strong>estável e bem cuidada</strong> (sem úlcera de pressão, sem internação recente!), mas quem faz todo o manejo diário é a <strong>filha de 68 anos (outra idosa!)</strong> — altíssimo risco de <strong>síndrome do cuidador / sobrecarga</strong>! A APS coordena o cuidado <em>centrado na pessoa e na família</em> (sem encaminhamentos desnecessários para reabilitação de deglutição em paciente em dieta enteral há anos ou geriatra se estável!).",
+      "mnemonic": "Alzheimer avançado estável + filha idosa cuidando = PTS focado em SUPORTE e rastreio de SOBRECARGA da cuidadora + acompanhamento longitudinal na APS!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q94 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1460,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "🔴 ERRO (Aprofundado) ENARE 24/25 Q95: Cuidados Paliativos em Doença Crônica Avançada e A–E!",
+      "front": "Apolinário, 86 anos, perfil 3 de funcionalidade (dependência total), Alzheimer avançado, HAS, DM e imobilidade grau IV, em uso de medicações para doenças de base. Qual a conduta/afirmação correta (A–E)?",
+      "back": "• <strong>Gabarito (E): Apolinário é um paciente em CUIDADOS PALIATIVOS PROLONGADOS ou em fase final de vida!</strong><br>• <strong>Por que isso é clássico em Geriatria / MFC?</strong><br>  - Doença neurodegenerativa avançada e irreversível (<strong>Alzheimer avançado</strong>) + <strong>imobilidade grau IV</strong> (acamado/restrito totalmente, perda de funcionalidade total) = o foco terapêutico deixa de ser <em>cura/reabilitação/metas rígidas</em> e passa a ser <strong>CONFORTO, dignidade, qualidade de vida e proporcionalidade terapêutica!</strong><br>• <strong>Por que CADA uma das outras 4 alternativas está ERRADA?</strong><br>  - <strong>(A) 'controle rigoroso de HAS e DM com vistas à reabilitação':</strong> <strong>ERRO!</strong> Em idoso muito frágil/demência avançada, metas rígidas aumentam risco de <strong>hipoglicemia grave, hipotensão, quedas e dano iatrogênico</strong> (metas são <em>flexibilizadas</em> — ex.: HbA1c &lt; 8,5% ou foco apenas em evitar sintomas!).<br>  - <strong>(B) 'todas as medicações devem ser mantidas independente da polifarmácia':</strong> <strong>ERRO!</strong> É exatamente o oposto — indica-se <strong>DESPRESCRIÇÃO</strong> de fármacos preventivos de longo prazo sem benefício real (estatinas, AAS primário, excesso de anti-hipertensivos)!<br>  - <strong>(C) 'dependência parcial':</strong> <strong>ERRO!</strong> Imobilidade grau IV + perfil 3 + Alzheimer avançado = <strong>dependência TOTAL</strong> para as AVDs!<br>  - <strong>(D) 'reabilitação':</strong> em fase terminal/imobilidade irreversível avançada, o objetivo é <em>conforto/prevenção de complicações</em> (dor, escaras, constipação), não 'reabilitar' para recuperar independência!",
+      "mnemonic": "Alzheimer avançado + Imobilidade grau IV (perfil 3) = CUIDADOS PALIATIVOS! | Metas flexibilizadas (evitar hipoglicemia!) | DESPRESCRIÇÃO (cortar polifarmácia!)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q95 🔴 APROFUNDADO)"
+    },
+    {
+      "id": 1461,
+      "area": "preventiva",
+      "category": "endocrinologia",
+      "topic": "ENARE 24/25 Q96: Critérios Diagnósticos de Diabetes Mellitus (SBD/MS)!",
+      "front": "Entre as 5 irmãs assintomáticas na UBS, qual é a ÚNICA que fecha diagnóstico de Diabetes Mellitus (A–E)?",
+      "back": "• <strong>Gabarito (C): Maria Lina — GJ = 136 mg/dL (março) e GJ = 152 mg/dL (julho)! (2 exames ≥ 126 mg/dL!)</strong><br>• <strong>Critérios de DM (SBD/MS):</strong><br>  - Glicemia de jejum <strong>≥ 126 mg/dL</strong>;<br>  - HbA1c <strong>≥ 6,5%</strong>;<br>  - TOTG 75g (2h) <strong>≥ 200 mg/dL</strong>;<br>  - Glicemia ao acaso <strong>≥ 200 mg/dL + sintomas clássicos</strong> (poliúria, polidipsia, polifagia, perda ponderal).<br>  - <strong>Regra de confirmação:</strong> se <em>assintomática</em>, exige <strong>2 exames alterados</strong> (em dias diferentes ou 2 métodos diferentes)!<br>• <strong>Por que A, B, D e E caem?</strong> (A) Glicemia capilar 179 não diagnostica DM! (B) HbA1c 6,1% = <em>pré-diabetes</em> (5,7–6,4%)! (D) <strong>1 único</strong> exame de GJ = 126 sem sintomas precisa ser confirmado! (E) HbA1c 4,5% = normal!",
+      "mnemonic": "DM sem sintomas = 2 EXAMES alterados (GJ≥126 | HbA1c≥6,5% | TOTG 2h≥200)! | 1 exame só não fecha (precisa confirmar)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q96 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1462,
+      "area": "preventiva",
+      "category": "vigilancia",
+      "topic": "ENARE 24/25 Q97: Definição de Síndrome Respiratória Aguda Grave (SRAG) vs SG (MS)!",
+      "front": "Segundo o Ministério da Saúde, qual alternativa define corretamente um caso de Síndrome Respiratória Aguda Grave (SRAG)?",
+      "back": "• <strong>Gabarito (E): Indivíduo com síndrome gripal (SG) que apresenta dispneia/desconforto respiratório, OU pressão persistente no tórax, OU saturação de O2 ≤ 94% em ar ambiente, OU coloração azulada (cianose) dos lábios ou rosto!</strong><br>• <strong>Por que B, C e D caem?</strong> Todas descrevem <strong>Síndrome Gripal (SG)</strong> (caso leve — ou critérios específicos de SG em crianças/idosos), <em>sem</em> sinal de gravidade respiratória!<br>• <strong>Notificação:</strong> SRAG hospitalizada/óbito = <strong>notificação compulsória IMEDIATA</strong>!",
+      "mnemonic": "SRAG = Síndrome Gripal + (Dispneia OU pressão no tórax OU SpO2 ≤ 94% OU cianose)! | Notificação IMEDIATA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q97 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1463,
+      "area": "preventiva",
+      "category": "psiquiatria",
+      "topic": "ENARE 24/25 Q98: Abordagem do Paciente com Sintomas Psicóticos na APS sem Risco Iminente!",
+      "front": "Geraldo, 37 anos, com sintomas psicóticos (delírio persecutório), recusa medicação e recusa encaminhamento ao CAPS. Qual a conduta correta na APS (A–E)?",
+      "back": "• <strong>Gabarito (D): Fazer o acolhimento de Geraldo, avaliar o quadro clínico geral e pactuar o acompanhamento na medida de suas limitações, lançando mão da entrevista motivacional se possível!</strong><br>• <strong>Raciocínio da Atenção Psicossocial (RAPS / Lei 10.216/2001):</strong> sem risco iminente de auto/heteroagressão descrito, <strong>NÃO</strong> se faz internação compulsória (E), nem imposição forçada de medicação/encaminhamento (A/B)! Prioriza-se <strong>acolhimento, vínculo longitudinal, avaliação clínica e cuidado compartilhado/pactuado</strong>!",
+      "mnemonic": "Saúde Mental na APS (sem risco iminente de vida): Acolher + Vincular + Avaliar + Pactuar cuidado (NÃO forçar nem internar compulsoriamente)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q98 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1464,
+      "area": "preventiva",
+      "category": "pneumologia",
+      "topic": "ENARE 24/25 Q99: Diagnóstico Clínico da Asma na Atenção Primária!",
+      "front": "Alice, 30 anos, tosse seca, chiado no peito, dispneia com piora noturna e gatilho com fumaça de cigarro do marido, sem febre nem emagrecimento; sibilos difusos na expiração forçada. Diagnóstico?",
+      "back": "• <strong>Gabarito (A): Asma!</strong><br>• <strong>Tétrade clínica clássica:</strong> jovem + <strong>tosse/sibilância/dispneia episódica</strong> + <strong>piora noturna</strong> + <strong>gatilho identificável</strong> (fumaça de cigarro passiva)!<br>• <strong>Por que as outras caem?</strong> DPOC (C) é &gt; 40 anos + carga tabágica importante e limitação fixa; TB (D) e PAC (E) dariam febre/sintomas constitucionais ou agudos.",
+      "mnemonic": "Jovem + Sibilo expiratório + Piora noturna + Gatilho (fumaça!) sem febre/emagrecimento = ASMA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q99 ✅ APROFUNDADO)"
+    },
+    {
+      "id": 1465,
+      "area": "preventiva",
+      "category": "mfc",
+      "topic": "ENARE 24/25 Q100: Registro Clínico Orientado por Problemas (RCOP) — Método SOAP!",
+      "front": "No método SOAP (RCOP), em qual campo entram sinais vitais/antropometria (PA 120×65, FC, peso 59 kg, altura 1,60 m, FR) e em qual entram os medos/sentimentos de Tatiana?",
+      "back": "• <strong>Gabarito (B): Devem ser registradas no campo OBJETIVO (O) as informações 'PA 120×65, FC normal, peso 59 kg, altura 1,60 m e FR normal'!</strong><br>• <strong>Os 4 campos do SOAP (cai sempre em MFC!):</strong><br>  - <strong>S (Subjetivo):</strong> tudo que o paciente <strong>relata/sente</strong> (sintomas, história, <strong>sentimentos, medos, ideias e expectativas</strong> — 'sem energia, medo de doença ruim, insônia por preocupação'!).<br>  - <strong>O (Objetivo):</strong> tudo que o médico <strong>mede/observa/examina</strong> (sinais vitais, peso/altura, exame físico, resultados de exames!).<br>  - <strong>A (Avaliação):</strong> <strong>hipóteses diagnósticas / lista de problemas</strong> (síntese clínica!).<br>  - <strong>P (Plano):</strong> condutas (exames, prescrições, orientações, retorno, encaminhamento).",
+      "mnemonic": "SOAP: S = o que conta/sente/teme | O = o que MEDE/EXAMINA (PA, peso, altura!) | A = diagnóstico/problema | P = conduta!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q100 ✅ APROFUNDADO)"
     }
   ],
   "brilho_tables": [
