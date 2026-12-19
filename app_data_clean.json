@@ -8545,6 +8545,146 @@
       "back": "• <strong>Gabarito (D): VARFARINA (com ajuste pelo INR)!</strong> (Meta de INR na estenose mitral = <strong>2,0–3,0</strong>!).<br>• <strong>As 2 ÚNICAS condições de 'FA Valvar' (PROIBIDO DOAC — rivaroxabana/apixabana/dabigatrana/edoxabana!):</strong><br>  1. <strong>Estenose mitral moderada a grave</strong> (como Q01!).<br>  2. <strong>Prótese valvar mecânica</strong> (meta INR 2,5–3,5 se mitral!).<br>• <strong>Por que NÃO as outras?</strong> (A/C) DOACs são contraindicados na EM moderada/grave | (B) AAS é inadequado na FA | (E) Metoprolol controla FC, não previne embolia!",
       "mnemonic": "FA Valvar (PROÍBE DOAC → SÓ VARFARINA!): 1) Estenose Mitral mod/grave | 2) Prótese mecânica!",
       "source": "FGV — ENARE 2024/2025 Tipo 2 (Q01 ✅)"
+    },
+    {
+      "id": 1367,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "ENARE 24/25 Q02: Deficiência de Vitamina B12 com Sintoma Neurológico → Cianocobalamina IM!",
+      "front": "Mulher de 60 anos com anemia macrocítica, reticulocitopenia, B12 de 125 pg/mL, lentidão cognitiva e parestesias simétricas em membros inferiores. Qual a via e o esquema de reposição inicial?",
+      "back": "• <strong>Gabarito (C): Cianocobalamina INTRAMUSCULAR (1000 mcg/dia)</strong> seguida de <strong>injeção IM 1x/semana</strong> até reavaliação dos sintomas e investigação da causa!<br>• <strong>Por que IM e NÃO oral (A)?</strong> Há <strong>sintomas neurológicos graves</strong> (déficit cognitivo + parestesias / degeneração combinada subaguda da medula)! A via parenteral garante absorção rápida e imediata.<br>• <strong>Por que NÃO E?</strong> Não basta parar 'até mitigar os sintomas' sem manutenção/investigação da causa.<br>• <strong>Lembrete clássico:</strong> Ácido fólico sozinho mascara a anemia, mas <strong>NÃO corrige</strong> (e pode agravar) a lesão neurológica!",
+      "mnemonic": "B12 baixa + clínica NEUROLÓGICA = Cianocobalamina IM (parenteral)! Esquema clássico: diário → semanal → mensal!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q02 ✅)"
+    },
+    {
+      "id": 1368,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "ENARE 24/25 Q03: Colangite Biliar Primária (CBP) → Anticorpo Antimitocôndria (AMA)!",
+      "front": "Mulher de 65 anos com astenia, prurido palmoplantar, FA 1005, GGT 1200, BD elevada e USG sem dilatação de vias biliares. Qual o diagnóstico e o anticorpo diagnóstico?",
+      "back": "• <strong>Gabarito (D): Colangite Biliar Primária (CBP); anticorpo antimitocôndria (AMA)!</strong><br>• <strong>Quadro clássico:</strong> mulher de meia-idade/idosa + <strong>prurido + colestase intra-hepática</strong> (FA e GGT muito altas, sem dilatação de vias biliares na USG).<br>• <strong>Diagnóstico diferencial:</strong><br>  - <strong>CEP (Colangite Esclerosante Primária):</strong> homem jovem + <strong>RCU (colite ulcerativa)</strong> + <strong>p-ANCA</strong> + CPER/colangioRM em 'contas de rosário'.<br>  - <strong>Hepatite autoimune tipo 1:</strong> FAN e antimúsculo liso (TGO/TGP >> FA!).<br>  - <strong>Hepatite autoimune tipo 2:</strong> anti-LKM1 (meninas/jovens).",
+      "mnemonic": "CBP = Mulher + Prurido + FA/GGT ↑↑ + AMA (+)! CEP = Homem + RCU + p-ANCA (+)! HAI = TGO/TGP ↑↑ + FAN/AML ou LKM1!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q03 ✅)"
+    },
+    {
+      "id": 1369,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "ENARE 24/25 Q04: Leptospirose — Síndrome de Weil!",
+      "front": "Jovem de 22 anos com febre abrupta, hemorragia conjuntival, mialgia intensa em panturrilhas, CPK elevada, plaquetopenia, IRA e evolução para icterícia rubínica + hemorragia pulmonar, tratado com penicilina G cristalina. Qual o diagnóstico?",
+      "back": "• <strong>Gabarito (C): Leptospirose!</strong><br>• <strong>Pistas clássicas no enunciado:</strong><br>  1. <strong>Mialgia intensa em panturrilhas</strong> e lombar + <strong>CPK elevada</strong>.<br>  2. <strong>Sufusão/hemorragia conjuntival</strong>.<br>  3. <strong>Síndrome de Weil:</strong> tríade clássica = <strong>icterícia rubínica</strong> (alaranjada) + <strong>insuficiência renal aguda</strong> (com K+ baixo/normal!) + <strong>hemorragia pulmonar</strong>.<br>  4. Resposta à <strong>penicilina G cristalina</strong> (ou ceftriaxona nos casos graves).<br>• <strong>Pegadinha das outras:</strong> Febre maculosa (A) dá exantema petequial em punhos/tornozelos e responde a doxiciclina; dengue (D) não responde a penicilina nem dá CPK tão alta com leucocitose + neutrofilia.",
+      "mnemonic": "Leptospirose (Weil) = Panturrilha + Sufusão conjuntival + Icterícia rubínica + IRA + Hemorragia pulmonar → Penicilina G / Ceftriaxona!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q04 ✅)"
+    },
+    {
+      "id": 1370,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "ENARE 24/25 Q05: AHAI por LES (Coombs direto+) → Tratamento Imediato com Corticoide!",
+      "front": "Mulher de 20 anos com nefrite lúpica (FAN+, anti-DNA+, anti-Sm+, C3/C4 baixos) e anemia (Hb 7,0) com LDH 1150, BT 4,2 (BD 0,4), reticulócitos 18% e Coombs direto positivo. Qual a conduta imediata para a anemia?",
+      "back": "• <strong>Gabarito (B): Administração de CORTICOIDE!</strong><br>• <strong>Por quê?</strong> A paciente tem <strong>anemia hemolítica autoimune (AHAI)</strong> por anticorpos quentes secundária ao <strong>LES</strong> (reticulócitos 18%, LDH altíssimo, hiperbilirrubinemia indireta e <strong>Coombs direto positivo</strong>).<br>• <strong>Tratamento de 1ª linha da AHAI:</strong> <strong>corticoide sistêmico</strong> (prednisona 1 mg/kg/dia ou pulsoterapia com metilprednisolona nos casos graves)!<br>• <strong>Por que NÃO as outras?</strong> Ferro (C) não resolve (ferritina está 650, inflamatória!). Eritropoetina (A) é para DRC hipoproliferativa. Transfusão (D) na AHAI é só de resgate se instabilidade hemodinâmica grave, pois os autoanticorpos dificultam a prova cruzada e podem hemolisar as hemácias transfundidas!",
+      "mnemonic": "LES + Hb baixa + LDH ↑ + BI ↑ + Reticulócitos ↑ + Coombs direto (+) = AHAI → 1ª linha é CORTICOIDE!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q05 ✅)"
+    },
+    {
+      "id": 1371,
+      "area": "clinica",
+      "category": "hematologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q06: Síndrome de POEMS — Eletroforese com Imunofixação!",
+      "front": "Mulher de 49 anos com polineuropatia desmielinizante crônica, hepatoesplenomegalia, ascite, derrame pleural/pericárdico, hipotireoidismo, lesões cutâneas hipercrômicas, lesões OSTEOSCLERÓTICAS no esterno e papiledema. Qual exame solicitar?",
+      "back": "• <strong>Gabarito (B): Eletroforese de proteínas séricas e urinárias com IMUNOFIXAÇÃO em busca de pico monoclonal!</strong><br>• <strong>Mnemônico POEMS (discrasia de plasmócitos rara!):</strong><br>  - <strong>P</strong>: <strong>P</strong>olineuropatia desmielinizante crônica (obrigatório!).<br>  - <strong>O</strong>: <strong>O</strong>rganomegalia (hepatoesplenomegalia, linfonodomegalia).<br>  - <strong>E</strong>: <strong>E</strong>ndocrinopatia (hipotireoidismo, DM, hipogonadismo).<br>  - <strong>M</strong>: Proteína <strong>M</strong>onoclonal — quase sempre cadeia leve <strong>lambda</strong> (obrigatório!).<br>  - <strong>S</strong>: Alterações de pele (<strong>S</strong>kin: hiperpigmentação, hipertricose, hemangiomas).<br>• <strong>Extras típicos no enunciado:</strong> lesões <strong>OSTEOSCLERÓTICAS</strong> (no mieloma múltiplo são líticas!), sobrecarga volêmica (ascite, derrame pleural/pericárdico) e <strong>papiledema</strong> (hipertensão intracraniana)!<br>• <strong>Por que NÃO amiloidose (C)?</strong> Amiloidose não dá lesão osteoesclerótica nem polineuropatia desmielinizante florida com endocrinopatia e hiperpigmentação.",
+      "mnemonic": "POEMS = Polineuropatia + Organomegalia + Endocrinopatia + Monoclonal (imunofixação!) + Skin + Lesão OSTEOSCLERÓTICA!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q06 🔴 ERRO)"
+    },
+    {
+      "id": 1372,
+      "area": "clinica",
+      "category": "reumatologia",
+      "topic": "ENARE 24/25 Q07: Espondilite Anquilosante — Critérios de Lombalgia Inflamatória!",
+      "front": "Homem de 24 anos com lombalgia e dor sacroilíaca há 6 meses, rigidez matinal que melhora com exercício, dor noturna que o acorda e dificuldade para expandir a parede torácica. Qual o diagnóstico?",
+      "back": "• <strong>Gabarito (E): Espondilite Anquilosante!</strong><br>• <strong>Características da lombalgia inflamatória:</strong><br>  - Início < 40 anos e duração > 3 meses.<br>  - Início insidioso.<br>  - <strong>Melhora com exercício</strong>, NÃO melhora com repouso.<br>  - <strong>Dor noturna</strong> (2ª metade da noite) e rigidez matinal > 30 min.<br>• <strong>Extras clássicos:</strong> sacroileíte, redução da expansibilidade torácica, teste de Schober positivo, HLA-B27 (+) e coluna em 'bambu' na fase avançada.<br>• <strong>1ª linha de tratamento:</strong> AINEs + fisioterapia/exercício físico (anti-TNF / anti-IL-17 se refratário).",
+      "mnemonic": "Espondilite Anquilosante = Homem jovem + dor noturna + melhora com exercício + ↓ expansibilidade torácica + HLA-B27!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q07 ✅)"
+    },
+    {
+      "id": 1373,
+      "area": "clinica",
+      "category": "pneumologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q08: Pneumonia em Organização — Padrão Tomográfico e Causa Secundária (Cocaína)!",
+      "front": "Na investigação de pneumonia em organização (antes BOOP), qual achado clínico-tomográfico aponta para o diagnóstico (inclusive como causa secundária)?",
+      "back": "• <strong>Gabarito (D): Consolidação irregular do espaço aéreo + opacidades em vidro fosco + pequenas opacidades nodulares em usuário de COCAÍNA!</strong><br>• <strong>O que é a PO/POC?</strong> Doença pulmonar intersticial caracterizada por <strong>consolidações alveolares irregulares/migratórias e periféricas + vidro fosco</strong> (e sinal do halo invertido!), que simula pneumonia comunitária que não melhora com antibiótico, mas responde muito bem a <strong>corticoide</strong>.<br>• <strong>Causas secundárias importantes:</strong> drogas (amiodarona, metotrexato, <strong>cocaína</strong>), colagenoses, infecções, radioterapia.<br>• <strong>Por que NÃO as outras?</strong><br>  - (A) Cavitação apical fibrótica = <strong>Tuberculose</strong>!<br>  - (C) Consolidação lobar aguda com febre alta = <strong>Pneumonia bacteriana típica</strong>!<br>  - (E) Opacidades evanescentes + bronquiectasias centrais + impactação mucoide + eosinofilia = <strong>ABPA (Aspergilose Broncopulmonar Alérgica)</strong>!",
+      "mnemonic": "PO/POC = Consolidação periférica + vidro fosco + 'pneumonia que não melhora c/ ATB' → responde a CORTICOIDE! Lembrar de cocaína como causa secundária!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q08 🔴 ERRO)"
+    },
+    {
+      "id": 1374,
+      "area": "clinica",
+      "category": "nefrologia",
+      "topic": "ENARE 24/25 Q09: Estenose de Artéria Renal — Piora da Creatinina com IECA/BRA!",
+      "front": "Homem de 45 anos, tabagista, DM, dislipidemia, com EAP hipertensivo súbito, HAS refratária, IRA após losartana, sopro paraumbilical esquerdo e estenose carotídea. Qual o diagnóstico?",
+      "back": "• <strong>Gabarito (D): Estenose de artéria renal (aterosclerótica)!</strong><br>• <strong>Quatro pistas clássicas juntas:</strong><br>  1. <strong>EAP hipertensivo súbito</strong> ('flash pulmonary edema').<br>  2. <strong>IRA após início de IECA/BRA</strong> (losartana dilata a arteríola eferente → queda brusca da TFG se houver estenose bilateral ou em rim único!).<br>  3. <strong>Sopro abdominal</strong> na altura da cicatriz umbilical (linha hemiclavicular).<br>  4. Doença aterosclerótica difusa (tabagismo, DM, dislipidemia, placas nas carótidas).<br>• <strong>Exame inicial de triagem:</strong> Doppler de artérias renais.",
+      "mnemonic": "EAP súbito + IRA pós-IECA/BRA + sopro abdominal = Estenose de artéria renal!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q09 ✅)"
+    },
+    {
+      "id": 1375,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "🔴 ERRO ENARE 24/25 Q10: IRIS Pós-TARV (TB Ganglionar/Miliar) — MANTER TARV + Corticoide!",
+      "front": "Paciente HIV com CD4 de 45 células/mm³ iniciou TARV há 1 mês e agora evolui com febre vespertina, linfonodos cervicais/axilares fistulizados, necrose mediastinal, infiltrado reticulonodular bilateral e piora clínica com hipoxemia. Conduta?",
+      "back": "• <strong>Gabarito (E): MANTER a TARV e acrescentar CORTICOIDE até o final da investigação, devido a reação imune (IRIS)!</strong><br>• <strong>Por que isso acontece?</strong> Com CD4 muito baixo (&lt; 50–100) e PPD anérgico (0 mm), ao iniciar TARV o sistema imune 'acorda' bruscamente e gera uma <strong>resposta inflamatória exagerada</strong> contra infecções latentes (classicamente <strong>TB ganglionar/miliar</strong> — IRIS 'desmascarada').<br>• <strong>Regra de ouro da IRIS (cai MUITO!):</strong><br>  - <strong>NUNCA suspender a TARV</strong> (exceto risco iminente de vida com edema cerebral grave/herniação em neurocriptococose ou TB de SNC)!<br>  - Se sintomas leves: sintomáticos/AINEs.<br>  - Se sintomas moderados/graves (hipoxemia, prostração, adenomegalia compressiva): <strong>manter TARV + adicionar corticoide</strong>!<br>• <strong>Pegadinha das outras:</strong> A e D mandam <strong>suspender a TARV</strong> — erro clássico de prova!",
+      "mnemonic": "CD4 < 50 + TARV há 1 mês + febre + linfonodo necrótico/fistulizando = IRIS → MANTER TARV + CORTICOIDE!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q10 🔴 ERRO)"
+    },
+    {
+      "id": 1376,
+      "area": "clinica",
+      "category": "hepatologia",
+      "topic": "ENARE 24/25 Q11: Porfiria Cutânea Tardia (PCT) — Associação com HCV e Tratamento!",
+      "front": "Mulher de 44 anos com hepatite C não tratada desenvolve porfiria e é tratada com antivirais de ação direta (DAAs), hidroxicloroquina e flebotomias regulares. Qual o tipo de porfiria?",
+      "back": "• <strong>Gabarito (C): Porfiria Cutânea Tardia (PCT)!</strong><br>• <strong>Associações clássicas:</strong> <strong>hepatite C (HCV)</strong>, álcool, sobrecarga de ferro, estrogênio e HIV.<br>• <strong>Clínica:</strong> bolhas/vesículas e fragilidade cutânea em áreas fotoexpostas (dorso das mãos!), hiperpigmentação e hipertricose malar — <strong>NÃO dá crise neurovisceral aguda</strong> (diferente da PAI)!<br>• <strong>Tratamento clássico:</strong> tratar o gatilho (<strong>HCV com DAA</strong>) + <strong>flebotomias seriadas</strong> (reduz ferro) + <strong>hidroxicloroquina/cloroquina em dose baixa</strong>!",
+      "mnemonic": "PCT = Pele + HCV + Álcool + Ferro → Tratar HCV + Flebotomia + Hidroxicloroquina!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q11 ✅)"
+    },
+    {
+      "id": 1377,
+      "area": "clinica",
+      "category": "dermatologia",
+      "topic": "ENARE 24/25 Q12: Síndrome DRESS (Drug Reaction with Eosinophilia and Systemic Symptoms)!",
+      "front": "Homem de 48 anos iniciou alopurinol recentemente e evoluiu com febre, rash maculopapular generalizado, edema de face/mãos/pés, adenomegalia generalizada, leucocitose, eosinofilia e aumento de transaminases. Diagnóstico?",
+      "back": "• <strong>Gabarito (E): Síndrome DRESS (síndrome de hipersensibilidade induzida por drogas)!</strong><br>• <strong>Gatilhos clássicos:</strong> <strong>alopurinol</strong>, anticonvulsivantes aromáticos (fenitoína, carbamazepina, lamotrigina), sulfas, dapsona.<br>• <strong>Dica de tempo:</strong> costuma iniciar <strong>2 a 6 semanas</strong> após a droga!<br>• <strong>Achados típicos:</strong> febre + rash morbiliforme + <strong>edema facial</strong> + linfadenomegalia + <strong>eosinofilia</strong> + <strong>lesão visceral (fígado é o mais comum: ↑ transaminases!)</strong>.<br>• <strong>Diferencial com SSJ/NET:</strong> SSJ/NET cursa com acometimento mucoso grave, bolhas e sinal de Nikolsky positivo, sem eosinofilia marcante.",
+      "mnemonic": "DRESS = Alopurinol/Anticonvulsivante + Febre + Edema facial + Eosinofilia + Fígado (transaminases ↑)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q12 ✅)"
+    },
+    {
+      "id": 1378,
+      "area": "clinica",
+      "category": "gastroenterologia",
+      "topic": "ENARE 24/25 Q13: Esofagite Eosinofílica — Escalonamento para Corticoide Tópico Deglutido!",
+      "front": "Homem de 31 anos com disfagia intermitente para sólidos e 2 impactações alimentares, biópsia compatível com esofagite eosinofílica sem estenose. Sem resposta a esomeprazol 40 mg/dia nem à dieta de restrição. Próximo passo?",
+      "back": "• <strong>Gabarito (E): Associar esteroide tópico (fluticasona ou budesonida) por via oral (deglutido)!</strong><br>• <strong>Escalonamento terapêutico da Esofagite Eosinofílica (≥ 15 eosinófilos/campo na biópsia!):</strong><br>  - 1ª linha (qualquer das três, conforme perfil): <strong>IBP</strong>, <strong>dieta de eliminação</strong> ou <strong>corticoide tópico deglutido</strong> (budesonida viscosa ou fluticasona spray engolido!).<br>  - Se falhou IBP + dieta (como no caso!) e <strong>não há estenose</strong> → <strong>corticoide tópico deglutido</strong>!<br>  - <strong>Biológico (dupilumabe)</strong> fica para casos graves/refratários às terapias iniciais.<br>  - <strong>Dilatação endoscópica</strong> se houver estenose sintomática.",
+      "mnemonic": "Esofagite Eosinofílica sem resposta a IBP/Dieta (sem estenose) → Corticoide tópico DEGLUTIDO (fluticasona/budesonida)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q13 ✅)"
+    },
+    {
+      "id": 1379,
+      "area": "clinica",
+      "category": "infectologia",
+      "topic": "ENARE 24/25 Q14: Herpes-zóster em Imunossuprimido (Dermátomo Oftálmico/Maxilar) → Aciclovir IV!",
+      "front": "Jovem de 18 anos com LES após 3 pulsoterapias com corticoide e ciclofosfamida apresenta vesículas/pústulas em dermátomos oftálmico e maxilar direitos (herpes-zóster). Qual a conduta?",
+      "back": "• <strong>Gabarito (C): Internação hospitalar para isolamento respiratório (aerossóis) e de contato + aciclovir PARENTERAL (IV) + vigilância de complicações!</strong><br>• <strong>Indicações clássicas de Aciclovir IV + internação no herpes-zóster:</strong><br>  1. <strong>Imunossuprimido grave</strong> (como pulsoterapia de corticoide + ciclofosfamida!).<br>  2. <strong>Zóster disseminado</strong> (> 2 dermátomos ou acometimento visceral).<br>  3. <strong>Zóster oftálmico/trigêmeo</strong> (risco de ceratite/cegueira — sinal de Hutchinson!).<br>• <strong>Precaução no imunossuprimido / disseminado:</strong> <strong>Contato + Aerossóis</strong> (quarto com pressão negativa / máscara N95!). (A letra E erra ao prescrever aciclovir <em>oral</em> e máscara cirúrgica!)",
+      "mnemonic": "Zóster em imunossuprimido ou oftálmico/disseminado = INTERNAR + Aciclovir IV + Isolamento de CONTATO + AEROSSÓIS!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q14 ✅)"
+    },
+    {
+      "id": 1380,
+      "area": "clinica",
+      "category": "clinica",
+      "topic": "🔴 ERRO ENARE 24/25 Q15: Dor Lombar no Idoso — Gabarito Oficial FGV (C)!",
+      "front": "Homem de 68 anos, DM, tabagista 75 maços-ano e etilista, com dor toracolombar há 3 semanas, dormência bilateral, constipação recente e Lasègue/Kernig positivos bilateralmente. Qual alternativa a FGV considerou correta?",
+      "back": "• <strong>Gabarito oficial FGV (C): RX de tórax, VHS, PCR e hemograma devem ser solicitados, mas pode ser necessário RNM de coluna torácica e lombar se medidas comportamentais e analgesia não melhorarem!</strong><br>• <strong>Atenção à pegadinha da banca!</strong><br>  - Na prática clínica e em diretrizes clássicas, idade > 50 anos + tabagismo pesado + dormência bilateral / constipação recente / dor toracolombar acendem <strong>red flags</strong> para neoplasia/metástase ou compressão medular (muitos candidatos foram na <strong>B</strong> — RNM obrigatória!).<br>  - Porém, a <strong>FGV rejeitou B, D e E</strong> por generalizações absolutas e adota a lógica escalonada da letra <strong>C</strong> (rastreamento inicial barato/rápido: <strong>RX tórax + VHS + PCR + hemograma</strong>, e RNM se refratário!).<br>• <strong>Por que D e E caem?</strong> Dizem que '<em>toda</em> dor lombar > 50 anos' exige imagem/RNM com contraste independentemente dos sinais de alarme — FALSO! Sinais de alarme (red flags) é que guiam a investigação!",
+      "mnemonic": "FGV Q15: Dor lombar + fatores de risco → NÃO é 'RNM p/ todo >50 anos'! Gabarito oficial FGV = RX tórax + VHS + PCR + HMG (+ RNM se não melhorar)!",
+      "source": "FGV — ENARE 2024/2025 Tipo 2 (Q15 🔴 ERRO)"
     }
   ],
   "brilho_tables": [
