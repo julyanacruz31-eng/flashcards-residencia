@@ -642,7 +642,68 @@
           <button type="button" onclick="setWilmaFilter('todos')" data-wf="todos" class="filter-pill active">Todos (28)</button>
           <button type="button" onclick="setWilmaFilter('obs')" data-wf="obs" class="filter-pill inactive">Obstetrícia (16)</button>
           <button type="button" onclick="setWilmaFilter('gin')" data-wf="gin" class="filter-pill inactive">Ginecologia (12)</button>
+          <button type="button" onclick="setWilmaFilter('marcos')" data-wf="marcos" class="filter-pill inactive">Marcos Temporais</button>
           <button type="button" onclick="setWilmaFilter('bishop')" data-wf="bishop" class="filter-pill inactive">Calculadora Bishop</button>
+        </div>
+      </div>
+
+      <div id="wilmaMarcosBox" class="hidden space-y-4">
+        <div class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card space-y-2">
+          <h3 class="text-base text-ink font-bold">Pré-natal, Vacinas &amp; Profilaxias</h3>
+          <div class="text-xs text-muted pb-1">Macete da escada (4 em 4 sem): <strong>12–16</strong> (AAS) → <strong>20</strong> (dTpa / corte PE &amp; sangramentos) → <strong>24–28</strong> (TOTG / anti-D / Abrysvo 28) → <strong>35–37</strong> (EGB / parar AAS ~36).</div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm border-collapse">
+              <tbody>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Até 12 sem</td><td class="py-2">Ácido fólico (ideal pré-concepcional até fim do 1º tri) + rotina 1º tri + glicemia de jejum.</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">11–13+6 sem</td><td class="py-2">USG morfológico 1º tri (TN) + rastreamento combinado de PE (fatores + PAM + Doppler uterinas + PlGF).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">12–16 → ~36 sem</td><td class="py-2"><strong>AAS 100–150 mg/dia à noite</strong> (prevenção de PE precoce, RCF e parto prematuro placentário).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">≥ 12 sem → parto</td><td class="py-2">Cálcio (NT 251/2024 MS: 1.000 mg/dia elem., longe do ferro 2h). <em>Cochrane dez/2025 + FEBRASGO 2026: não indica de rotina só para prevenir PE.</em></td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">≥ 20 semanas</td><td class="py-2"><strong>dTpa</strong> (dose única em <strong>toda gestação</strong>, ideal 20–36 sem) + corte HAS crônica (&lt; 20) × PE (≥ 20) e sangramento 1ª × 2ª metade.</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">20–24 sem</td><td class="py-2">USG morfológico 2º tri + comprimento cervical (colo curto ≤ 25 mm → progesterona).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">24–28 sem</td><td class="py-2"><strong>TOTG 75g</strong> (só se GJ 1ª fase &lt; 92): GJ 92–125 | 1h ≥ 180 | 2h 153–199 (1 alterado fecha DMG).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">28 semanas</td><td class="py-2"><strong>Imunoglobulina anti-D</strong> (Rh− com Coombs indireto negativo).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">≥ 28 sem (SUS)</td><td class="py-2"><strong>Abrysvo® (VSR)</strong> dose única em toda gestação (SUS/PNI: ≥ 28 sem até antes do TP ativo | bula Anvisa: 24–36 sem).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">35–37 semanas</td><td class="py-2"><strong>Swab vaginorretal para EGB</strong> (se (+) → penicilina G cristalina EV intraparto).</td></tr>
+                <tr><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Qualquer IG</td><td class="py-2"><strong>Influenza</strong> (anual), <strong>dT</strong> (completar 3 doses) e <strong>Hepatite B</strong> (se não imune).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card space-y-2">
+          <h3 class="text-base text-ink font-bold">Quando Encerrar a Gestação (Resolução do Parto)</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm border-collapse">
+              <tbody>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">DMG dieta controlada</td><td class="py-2"><strong>39–40 semanas</strong></td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">DMG insulina / repercussão</td><td class="py-2"><strong>38 semanas</strong> (37–38 sem se descompensado/macrossomia)</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">PE sem gravidade</td><td class="py-2"><strong>37 semanas</strong></td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">PE com gravidade</td><td class="py-2"><strong>≥ 34 semanas</strong> (instável/eclâmpsia/HELLP/SFA → qualquer IG!)</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">HAS crônica controlada</td><td class="py-2"><strong>38–39 semanas</strong></td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Baixo risco</td><td class="py-2">Aguardar espontâneo até <strong>41 semanas</strong> (não passar de 42 sem)</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Corticoide antenatal</td><td class="py-2"><strong>24–34 semanas</strong> (ameaça de parto prematuro)</td></tr>
+                <tr><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Fase ativa / Paradas</td><td class="py-2">OMS: <strong>≥ 5 cm</strong> | Parada dilatação: <strong>≥ 2h</strong> | Parada descida: <strong>≥ 1h</strong> (10 cm)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card space-y-2">
+          <h3 class="text-base text-ink font-bold">Ginecologia — Prazos, Durações e Rastreamentos</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm border-collapse">
+              <tbody>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">12 meses s/ menstruar</td><td class="py-2">Diagnóstico clínico de <strong>menopausa</strong> (se <strong>&lt; 40 anos</strong> = IOP).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Janela TH</td><td class="py-2">Até <strong>60 anos</strong> ou <strong>&lt; 10 anos</strong> de menopausa.</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">25–64 anos (Papanicolau)</td><td class="py-2">Regra <strong>1–2–3</strong>: 1/ano → 2 anuais normais seguidos → <strong>3/3 anos</strong>. (DNA-HPV negativo: <strong>5/5 anos</strong>.)</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">48h antes do Papa</td><td class="py-2">Sem relação, duchas, cremes/óvulos ou menstruação.</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">LARCs</td><td class="py-2">Implanon: <strong>3a</strong> | Mirena: <strong>5a</strong> (bula até 8a) | DIU cobre: <strong>10a</strong>.</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">BI-RADS 3</td><td class="py-2">Controle em <strong>6 meses</strong> (BI-RADS 4/5 → biópsia).</td></tr>
+                <tr class="border-b border-rule"><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">DIP ambulatorial</td><td class="py-2">Reavaliação em <strong>48–72 horas</strong>.</td></tr>
+                <tr><td class="py-2 pr-3 font-bold text-accent whitespace-nowrap">Puerpério</td><td class="py-2">Imediato: 1º–10º dia | Tardio: 11º–42º dia | Remoto: &gt; 42 dias.</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
 
@@ -3469,8 +3530,16 @@
 
     function renderWilma() {
       var bBox = document.getElementById('wilmaBishopBox');
+      var mBox = document.getElementById('wilmaMarcosBox');
       var wrap = document.getElementById('wilmaCardsWrap');
       if (!wrap || !bBox) return;
+      if (mBox) mBox.classList.add('hidden');
+      if (wilmaFilter === 'marcos') {
+        bBox.classList.add('hidden');
+        wrap.classList.add('hidden');
+        if (mBox) mBox.classList.remove('hidden');
+        return;
+      }
       if (wilmaFilter === 'bishop') {
         bBox.classList.remove('hidden');
         wrap.classList.add('hidden');
