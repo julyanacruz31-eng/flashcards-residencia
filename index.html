@@ -644,8 +644,11 @@
           <button type="button" onclick="setWilmaFilter('gin')" data-wf="gin" class="filter-pill inactive">Ginecologia (12)</button>
           <button type="button" onclick="setWilmaFilter('marcos')" data-wf="marcos" class="filter-pill inactive">Marcos Temporais</button>
           <button type="button" onclick="setWilmaFilter('bishop')" data-wf="bishop" class="filter-pill inactive">Calculadora Bishop</button>
+          <button type="button" onclick="setWilmaFilter('simulado')" data-wf="simulado" class="filter-pill inactive">Simulado A/B/C</button>
         </div>
       </div>
+
+      <div id="wilmaSimuladoBox" class="hidden space-y-4"></div>
 
       <div id="wilmaMarcosBox" class="hidden space-y-4">
         <div class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card space-y-2">
@@ -3531,9 +3534,17 @@
     function renderWilma() {
       var bBox = document.getElementById('wilmaBishopBox');
       var mBox = document.getElementById('wilmaMarcosBox');
+      var sBox = document.getElementById('wilmaSimuladoBox');
       var wrap = document.getElementById('wilmaCardsWrap');
       if (!wrap || !bBox) return;
       if (mBox) mBox.classList.add('hidden');
+      if (sBox) sBox.classList.add('hidden');
+      if (wilmaFilter === 'simulado') {
+        bBox.classList.add('hidden');
+        wrap.classList.add('hidden');
+        if (sBox) { sBox.classList.remove('hidden'); renderWilmaSimulado(); }
+        return;
+      }
       if (wilmaFilter === 'marcos') {
         bBox.classList.add('hidden');
         wrap.classList.add('hidden');
@@ -3564,6 +3575,81 @@
       }).join('');
     }
 
+    var WILMA_SIMULADO = [
+      {
+        id: 'r1',
+        title: 'Rodada 1 · Citopatológico (Papanicolau) e Colposcopia',
+        items: [
+          { sub: 'A', q: 'Cite os materiais para coleta do Papanicolau (lâmina, lubrificante, fixador/distância) e a ordem correta (ectocérvice × endocérvice).',
+            a: '<strong>Espéculo bivalvo (Collins/Cusco)</strong>, luvas, foco de luz, <strong>lâmina fosca identificada a lápis grafite</strong> (caneta dissolve!), <strong>espátula de Ayre</strong>, <strong>escova endocervical (citobrush)</strong> e <strong>fixador</strong> (spray: <em>polietilenoglicol/propilenoglicol + álcool</em> a <strong>20–30 cm</strong>, ou imersão em álcool etílico 95%). <strong>Sem lubrificante</strong> (só SF 0,9%). Ordem: <strong>1º ectocérvice</strong> (Ayre, 360° na JEC) → <strong>2º endocérvice</strong> (citobrush, 360°) → fixar imediatamente.' },
+          { sub: 'B', q: 'Qual a faixa etária e periodicidade do rastreamento de câncer de colo uterino pelo MS/INCA (incluindo HIV e DNA-HPV)?',
+            a: '<strong>Papanicolau:</strong> <strong>25 a 64 anos</strong>. Regra <strong>1–2–3</strong>: 1/ano → após 2 anuais normais seguidos → <strong>3/3 anos</strong> (encerra aos 64 se ≥ 2 neg nos últimos 5 anos). <strong>HIV:</strong> 6/6 meses no 1º ano → anual (CD4 &lt; 200: manter 6/6m). <strong>DNA-HPV (SUS):</strong> também <strong>25–64 anos</strong>, a cada <strong>5 anos</strong> se negativo.' },
+          { sub: 'C', q: 'Na colposcopia, como interpretar o ácido acético a 3–5% e o teste de Schiller (Lugol) — e qual área biopsiar?',
+            a: '<strong>Ácido acético 3–5%:</strong> coagula proteínas nucleares aumentadas → <strong>epitélio acetobranco</strong> (displasia). <strong>Teste de Schiller (Lugol/iodo):</strong> epitélio normal tem glicogênio → cora marrom (<strong>iodo + / Schiller negativo</strong>). Área displásica tem <strong>ausência de glicogênio</strong> → não cora, fica amarelo-mostarda (<strong>iodo − / Schiller positivo</strong>) → <strong>local da biópsia!</strong>' }
+        ]
+      },
+      {
+        id: 'r2',
+        title: 'Rodada 2 · Pré-natal (Vacinas, Toxoplasmose e EGB)',
+        items: [
+          { sub: 'A', q: 'Quais as IGs recomendadas para dTpa, Abrysvo® (VSR) e Influenza — e como completar dT em esquema incompleto?',
+            a: '<strong>dTpa:</strong> dose única <strong>≥ 20 sem</strong> (ideal 20–36) em toda gestação. <strong>Abrysvo® (VSR):</strong> dose única em toda gestação (<strong>SUS/PNI: ≥ 28 sem</strong> | <strong>Bula Anvisa: 24–36 sem</strong>). <strong>Influenza:</strong> qualquer IG, 1×/ano. <strong>dT incompleta:</strong> completar <strong>3 doses totais</strong> (intervalo 60 dias, mín. 30), garantindo 1 delas como dTpa (≥ 20 sem).' },
+          { sub: 'B', q: 'Toxoplasmose com IgM e IgG não reagentes: interpretação e os 2 pilares da conduta?',
+            a: 'Gestante <strong>suscetível</strong>. (1) <strong>Profilaxia primária</strong> rigorosa (carne bem passada, lavar vegetais, luvas na terra, evitar fezes de gato, água potável) + (2) <strong>repetir sorologia (IgM/IgG) periodicamente</strong> (a cada 2–3 meses / trimestral).' },
+          { sub: 'C', q: 'Quando e onde coletar o swab para Estreptococo do grupo B (EGB), e qual a conduta intraparto se positivo?',
+            a: 'Coleta <strong>vaginorretal</strong> (intróito vaginal + região perianal/retal) entre <strong>35 e 37 semanas</strong>. Se positivo → <strong>penicilina G CRISTALINA EV intraparto</strong> (<em>NÃO</em> é benzatina IM — benzatina é para sífilis!).' }
+        ]
+      },
+      {
+        id: 'r3',
+        title: 'Rodada 3 · Hemorragia Pós-Parto (HPP) & Infecção Puerperal',
+        items: [
+          { sub: 'A', q: 'Definição clássica de HPP (vaginal × cesárea) e os 4 Ts (qual o mais frequente)?',
+            a: '<strong>Parto vaginal:</strong> ≥ <strong>500 mL</strong> | <strong>Cesárea:</strong> ≥ <strong>1.000 mL</strong> (ou qualquer sangramento com instabilidade hemodinâmica). <strong>4 Ts:</strong> <strong>Tônus</strong> (atonia/hipotonia uterina — <strong>70%, mais comum!</strong>), <strong>Trauma</strong> (laceração/rotura), <strong>Tecido</strong> (restos/acretismo), <strong>Trombina</strong> (<strong>coagulopatia</strong>, não trombofilia!).' },
+          { sub: 'B', q: 'Sequência inicial de tratamento medicamentoso na atonia uterina (incluindo antifibrinolítico e contraindicação da metilergometrina).',
+            a: 'Massagem uterina bimanual + 2 acessos + cristaloide/tipagem → <strong>1ª linha: Ocitocina EV</strong> + <strong>Ácido tranexâmico 1 g EV</strong> (até 3h do parto) → <strong>2ª linha: Metilergometrina IM</strong> (<em>contraindicada em HAS/PE!</em>) e/ou <strong>Misoprostol 800 mcg retal</strong>. Refratário → balão de Bakri / B-Lynch.' },
+          { sub: 'C', q: 'Definição clássica de infecção puerperal, foco mais comum e esquema antibiótico EV de escolha.',
+            a: 'Febre <strong>≥ 38°C por ≥ 48h</strong> (excluindo primeiras 24h) nos primeiros 10 dias pós-parto. Foco mais comum: <strong>endometrite</strong> (principal risco: cesárea; útero subinvoluído, amolecido e doloroso + lóquios fétidos). Padrão-ouro: <strong>Clindamicina + Gentamicina EV</strong> (até 48h afebril).' }
+        ]
+      },
+      {
+        id: 'r4',
+        title: 'Rodada 4 · Sífilis na Gestação & Isoimunização Rh',
+        items: [
+          { sub: 'A', q: 'Como tratar sífilis primária/secundária/latente recente × latente tardia/indeterminada na gestante — e quando está adequadamente tratada?',
+            a: '<strong>Recente (primária/secundária/latente &lt; 1 ano):</strong> penicilina G <strong>benzatina 2,4 milhões UI IM dose única</strong> (1,2 milhão em cada glúteo). <strong>Tardia/indeterminada:</strong> <strong>2,4 milhões UI IM semanal por 3 semanas</strong> (total 7,2 milhões; intervalo máx. 7–9 dias, ideal ≤ 7d!). <strong>Adequadamente tratada:</strong> esquema completo com penicilina benzatina para a fase, iniciado <strong>até 30 dias antes do parto</strong> e com queda adequada dos títulos não treponêmicos (VDRL).' },
+          { sub: 'B', q: 'Gestante Rh negativo, parceiro Rh+, Coombs indireto negativo: quando fazer imunoglobulina anti-D?',
+            a: '<strong>Pré-natal:</strong> rotina na <strong>28ª semana</strong> (300 mcg IM) + em qualquer episódio de sangramento vaginal, abortamento, ectópica, mola, trauma abdominal ou procedimento invasivo (amniocentese/BVC). <strong>Pós-parto:</strong> até <strong>72 horas</strong> após o nascimento se RN for <strong>Rh positivo</strong>.' },
+          { sub: 'C', q: 'E se o Coombs indireto vier POSITIVO (gestante já sensibilizada)? Faz anti-D? Como acompanhar anemia fetal?',
+            a: '<strong>NÃO faz imunoglobulina anti-D</strong> (ela já está sensibilizada/com anticorpos!). Acompanha com titulação de Coombs indireto (crítico geralmente ≥ 1:16) e, para rastrear anemia fetal grave de forma não invasiva: <strong>Doppler da artéria cerebral média (ACM)</strong> — avaliando aumento do <strong>pico de velocidade sistólica (PVS &gt; 1,5 MoM)</strong>!' }
+        ]
+      }
+    ];
+    var wilmaSimOpen = {};
+    function toggleSim(id) {
+      wilmaSimOpen[id] = !wilmaSimOpen[id];
+      renderWilmaSimulado();
+    }
+    function renderWilmaSimulado() {
+      var box = document.getElementById('wilmaSimuladoBox');
+      if (!box) return;
+      box.innerHTML = WILMA_SIMULADO.map(function(rod) {
+        var open = !!wilmaSimOpen[rod.id];
+        return '<div class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card space-y-3">' +
+          '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-rule">' +
+            '<h3 class="text-base text-ink font-bold">' + rod.title + '</h3>' +
+            '<button type="button" onclick="toggleSim(\'' + rod.id + '\')" class="px-3 py-1.5 rounded-[8px] border border-accent ' + (open ? 'bg-paper2 text-ink' : 'bg-accent text-accentink') + ' text-xs font-semibold cursor-pointer">' + (open ? 'Esconder gabarito' : 'Revelar gabarito (A/B/C)') + '</button>' +
+          '</div>' +
+          rod.items.map(function(it) {
+            return '<div class="space-y-1">' +
+              '<div class="text-sm text-ink"><strong>' + it.sub + ')</strong> ' + it.q + '</div>' +
+              (open ? '<div class="text-sm text-ink2 bg-paper2 border border-rule rounded-[10px] p-2.5 leading-relaxed">' + it.a + '</div>' : '') +
+            '</div>';
+          }).join('') +
+        '</div>';
+      }).join('');
+    }
+    window.toggleSim = toggleSim;
     window.setWilmaFilter = setWilmaFilter;
     window.toggleWilmaCard = toggleWilmaCard;
     window.setBishop = setBishop;
