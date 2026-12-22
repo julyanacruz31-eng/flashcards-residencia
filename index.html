@@ -497,6 +497,9 @@
         <button type="button" onclick="switchTab('brilho')" id="tabBtn-brilho" class="main-tab-btn inactive">
           <span>Brilho</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-brilho">0</span>
         </button>
+        <button type="button" onclick="switchTab('wilma')" id="tabBtn-wilma" class="main-tab-btn inactive">
+          <span>Prova Wilma</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-wilma">28</span>
+        </button>
       </nav>
 
       <!-- Ações -->
@@ -624,6 +627,58 @@
       <div id="fgvContent" class="space-y-4">
         <!-- Renderizado dinamicamente via JS -->
       </div>
+    </section>
+
+    <!-- ==========================================
+         ABA 6: PROVA WILMA (FLASHCARDS ABERTOS + BISHOP)
+         ========================================== -->
+    <section id="view-wilma" class="tab-view hidden space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-2 border-b border-rule">
+        <div>
+          <h2 class="text-lg text-ink">Prova Wilma · Flashcards Abertos (GO)</h2>
+          <p class="text-sm text-muted">Clique no card para revelar a resposta modelo. Sem áudio, revisão rápida.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5" id="wilmaFilterBtns">
+          <button type="button" onclick="setWilmaFilter('todos')" data-wf="todos" class="filter-pill active">Todos (28)</button>
+          <button type="button" onclick="setWilmaFilter('obs')" data-wf="obs" class="filter-pill inactive">Obstetrícia (16)</button>
+          <button type="button" onclick="setWilmaFilter('gin')" data-wf="gin" class="filter-pill inactive">Ginecologia (12)</button>
+          <button type="button" onclick="setWilmaFilter('bishop')" data-wf="bishop" class="filter-pill inactive">Calculadora Bishop</button>
+        </div>
+      </div>
+
+      <div id="wilmaBishopBox" class="hidden space-y-4">
+        <div class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base text-ink font-bold">Índice de Bishop (pontuação máxima: 13)</h3>
+              <p class="text-xs text-muted">Toque em um valor de cada linha para calcular na hora. Corte clássico: <strong>&lt; 6</strong> = colo desfavorável | <strong>≥ 6</strong> = favorável.</p>
+            </div>
+            <div id="bishopTotalBadge" class="px-3 py-1.5 rounded-full bg-paper2 border border-rule text-sm font-bold text-ink">Total: 0 / 13</div>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm border-collapse">
+              <thead>
+                <tr class="border-b border-rule text-left text-xs text-muted">
+                  <th class="py-2 pr-2">Parâmetro</th>
+                  <th class="py-2 px-1">0 ponto</th>
+                  <th class="py-2 px-1">1 ponto</th>
+                  <th class="py-2 px-1">2 pontos</th>
+                  <th class="py-2 px-1">3 pontos</th>
+                </tr>
+              </thead>
+              <tbody id="bishopTableBody"></tbody>
+            </table>
+          </div>
+          <div id="bishopResult" class="p-3 rounded-[10px] border border-rule bg-paper2 text-sm text-ink">
+            <strong>Conduta:</strong> Bishop <strong>0</strong> (&lt; 6 → colo desfavorável) → maturação cervical com <strong>misoprostol</strong> (se <em>sem</em> cesárea anterior) ou <strong>balão de Krause/Foley</strong> (se <em>com</em> cesárea anterior).
+          </div>
+          <div class="text-xs text-muted">
+            <strong>Macete para decorar os 5 parâmetros — D-A-C-P-A:</strong> <strong>D</strong>ilatação, <strong>A</strong>pagamento, <strong>C</strong>onsistência, <strong>P</strong>osição, <strong>A</strong>ltura (De Lee). Consistência e Posição vão só até <strong>2</strong>; os outros três vão até <strong>3</strong> → 3+3+2+2+3 = <strong>13</strong>!
+          </div>
+        </div>
+      </div>
+
+      <div id="wilmaCardsWrap" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
     </section>
 
   </main>
@@ -1304,7 +1359,7 @@
       }
 
       // Esconde todas as abas
-      var tabs = ['tabelas', 'flashcards', 'geral', 'fgv', 'brilho'];
+      var tabs = ['tabelas', 'flashcards', 'geral', 'fgv', 'brilho', 'wilma'];
       for (var i = 0; i < tabs.length; i++) {
         var t = tabs[i];
         var view = document.getElementById('view-' + t);
@@ -1365,6 +1420,7 @@
       else if (activeTab === 'flashcards') renderFlashcards();
       else if (activeTab === 'geral') renderGeral();
       else if (activeTab === 'fgv' || activeTab === 'brilho') renderFGV();
+      else if (activeTab === 'wilma') renderWilma();
     }
 
     // ==========================================
@@ -3308,6 +3364,140 @@
     window.hideSplash = hideSplash;
     window.undoLastRating = undoLastRating;
     window.resetFlashcardArea = resetFlashcardArea;
+
+    // ==========================================
+    // ABA PROVA WILMA: FLASHCARDS ABERTOS + BISHOP
+    // ==========================================
+    var wilmaFilter = 'todos';
+    var wilmaRevealed = {};
+    var bishopScore = { dil: 0, apa: 0, con: 0, pos: 0, alt: 0 };
+    var BISHOP_ROWS = [
+      { key: 'dil', label: 'Dilatação', opts: ['Fechado', '1–2 cm', '3–4 cm', '≥ 5 cm'] },
+      { key: 'apa', label: 'Apagamento', opts: ['0–30%', '40–50%', '60–70%', '≥ 80%'] },
+      { key: 'con', label: 'Consistência', opts: ['Firme', 'Média', 'Amolecida', null] },
+      { key: 'pos', label: 'Posição', opts: ['Posterior', 'Mediana', 'Anterior', null] },
+      { key: 'alt', label: 'Altura (De Lee)', opts: ['-3', '-2', '-1 / 0', '+1 / +2'] }
+    ];
+    var WILMA_CARDS = [
+      // OBSTETRÍCIA (16)
+      { id:'w1', area:'obs', tag:'Vacinas', q:'Abrysvo® (VSR) na gestante: quando fazer e qual o objetivo?', a:'Dose única IM em <strong>toda gestação</strong> (o ano todo).<br><strong>SUS/PNI:</strong> a partir de <strong>28 semanas</strong> até antes do TP ativo.<br><strong>Bula Anvisa:</strong> 24–36 sem (24–27 sem pode ser avaliada na rede privada).<br>Protege o RN contra bronquiolite e pneumonia grave por VSR.' },
+      { id:'w2', area:'obs', tag:'Vacinas', q:'dTpa na gestante: quando fazer e repete em nova gestação?', a:'Dose única <strong>a partir de 20 semanas</strong> (ideal 20–36 sem) em <strong>TODA gestação</strong>, mesmo se tomou há menos de 5 anos. Passa anticorpos ao RN contra coqueluche.' },
+      { id:'w3', area:'obs', tag:'Vacinas', q:'Gestante com esquema vacinal de dT incompleto: como completar?', a:'Completar <strong>3 doses no total</strong> (intervalo 60 dias, mín. 30 dias), garantindo <strong>1 dose de dTpa</strong> (≥ 20 sem):<br>• 0 prévias → 2 dT + 1 dTpa<br>• 1 prévia → 1 dT + 1 dTpa<br>• 2 prévias → 1 dTpa.' },
+      { id:'w4', area:'obs', tag:'Vacinas', q:'Influenza, Hepatite B e vacinas contraindicadas na gestação:', a:'<strong>Influenza:</strong> qualquer IG, dose única anual.<br><strong>Hepatite B:</strong> completar 3 doses se não imune.<br><strong>Contraindicadas:</strong> vírus vivos atenuados (tríplice viral, varicela, febre amarela de rotina).' },
+      { id:'w5', area:'obs', tag:'Sorologias', q:'Toxoplasmose com IgM e IgG NÃO reagentes: interpretação e conduta?', a:'Gestante <strong>suscetível</strong>.<br>1) <strong>Profilaxia primária</strong> (carne bem passada, lavar vegetais, luvas na terra, evitar fezes de gato, água potável).<br>2) <strong>Repetir sorologia (IgM/IgG) periodicamente</strong> (a cada 2–3 meses / trimestral).' },
+      { id:'w6', area:'obs', tag:'Pré-natal', q:'Swab para Estreptococo do grupo B (EGB): quando, onde e conduta se (+)?', a:'Coleta <strong>vaginorretal</strong> entre <strong>35 e 37 semanas</strong>.<br>Se positivo (ou bacteriúria por EGB atual / RN anterior com sepse por EGB) → <strong>profilaxia intraparto com penicilina G cristalina EV</strong>.' },
+      { id:'w7', area:'obs', tag:'Pré-natal', q:'Regra de Naegele (DPP): fórmula + exemplo DUM 10/05/2025.', a:'<strong>Abril a dezembro:</strong> dia + 7 | mês − 3 | ano + 1.<br><strong>Janeiro a março:</strong> dia + 7 | mês + 9 | mesmo ano.<br>Ex.: 10/05/25 → <strong>17/02/2026</strong>.' },
+      { id:'w8', area:'obs', tag:'Parto', q:'Como reconhecer Trabalho de Parto ATIVO (OMS) e qual a conduta?', a:'<strong>Reconhecimento:</strong> contrações regulares eficazes (≥ 2–3/10 min) + dilatação <strong>≥ 5 cm</strong>.<br><strong>Conduta:</strong> admissão, <strong>partograma</strong>, ausculta intermitente de BCF (baixo risco) ou CTG (risco), acompanhante, deambulação, dieta leve/líquidos, alívio não farmacológico da dor e toque ~4/4h.' },
+      { id:'w9', area:'obs', tag:'Distócia', q:'Diferencie parada secundária da dilatação × parada secundária da descida.', a:'<strong>Dilatação (1º período):</strong> mesma dilatação por <strong>≥ 2 horas</strong> com contrações eficazes.<br><strong>Descida (expulsivo, 10 cm):</strong> mesmo plano de De Lee em 2 toques com <strong>≥ 1 hora</strong> e contrações eficazes.<br>Hipoatividade → <strong>ocitocina EV</strong> | DCP → <strong>cesariana</strong> | baixo sem DCP → fórceps/vácuo.' },
+      { id:'w10', area:'obs', tag:'Indução', q:'Índice de Bishop: corte, misoprostol × balão × ocitocina.', a:'5 parâmetros (D-A-C-P-A, máx. 13): Dilatação, Apagamento, Consistência, Posição, Altura.<br><strong>&lt; 6 (desfavorável):</strong> maturação com <strong>misoprostol</strong> (se <em>sem</em> cesárea prévia) ou <strong>balão de Krause/Foley</strong> (se <em>com</em> cesárea prévia).<br><strong>≥ 6 (favorável):</strong> <strong>ocitocina EV</strong>.' },
+      { id:'w11', area:'obs', tag:'Sangramentos 2ª metade', q:'Diferencie Placenta Prévia × Descolamento Prematuro de Placenta (DPP).', a:'<strong>PP:</strong> sangue vermelho-vivo, <strong>indolor</strong>, útero relaxado, feto vivo, <strong>toque vaginal PROIBIDO</strong> → USG / cesárea se total.<br><strong>DPP:</strong> sangue escuro (ou oculto), <strong>dor intensa súbita</strong>, <strong>útero lenhoso (hipertonia)</strong>, sofrimento/óbito fetal precoce → estabilização + resolução rápida.' },
+      { id:'w12', area:'obs', tag:'Emergência Obst.', q:'Rotura uterina: sinais clínicos clássicos (iminência × consumada).', a:'<strong>Iminência (Bandl-Frommel):</strong> anel separando corpo/segmento (Bandl) + ligamentos redondos tensos (Frommel) + dor intensa.<br><strong>Consumada:</strong> parada súbita das contrações, <strong>subida da apresentação (Clark)</strong>, partes fetais palpáveis, SFA/óbito e choque → <strong>laparotomia imediata</strong>.' },
+      { id:'w13', area:'obs', tag:'Hipertensão', q:'Pré-eclâmpsia: profilaxia atualizada (AAS + atualização do cálcio).', a:'<strong>AAS (padrão-ouro):</strong> <strong>100–150 mg/dia à noite</strong>, iniciar <strong>12–16 sem</strong> até ~36 sem (alto risco, ≥ 2 moderados, ou Doppler uterinas alterado).<br><strong>Cálcio:</strong> MS (NT 251/2024) recomendou universal ≥ 12 sem; porém <strong>Cochrane dez/2025</strong> não achou efeito significativo na PE → <strong>FEBRASGO/RBEHG 2026</strong> deixaram de indicar de rotina só para PE.' },
+      { id:'w14', area:'obs', tag:'Hipertensão', q:'Sulfato de magnésio na PE grave/eclâmpsia: intoxicação e antídoto.', a:'Monitorar: <strong>diurese ≥ 25–30 mL/h</strong>, <strong>reflexo patelar presente</strong> e <strong>FR ≥ 12–16 irpm</strong>.<br>Primeiro sinal de intoxicação: <strong>abolição do reflexo patelar</strong>.<br><strong>Antídoto:</strong> <strong>gluconato de cálcio 10% EV</strong> (1 g lento).' },
+      { id:'w15', area:'obs', tag:'DMG', q:'DMG: 1ª fase, TOTG 75g (2ª fase), Pedersen e resolução do parto.', a:'<strong>1ª fase (jejum):</strong> 92–125 = DMG (NÃO pedir TOTG!) | ≥ 126 = DM franco.<br><strong>2ª fase (24–28 sem, TOTG 75g):</strong> 1 alterado fecha DMG: GJ 92–125 | 1h ≥ 180 | 2h 153–199.<br><strong>Pedersen:</strong> glicose cruza (insulina materna NÃO!) → hiperinsulinemia fetal → macrossomia, hipoglicemia neonatal, SDR.<br><strong>Parto:</strong> dieta controlada 39–40 sem | insulina/repercussão 38 sem.' },
+      { id:'w16', area:'obs', tag:'Puerpério', q:'Hemorragia Pós-Parto (HPP): regra dos 4 Ts e conduta inicial.', a:'<strong>4 Ts:</strong> <strong>T</strong>ônus (atonia uterina — 70%!), <strong>T</strong>rauma (laceração), <strong>T</strong>ecido (restos placentários), <strong>T</strong>rombina (coagulopatia).<br><strong>Conduta:</strong> massagem uterina + 2 acessos + cristaloide/tipagem + <strong>ocitocina EV</strong> + <strong>ácido tranexâmico 1 g EV</strong> (até 3h) + metilergometrina (exceto HAS) / misoprostol + balão intrauterino se refratário.' },
+
+      // GINECOLOGIA (12)
+      { id:'w17', area:'gin', tag:'Papanicolau', q:'Cite TODOS os materiais do Papanicolau e qual o spray fixador.', a:'• Espéculo bivalvo (<strong>Collins</strong> ou <strong>Cusco</strong>), luvas, foco de luz.<br>• <strong>Lâmina fosca</strong> identificada a <strong>LÁPIS grafite</strong> (caneta dissolve!).<br>• <strong>Espátula de Ayre</strong> (ectocérvice/JEC) + <strong>escova endocervical (citobrush)</strong>.<br>• <strong>Spray fixador</strong> (<strong>polietilenoglicol/propilenoglicol + álcool</strong>) a <strong>20–30 cm</strong> OU imersão em <strong>álcool etílico 95%</strong> + porta-lâmina.' },
+      { id:'w18', area:'gin', tag:'Papanicolau', q:'Passo a passo da coleta do Papanicolau (sem invalidar a lâmina).', a:'1) Identificar lâmina a lápis.<br>2) Litotomia + inspeção vulvar.<br>3) Espéculo <strong>sem lubrificante</strong> (só <strong>SF 0,9%</strong> se precisar).<br>4) Visualizar colo/<strong>JEC</strong> (tirar muco delicadamente com gaze).<br>5) <strong>1º Ectocérvice:</strong> espátula de Ayre (360°).<br>6) <strong>2º Endocérvice:</strong> escova endocervical (360°).<br>7) <strong>Fixar imediatamente</strong> (evita dessecamento celular!).' },
+      { id:'w19', area:'gin', tag:'Rastreamento Colo', q:'Faixa etária, periodicidade e exceções no rastreamento de CA de colo.', a:'<strong>Papanicolau (INCA/MS):</strong> <strong>25–64 anos</strong> → 2 anuais normais → <strong>3/3 anos</strong>. Gestante segue rotina normal.<br><strong>HIV/imunossuprimida:</strong> 6/6 meses no 1º ano → anual (CD4 &lt; 200: manter 6/6 meses).<br><strong>DNA-HPV (SUS):</strong> 25–64 anos → <strong>5/5 anos</strong> se negativo.' },
+      { id:'w20', area:'gin', tag:'Papanicolau', q:'Orientações prévias (preparo) para a paciente antes do Papanicolau.', a:'Nas <strong>48 horas anteriores</strong>, evitar: relação sexual (mesmo com camisinha), duchas vaginais, cremes/óvulos/lubrificantes vaginais, espermicidas e não estar menstruada. <em>(Sangramento anormal não atrasa investigação!)</em>' },
+      { id:'w21', area:'gin', tag:'Resultados Colo', q:'Conduta em ASC-US, LSIL, ASC-H, HSIL e AGC no Papanicolau.', a:'<strong>ASC-US:</strong> &lt; 25a → 3a | 25–29a → 12m | ≥ 30a → 6m.<br><strong>LSIL:</strong> &lt; 25a → 3a | ≥ 25a → 6m.<br><em>(2 exames alterados consecutivos → colposcopia.)</em><br><strong>DIRETO PARA COLPOSCOPIA:</strong> <strong>ASC-H, HSIL, AGC, AOI e carcinoma invasor!</strong>' },
+      { id:'w22', area:'gin', tag:'Colposcopia', q:'Ácido acético e Teste de Schiller (Lugol) na colposcopia: qual indica biópsia?', a:'<strong>Filtro verde:</strong> vasos atípicos.<br><strong>Ácido acético 3–5%:</strong> coagula proteínas nucleares → <strong>epitélio acetobranco</strong> (displasia).<br><strong>Schiller (Lugol/iodo):</strong> normal (glicogênio) cora marrom = <strong>iodo (+) / Schiller NEGATIVO</strong>. Displasia não cora (amarelo) = <strong>iodo (−) / Schiller POSITIVO → biópsia guiada!</strong>' },
+      { id:'w23', area:'gin', tag:'SOP', q:'Como diagnosticar SOP em adultas e qual a pegadinha na adolescente?', a:'<strong>Adultas (Rotterdam, ≥ 2/3, excluir diferenciais):</strong> (1) oligo/amenorreia; (2) hiperandrogenismo clínico/lab; (3) ovário policístico na USG.<br><strong>Adolescente (&lt; 8 anos pós-menarca):</strong> <strong>NÃO usar USG!</strong> Exigir irregularidade persistente + hiperandrogenismo.<br>Sempre excluir: prolactina, TSH, HAC (17-OH-P) e tumor.' },
+      { id:'w24', area:'gin', tag:'Vulvovaginites', q:'Resumo rápido: VB (Amsel + Nugent), Candidíase, Tricomoníase, Citolítica.', a:'<strong>VB:</strong> Amsel 3/4 (acinzentado, pH &gt; 4,5, aminas +, <strong>clue cells</strong> = mais específico). Nugent 7–10 = VB.<br><strong>Candidíase:</strong> prurido, branco aderido, pH &lt; 4,5, hifas → fluconazol 150 mg DU / tópico.<br><strong>Tricomoníase (IST):</strong> bolhoso esverdeado, colo em morango, pH &gt; 5–6, PCR mais sensível → <strong>tratar parcerias!</strong><br><strong>Citolítica:</strong> ↑ lactobacilos + lise + pH bem ácido (não usar metronidazol!).' },
+      { id:'w25', area:'gin', tag:'DIP', q:'DIP: 3 critérios mínimos, agentes, abscesso tubo-ovariano e parceiro.', a:'<strong>Agentes:</strong> <em>N. gonorrhoeae</em> e <em>C. trachomatis</em> (+ anaeróbios).<br><strong>3 critérios mínimos (ATB imediato!):</strong> dor pélvica + dor à mobilização do colo + sensibilidade anexial.<br><strong>Parceria:</strong> sempre <strong>convocar</strong> e tratar mesmo assintomática.<br><strong>Abscesso tubo-ovariano:</strong> internação + ATB EV.' },
+      { id:'w26', area:'gin', tag:'Endometriose', q:'Endometriose: clínica, melhor exame não invasivo e conduta.', a:'<strong>Clínica:</strong> dismenorreia secundária progressiva, dispareunia profunda, dor pélvica crônica (exame pode ser normal!).<br><strong>Melhor exame não invasivo (profunda):</strong> <strong>USG TV com preparo intestinal</strong>.<br><strong>Conduta inicial:</strong> analgesia + supressão hormonal contínua. Falha em 6 meses → laparoscopia.' },
+      { id:'w27', area:'gin', tag:'Climatério', q:'Menopausa × IOP × Estudo SWAN × LGBTQIA+ na atenção primária.', a:'<strong>Menopausa:</strong> diagnóstico clínico após <strong>12 meses sem menstruar</strong> (não pedir FSH &gt; 45a). <strong>IOP:</strong> &lt; 40 anos.<br><strong>SWAN (mulheres negras):</strong> sintomas mais severos/duradouros, recebem <em>menos</em> prescrição, mais sangramento e histerectomia.<br><strong>LGBTQIA+:</strong> testosterona <strong>não é contraceptivo</strong>; sexo vulva-vulva precisa coletar preventivo.' },
+      { id:'w28', area:'gin', tag:'LARCs & Mama', q:'Duração dos LARCs + resumo rápido de BI-RADS (0 a 6).', a:'<strong>LARCs:</strong> DIU Cobre = <strong>10a</strong> | Mirena = <strong>5a</strong> (bula até 8a) | Implanon = <strong>3a</strong> (0,03/100).<br><strong>BI-RADS:</strong> 0 inconclusivo | 1 normal | 2 benigno | 3 provável benigno (<strong>6 meses</strong>) | 4 suspeito (<strong>biópsia</strong>) | 5 alto risco (<strong>biópsia</strong>) | 6 CA confirmado.<br>Nódulo em jovem (&lt; 35–40a) → <strong>USG mamária</strong> primeiro!' }
+    ];
+
+    function renderBishop() {
+      var tbody = document.getElementById('bishopTableBody');
+      if (!tbody) return;
+      var html = '';
+      var total = 0;
+      for (var i = 0; i < BISHOP_ROWS.length; i++) {
+        var r = BISHOP_ROWS[i];
+        total += bishopScore[r.key];
+        html += '<tr class="border-b border-rule">';
+        html += '<td class="py-2 pr-2 font-semibold text-ink whitespace-nowrap">' + r.label + '</td>';
+        for (var p = 0; p < 4; p++) {
+          var txt = r.opts[p];
+          if (!txt) {
+            html += '<td class="py-2 px-1 text-center text-muted text-xs">—</td>';
+          } else {
+            var active = bishopScore[r.key] === p;
+            var cls = active
+              ? 'w-full text-left px-2 py-1.5 rounded-[8px] border border-accent bg-accent text-accentink text-xs font-semibold cursor-pointer'
+              : 'w-full text-left px-2 py-1.5 rounded-[8px] border border-rule bg-paper2 text-ink text-xs hover:border-muted cursor-pointer';
+            html += '<td class="py-1.5 px-1"><button type="button" onclick="setBishop(\'' + r.key + '\',' + p + ')" class="' + cls + '">' + txt + '</button></td>';
+          }
+        }
+        html += '</tr>';
+      }
+      tbody.innerHTML = html;
+      var badge = document.getElementById('bishopTotalBadge');
+      var res = document.getElementById('bishopResult');
+      if (badge) badge.textContent = 'Total: ' + total + ' / 13';
+      if (res) {
+        if (total < 6) {
+          res.innerHTML = '<strong>Conduta:</strong> Bishop <strong>' + total + '</strong> (&lt; 6 → <strong>colo desfavorável/imaturo</strong>) → maturação cervical com <strong>misoprostol</strong> (se <em>sem</em> cesárea anterior) ou <strong>balão de Krause/Foley</strong> (se <em>com</em> cesárea anterior).';
+        } else {
+          res.innerHTML = '<strong>Conduta:</strong> Bishop <strong>' + total + '</strong> (≥ 6 → <strong>colo favorável/maduro</strong>) → indução direta com <strong>ocitocina EV</strong> titulada em bomba de infusão (+ monitorização de dinâmica e BCF).';
+        }
+      }
+    }
+
+    function setBishop(key, val) {
+      bishopScore[key] = val;
+      renderBishop();
+    }
+
+    function setWilmaFilter(f) {
+      wilmaFilter = f;
+      document.querySelectorAll('#wilmaFilterBtns .filter-pill').forEach(function(b) {
+        b.className = 'filter-pill ' + (b.dataset.wf === f ? 'active' : 'inactive');
+      });
+      renderWilma();
+    }
+
+    function toggleWilmaCard(id) {
+      wilmaRevealed[id] = !wilmaRevealed[id];
+      renderWilma();
+    }
+
+    function renderWilma() {
+      var bBox = document.getElementById('wilmaBishopBox');
+      var wrap = document.getElementById('wilmaCardsWrap');
+      if (!wrap || !bBox) return;
+      if (wilmaFilter === 'bishop') {
+        bBox.classList.remove('hidden');
+        wrap.classList.add('hidden');
+        renderBishop();
+        return;
+      }
+      bBox.classList.add('hidden');
+      wrap.classList.remove('hidden');
+      var list = WILMA_CARDS.filter(function(c) { return wilmaFilter === 'todos' || c.area === wilmaFilter; });
+      wrap.innerHTML = list.map(function(c, idx) {
+        var open = !!wilmaRevealed[c.id];
+        return '<div onclick="toggleWilmaCard(\'' + c.id + '\')" class="bg-paper3 border border-rule rounded-[14px] p-4 shadow-card cursor-pointer hover:border-accent transition-colors">' +
+          '<div class="flex items-center justify-between gap-2 mb-2">' +
+            '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-paper2 text-muted">' + (c.area === 'obs' ? 'Obstetrícia' : 'Ginecologia') + ' · ' + c.tag + '</span>' +
+            '<span class="text-xs text-muted">' + (open ? 'clique p/ esconder' : 'clique p/ revelar') + '</span>' +
+          '</div>' +
+          '<div class="text-sm font-bold text-ink leading-snug">' + (idx + 1) + '. ' + c.q + '</div>' +
+          (open
+            ? '<div class="mt-3 pt-3 border-t border-rule text-sm text-ink2 leading-relaxed">' + c.a + '</div>'
+            : '<div class="mt-3 text-xs text-accent font-semibold">→ Ver resposta modelo</div>') +
+        '</div>';
+      }).join('');
+    }
+
+    window.setWilmaFilter = setWilmaFilter;
+    window.toggleWilmaCard = toggleWilmaCard;
+    window.setBishop = setBishop;
   </script>
 </body>
 </html>
