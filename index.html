@@ -482,6 +482,9 @@
       <!-- ABAS PRINCIPAIS -->
       <nav class="tab-track flex-1 min-w-[260px]" id="tabTrack" aria-label="Seções">
         <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+        <button type="button" onclick="switchTab('wilma')" id="tabBtn-wilma" class="main-tab-btn inactive">
+          <span>Prova Wilma</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-wilma">28</span>
+        </button>
         <button type="button" onclick="switchTab('tabelas')" id="tabBtn-tabelas" class="main-tab-btn active">
           <span>Tabelas</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-tabelas">169</span>
         </button>
@@ -496,9 +499,6 @@
         </button>
         <button type="button" onclick="switchTab('brilho')" id="tabBtn-brilho" class="main-tab-btn inactive">
           <span>Brilho</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-brilho">0</span>
-        </button>
-        <button type="button" onclick="switchTab('wilma')" id="tabBtn-wilma" class="main-tab-btn inactive">
-          <span>Prova Wilma</span> <span class="text-xs bg-paper2 text-muted px-2" id="badgeCount-wilma">28</span>
         </button>
       </nav>
 
